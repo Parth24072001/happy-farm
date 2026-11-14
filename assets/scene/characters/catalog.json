@@ -3,348 +3,518 @@
     "name": "Girl_Gameplay",
     "src": "assets/scene/characters/Girl_Gameplay.png",
     "w": 474,
-    "h": 600
+    "h": 600,
+    "kind": "full"
   },
   {
-    "name": "AngoraRabbit",
-    "src": "assets/scene/characters/AngoraRabbit.png",
-    "w": 232,
-    "h": 142
+    "name": "Dog_Gameplay",
+    "src": "assets/scene/characters/Dog_Gameplay.png",
+    "w": 126,
+    "h": 131,
+    "kind": "full"
   },
   {
-    "name": "BaGeRabbit",
-    "src": "assets/scene/characters/BaGeRabbit.png",
-    "w": 230,
-    "h": 156
+    "name": "Full_GoldRabbit_1_SW",
+    "src": "assets/scene/characters/Full_GoldRabbit_1_SW.png",
+    "w": 143,
+    "h": 222,
+    "kind": "full"
   },
   {
-    "name": "Banker",
-    "src": "assets/scene/characters/Banker.png",
-    "w": 195,
-    "h": 389
+    "name": "Full_SilverRabbit_1_SW",
+    "src": "assets/scene/characters/Full_SilverRabbit_1_SW.png",
+    "w": 144,
+    "h": 225,
+    "kind": "full"
   },
   {
-    "name": "Barbiealpaca",
-    "src": "assets/scene/characters/Barbiealpaca.png",
-    "w": 266,
-    "h": 351
+    "name": "Full_SilveryPig_1_SW",
+    "src": "assets/scene/characters/Full_SilveryPig_1_SW.png",
+    "w": 142,
+    "h": 237,
+    "kind": "full"
   },
   {
-    "name": "BloodBMW",
-    "src": "assets/scene/characters/BloodBMW.png",
-    "w": 521,
-    "h": 338
+    "name": "Full_PigStatue_1_SW",
+    "src": "assets/scene/characters/Full_PigStatue_1_SW.png",
+    "w": 146,
+    "h": 236,
+    "kind": "full"
   },
   {
-    "name": "Brownalpaca",
-    "src": "assets/scene/characters/Brownalpaca.png",
-    "w": 264,
-    "h": 331
+    "name": "Full_GoldHorse_1_SW",
+    "src": "assets/scene/characters/Full_GoldHorse_1_SW.png",
+    "w": 173,
+    "h": 281,
+    "kind": "full"
   },
   {
-    "name": "Cat",
-    "src": "assets/scene/characters/Cat.png",
-    "w": 166,
-    "h": 212
+    "name": "Full_chestDogSad",
+    "src": "assets/scene/characters/Full_chestDogSad.png",
+    "w": 122,
+    "h": 95,
+    "kind": "full"
   },
   {
-    "name": "ChristmasHorse",
-    "src": "assets/scene/characters/ChristmasHorse.png",
-    "w": 532,
-    "h": 341
+    "name": "Full_missionNPC",
+    "src": "assets/scene/characters/Full_missionNPC.png",
+    "w": 128,
+    "h": 135,
+    "kind": "full"
   },
   {
-    "name": "ChristmasSantaClaus",
-    "src": "assets/scene/characters/ChristmasSantaClaus.png",
-    "w": 217,
-    "h": 361
+    "name": "Full_cry_monkey",
+    "src": "assets/scene/characters/Full_cry_monkey.png",
+    "w": 219,
+    "h": 179,
+    "kind": "full"
   },
   {
-    "name": "ChuiErRabbit",
-    "src": "assets/scene/characters/ChuiErRabbit.png",
-    "w": 230,
-    "h": 120
+    "name": "Full_10036puzzle",
+    "src": "assets/scene/characters/Full_10036puzzle.png",
+    "w": 325,
+    "h": 253,
+    "kind": "full"
   },
   {
-    "name": "Cow",
-    "src": "assets/scene/characters/Cow.png",
-    "w": 213,
-    "h": 367
+    "name": "Full_10037puzzle",
+    "src": "assets/scene/characters/Full_10037puzzle.png",
+    "w": 323,
+    "h": 254,
+    "kind": "full"
   },
   {
-    "name": "Dog",
-    "src": "assets/scene/characters/Dog.png",
-    "w": 234,
-    "h": 228
+    "name": "Full_10045puzzle",
+    "src": "assets/scene/characters/Full_10045puzzle.png",
+    "w": 364,
+    "h": 263,
+    "kind": "full"
   },
   {
-    "name": "ElkAlpaca",
-    "src": "assets/scene/characters/ElkAlpaca.png",
-    "w": 258,
-    "h": 368
-  },
-  {
-    "name": "Farmeralpaca",
-    "src": "assets/scene/characters/Farmeralpaca.png",
-    "w": 261,
-    "h": 349
-  },
-  {
-    "name": "GentlemanPig",
-    "src": "assets/scene/characters/GentlemanPig.png",
-    "w": 350,
-    "h": 150
-  },
-  {
-    "name": "Gentlemanalpaca",
-    "src": "assets/scene/characters/Gentlemanalpaca.png",
-    "w": 262,
-    "h": 347
-  },
-  {
-    "name": "Ghost",
-    "src": "assets/scene/characters/Ghost.png",
-    "w": 157,
-    "h": 546
+    "name": "Full_10049puzzle",
+    "src": "assets/scene/characters/Full_10049puzzle.png",
+    "w": 320,
+    "h": 250,
+    "kind": "full"
   },
   {
     "name": "Girl",
     "src": "assets/scene/characters/Girl.png",
-    "w": 117,
-    "h": 302
+    "w": 170,
+    "h": 347,
+    "kind": "assembled"
   },
   {
     "name": "Girl_Blue",
     "src": "assets/scene/characters/Girl_Blue.png",
-    "w": 148,
-    "h": 315
+    "w": 157,
+    "h": 326,
+    "kind": "assembled"
+  },
+  {
+    "name": "Dog",
+    "src": "assets/scene/characters/Dog.png",
+    "w": 276,
+    "h": 264,
+    "kind": "assembled"
+  },
+  {
+    "name": "Cat",
+    "src": "assets/scene/characters/Cat.png",
+    "w": 213,
+    "h": 243,
+    "kind": "assembled"
+  },
+  {
+    "name": "Cow",
+    "src": "assets/scene/characters/Cow.png",
+    "w": 238,
+    "h": 201,
+    "kind": "assembled"
   },
   {
     "name": "Goat",
     "src": "assets/scene/characters/Goat.png",
-    "w": 159,
-    "h": 315
-  },
-  {
-    "name": "GrayRabbit",
-    "src": "assets/scene/characters/GrayRabbit.png",
-    "w": 229,
-    "h": 137
-  },
-  {
-    "name": "GypsysHorse",
-    "src": "assets/scene/characters/GypsysHorse.png",
-    "w": 531,
-    "h": 335
-  },
-  {
-    "name": "HipHopHorse",
-    "src": "assets/scene/characters/HipHopHorse.png",
-    "w": 339,
-    "h": 361
-  },
-  {
-    "name": "HuaPig",
-    "src": "assets/scene/characters/HuaPig.png",
-    "w": 347,
-    "h": 151
-  },
-  {
-    "name": "Kangaroo",
-    "src": "assets/scene/characters/Kangaroo.png",
-    "w": 187,
-    "h": 269
-  },
-  {
-    "name": "LittlePig",
-    "src": "assets/scene/characters/LittlePig.png",
-    "w": 104,
-    "h": 167
-  },
-  {
-    "name": "Man_UI",
-    "src": "assets/scene/characters/Man_UI.png",
-    "w": 710,
-    "h": 435
-  },
-  {
-    "name": "Mickeyalpaca",
-    "src": "assets/scene/characters/Mickeyalpaca.png",
-    "w": 253,
-    "h": 351
-  },
-  {
-    "name": "MiniRabbit",
-    "src": "assets/scene/characters/MiniRabbit.png",
-    "w": 229,
-    "h": 141
-  },
-  {
-    "name": "Mischief",
-    "src": "assets/scene/characters/Mischief.png",
-    "w": 467,
-    "h": 378
-  },
-  {
-    "name": "PandaRabbit",
-    "src": "assets/scene/characters/PandaRabbit.png",
-    "w": 229,
-    "h": 137
-  },
-  {
-    "name": "Peddler",
-    "src": "assets/scene/characters/Peddler.png",
-    "w": 356,
-    "h": 374
-  },
-  {
-    "name": "Pig",
-    "src": "assets/scene/characters/Pig.png",
-    "w": 184,
-    "h": 339
-  },
-  {
-    "name": "RainbowHorse",
-    "src": "assets/scene/characters/RainbowHorse.png",
-    "w": 388,
-    "h": 350
-  },
-  {
-    "name": "Rockalpaca",
-    "src": "assets/scene/characters/Rockalpaca.png",
-    "w": 258,
-    "h": 343
-  },
-  {
-    "name": "Shadowfax",
-    "src": "assets/scene/characters/Shadowfax.png",
-    "w": 356,
-    "h": 396
-  },
-  {
-    "name": "Shakes_Dolphin",
-    "src": "assets/scene/characters/Shakes_Dolphin.png",
-    "w": 364,
-    "h": 301
+    "w": 193,
+    "h": 242,
+    "kind": "assembled"
   },
   {
     "name": "Sheep",
     "src": "assets/scene/characters/Sheep.png",
-    "w": 234,
-    "h": 314
+    "w": 259,
+    "h": 215,
+    "kind": "assembled"
   },
   {
     "name": "SheepDog",
     "src": "assets/scene/characters/SheepDog.png",
-    "w": 297,
-    "h": 261
-  },
-  {
-    "name": "SnowHorse",
-    "src": "assets/scene/characters/SnowHorse.png",
-    "w": 353,
-    "h": 348
-  },
-  {
-    "name": "Swan",
-    "src": "assets/scene/characters/Swan.png",
-    "w": 112,
-    "h": 164
-  },
-  {
-    "name": "Turkey_Black",
-    "src": "assets/scene/characters/Turkey_Black.png",
-    "w": 200,
-    "h": 196
-  },
-  {
-    "name": "Turkey_Color",
-    "src": "assets/scene/characters/Turkey_Color.png",
-    "w": 200,
-    "h": 196
-  },
-  {
-    "name": "Turkey_Gray",
-    "src": "assets/scene/characters/Turkey_Gray.png",
-    "w": 200,
-    "h": 196
-  },
-  {
-    "name": "Turkey_Red",
-    "src": "assets/scene/characters/Turkey_Red.png",
-    "w": 200,
-    "h": 196
-  },
-  {
-    "name": "Turkey_White",
-    "src": "assets/scene/characters/Turkey_White.png",
-    "w": 201,
-    "h": 196
-  },
-  {
-    "name": "Unicorn",
-    "src": "assets/scene/characters/Unicorn.png",
-    "w": 585,
-    "h": 408
-  },
-  {
-    "name": "WSJ_CZombie",
-    "src": "assets/scene/characters/WSJ_CZombie.png",
-    "w": 122,
-    "h": 348
-  },
-  {
-    "name": "WSJ_GZombie",
-    "src": "assets/scene/characters/WSJ_GZombie.png",
-    "w": 154,
-    "h": 360
-  },
-  {
-    "name": "WSJ_Ghost",
-    "src": "assets/scene/characters/WSJ_Ghost.png",
-    "w": 268,
-    "h": 308
-  },
-  {
-    "name": "WSJ_Witch",
-    "src": "assets/scene/characters/WSJ_Witch.png",
-    "w": 574,
-    "h": 294
-  },
-  {
-    "name": "WSJ_ZZombie",
-    "src": "assets/scene/characters/WSJ_ZZombie.png",
-    "w": 147,
-    "h": 400
-  },
-  {
-    "name": "WanDouPig",
-    "src": "assets/scene/characters/WanDouPig.png",
-    "w": 352,
-    "h": 162
-  },
-  {
-    "name": "WhiteRabbit",
-    "src": "assets/scene/characters/WhiteRabbit.png",
-    "w": 230,
-    "h": 141
-  },
-  {
-    "name": "YellowPig",
-    "src": "assets/scene/characters/YellowPig.png",
-    "w": 340,
-    "h": 167
-  },
-  {
-    "name": "man",
-    "src": "assets/scene/characters/man.png",
-    "w": 240,
-    "h": 307
+    "w": 347,
+    "h": 315,
+    "kind": "assembled"
   },
   {
     "name": "sevenDog",
     "src": "assets/scene/characters/sevenDog.png",
-    "w": 517,
-    "h": 645
+    "w": 586,
+    "h": 707,
+    "kind": "assembled"
+  },
+  {
+    "name": "Pig",
+    "src": "assets/scene/characters/Pig.png",
+    "w": 202,
+    "h": 180,
+    "kind": "assembled"
+  },
+  {
+    "name": "LittlePig",
+    "src": "assets/scene/characters/LittlePig.png",
+    "w": 155,
+    "h": 196,
+    "kind": "assembled"
+  },
+  {
+    "name": "YellowPig",
+    "src": "assets/scene/characters/YellowPig.png",
+    "w": 396,
+    "h": 244,
+    "kind": "assembled"
+  },
+  {
+    "name": "HuaPig",
+    "src": "assets/scene/characters/HuaPig.png",
+    "w": 426,
+    "h": 264,
+    "kind": "assembled"
+  },
+  {
+    "name": "WanDouPig",
+    "src": "assets/scene/characters/WanDouPig.png",
+    "w": 426,
+    "h": 271,
+    "kind": "assembled"
+  },
+  {
+    "name": "BalletPig",
+    "src": "assets/scene/characters/BalletPig.png",
+    "w": 426,
+    "h": 264,
+    "kind": "assembled"
+  },
+  {
+    "name": "GentlemanPig",
+    "src": "assets/scene/characters/GentlemanPig.png",
+    "w": 396,
+    "h": 223,
+    "kind": "assembled"
+  },
+  {
+    "name": "FootballPigs",
+    "src": "assets/scene/characters/FootballPigs.png",
+    "w": 446,
+    "h": 263,
+    "kind": "assembled"
+  },
+  {
+    "name": "AngoraRabbit",
+    "src": "assets/scene/characters/AngoraRabbit.png",
+    "w": 282,
+    "h": 222,
+    "kind": "assembled"
+  },
+  {
+    "name": "BaGeRabbit",
+    "src": "assets/scene/characters/BaGeRabbit.png",
+    "w": 282,
+    "h": 237,
+    "kind": "assembled"
+  },
+  {
+    "name": "ChuiErRabbit",
+    "src": "assets/scene/characters/ChuiErRabbit.png",
+    "w": 282,
+    "h": 189,
+    "kind": "assembled"
+  },
+  {
+    "name": "GrayRabbit",
+    "src": "assets/scene/characters/GrayRabbit.png",
+    "w": 282,
+    "h": 208,
+    "kind": "assembled"
+  },
+  {
+    "name": "MiniRabbit",
+    "src": "assets/scene/characters/MiniRabbit.png",
+    "w": 282,
+    "h": 213,
+    "kind": "assembled"
+  },
+  {
+    "name": "PandaRabbit",
+    "src": "assets/scene/characters/PandaRabbit.png",
+    "w": 282,
+    "h": 208,
+    "kind": "assembled"
+  },
+  {
+    "name": "WhiteRabbit",
+    "src": "assets/scene/characters/WhiteRabbit.png",
+    "w": 282,
+    "h": 209,
+    "kind": "assembled"
+  },
+  {
+    "name": "Barbiealpaca",
+    "src": "assets/scene/characters/Barbiealpaca.png",
+    "w": 285,
+    "h": 365,
+    "kind": "assembled"
+  },
+  {
+    "name": "Brownalpaca",
+    "src": "assets/scene/characters/Brownalpaca.png",
+    "w": 285,
+    "h": 357,
+    "kind": "assembled"
+  },
+  {
+    "name": "Gentlemanalpaca",
+    "src": "assets/scene/characters/Gentlemanalpaca.png",
+    "w": 283,
+    "h": 376,
+    "kind": "assembled"
+  },
+  {
+    "name": "Farmeralpaca",
+    "src": "assets/scene/characters/Farmeralpaca.png",
+    "w": 283,
+    "h": 384,
+    "kind": "assembled"
+  },
+  {
+    "name": "ElkAlpaca",
+    "src": "assets/scene/characters/ElkAlpaca.png",
+    "w": 278,
+    "h": 404,
+    "kind": "assembled"
+  },
+  {
+    "name": "Mickeyalpaca",
+    "src": "assets/scene/characters/Mickeyalpaca.png",
+    "w": 283,
+    "h": 377,
+    "kind": "assembled"
+  },
+  {
+    "name": "Rockalpaca",
+    "src": "assets/scene/characters/Rockalpaca.png",
+    "w": 285,
+    "h": 378,
+    "kind": "assembled"
+  },
+  {
+    "name": "ChristmasHorse",
+    "src": "assets/scene/characters/ChristmasHorse.png",
+    "w": 555,
+    "h": 377,
+    "kind": "assembled"
+  },
+  {
+    "name": "GypsysHorse",
+    "src": "assets/scene/characters/GypsysHorse.png",
+    "w": 559,
+    "h": 369,
+    "kind": "assembled"
+  },
+  {
+    "name": "HipHopHorse",
+    "src": "assets/scene/characters/HipHopHorse.png",
+    "w": 365,
+    "h": 402,
+    "kind": "assembled"
+  },
+  {
+    "name": "RainbowHorse",
+    "src": "assets/scene/characters/RainbowHorse.png",
+    "w": 420,
+    "h": 392,
+    "kind": "assembled"
+  },
+  {
+    "name": "Shadowfax",
+    "src": "assets/scene/characters/Shadowfax.png",
+    "w": 374,
+    "h": 432,
+    "kind": "assembled"
+  },
+  {
+    "name": "SnowHorse",
+    "src": "assets/scene/characters/SnowHorse.png",
+    "w": 379,
+    "h": 385,
+    "kind": "assembled"
+  },
+  {
+    "name": "Unicorn",
+    "src": "assets/scene/characters/Unicorn.png",
+    "w": 629,
+    "h": 441,
+    "kind": "assembled"
+  },
+  {
+    "name": "Swan",
+    "src": "assets/scene/characters/Swan.png",
+    "w": 159,
+    "h": 174,
+    "kind": "assembled"
+  },
+  {
+    "name": "Kangaroo",
+    "src": "assets/scene/characters/Kangaroo.png",
+    "w": 210,
+    "h": 279,
+    "kind": "assembled"
+  },
+  {
+    "name": "Ghost",
+    "src": "assets/scene/characters/Ghost.png",
+    "w": 225,
+    "h": 609,
+    "kind": "assembled"
+  },
+  {
+    "name": "Peddler",
+    "src": "assets/scene/characters/Peddler.png",
+    "w": 367,
+    "h": 446,
+    "kind": "assembled"
+  },
+  {
+    "name": "Banker",
+    "src": "assets/scene/characters/Banker.png",
+    "w": 226,
+    "h": 443,
+    "kind": "assembled"
+  },
+  {
+    "name": "FootballBaby",
+    "src": "assets/scene/characters/FootballBaby.png",
+    "w": 174,
+    "h": 391,
+    "kind": "assembled"
+  },
+  {
+    "name": "man",
+    "src": "assets/scene/characters/man.png",
+    "w": 276,
+    "h": 363,
+    "kind": "assembled"
+  },
+  {
+    "name": "Man_UI",
+    "src": "assets/scene/characters/Man_UI.png",
+    "w": 821,
+    "h": 975,
+    "kind": "assembled"
+  },
+  {
+    "name": "ChristmasSantaClaus",
+    "src": "assets/scene/characters/ChristmasSantaClaus.png",
+    "w": 276,
+    "h": 394,
+    "kind": "assembled"
+  },
+  {
+    "name": "WSJ_Witch",
+    "src": "assets/scene/characters/WSJ_Witch.png",
+    "w": 650,
+    "h": 372,
+    "kind": "assembled"
+  },
+  {
+    "name": "WSJ_Ghost",
+    "src": "assets/scene/characters/WSJ_Ghost.png",
+    "w": 398,
+    "h": 532,
+    "kind": "assembled"
+  },
+  {
+    "name": "WSJ_CZombie",
+    "src": "assets/scene/characters/WSJ_CZombie.png",
+    "w": 186,
+    "h": 384,
+    "kind": "assembled"
+  },
+  {
+    "name": "WSJ_GZombie",
+    "src": "assets/scene/characters/WSJ_GZombie.png",
+    "w": 229,
+    "h": 396,
+    "kind": "assembled"
+  },
+  {
+    "name": "WSJ_ZZombie",
+    "src": "assets/scene/characters/WSJ_ZZombie.png",
+    "w": 217,
+    "h": 442,
+    "kind": "assembled"
+  },
+  {
+    "name": "Turkey_Black",
+    "src": "assets/scene/characters/Turkey_Black.png",
+    "w": 249,
+    "h": 224,
+    "kind": "assembled"
+  },
+  {
+    "name": "Turkey_Color",
+    "src": "assets/scene/characters/Turkey_Color.png",
+    "w": 249,
+    "h": 224,
+    "kind": "assembled"
+  },
+  {
+    "name": "Turkey_Gray",
+    "src": "assets/scene/characters/Turkey_Gray.png",
+    "w": 249,
+    "h": 224,
+    "kind": "assembled"
+  },
+  {
+    "name": "Turkey_Red",
+    "src": "assets/scene/characters/Turkey_Red.png",
+    "w": 249,
+    "h": 224,
+    "kind": "assembled"
+  },
+  {
+    "name": "Turkey_White",
+    "src": "assets/scene/characters/Turkey_White.png",
+    "w": 251,
+    "h": 224,
+    "kind": "assembled"
+  },
+  {
+    "name": "BloodBMW",
+    "src": "assets/scene/characters/BloodBMW.png",
+    "w": 542,
+    "h": 372,
+    "kind": "assembled"
+  },
+  {
+    "name": "Mischief",
+    "src": "assets/scene/characters/Mischief.png",
+    "w": 495,
+    "h": 454,
+    "kind": "assembled"
+  },
+  {
+    "name": "Shakes_Dolphin",
+    "src": "assets/scene/characters/Shakes_Dolphin.png",
+    "w": 742,
+    "h": 726,
+    "kind": "assembled"
   }
 ]
