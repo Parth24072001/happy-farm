@@ -1,0 +1,62 @@
+{
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone3", "parent": "root", "x": 7.76, "y": 27.99 },
+	{ "name": "bone4", "parent": "root", "x": 7.76, "y": 27 }
+],
+"slots": [
+	{ "name": "1", "bone": "bone4", "color": "0b00ffff" },
+	{ "name": "hand2", "bone": "bone3", "attachment": "hand2" }
+],
+"skins": {
+	"default": {
+		"1": {
+			"1": { "x": -3.99, "y": 2.99, "width": 128, "height": 128 }
+		},
+		"hand2": {
+			"hand2": { "x": 24.63, "y": -18.84, "width": 64, "height": 59 }
+		}
+	}
+},
+"animations": {
+	"Tutorial_Click": {
+		"bones": {
+			"bone3": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0.2333, "x": 1, "y": 1 },
+					{ "time": 0.3666, "x": 0.7, "y": 0.7 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"bone4": {
+				"scale": [
+					{ "time": 0.2, "x": 1, "y": 1 },
+					{ "time": 0.2333, "x": 0, "y": 0 },
+					{ "time": 0.4, "x": 0.5, "y": 0.5 },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"slots": {
+			"1": {
+				"attachment": [
+					{ "time": 0.3, "name": "1" }
+				],
+				"color": [
+					{ "time": 0.3, "color": "fcffff00" },
+					{ "time": 0.4, "color": "ffffffc8" },
+					{ "time": 0.6666, "color": "fdfffd02" }
+				]
+			},
+			"hand2": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" }
+				]
+			}
+		}
+	}
+}
+}

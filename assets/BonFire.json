@@ -1,0 +1,96 @@
+{
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone1", "parent": "root", "y": 24.46 },
+	{ "name": "bone3", "parent": "bone1", "x": 1.73, "y": 66.63, "scaleX": 3.487, "scaleY": 3.487 },
+	{ "name": "bone5", "parent": "bone1", "x": -2, "y": 28.01 },
+	{ "name": "bone2", "parent": "bone5", "length": 59.41, "x": -9.27, "y": -6.92, "rotation": 90 },
+	{ "name": "bone2-copy", "parent": "bone5", "length": 59.41, "x": -3, "y": -6.92, "rotation": 90 },
+	{ "name": "bone2-copy2", "parent": "bone5", "length": 59.41, "x": 2.9, "y": -6.92, "rotation": 90 }
+],
+"slots": [
+	{ "name": "Guang", "bone": "bone3", "color": "ffdbd1cb", "attachment": "Guang" },
+	{ "name": "HuoDui", "bone": "bone1", "attachment": "HuoDui" },
+	{ "name": "huo", "bone": "bone2", "attachment": "huo" },
+	{ "name": "huo-copy", "bone": "bone2-copy", "attachment": "huo2" },
+	{ "name": "huo-copy2", "bone": "bone2-copy2", "attachment": "huo4" }
+],
+"skins": {
+	"default": {
+		"Guang": {
+			"Guang": { "x": 0.48, "y": 2.71, "scaleX": 0.83, "scaleY": 0.83, "width": 66, "height": 71 }
+		},
+		"HuoDui": {
+			"HuoDui": { "y": 18.27, "width": 88, "height": 86 }
+		},
+		"huo": {
+			"huo": { "x": 37.78, "y": -10.7, "rotation": -90, "width": 63, "height": 87 }
+		},
+		"huo-copy": {
+			"huo2": { "path": "huo2", "x": 36.74, "y": -4.76, "rotation": -90, "width": 53, "height": 84 }
+		},
+		"huo-copy2": {
+			"huo4": { "path": "huo4", "x": 38.42, "y": 2.14, "rotation": -90, "width": 57, "height": 85 }
+		}
+	}
+},
+"animations": {
+	"BonFire": {
+		"bones": {
+			"bone3": {
+				"scale": [
+					{ "time": 0, "x": 0.754, "y": 0.754 },
+					{ "time": 0.5, "x": 1, "y": 1 },
+					{ "time": 1, "x": 0.754, "y": 0.754 }
+				]
+			},
+			"bone2": {
+				"scale": [
+					{ "time": 0.2, "x": 1, "y": 1 }
+				]
+			},
+			"bone5": {
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.5, "x": 1.124, "y": 1.054 },
+					{ "time": 1, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"slots": {
+			"Guang": {
+				"color": [
+					{ "time": 0, "color": "ffdbd183" },
+					{ "time": 0.5, "color": "ffdbd1b7" },
+					{ "time": 1, "color": "ffdbd183" }
+				]
+			},
+			"huo": {
+				"color": [
+					{ "time": 0, "color": "ffffffed" },
+					{ "time": 0.2, "color": "ffffff76" },
+					{ "time": 0.4333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.5666, "color": "ffffff00" },
+					{ "time": 1, "color": "ffffffff" }
+				]
+			},
+			"huo-copy": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffffee" },
+					{ "time": 0.4333, "color": "ffffffff" },
+					{ "time": 0.7, "color": "ffffff00" }
+				]
+			},
+			"huo-copy2": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2, "color": "ffffff00" },
+					{ "time": 0.5666, "color": "ffffffff" },
+					{ "time": 1, "color": "ffffff00" }
+				]
+			}
+		}
+	}
+}
+}

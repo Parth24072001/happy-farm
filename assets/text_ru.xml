@@ -1,0 +1,2539 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root locale="text_ru" revision="1">
+<module name="All">
+  <key id="gameName" value="Happy Farm"/>
+  <key id="workshopIsFull" value="Очередь производства полна"/>
+  <key id="workshopRipeFull" value="Производство достигло предела, соберите сперва"/>
+  <key id="energyTooltip" value="{0}/{1}"/>
+  <key id="levelTooltip" value="{0}/{1}"/>
+  <key id="coinTooltip" value="Золотые Монеты: {0}"/>
+  <key id="essenceTooltip" value="Пища: {0}"/>
+  <key id="zoomInTooltip" value="Увеличить"/>
+  <key id="zoomOutTooltip" value="Уменьшить"/>
+  <key id="fullscreenTooltip" value="На весь экран"/>
+  <key id="settingsTooltip" value="Настройки"/>
+  <key id="musicTooltip" value="Музыка"/>
+  <key id="soundTooltip" value="Звук"/>
+  <key id="populationText" value="{0}/{1}"/>
+  <key id="points" value="Гемы"/>
+  <key id="coin" value="Золотые Монеты"/>
+  <key id="Farm" value="Сельхозугодья"/>
+  <key id="CowHouse" value="Коровник"/>
+  <key id="ChickHouse" value="Курятник"/>
+  <key id="PigHouse" value="Свинарник"/>
+  <key id="SheepHouse" value="Овчарня"/>
+  <key id="GoatHouse" value="Козлятня"/>
+  <key id="SwanHouse" value="Лебединое Озеро"/>
+  <key id="FeedMill" value="Машина Кормов"/>
+  <key id="Bakery" value="Тостер"/>
+  <key id="Dairy" value="Молочный Цех"/>
+  <key id="SugarMill" value="Сахарная Машина"/>
+  <key id="PopcornPot" value="Попкорновая Машина"/>
+  <key id="BBQGrill" value="Стойка для Барбекю"/>
+  <key id="PieOven" value="Машина для Пирожков"/>
+  <key id="Loom" value="Текстильная Машина"/>
+  <key id="Ore" value="Шахта"/>
+  <key id="CakeOven" value="Тортовая Машина"/>
+  <key id="PerfumeMaker" value="Парфюмерная Машина"/>
+  <key id="Smelter" value="Машина Руды"/>
+  <key id="BeerMaker" value="Пивоварная Машина"/>
+  <key id="CandyMaker" value="Конфетная Машина"/>
+  <key id="GreenHaystack" value="Зеленый Стог"/>
+  <key id="Box" value="Ящик"/>
+  <key id="YellowHaystack" value="Желтый Стог"/>
+  <key id="Garden" value="Цветник"/>
+  <key id="Scarecrow" value="Чучело"/>
+  <key id="Bucket" value="Бочка"/>
+  <key id="StoreRoad" value="Гравийная Дорога"/>
+  <key id="Wheelbarrow" value="Тачка"/>
+  <key id="Cactus" value="Кактус"/>
+  <key id="StoreWall" value="Каменные Стены"/>
+  <key id="StoreWallRight" value="Каменные Стены"/>
+  <key id="StreetLamp" value="Уличный фонарь"/>
+  <key id="FountainPool" value="Фонтан"/>
+  <key id="FlowerPot" value="Цветочный Горшок"/>
+  <key id="BambooFence" value="Забор"/>
+  <key id="BambooFenceRight" value="Забор"/>
+  <key id="FreshHay" value="Свежее Сено"/>
+  <key id="Pavilion" value="Павильон"/>
+  <key id="Bench" value="Скамейка"/>
+  <key id="Sunflower" value="Подсолнух"/>
+  <key id="Streetlight" value="Старая Люстра"/>
+  <key id="BirdNest" value="Гнездо"/>
+  <key id="WheelbarrowFlower" value="Лодка"/>
+  <key id="Cow" value="Молочная Корова"/>
+  <key id="Chick" value="Курица"/>
+  <key id="Pig" value="Свинья"/>
+  <key id="Sheep" value="Овца"/>
+  <key id="Goat" value="Коза"/>
+  <key id="Swan" value="Лебедь"/>
+  <key id="cowfood" value="Корм для Коровы"/>
+  <key id="chickfood" value="Корм для Курицы"/>
+  <key id="pigfood" value="Корм для Свиньи"/>
+  <key id="sheepfood" value="Корм для Овец"/>
+  <key id="goatfood" value="Корм для Коз"/>
+  <key id="swanfood" value="Корм для Лебедей"/>
+  <key id="egg" value="Яйцо"/>
+  <key id="milk" value="Молоко"/>
+  <key id="GoatMilk" value="Козье Молоко"/>
+  <key id="feather" value="Перо Лебедя"/>
+  <key id="bacon" value="Бекон"/>
+  <key id="wool" value="Шерсть"/>
+  <key id="Bread" value="Хлеб"/>
+  <key id="Cream" value="Масло"/>
+  <key id="Tortillas" value="Кукурузный Хлеб"/>
+  <key id="Cookies" value="Печенье"/>
+  <key id="BrownSugar" value="Коричневый Сахар"/>
+  <key id="WhiteSugar" value="Сахар"/>
+  <key id="Syrup" value="Сироп"/>
+  <key id="CarrotPie" value="Морковный Пирожок"/>
+  <key id="PumpkinPie" value="Тыквенный Пирожок"/>
+  <key id="BaconPie" value="Пирожок с Беконом"/>
+  <key id="ApplePie" value="Яблочный Пирожок"/>
+  <key id="GoatPie" value="Пирожог из Козьего Сыра"/>
+  <key id="Hamburger" value="Гамбургер"/>
+  <key id="Pizza" value="Блинчики"/>
+  <key id="BaconEgg" value="Бекон с Яйцом"/>
+  <key id="Popcorn" value="Попкорн"/>
+  <key id="ButterPopcorn" value="Попкорн с Маслом"/>
+  <key id="Butter" value="Масло"/>
+  <key id="Cheese" value="Сыр"/>
+  <key id="GoatCheese" value="Козий Сыр"/>
+  <key id="Sweater" value="Белый Свитер"/>
+  <key id="BlueWoollyHat" value="Синяя шляпа"/>
+  <key id="BlueSweater" value="Синий Свитер"/>
+  <key id="Gloves" value="Перчатки"/>
+  <key id="Scarf" value="Шарф"/>
+  <key id="CarrotCake" value="Морковный Торт"/>
+  <key id="CreamCake" value="Кремовый Торт"/>
+  <key id="CherryCake" value="Вишневый Торт"/>
+  <key id="CheeseCake" value="Чизкейк"/>
+  <key id="RosePerfume" value="Парфюм с Розой"/>
+  <key id="SilverBar" value="Серебряный Слиток"/>
+  <key id="GoldBar" value="Золотой Слиток"/>
+  <key id="PlatinumBar" value="Платиновый Слиток"/>
+  <key id="SilverOre" value="Серебряная Руда"/>
+  <key id="GoldOre" value="Золотая Руда"/>
+  <key id="PlatinumOre" value="Платиновая Руда"/>
+  <key id="Beer" value="Пиво"/>
+  <key id="BakedTomato" value="Запеченые Помидоры"/>
+  <key id="ChilliPopcorn" value="Перцовый Попкорн"/>
+  <key id="Caramel" value="Карамель"/>
+  <key id="Sugus" value="Швейцарский Сахар"/>
+  <key id="RainbowCandy" value="Скитлс"/>
+  <key id="Wheat" value="Пшеница"/>
+  <key id="Corn" value="Кукуруза"/>
+  <key id="Carrot" value="Морковь"/>
+  <key id="Soybean" value="Соевые Бобы"/>
+  <key id="Cane" value="Сахарный Тростник"/>
+  <key id="Lavender" value="Лаванда"/>
+  <key id="Pumpkin" value="Тыква"/>
+  <key id="Rose" value="Роза"/>
+  <key id="Lupulus" value="Хмель"/>
+  <key id="Capsicum" value="Перец"/>
+  <key id="Tomato" value="Помидор"/>
+  <key id="Apple" value="Яблоко"/>
+  <key id="Raspberry" value="Малина"/>
+  <key id="Cherry" value="Вишневое Дерево"/>
+  <key id="Blackberry" value="Ежевика"/>
+  <key id="AppleTree" value="Яблоня"/>
+  <key id="RaspberryTree" value="Малиновая Чаща"/>
+  <key id="CherryTree" value="Вишневое Дерево"/>
+  <key id="BlackberryTree" value="Ежевичная Чаща"/>
+  <key id="CocoaTree" value="Шоколадный Дерево"/>
+  <key id="Farm_desc" value="Посадить Урожай"/>
+  <key id="CowHouse_desc" value="Можно Кормить 5 Молочных Коров"/>
+  <key id="ChickHouse_desc" value="Можно Кормить 6 Куриц"/>
+  <key id="PigHouse_desc" value="Можно Кормить 5 Свиней"/>
+  <key id="SheepHouse_desc" value="Можно Кормить 5 Овец"/>
+  <key id="GoatHouse_desc" value="Можно Кормить 4 Коз"/>
+  <key id="cowfood_desc" value="Корм для Молочных Коров"/>
+  <key id="chickfood_desc" value="Корм для Куриц"/>
+  <key id="FeedMill_desc" value="Произвести Корма для животных"/>
+  <key id="Bakery_desc" value="Выпечка"/>
+  <key id="Dairy_desc" value="Производит Молочные Продукты"/>
+  <key id="SugarMill_desc" value="Производит Сахар"/>
+  <key id="PopcornPot_desc" value="Производит Попкорн"/>
+  <key id="BBQGrill_desc" value="Барбекю"/>
+  <key id="PieOven_desc" value="Запеченный Пирожок"/>
+  <key id="Loom_desc" value="Ткать Одежду"/>
+  <key id="CakeOven_desc" value="Выпекать Торт"/>
+  <key id="PerfumeMaker_desc" value="Производит Порфюм"/>
+  <key id="Smelter_desc" value="Производит Руду"/>
+  <key id="BeerMaker_desc" value="Производит Пиво"/>
+  <key id="CandyMaker_desc" value="Производит Конфеты"/>
+  <key id="Bench_desc" value="Украсьте Свою ферму"/>
+  <key id="Cow_desc" value="Молоко/1 час"/>
+  <key id="Chick_desc" value="Яйцо/20 Минут"/>
+  <key id="Pig_desc" value="Бекон/4 часа"/>
+  <key id="Sheep_desc" value="Шерсть/6 часов"/>
+  <key id="Goat_desc" value="Козье Молоко/8 часов"/>
+  <key id="Bread_desc" value="Можно продать"/>
+  <key id="Cream_desc" value="Можно продать"/>
+  <key id="AppleTree_desc" value="Можно собрать 3 раза"/>
+  <key id="GrapeTree_desc" value="Можно собрать 3 раза"/>
+  <key id="RaspberryTree_desc" value="Можно собрать 3 раза"/>
+  <key id="CherryTree_desc" value="Можно собрать 3 раза"/>
+  <key id="BlackberryTree_desc" value="Можно собрать 3 раза"/>
+  <key id="CocoaTree_desc" value="Можно собрать 3 раза"/>
+  <key id="nail" value="Канцелярская Кнопка"/>
+  <key id="screw" value="Маленький Винт"/>
+  <key id="plank" value="Доска"/>
+  <key id="wood" value="Древесина"/>
+  <key id="bolt" value="Большой Винт"/>
+  <key id="tape" value="Скотч"/>
+  <key id="axe" value="Топор"/>
+  <key id="saw" value="Пила"/>
+  <key id="explosive" value="Динамит"/>
+  <key id="bomb" value="Бомба"/>
+  <key id="shovel" value="Лопата"/>
+  <key id="SeedStorage" value="Хлебный Амбар"/>
+  <key id="MaterialStorage" value="Склад"/>
+  <key id="crop" value="Культура"/>
+  <key id="facebook-CONNECT" value="Подключиться к Facebook"/>
+  <key id="CHANGE FARM NAME" value="Изменить имя фермы"/>
+  <key id="HELP AND FEEDBACK" value="Помощь и Обратная Связь"/>
+  <key id="setting" value="Настройки"/>
+  <key id="About" value="О Нас"/>
+  <key id="Language" value="Выберите язык"/>
+  <key id="AboutContent" value="ELEX авторские Права\n Разработана Командой Higame"/>
+  <key id="friends" value="Друзья"/>
+  <key id="follows" value="Подписчики"/>
+  <key id="Follow Count" value="Количество подписчиков"/>
+  <key id="Here you will find people following you!" value="Здесь вы увидеть своих подписчиков!"/>
+  <key id="marketPopupCreateTip" value="Откройте новую продажу"/>
+  <key id="marketPopupPriceTip" value="Цена"/>
+  <key id="marketPopupNewsButton" value="Добавить"/>
+  <key id="marketPopupAd" value="Реклама: 3 часа"/>
+  <key id="marketPopupAdCool" value="Реклама Откроется через:"/>
+  <key id="marketPopupNewsTip" value="Реклама в газете"/>
+  <key id="marketTradeInfoTitle" value="Редактировать"/>
+  <key id="Sold" value="Продано"/>
+  <key id="levelNotEnough" value="Нужен Ур.{0}"/>
+  <key id="openLevel" value="Требуется Ур.{0} для активации функции"/>
+  <key id="exp" value="Опыт"/>
+  <key id="levelUp" value="Улучшение"/>
+  <key id="levelUpInfo" value="Поздравляем, вы достигли Ур.{0}"/>
+  <key id="levelUpUnlock" value="Получить Следующие Награды"/>
+  <key id="comingSoon" value="Скоро"/>
+  <key id="energyall" value="Пополнить Энергию"/>
+  <key id="achievement1" value="Я Люблю Яйца"/>
+  <key id="achievement2" value="Я Люблю Молоко"/>
+  <key id="achievement3" value="Талант Заказов"/>
+  <key id="achievement4" value="Я Люблю Курицу"/>
+  <key id="achievement5" value="Я Люблю Корову"/>
+  <key id="achievement6" value="Я Эксперт Пшеницы"/>
+  <key id="achievement7" value="Кукурузная Бомба"/>
+  <key id="achievement8" value="Альфа Морковец"/>
+  <key id="achievement9" value="Там будет Хлеб"/>
+  <key id="achievement10" value="Вкусный Крем"/>
+  <key id="achievement11" value="Вся Ферма"/>
+  <key id="achievement12" value="Добрый Фермер"/>
+  <key id="achievement13" value="Бизнесмен"/>
+  <key id="achievement14" value="Дружественные Фермеры"/>
+  <key id="achievement15" value="Очень Много Яиц"/>
+  <key id="achievement16" value="Очень Много Молока"/>
+  <key id="achievement17" value="Очень Много Бекона"/>
+  <key id="achievement18" value="Очень Много Культур"/>
+  <key id="collect_action" value="Соберите {0}{1}"/>
+  <key id="make_action" value="Производить {0}{1}"/>
+  <key id="steal_action" value="Взять {0}{1}"/>
+  <key id="order_action" value="Завершить {0} заказов"/>
+  <key id="buyMachine_action" value="Построить {0} Машин"/>
+  <key id="deal_action" value="Завершить {0} Сделок с Посещенным NPC"/>
+  <key id="earn_action" value="Получить {0} золотых Монет с Придорожного Рынка"/>
+  <key id="own_action" value="Владейте {1} {0}"/>
+  <key id="completed" value="Завершено: "/>
+  <key id="farm_score" value="Оценка: "/>
+  <key id="get_reward" value="Получить Награды"/>
+  <key id="canReward" value="Поздравляем, вы можете Получить Награды за достижения"/>
+  <key id="building_click_collect" value="Собрать"/>
+  <key id="building_click_finish" value="Завершить Сейчас"/>
+  <key id="building_click_move" value="Передвинуть"/>
+  <key id="building_click_upgrade" value="Улучшение"/>
+  <key id="skillBuySkillButton" value="Купить"/>
+  <key id="levelUpButton" value="Увеличить емкость"/>
+  <key id="guiBuildButton" value="Купить/Построить"/>
+  <key id="guiInviteFriendButton" value="Пригласить Друга"/>
+  <key id="guiReturnhomeButton" value="Назад Домой"/>
+  <key id="guiBagButton" value="Рюкзак"/>
+  <key id="guiHandleButton" value="Начать"/>
+  <key id="guiCancelButton" value="Отменить"/>
+  <key id="stopWorkButton" value="Остановить работу"/>
+  <key id="askForhelpButton" value="Попросить о Помощи"/>
+  <key id="finishButton" value="Нужно {0}"/>
+  <key id="govermentUseMoneyButton" value="Использовать {0}"/>
+  <key id="govermentShareReminderButton" value="Напомнить Другу"/>
+  <key id="dontStopWorkButton" value="Не Oстанавливайтесь"/>
+  <key id="StopBuildingWorkButton" value="Остановить Производство"/>
+  <key id="finishConstructButton" value="Завершить сейчас"/>
+  <key id="visitFriendButton" value="Посетить"/>
+  <key id="collectButton" value="Собрать"/>
+  <key id="need_resource" value="Нужно Больше Ресурсов"/>
+  <key id="need_resource_explain" value="Попросить Друга или Купить Сразу"/>
+  <key id="need_resource_dynic" value="Сообщить Другу"/>
+  <key id="need_resource_buy" value="Потратить {0}"/>
+  <key id="total" value="Общее"/>
+  <key id="buyEnergyBtn" value="Купить {Energy}"/>
+  <key id="pillageBuff" value="Увеличить выдачу здания на {0}%"/>
+  <key id="chooseCardWin" value="У Вас 1 шанс для Лотереи"/>
+  <key id="chooseCardLose" value="У Вас 0 шанс для Лотереи"/>
+  <key id="clickToCollectTip" value="Нажмите чтобы Собрать {0}{1}"/>
+  <key id="clickToMoveTip" value="Нажмите чтобы Переместить"/>
+  <key id="clickToDestroyTip" value="Нажмите чтобы Уничтожить"/>
+  <key id="clickToPlantTip" value="Нажмите чтобы Выращивания"/>
+  <key id="clickToEsTip" value="Нажмите чтобы Произвести {essence}"/>
+  <key id="clickToWoodTip" value="Нажмите чтобы Собрать древисину"/>
+  <key id="clickToGemTip" value="Нажмите чтобы Произвести Руду"/>
+  <key id="clickToRepairTip" value="Нажмите чтобы Ремонтировать"/>
+  <key id="clickToSpeedupTip" value="Нажмите чтобы Ускорения"/>
+  <key id="clickToCleanupTip" value="Нажмите чтобы Очистить Высохшые Культуры"/>
+  <key id="clickToSellTip" value="Нажмите, чтобы Продать Предметы"/>
+  <key id="clickToCleanTip" value="Нажмите чтобы Очистить Мусор"/>
+  <key id="clickToStartProtectTip" value="Нажмите, чтобы Начать или Продлить Время защиты"/>
+  <key id="moveOnfriendinvadeiconTip" value="Нужна Помощь"/>
+  <key id="gohomeTip" value="Вернуться Домой"/>
+  <key id="buildingNotReadyToClick" value="Здание Строится"/>
+  <key id="industryBuildingTips" value="Нажмите чтобы Узнать Больше"/>
+  <key id="clickToHelpbuildTip" value="Нажмите, чтобы Помогать Строить"/>
+  <key id="clickToHelpSpeedupTip" value="Нажмите чтобы Объяснить Ускорение"/>
+  <key id="clickToHelpCollectTip" value="Нажмите, чтобы Помочь Убирать Урожай"/>
+  <key id="clickToHelpReviveTip" value="Нажмите, чтобы Помочь в Воскрешении"/>
+  <key id="clickToHelpCleanTip" value="Нажмите, чтобы Помочь в Чистке"/>
+  <key id="marketPopupForSale" value="Продать"/>
+  <key id="marketPopupForBuy" value="Корзина"/>
+  <key id="marketPopupRemove" value="Удалить"/>
+  <key id="marketPopupQuantity" value="Количество"/>
+  <key id="marketPopupAddAll" value="Добавить Все"/>
+  <key id="marketPopupConfirm" value="Подтвердить"/>
+  <key id="marketPopupTotalCost" value="Общая Цена"/>
+  <key id="marketPopupMyItems" value="Мои Предметы"/>
+  <key id="marketPopupSelectItem" value="Выберите Предмет"/>
+  <key id="mymarket" value="Мой"/>
+  <key id="friendmarket" value="Друга"/>
+  <key id="marketPopupTitle" value=" Придорожный Рынок"/>
+  <key id="newShopPopupTitle" value="Магазин"/>
+  <key id="marketPopupSelectedButton" value="Выбрать"/>
+  <key id="govermentPopupUnfinishTitle" value="Нанимать Рабочих для Здания"/>
+  <key id="expasionPopupBond" value="Нужен Уровень {0}"/>
+  <key id="PvePopupProgress" value="{0}/{1}"/>
+  <key id="buyAllUseMoney" value="Купить Все {0}"/>
+  <key id="close" value="Закрыть"/>
+  <key id="finished" value="Завершено"/>
+  <key id="accept" value="Принять"/>
+  <key id="islandDetail" value="Детали"/>
+  <key id="continue" value="Продолжить"/>
+  <key id="move" value="Передвинуть"/>
+  <key id="clear" value="Очистить"/>
+  <key id="cancel" value="Отменить"/>
+  <key id="ok" value="Да"/>
+  <key id="and" value="И"/>
+  <key id="requireExitGame" value="Вы Уверены, чтобы Выйти из игры?"/>
+  <key id="next" value="Следующий шаг"/>
+  <key id="select" value="Выбрать"/>
+  <key id="invite" value="Пригласить"/>
+  <key id="inviteTooltip" value="Пригласить Друга"/>
+  <key id="friend" value="Друг"/>
+  <key id="back" value="Вернуться"/>
+  <key id="ask_help" value="Помощь Друга"/>
+  <key id="buy" value="Магазин"/>
+  <key id="packTitle" value="Рюкзак"/>
+  <key id="not_placeable" value="Невозможно Поместить"/>
+  <key id="loading" value="Грузится, Подождите Минуточку"/>
+  <key id="access_waring" value="Пользователи Полны!!!!"/>
+  <key id="defensingHours" value="+6 часов"/>
+  <key id="canNotHelpToday" value="Сегодня Невозможно Продолжать Оказывать Помощь"/>
+  <key id="buildingStatusGetting" value="Получаю"/>
+  <key id="buildingStatusHarvesting" value="Собираю"/>
+  <key id="buildingStatusClearing" value="Работаю"/>
+  <key id="buildingStatusPouring" value="Строится"/>
+  <key id="buildingStatusFinishing" value="Строительство Почти Завершено"/>
+  <key id="buildingStatusProducting" value="Готов"/>
+  <key id="helpStatusbuild" value="Строится"/>
+  <key id="helpStatusspeedup" value="Ускоряется"/>
+  <key id="helpStatusharvest" value="Собираю"/>
+  <key id="helpStatusrevive" value="Поливаю"/>
+  <key id="helpStatusclean" value="Убираю"/>
+  <key id="friendPanelVisitText" value="Нажмите, чтобы Посетить"/>
+  <key id="produce" value="Производить"/>
+  <key id="produceing" value="В Производстве"/>
+  <key id="producePannelProduceTime" value="Время Производства"/>
+  <key id="petProducePannelResource" value="Потребление Ресурсов"/>
+  <key id="industryProducePannelResource" value="Вложить"/>
+  <key id="industryProducePannelProduce" value="Доход"/>
+  <key id="timeSencond" value="Секунда"/>
+  <key id="timeMinute" value="Минута"/>
+  <key id="timeHour" value="Час"/>
+  <key id="timeDay" value="День"/>
+  <key id="default" value="По Умолчанию"/>
+  <key id="reward" value="Награда"/>
+  <key id="server_error" value="Извините, это Ошибка Сети, Обновите игру."/>
+  <key id="needNewVersions" value="Версия Устарела, обновите игру"/>
+  <key id="refresh_game" value="Обновите игру"/>
+  <key id="getfromfriend" value="Обратиться к друзьям за Помощью"/>
+  <key id="buyformoney" value="Расходы"/>
+  <key id="extendButton" value="Развить"/>
+  <key id="buyforresource" value="Купить"/>
+  <key id="unLockformoney" value="Оплата для Разблокировки"/>
+  <key id="requires" value="Нужно"/>
+  <key id="population" value="Население"/>
+  <key id="requiresLevel" value="Нужен Уровень:"/>
+  <key id="ownCount" value="Иметь:"/>
+  <key id="discardConfirm" value="Вы Уверены, что хотите бросить {0}? У Вас Не будет Возврата."/>
+  <key id="discard" value="Бросить"/>
+  <key id="buyMineConfirm" value="На шахте при использовании динамита, бомбы и лопаты, вы можете получить руды! Открытие шахты стоит 26,000 золотых монет!"/>
+  <key id="unlockTrainConfirm" value="Маленькое поезд принесет вам много пользы, отремонтируйте его! Нужно 16,000 золотых монет"/>
+  <key id="giveUpTrainOrder" value="Вы уверены, что хотите отказаться от заказа на этот поезд?"/>
+  <key id="needToRepairTrain" value="Вам нужно отремонтировать поезд, прежде чем воспользуетесь платформой!"/>
+  <key id="nextTrainOrder" value="След. заказ поезда"/>
+  <key id="TrainLeave" value="Поезд уехал"/>
+  <key id="TrainRepair" value="Ремонтировать"/>
+  <key id="AskForHelp" value="Просить о Помощи"/>
+  <key id="GetNow" value="Получить сейчас"/>
+  <key id="LoadCargo" value="Загрузить товары"/>
+  <key id="CompleteOrder" value="Награды за Завершение"/>
+  <key id="startGrub" value="Активировать мины"/>
+  <key id="requiresBuildingLevel" value="Нужен {0} Уровень {1}"/>
+  <key id="maxLevelError" value="Вы уже дошли до Самого Высокого Уровня"/>
+  <key id="hasBeenBuilded" value="Уже Построен"/>
+  <key id="requiresOwn" value="Вам нужно Иметь"/>
+  <key id="place" value="Поместить"/>
+  <key id="allalreayplaced" value="Все Помещено"/>
+  <key id="mei" value="Каждый"/>
+  <key id="needmore" value="Нужно Больше $$"/>
+  <key id="require_explain" value="Вам Нужно Больше $$, Вы Можете Обратиться К Друзьям За Помощью, или Купить за {points}."/>
+  <key id="askforfriend" value="Обратиться к друзьям за Помощью"/>
+  <key id="requesttofriend" value="Помощь друга"/>
+  <key id="buyForSomeMoney" value="{0}"/>
+  <key id="buySomeResource" value="Купить {0}{1}"/>
+  <key id="moneyNotEnoughTips" value="У Вас Не хватает {points}, Нажмите чтобы Купить {points}."/>
+  <key id="finishedQuest" value="Цель завершена!"/>
+  <key id="addPet" value="Добавить Новое"/>
+  <key id="max_energy_tips" value="Уже Превысили Лимит {energy}."/>
+  <key id="build" value="Магазин"/>
+  <key id="orderBuild" value="Заказ"/>
+  <key id="achievements" value="Достижение"/>
+  <key id="friendReq" value="Заявка о Дружбе"/>
+  <key id="myGameUid" value="Ваш игровой ID: {0}"/>
+  <key id="friendUid" value="Игровой ID друга"/>
+  <key id="friAlready" value="Вы уже с ним/ней друзья"/>
+  <key id="agree" value="Принять"/>
+  <key id="refuse" value="Отказать"/>
+  <key id="addFriendSuccess" value="Заявка о дружбе Успешно Отправлена"/>
+  <key id="addFriendfail" value="ID друга Не Существует"/>
+  <key id="addFriend" value="Добавить в Друзья"/>
+  <key id="MyFarm" value="Моя Ферма"/>
+  <key id="noAdvertisement" value="Нет обновлений, проверьте позже"/>
+  <key id="buildSheetText_0" value="Сельхозугодья/Сарай"/>
+  <key id="buildSheetText_1" value="Семена/Мелкие животные"/>
+  <key id="buildSheetText_2" value="Склад/Машина для Обработки"/>
+  <key id="buildSheetText_3" value="Фруктовое дерево"/>
+  <key id="buildSheetText_4" value="Украшение"/>
+  <key id="bagsheet_1" value="Строительство"/>
+  <key id="bagsheet_2" value="Украшение"/>
+  <key id="bagsheet_6" value="Руда"/>
+  <key id="bagsheet_7" value="Материал"/>
+  <key id="bagsheet_8" value="Рюкзак"/>
+  <key id="bonusCoinText" value="Награда:+{0}{coin}!"/>
+  <key id="cleanupText" value="Копание {0}, Даст Вам {1}{coin}."/>
+  <key id="buycash" value="К Сожалению, Ваши Оставшиеся {points} Недостаточны, чтобы Сделать Покупку, Хотите Пополнить Счет?"/>
+  <key id="friendGiftTitle" value="Подарок"/>
+  <key id="friendGiftInfo" value="Вы Получили Следующие Подарки"/>
+  <key id="quest_remind" value="Хороший Прогресс"/>
+  <key id="quest_get" value="Доступны Новые Задания"/>
+  <key id="expansion_info" value="Нажмите для Расширения"/>
+  <key id="battleMapInition" value="Готовлюсь"/>
+  <key id="gohome" value="Вернуться Домой"/>
+  <key id="Paycash" value="Заплатить {0}{points}"/>
+  <key id="Paycash1" value="Стоимость Пополнения {0}"/>
+  <key id="ArenaTime" value="Время Получения"/>
+  <key id="TheArenaRewards" value="Рейтинг Награды"/>
+  <key id="CurrentRank" value="Текущий Рейтинг"/>
+  <key id="ArenaTop" value="Рейтинг"/>
+  <key id="Level" value="Уровень"/>
+  <key id="ArenaStart" value="Вызов"/>
+  <key id="UnitConfiguration_1" value="Сохранить Настройки"/>
+  <key id="ArenaStart2" value="Больше Шансов"/>
+  <key id="ArenaStart3" value="Сократить Время"/>
+  <key id="Name" value="Имя Игрока"/>
+  <key id="Receive" value="Получить"/>
+  <key id="Received" value="Получено"/>
+  <key id="Page up" value="Пред. Страница"/>
+  <key id="Next page" value="След. Страница"/>
+  <key id="exchange" value="Обменять"/>
+  <key id="TOPlevel" value="Топ 20"/>
+  <key id="logindays" value="День {0}"/>
+  <key id="upgradeToLevel" value="Достичь Уровня {0}"/>
+  <key id="ReceiveSuc" value="Успешно собрано"/>
+  <key id="ActivityPay3" value="{0}{points}"/>
+  <key id="errorCode1201" value="Ваш уровень слишкои низок"/>
+  <key id="errorCode1202" value="Недостаточно {coin}"/>
+  <key id="errorCode1203" value="Недостаточно {points}"/>
+  <key id="errorCode1204" value="Недостаточно {energy}"/>
+  <key id="errorCode1205" value="Недостаточно {essence}"/>
+  <key id="errorCode1210" value="Сегодня вы уже Получили"/>
+  <key id="errorCode1301" value="Еще Не Разблокировано"/>
+  <key id="errorCode1302" value="Количество Зданий Достигла Предела"/>
+  <key id="errorCode1303" value="Здание Не Существует"/>
+  <key id="errorCode1304" value="Здание Не Существует"/>
+  <key id="errorCode1308" value="Это Не Время для Урожая"/>
+  <key id="errorCode1309" value="Находится в Производстве"/>
+  <key id="errorCode1311" value="Продукт Не Существует"/>
+  <key id="sell" value="Продано"/>
+  <key id="sell_confirm" value="Подтвердить Продажу"/>
+  <key id="sell_coin" value="Получить"/>
+  <key id="recharge" value="Пополнение"/>
+  <key id="jinxu" value="Только"/>
+  <key id="xinshoutitle" value="Пакет для Новичка"/>
+  <key id="shouchongtitle" value="Пакет для Первого Пополнения Счета"/>
+  <key id="seedStorageFullInfo" value="Хлебный амбар заполнен, можете улучшить для увеличения объема"/>
+  <key id="materialStorageFullInfo" value="Товарный Склад заполнен, можете улучшить для увеличения объема"/>
+  <key id="seedStorageMaxInfo" value="Хлебный амбар заполнен, очистите перед сбором"/>
+  <key id="materialStorageMaxInfo" value="Товарный Склад заполнен, очистите перед сбором"/>
+  <key id="seedStorageFullToClick" value="Хлебный амбар заполнен"/>
+  <key id="materialStorageFullToClick" value="Товарный Склад заполнен"/>
+  <key id="FoodNotEnoughTip" value="Недостаточно корма для кормления"/>
+  <key id="hungry" value="Голодный"/>
+  <key id="ready to collect" value="Готов для Сбора"/>
+  <key id="need expanded" value="Нужно расширить"/>
+  <key id="clickToPlantTip" value="Перетащите посадить"/>
+  <key id="empty" value="Пусто"/>
+  <key id="waiting" value="Подождите..."/>
+  <key id="speedtext" value="Ускорить"/>
+  <key id="cowfood" value="Корм для Коровы"/>
+  <key id="days" value="День"/>
+  <key id="hours" value="Час"/>
+  <key id="minutes" value="Минута"/>
+  <key id="secondes" value="Секунда"/>
+  <key id="coinNotEnough" value="Нехватает золотых монет"/>
+  <key id="moneyNotEnough" value="Нехватает алмазов"/>
+  <key id="resourceNotEnough" value="Нехватает ресурсов, вы можете купить ресурсы для завершения операции"/>
+  <key id="resourceIsLast" value="Последний урожай, подтвердить производство?"/>
+  <key id="startAction" value="Выполнить"/>
+  <key id="warn" value="Предупреждение"/>
+  <key id="resource not enough" value="Не хватает {0}"/>
+  <key id="not enough storage" value="В складе не хватает мест"/>
+  <key id="storageCapacity" value="Объем склада: {0}/{1}"/>
+  <key id="increase_storage_to" value="Расширить объем до {0}"/>
+  <key id="cashChestAction" value="Открыть Ящик"/>
+  <key id="locked" value="Заблокировано!"/>
+  <key id="lockedAction" value="Таинственный ящик заблокирован, вы можете использовать гемы, чтобы открыть его."/>
+  <key id="onStartPay" value="Оплачиваю..."/>
+  <key id="onCheckingPay" value="Проверка Оплаты..."/>
+  <key id="recharge_title_coin" value="Обмен золотых монет"/>
+  <key id="recharge_coin0" value="Куча золотых монет"/>
+  <key id="recharge_coin1" value="Сумка золотых монет"/>
+  <key id="recharge_coin2" value="Мешок золотых монет"/>
+  <key id="recharge_coin3" value="Коробка золотых монет"/>
+  <key id="recharge_coin4" value="Сундук золотых монет"/>
+  <key id="recharge_coin5" value="Прицеп золотых монет"/>
+  <key id="recharge_title_cash" value="Пополнение Гема"/>
+  <key id="recharge_cash0" value="Куча Гемов"/>
+  <key id="recharge_cash1" value="Сумка Гемов"/>
+  <key id="recharge_cash2" value="Мешок Гемов"/>
+  <key id="recharge_cash3" value="Коробка Гемов"/>
+  <key id="recharge_cash4" value="Сундук Гемов"/>
+  <key id="recharge_cash5" value="Прицеп Гемов"/>
+  <key id="order_waitTime" value="Подождите..."/>
+  <key id="order_waitInfo" value="Этот заказ временно недоступен, подождите или ускорьте!"/>
+  <key id="g_order_title" value="Я хочу купить материалы"/>
+  <key id="g_order_info" value="У вас есть:"/>
+  <key id="g_order_yes" value="Хорошо, это вам"/>
+  <key id="g_order_no" value="Очень жаль"/>
+  <key id="g_order_wait" value="Подождите минуточку"/>
+  <key id="peddlersBeginInfoText" value="Хей, я Том. Я могу найти все что захотите за лучшую цену и за короткое время. Хотите попробовать?"/>
+  <key id="peddlersBeginBtnText" value="Хорошо, я попробую"/>
+  <key id="peddlersBackInfoText" value="Смотри что я нашел, какую именно хотите купить?"/>
+  <key id="peddlersBackCntText" value="Оставшееся время для использования: {0}"/>
+  <key id="peddlersBackBtntext" value="Не выбирать"/>
+  <key id="peddlersBuyTimesInfoText" value="Вы хотите, чтобы снова меня нанять?"/>
+  <key id="peddlersBuyTimesbuyCellText" value="{0} день"/>
+  <key id="peddlersBuyTimesThankCellText" value="Нет, Спасибо"/>
+  <key id="peddlersChooseTitleText" value="Что вы хотите чтобы я искал?"/>
+  <key id="peddlersChooseBtnText" value="Начать искать"/>
+  <key id="peddlersRestInfoText" value="Zzz... мне действительно нужно отдохнуть"/>
+  <key id="peddlersRestTimeText" value="Время переиспользования: {0}"/>
+  <key id="notFriend" value="Вы не друзья, отправьте приглашение сейчас!"/>
+  <key id="energyNotEnough" value="Недостаточно ХП"/>
+  <key id="cantThief" value="У меня и так мало осталось!"/>
+  <key id="stateNot" value="Я уже был украден много раз, не могу так больше!"/>
+  <key id="thiefLevel" value="Необходимо достичь Уровня {0}, чтобы Получить Предметы, быстрее улучшайте!"/>
+  <key id="thiefTitle" value="Письмо Игрока"/>
+  <key id="thiefItemTitle" value="Ферма {0}"/>
+  <key id="thiefItemBtnTF" value="Идите на ферму друга"/>
+  <key id="thiefItemTimeTF" value="Время Получения: {0}"/>
+  <key id="farmBeThief" value="Сельхозугодья было Собрано"/>
+  <key id="patureBeThief" value="Животные было Собрано"/>
+  <key id="subtext01" value="Отправление проблемы"/>
+  <key id="subtext02" value="Советы: Опишите Операции в игре, так что мы можем быстрее устранить проблему, Спасибо!"/>
+  <key id="subtext03" value="Тип Проблемы"/>
+  <key id="subtext04" value="Описание проблемы"/>
+  <key id="subtext05" value="Почтовый ящик"/>
+  <key id="subtext06" value="Отправить"/>
+  <key id="subtext07" value="Введите ваше описание проблемы здесь"/>
+  <key id="subtext09" value="Формат Почты неверен"/>
+  <key id="subtext10" value="Описание проблемы не может быть пустым"/>
+  <key id="inviteFriendTitle" value="Пригласить Друга"/>
+  <key id="inviteFriendinfo1" value="Приглашайте друзей присоединиться! Чем Больше друзей вы пригласите, тем больше наград вы получите!"/>
+  <key id="inviteFriendinfo2" value="Ваш Код Приглашения:"/>
+  <key id="inviteFriendinfo4" value="Вы можете Пригласить друзей через Следующие Способы"/>
+  <key id="friendRewardinfo1" value="Условие"/>
+  <key id="friendRewardinfo2" value="Приглашающий"/>
+  <key id="friendRewardinfo3" value="Приглашенные Лица"/>
+  <key id="friendRewardinfo4" value="Успешно Пригласить {0} друзей"/>
+  <key id="friendRewardinfo5" value="Имейте {0} друзей"/>
+  <key id="deleteFriendConfirm" value="Подвердить удаление друга?"/>
+  <key id="cocAdInfo" value="Глобальная популярная игра - Dragon Empire откроется сегодня! Императорская слава лежит на кончиках ваших пальцев, Мы вас ждем! Войдите в игру, вы можете Получить 10 гемов фермы!"/>
+  <key id="rewardgain" value="Поздравляем, вы получили награды!"/>
+  <key id="StartRoll" value="Начать"/>
+  <key id="LotteryDrawAgain" value="Еще раз Лотерея"/>
+  <key id="maintenance" value="Система закрыта на техническое обслуживание, пожалуйста, подождите..."/>
+  <key id="noChanceToGain" value="Вы использовали все шансы на сегодня, попробуйте завтра"/>
+  <key id="evaluateInfo" value="Добро Пожаловать в Happy Farm! Пожалуйста оцените нашу игру, и ваша поддержка будет для нас большой надеждой, спасибо!"/>
+  <key id="renameYourFarm" value="Назовите вашу ферму"/>
+  <key id="unLockatlevel" value="Разблокировка на {0} Уровне"/>
+  <key id="codeActTitle" value="Получить Награды"/>
+  <key id="codeActinfo0" value="Введите пригласительный код, данный вам друзьями, вы получите:"/>
+  <key id="codeActinfo1" value="Ввести ригласительный код:"/>
+  <key id="getReward" value="Получить"/>
+  <key id="textError" value="Неверный формат"/>
+  <key id="twiceToQuit" value="Нажмите на кнопку Назад еще раз чтобы выйти"/>
+  <key id="Ale" value="Портер"/>
+  <key id="Strawberry" value="Клубника"/>
+  <key id="CitruslimonTree" value="Лимонное Дерево"/>
+  <key id="CitruslimonTree_desc" value="Собрать 3 Раза"/>
+  <key id="IceCreamMaker" value="Мороженица"/>
+  <key id="IceCreamMaker_desc" value="Произвести Мороженое"/>
+  <key id="Citruslimon" value="Лимон"/>
+  <key id="VanillaIceCream" value="Ванильное Мороженое"/>
+  <key id="LemonPopsicle" value="Лимонный Леденец"/>
+  <key id="StrawberryIceCream" value="Клубничное Мороженое"/>
+  <key id="LavenderPerfume" value="Лавандный Парфюм"/>
+  <key id="StrawberryCake" value="Клубничный Торт"/>
+  <key id="RaspberryBread" value="Малиновый Хлеб"/>
+  <key id="BlackberryBread" value="Ежевичный Хлеб"/>
+  <key id="feedshop1" value="Расскажите своим друзьям о ваших товарах!"/>
+  <key id="feedshop2" value="Я продаю "/>
+  <key id="feedshop3" value=" на Придорожном Рынке, приходите и пойупайте!"/>
+  <key id="invistFriendTitle" value="Пригласить Друга"/>
+  <key id="invistFriend" value="Пригласить"/>
+  <key id="InviteFriendTip" value="Каждое добавление друга дасть вам 1 гем в награду. Чем больше друзей, тем больше гемов!Получить до 50 бриллиантами!"/>
+  <key id="FriendGameIDTip" value="Игровой ID друга"/>
+  <key id="MyGameIDTip" value="Мой Игровой ID"/>
+  <key id="addFriendBtnText" value="Добавить в Друзья"/>
+  <key id="copyGameIDBtnText" value="Копировать ID"/>
+  <key id="getRewardBtnText" value="Получить"/>
+  <key id="InviteMethodTip" value="Можно приглашать друзей следующим способом"/>
+  <key id="copyGameID" value="Теперь я играю Happy Farm и ожидаю ваше участие и помощь, давайте играть вместе! Мой Счет: {0}, Надеюсь, что вы можете Стать Моим другом"/>
+  <key id="agreeAddFriendTip" value="Успешно добавили друга и получили награду: Гем* {0}"/>
+  <key id="inputFriendUidTip" value="Введите правильно ID друга"/>
+  <key id="giveRewardTip" value="Поздравляем, количество самоцветов, которые вы можете получить, увеличилось на 1"/>
+  <key id="FriendListFullTip" value="Ваш список друзей полон"/>
+  <key id="OldFriendTip" value="Он был/она была Вашим другом, больше не может дать Вам самоцветы"/>
+  <key id="BlackberryCake" value="Ежевичный Торт"/>
+  <key id="visitingChest" value="Также сундуки можно открыть посетив друзей"/>
+  <key id="DailyDeal" value="Скидка"/>
+  <key id="Offers" value="Скидка 20%"/>
+  <key id="BuyAtimes" value="Разрешает только 1 покупку"/>
+  <key id="Timeleft" value="Оставшееся Время для Покупки"/>
+  <key id="msg0" value="Между тем,мы были бы Рады Вашим Предложениям и Коментариям на Happy Farm. Мы Основательно о Них Подумаем."/>
+  <key id="msg1" value="Контактная информация Happy Farm Представлена Ниже:"/>
+  <key id="msg2" value="Фан Страница на Facebook: https://www.facebook.com/pocketfarm.hd"/>
+  <key id="msg3" value="E-mail Сервисной Службы: cs4happyfarm@gmail.com"/>
+  <key id="msg4" value="Набор Модераторов :  http://tiny.cc/aa5y4w"/>
+  <key id="type" value="Выбрать Вид"/>
+  <key id="payment" value="Проблемы с Оплатой"/>
+  <key id="report" value="Сообщить о BUG"/>
+  <key id="comment" value="Отзывы и Предложения"/>
+  <key id="issues" value="Другие Проблемы"/>
+  <key id="GotoVisitFri" value="Ваш друг посетил вашу ферму, идите и посмотрите не сделал ли он ничего плохого!"/>
+  <key id="AllCropRipe" value="Все культуры выросли, можно собрать сейчас."/>
+  <key id="AllMachineProReady" value="Все ваши машины завершили производства, идите и проверьте вашу ферму."/>
+  <key id="AllGoogsSelled" value="Все ваши предметы проданы на рынке, идите и получите золотые монеты на ферме."/>
+  <key id="ThreeDaysNoLogin" value="У вас беспорядок на ферме, идите и очистите ее."/>
+  <key id="AnimalProAllReady" value="Все {0} произведены, вы можете собрать сейчас."/>
+  <key id="callus" value="Отправить вопросы"/>
+  <key id="contact" value="Свяжитесь с Нами"/>
+  <key id="TrainScoreTitle" value="Рейтинг Очков"/>
+  <key id="TrainScoreFriR" value="Рейтинг друга"/>
+  <key id="TrainScoreSevR" value="Рейтинг Всех игроков"/>
+  <key id="TrainScoreInfo" value="Награды можно получить в Воскресенье"/>
+  <key id="TrainScoreInfo2" value="Чем выше рейтинг, тем лучше награда"/>
+  <key id="DogHouse" value="Будка"/>
+  <key id="DogHouse_desc" value="Можно Кормить 3 Собак"/>
+  <key id="CatHouse" value="Питомник"/>
+  <key id="CatHouse_desc" value="Можно Кормить 3 кошку"/>
+  <key id="Dog" value="Гончая"/>
+  <key id="Dog_desc" value="Можно собрать Опыт"/>
+  <key id="Cat" value="Полосатый кот"/>
+  <key id="Cat_desc" value="Можно собрать Опыт"/>
+  <key id="TicketPopouTitle" value="Купон"/>
+  <key id="TicketPopouInfo" value="Купоны можно получить открыв ящики и выполнив специальные заказы, в обмен на специальные предметы"/>
+  <key id="ticketNotEnough" value="Мало купонов"/>
+  <key id="SwanHouse_desc" value="Можно держать 4 Лебедей"/>
+  <key id="Swan_desc" value="Бархат/7 Часов"/>
+  <key id="Well" value="Колодец"/>
+  <key id="SaikaBank" value="Куча дров"/>
+  <key id="SmallChair" value="Придорожный Стул"/>
+  <key id="Bonfire" value="Костер"/>
+  <key id="TelegraphPole" value="Электрический Столб"/>
+  <key id="RedBrick" value="Красная Кирпичная Стена"/>
+  <key id="RoundBed" value="Круглый Партер"/>
+  <key id="HopGarden" value="Цветник Пивных бочек"/>
+  <key id="WisteriaRoseFrame" value="Фиолетовая Рамка Глицинии"/>
+  <key id="CarrotJuice" value="Морковный Сок"/>
+  <key id="AppleJuice" value="Яблочный Сок"/>
+  <key id="CherryJuice" value="Вишневый Сок"/>
+  <key id="TomatoJuice" value="Томатный Сок"/>
+  <key id="BerryJuice" value="Клубничный Сок"/>
+  <key id="GrapeJuice" value="Вино"/>
+  <key id="GrapeLemonJuice" value="Виноградно-лимонный Парфюм"/>
+  <key id="Grape" value="Виноград"/>
+  <key id="GrapeTree" value="Виноградная Лоза"/>
+  <key id="FruitJuice" value="Соковыжималка"/>
+  <key id="FruitJuice_desc" value="Готовит Сок"/>
+  <key id="LoginAlready" value="Ваш аккаунт вошел с другого устройства, поэтому вы были разъединены. Подключиться заново?"/>
+  <key id="notFriendOfHe" value="Вы Не его друг!"/>
+  <key id="energNotEnough" value="Недостаточно энергии, нельзя прогнать обезьянку."/>
+  <key id="stealInfo" value="Во время оффлайн, обезьянка украла Один {0}"/>
+  <key id="Banana" value="Банан"/>
+  <key id="CageMaker_desc" value="Сделать клетки"/>
+  <key id="Cage" value="Клетка"/>
+  <key id="CageMaker" value="Комната Производства"/>
+  <key id="monkeyAimedTip" value="Вы не можете ничего сделать пока обезьянка играется тут"/>
+  <key id="monkeyLeftTime" value="Оставшееся время до побега"/>
+  <key id="stealInfoOnline" value="Обезьянка убежит после того как украдет 1 {0}"/>
+  <key id="Leaving" value="Обезьянка собирается украсть ваши вещи! Идите и поймайте ее!"/>
+  <key id="Coming" value="Обезьянка направляется к вашей ферме!!"/>
+  <key id="Mint" value="Мята"/>
+  <key id="Mintgrass" value="Мятный Лист"/>
+  <key id="MintCream" value="Мятное Желе"/>
+  <key id="MintCandy" value="Мятная Конфета"/>
+  <key id="Cocktail" value="Коктейль"/>
+  <key id="Paycash" value="Уверены что хотите потратить {0} {points}?"/>
+  <key id="TryIt" value="Попробуйте"/>
+  <key id="AddProducts" value="Товары на Продажу"/>
+  <key id="refresh_data" value="Ошибка Данных, Система Восстановит автоматически."/>
+  <key id="original" value="Первоначальная цена"/>
+  <key id="current" value="Текущая цена"/>
+  <key id="SpecialOffer" value="Специальная Предложение"/>
+  <key id="discount" value="Купите сейчас чтобы получить большие скидки!"/>
+  <key id="BuyNow" value="Купить Сейчас"/>
+  <key id="facebook-DISCONNECT" value="Выйти из Facebook"/>
+  <key id="Potato" value="Картошка"/>
+  <key id="Coco" value="Какао"/>
+  <key id="CocoTree" value="Шоколадный Дерево"/>
+  <key id="Chocolate" value="Шоколад"/>
+  <key id="ChocCream" value="Шоколадное Мороженое"/>
+  <key id="CheesePotato" value="Картофельное Пюре с Сыром"/>
+  <key id="PotatoPie" value="Картофельный Пирожок"/>
+  <key id="DuoShi" value="Толстый Тост"/>
+  <key id="HelpDisc" value="Проверьте ваших друзей, кто нуждается в помощи."/>
+  <key id="enlargelayer_title" value="Расширьте вашу ферму"/>
+  <key id="enlargelayer_msg" value="Соберите следующие предметы чтобы расширить новые земли"/>
+  <key id="enlargelayer_confirm" value="Подтвердить"/>
+  <key id="enlargelayer_errormsg" value="Эта земля не может быть расширена, пожалуйста подождите."/>
+  <key id="BeenSold" value="Этот предмет продан."/>
+  <key id="IDCopy" value="ID скопирован"/>
+  <key id="MailSend" value="Почта отправлена. Спасибо за вашу поддержку!"/>
+  <key id="seedStorageLevelup" value="Амбар улучшен!"/>
+  <key id="materialStorageLevelup" value="Склад улучшен!"/>
+  <key id="followInfo" value="Вы стали его партнером. Чтобы стать другом, Ваш ID сперва должен быть принят!"/>
+  <key id="surequitGame" value="Прогресс сохраняется, уверены что хотите выйти?"/>
+  <key id="LevelLow" value="Требование достичь 23 Уровня"/>
+  <key id="NotYet" value="Эта земля еще не может быть открыта."/>
+  <key id="ConnectText" value="Соединить"/>
+  <key id="ConnectedToFB" value="Подключено с Facebook"/>
+  <key id="ResourceDisc" value="Нехватает ресурсов"/>
+  <key id="WantNow" value="Хочу сейчас"/>
+  <key id="Tip" value="Совет:"/>
+  <key id="LoadingMsg1" value="Котятам нужно пить молоко."/>
+  <key id="LoadingMsg2" value="Куры производятся очень быстро, надо приготовить побольше кормов для куриц."/>
+  <key id="LoadingMsg3" value="Еда белок это клубника."/>
+  <key id="LoadingMsg4" value="Собака любит кушать бекон."/>
+  <key id="LoadingMsg5" value="Чтобы прогнать обезьяну нужно 2 Физической Силы."/>
+  <key id="LoadingMsg6" value="Поймайте обезьяну, будет шанс получить банан."/>
+  <key id="LoadingMsg7" value="Банан может завершить особый заказ."/>
+  <key id="LoadingMsg8" value="В каждом Курятники можно растить только 6 куриц."/>
+  <key id="LoadingMsg9" value="Пшеница созреет за 1 минуту, не забудьте собрать."/>
+  <key id="LoadingMsg10" value="Можно использовать Бомбу и Лопату для добычи руды."/>
+  <key id="LoadingMsg11" value="Не забывайте про ежедневную лотерею при входе."/>
+  <key id="LoadingMsg12" value="Предметы в магазине отмеченные Sale находятся на скидке! Не забудьте проверить~"/>
+  <key id="LoadingMsg13" value="Всемирно известное Мифическое Существо, Альпака, пришло!"/>
+  <key id="LoadingMsg14" value="Когда вы добавляете друзей на Facebook, вы так же можете добавить их в список друзей в Happy Farm!"/>
+  <key id="LoadingMsg15" value="Дворовые животные будут готовы к спариванию как только розовый пузырек в форме сердца появится над их головами."/>
+  <key id="LoadingMsg16" value="Две дворовые желтые свиньи могут родить черного дворового поросенка!"/>
+  <key id="LoadingMsg17" value="1 единица Физической силы восстанавливается за 2 часа"/>
+  <key id="LoadingMsg18" value="Один уход за животным стоит 2 Физической силы"/>
+  <key id="LoadingMsg19" value="Ваша дворовые животные могут спариваться с дворовыми животными ваших друзей~"/>
+  <key id="LoadingMsg20" value="Объедините ваш Facebook аккаунт и перестаньте беспокоится о потери игровых данных!"/>
+  <key id="LoadingMsg21" value="Используйте новейшие и самые крутые орнаменты чтобы украсить вашу ферму!"/>
+  <key id="LoadingMsg22" value="Один Свинарник может содержать не более 6 дворовых животных."/>
+  <key id="LoadingMsg23" value="Нажмите на ярлык в форме сердца в магазине чтобы купить дворовое животное."/>
+  <key id="LoadingMsg24" value="Только когда Значение Ухода полное, дворовые животные могут начать спариваться"/>
+  <key id="LoadingMsg25" value="Дворовые животные одного вида могут спариваться с друг другом чтобы иметь детишек~"/>
+  <key id="LoadingMsg26" value="Вы можете использовать заборы чтобы удержать дворовых животных внутри, чтобы они не бегали везде~"/>
+  <key id="LoadingMsg27" value="Вы можете купить Физическую силу, когда Физическая сила опустится до 2 единиц."/>
+  <key id="LoadingMsg28" value="Огромное спасибо Каt, которая существенно помогла нам в развитии игры. Так же, мы назовем нового кота Ms.Kat!"/>
+  <key id="network_error" value="Сеть недоступна, пожалуйста, проверьте состояние сети!"/>
+  <key id="compensate_msg" value="Дорогой игрок, чтобы предоставить вам более совершенный игровой опыт, после текущего обновления размеры земли изменятся, оригинальную землю заберет система, вам надо будет в магазине занова поставить новые земли на сцену. (Первоначальные культуру будут продолжать расти как только новые земли будут посеяны.) Тем временем, мы предложим вам 20 гемов в качестве компенсации за причиненные неудобства. Спасибо за ваше понимание и поддержку!"/>
+  <key id="enlargelayer_next" value="Скоро откроется, пожалуйста подождите"/>
+  <key id="compensate_title" value="Уведомление о Компенсации"/>
+  <key id="NumbGuide3" value="Я с моими друзьями иногда приходим на вашу ферму закупаться, пожалуйста не будьте таким скупым!"/>
+  <key id="NumbGuide4" value="С помощью маленького придорожного рынка вы можете продать ваши предметы фермы, очень популярно."/>
+  <key id="NumbGuide5" value="Также можно посетить соседские фермы через газету, походите вокруг их маленького придорожного рынка, если понравится соседская ферма, не забудьте добавить их в друзья~"/>
+  <key id="Plumtree" value="Сливовый Пирог"/>
+  <key id="Walnuttree" value="Ореховое Дерево"/>
+  <key id="Datepalm" value="Дерево Финиковой Пальмы"/>
+  <key id="Plum" value="Слива"/>
+  <key id="Dates" value="Финиковая Пальма"/>
+  <key id="Walnuts" value="Орех"/>
+  <key id="Datesplumtarts" value="Финико-Сливовый Пирог"/>
+  <key id="Walnutcake" value="Орехово-финковый Торт"/>
+  <key id="Nucleolusbread" value="Ореховый Хлеб"/>
+  <key id="Plumtree_desc" value="Специальности могут быть собраны 3 раза"/>
+  <key id="Walnuttree_desc" value="Специальности могут быть собраны 3 раза"/>
+  <key id="Datepalm_desc" value="Специальности могут быть собраны 3 раза"/>
+  <key id="peddlersBusyText" value="Том помогает вам найти предмет, пожалуйста ждите его терпеливо."/>
+  <key id="exit_game" value="Выйти из игры"/>
+  <key id="needNewVersions" value="Текущая версия устарела, пожалуйста обновите игру"/>
+  <key id="TreeGuaid" value="Это дерево появится только в вашей ферме, и его фрукты эксклюзивны!"/>
+  <key id="YellowPig" value="Йоркширская Свинья"/>
+  <key id="BlackPig" value="Свинья Дюрок"/>
+  <key id="MixPig" value="Гэмпширская Свинья"/>
+  <key id="Whitealpaca" value="Сури Альпака"/>
+  <key id="Blackalpaca" value="Хуакая Альпака"/>
+  <key id="Brownalpaca" value="Южно-Американская Альпака"/>
+  <key id="freeRanAnifeed" value="Универсальный Комбикорм"/>
+  <key id="Alpacafeed" value="Альпака кормов"/>
+  <key id="Pigpen" value="Пятнистый чаши"/>
+  <key id="Alpacapen" value="Альпака яслях"/>
+  <key id="Porksan" value="Бутерброд со свининой"/>
+  <key id="Roastedham" value="Запеченная ветчина"/>
+  <key id="Porkpie" value="Пирог со свининой"/>
+  <key id="Alpacashawl" value="Альпака шаль"/>
+  <key id="Snowboots" value="Снежные сапоги"/>
+  <key id="Handkerchief" value="Альпака шарф"/>
+  <key id="Marbledmeat" value="Свинина"/>
+  <key id="Ham" value="Ветчина"/>
+  <key id="Tenderloin" value="Вырезка"/>
+  <key id="Whitealpacafibre" value="Овен верблюда"/>
+  <key id="newanimal_sell" value="Признание {0} продажи золота {1} это?"/>
+  <key id="mate" value="Спаривание"/>
+  <key id="newanimal_buyerror1" value=" {0} количество предел достигнут, вы не можете купить."/>
+  <key id="newanimal_buyerror2" value=" {0} ограниченного количества, пока не будет достигнута, негде жить друзей Baby животных."/>
+  <key id="newanimal_breedMessage" value=" {0} из {1} {2} успеху с вашим партнером, получил {3}."/>
+  <key id="achievement19" value="Для точки ветчиной"/>
+  <key id="achievement20" value="Ешьте не жир ... Я слышал, пояснице"/>
+  <key id="achievement21" value="Я знаю, вы не любите бриться."/>
+  <key id="NewsTimeInfo" value="В газете: {0}"/>
+  <key id="RefreshNews" value="Купить новую газету:"/>
+  <key id="FortumoPay" value="Покупка через телефон"/>
+  <key id="FortumoPayCoinDesc" value="Вы покупаете золотых монет"/>
+  <key id="FortumoPaySuccess" value="Успешная покупка!"/>
+  <key id="FortumoPayFail" value="Покупка не удалась, пожалуйста убедитесь что ваш аккаунт на телефоне может позволить себе покупку."/>
+  <key id="fruitBeThief" value="Фрукты уже собраны."/>
+  <key id="tutorial_15" value="У вас будет одно эксклюзивное фруктовое дерево, с помощью которого вы сможете завершать особые заказы. Если вы хотите иметь другие особые фрукты, вы можете получить посещая придорожные магазины или фермы ваших друзей."/>
+  <key id="nameOrPosswrodWrong" value="Логин или пароль неверный."/>
+  <key id="alreadyRegister" value="Имя пользователя уже существует."/>
+  <key id="posswrodCheck" value="Пароль не может быть меньше 4 символов."/>
+  <key id="UIDLoginMessage" value="Заметка: UID аккаунта которым вы хотите зайти {0}!"/>
+  <key id="NowUIDMessage" value="UID текущего аккаунта: {0}"/>
+  <key id="AccountAssociation" value="Связанный аккаунт"/>
+  <key id="RegistrationNotes" value="Если вы хотите использовать игровые данные аккаунта на других устройствах, нужно создать имя пользователя и пароль на этот аккаунт"/>
+  <key id="LoginEmail" value="Почтовый ящик"/>
+  <key id="LoginPossword" value="Пароль"/>
+  <key id="CreateAccount" value="Создать аккаунт"/>
+  <key id="LoginAccount" value="Войти в аккаунт"/>
+  <key id="OtherMethods" value="Прикрепить аккаунт можно и через следующие методы:"/>
+  <key id="CreateSucces" value="Аккаунт создан. Теперь вы можете использовать этот аккаунт на других устройствах."/>
+  <key id="OldDevice" value="Это старое устройство"/>
+  <key id="NewDevice" value="Это новое устройство"/>
+  <key id="loginRegistrationNotesLabel" value="Пожалуйста введите аккаунт который вы создали на старом устройстве"/>
+  <key id="outLogin" value="Выйти"/>
+  <key id="SharpPickaxes" value="Острая Киркомотыга"/>
+  <key id="Certificate" value="Сертификат Расширения"/>
+  <key id="seal" value="Печать Разрешения"/>
+  <key id="rate" value="Если вам понравилась наша игра, оцените нас в 5 звезд на Google Play. Ваша поддержка будет весьма признательна!"/>
+  <key id="codeErrorTip" value="Неверный код"/>
+  <key id="loginGoogleLabel" value="Войдите в  Google+"/>
+  <key id="chooseTipsLabel" value="Если вы хотите играть в эту игру на двух устройствах или перенести игровые данные на новое устройство, можете сделать это тут."/>
+  <key id="clickOneLabel" value="Если вы начинаете, нажмите на одну:"/>
+  <key id="choosedeveicelabel" value="Выберите устройства, которые требуется связать типа:"/>
+  <key id="androidDevicebtn" value="Объединить с Android устройством"/>
+  <key id="otherDevicebtn" value="Объединить с другим устройством"/>
+  <key id="googleLabel" value="Синхронизировать с Google аккаунтом"/>
+  <key id="googleTips" value="Чтобы играть эту игру на нескольких Android устройствах, вам нужно удостовериться что вы вашли в свой Google аккаунт на этом устройстве. Позже, вы можете зайти с помощью этого аккаунта на другие устройства, и ваши игровые данные будут синхронизированы автоматический."/>
+  <key id="notTurnOffLabel" value="Теперь, пожалуйста не закрывайте эту страницу. Откройте на другом устройстве страницу объединения, нажмите кнопку “Это новое устройство”."/>
+  <key id="newDeviceEnterLabel" value="Введите этот код на новом устройстве:"/>
+  <key id="timeTitleLabel" value="Действительный код:"/>
+  <key id="warningLabel" value="Предупреждение: Не разглашать любому лицу, чтобы купить!Этот код только для личного использования.Пожалуйста, обратите внимание, что эта связь является постоянной ссылки."/>
+  <key id="entercodeLabel" value="Введите код ссылки здесь:"/>
+  <key id="entercodeTips" value="(Если вы получаете соответствующий код: на старых устройствах, перейдите на соответствующий экран, нажмите кнопку “Это старое устройство”)"/>
+  <key id="linkFailureLabel" value="Код Объединения устарел"/>
+  <key id="linkFailureTipsLabel" value="Код Объединения устарел. Он должен был использован на новом устройстве в течении 5 минут. Можно легко получить на странице Код Объединения на новом устройстве."/>
+  <key id="noLogingoogleLabel" value="Не вошли в Google+"/>
+  <key id="noLogingoogleTipsLabel" value="Пожалуйста, войдите, чтобы выполнить эту устройство, связанное Google+.Для этого нажмите на экране устройства управления логин Google+.Тогда попробуйте еще раз!"/>
+  <key id="timeLable" value="{0} Мин {1} Сек"/>
+  <key id="newanimal_nobreedMessage" value="Нету животных доступных для спаривания"/>
+  <key id="newanimal_waitBreedMessage" value="Некоторые животные спариваются, пожалуйста подождите"/>
+  <key id="achievement22" value="Где мой сахар и уксус?"/>
+  <key id="achievement23" value="Скоро весна"/>
+  <key id="achievement24" value="Мой господин, пожалуйста, не оставляй меня!"/>
+  <key id="doSale_action" value="Продать животное х{1}"/>
+  <key id="doMate_action" value="Спаривать животное {1} раз(а)"/>
+  <key id="alpacafibre" value="Альпака Шерсть"/>
+  <key id="newanimal_chooseTitle" value="Выберите животное"/>
+  <key id="SpecialPigHouse_desc" value="Место для выращивания поросят"/>
+  <key id="SpecialPigHouse" value="Мини Свинарник"/>
+  <key id="AlpacaHouse_desc" value="Место для выращивания альпак"/>
+  <key id="AlpacaHouse" value="Альпака Дом"/>
+  <key id="YellowPig_desc" value="Ветчина/1.5 часа"/>
+  <key id="BlackPig_desc" value="Ветчина/1.5 часа"/>
+  <key id="MixPig_desc" value="Филе Свинины/2 часа"/>
+  <key id="Whitealpaca_desc" value="Шерсть Альпака/2ч"/>
+  <key id="Brownalpaca_desc" value="Коричневая Альпака Шерсть/2.5 часа"/>
+  <key id="Blackalpaca_desc" value="Черная Альпака Шерсть/3 часа"/>
+  <key id="newanimal_inCaressCD" value="Вашим животным нужен отдых"/>
+  <key id="firstRechargeInfo" value="Отныне до 31 декабря 2013 года, в первый раз перезарядки игроков, вы можете получить дополнительные 50 дрель!"/>
+  <key id="firstRechargeBtn" value="Пополнитъ сейчас"/>
+  <key id="firstRechargeTitle" value="Награды за Пополнение!"/>
+  <key id="loginAppleLabel" value="Войти в Game Center"/>
+  <key id="appleDevicebtn" value="Объединить IOS устройство"/>
+  <key id="appleLabel" value="Синхронизировать с Game Center аккаунтом"/>
+  <key id="appleTips" value="Чтобы играть в эту игру на нескольких IOS устройствах, вам нужно удостовериться что вы вошли в ваш Game Center аккаунт на этом устройстве. Позже вы сможете войти с этим аккаунтом на других устройствах, и ваши игровые данные синхронизируются автоматический."/>
+  <key id="noLoginappleLabel" value="Нет входа в Game Center"/>
+  <key id="noLoginappleTipsLabel" value="Пожалуйста войдите в Game Center чтобы произвести объединение этого устройства. Вы можете войти в Game Center нажав кнопку &quot;Войти&quot; на экране, после попытайтесь объединить занова!"/>
+  <key id="friend_mating_msg" value="Это будет стоит {0} Физических Сил и полное Значение Ухода вашего животного. Подтвердить продолжение?"/>
+  <key id="newanimal_chooseMsg" value="Пожалуйста выберите животное для спаривания"/>
+  <key id="achievement25" value="Чу-чу~~"/>
+  <key id="achievement26" value="Поймать проблемную обезьяну"/>
+  <key id="achievement27" value="Броня Железного Человека?"/>
+  <key id="achievement28" value="Конечно, угощайтесь"/>
+  <key id="achievement29" value="Могу ли я взять это?"/>
+  <key id="achievement30" value="Новая земля"/>
+  <key id="loadAll_action" value="Завершите {0} заказов на поезде полностью"/>
+  <key id="catchMonkey_action" value="Поймайте {0} непослушных обезьян на ферме"/>
+  <key id="oreOrder_action" value="Завершите {0} заказов на руде"/>
+  <key id="stealFruit_action" value="Ваши фрукты были украдены {0} раз"/>
+  <key id="expand_action" value="Откройте {0} кусков новой земли"/>
+  <key id="newanimal_CareValueFull" value="Значение Ухода полна"/>
+  <key id="notBelongHere" value="Нельзя положить {0} в {1}"/>
+  <key id="buildingMaxNum" value="{0} достиг предела мощности"/>
+  <key id="localVersion" value="Текущая версия"/>
+  <key id="newVersion" value="Последняя версия"/>
+  <key id="shop_nohouse" value="{0} не достроена, невозможно купить"/>
+  <key id="newGuest" value="Хмм, кажется на ферму пришел еще один гость..."/>
+  <key id="petInfo1" value="Питомцов так же можно купить в магазине. Они будут готовы к спариванию когда подрастут, но перед этим, вы должны уделить им достаточно заботы!"/>
+  <key id="petInfo2" value="Так же вы можете спаривать вашего и питомца вашего друга чтобы получить нового питомца. У нового питомца будет больше шансов появится с другим цветом когда родители разных цветов."/>
+  <key id="petInfo3" value="Вы можете найти вашего питомца спаривающегося на ферме вашего друга. Обычно, это стоит Физической Силы, но в этот раз это бесплатно!"/>
+  <key id="petInfo4" value="Ваши питомцы могут производить особые продукты используемые для завершения заказов. Не забывайте кормить их в следующий раз!"/>
+  <key id="Pig" value="Домашняя Свинья"/>
+  <key id="SpecialPigHouse" value="Дом Поросят"/>
+  <key id="newspaper_levelOpen" value="Газеты доставляют с 5 Ур."/>
+  <key id="ach_mar_tra_levelOpen" value="{0} откроется на {1} Ур."/>
+  <key id="garbage_levelOpen" value="Вы можете утилизировать ваши земли с 5 Ур."/>
+  <key id="order_levelOpen" value="Доска заказов откроется на 4 Ур."/>
+  <key id="mine_levelOpen" value="Вы сможете исследовать драгоценные металлы и гемы на 24 Ур."/>
+  <key id="farm_expand_levelOpen" value="Вы сможете расширить ферму на 18 Ур."/>
+  <key id="newspaperBox" value="Почтовый Ящик"/>
+  <key id="roadsideShop" value="Маленький придорожный рынок"/>
+  <key id="trianOrder" value="Поезда и Рейтинг Кредитов Поездов"/>
+  <key id="achievementsPop" value="Система Достижений"/>
+  <key id="loginFail" value="Не удалось войти, попробуйте позже"/>
+  <key id="SheepDog" value="Древняя Овчарка"/>
+  <key id="ThanksgivingTable" value="Древняя Овчарка"/>
+  <key id="StopServer" value="Сервер обновляется,  больше функции ожидается..."/>
+  <key id="EnvelopeTitle" value="Извините"/>
+  <key id="EnvelopeContent" value="Привет, дорогой  {0},Чтобы предложить вам больше игро вого опыта, мы обновили наш сервер и  добавили больше функции к нашей игр е. Мы извиняемся за причиненные неу добства. Пожалуйста примите эти бле стящие гемы к качестве компенсации.  Ваши прощение и понимание будет выс око оценено! Желаем вам ежедневного  счастья!"/>
+  <key id="EnvelopeRegard" value="С уважением"/>
+  <key id="GetReward" value="Получить Награды"/>
+  <key id="SheepDog_desc" value="Можно собрать Опыт"/>
+  <key id="animalMsg_hunger" value="Гуру... Ваш питомец проголодался, идите и покормите его!"/>
+  <key id="animalMsg_careless" value="Вы ничего не забыли? Ваши питомцы ждут вашего ухода за ними!"/>
+  <key id="animalMsg_energy" value="Ваша Физическая сила восстановилась, вернитесь на ферму с восстановленой энергией."/>
+  <key id="notice_settingTitle" value="Настройки Уведомлении"/>
+  <key id="farmland_notice" value="Уведомление Культуры"/>
+  <key id="animal_notice" value="Уведомление Животного"/>
+  <key id="market_notice" value="Уведомление Придорожного Магазина"/>
+  <key id="building_notice" value="Уведомление Здания"/>
+  <key id="truckOrder_notice" value="Уведомление Заказа Грузовиками"/>
+  <key id="peddler_notice" value="Уведомлении от Тома"/>
+  <key id="active_notice" value="Настройки События"/>
+  <key id="trainOrder_notice" value="Уведомление Заказа на Поезде"/>
+  <key id="other_notice" value="Другие Уведомления"/>
+  <key id="noticeSettingInfo" value="Если вы хотите получать уведомления, пожалуйста идите в центр уведомлении в настройках, и включите Happy Farm."/>
+  <key id="enlarge_success" value="Поздравляем! Земля успешно расширена!"/>
+  <key id="google-DISCONNECT" value="Выйти из Google+"/>
+  <key id="google-CONNECT" value="Подключиться к Google+"/>
+  <key id="energyAdd_title" value="Добавить Физическую Силу"/>
+  <key id="energyAdd_info" value="Недостаточно Физической Силы? Добавьте себе немного!"/>
+  <key id="countDown" value="{0} h {1} min"/>
+  <key id="TireSwing" value="Детские качели"/>
+  <key id="AutumnSwing" value="Осенние качели"/>
+  <key id="BonFire" value="Костер"/>
+  <key id="Mole" value="Раскопки моли"/>
+  <key id="Frog" value="Маленькая лягушка"/>
+  <key id="WindBell" value="Колокольчик"/>
+  <key id="FlowWater" value="Текущая вода"/>
+  <key id="GreenStack" value="Зеленая стена кустарник"/>
+  <key id="BrownRailings" value="Коричневый забор"/>
+  <key id="WhiteRailings" value="Белый забор"/>
+  <key id="PigBall" value="Воздушный шар поросенок"/>
+  <key id="SheepBall" value="Воздушный шар ягненок"/>
+  <key id="CowBall" value="Воздушный шар теленок"/>
+  <key id="ChickBall" value="Воздушный шар цыпленок"/>
+  <key id="treeFeedTitle" value="Оживить мое Фруктовое дерево"/>
+  <key id="treeFeedBody" value="Помогите мне полить мое Фруктовое дерево!"/>
+  <key id="achievementUnlock" value="Новые Достижения"/>
+  <key id="thanksletter" value="Благодарственное Письмо"/>
+  <key id="thanksletter_msg" value="Вы отправили благодарственное письмо вашему другу {0}"/>
+  <key id="thanksletter_littlebox" value="Малая Тайная Подарочная Коробка"/>
+  <key id="thanksletter_mediumbox" value="Средняя Тайная Подарочная Коробка"/>
+  <key id="thanksletter_bigbox" value="Большая Тайная Подарочная Коробка"/>
+  <key id="thanksletter_hugebox" value="Огромная Тайная Подарочная Коробка"/>
+  <key id="thanksletter_exchagetip" value="Вы хотите потратить {0}{1} чтобы обменять на {2}?"/>
+  <key id="thanksletter_contain" value="Возможные содержания:"/>
+  <key id="thanksletter_or" value="Или"/>
+  <key id="thanksletter_content1" value="Спасибо вам большое. Вы заполнили мой мир солнечным светом!"/>
+  <key id="thanksletter_content2" value="Спасибо вам за вашу помощь. Наслаждайтесь вашим днем!"/>
+  <key id="thanksletter_content3" value="Какой же вы замечательный человек. Буду всегда рад вас увидеть на моей ферме."/>
+  <key id="thanksletter_content4" value="Это Happy Farm, будьте счастливы."/>
+  <key id="thanksletter_content5" value="Когда вы прийдете в следующий раз, угощайтесь моими особыми фруктами."/>
+  <key id="thanksletter_content6" value="Ваше великодушие сделала каждый день таким замечательным."/>
+  <key id="thanksletter_collect" value="Собрать Все"/>
+  <key id="notice_intro" value="Чтобы сохранить ваш игровой процесс, пожалуйста войдите в {0}. Чтобы играть в игру на нескольких устройствах, пожалуйста подключитесь к Facebook."/>
+  <key id="gameCenter-CONNECT" value="Подключиться к Game Center"/>
+  <key id="luckyTurnplate" value="Колесо Фортуны"/>
+  <key id="tomUnlockLv" value="Том будет доступен вашим услугам, когда вы достигните 14 Ур."/>
+  <key id="petFeedTitle" value="Такой милый"/>
+  <key id="petFeedBody" value="У меня есть очень редкий и милый питомец! Приходите и потрогайте его~"/>
+  <key id="IDFeedTitle" value="Я хочу иметь соседей!"/>
+  <key id="IDFeedBody" value="Мой UID в Happy Farm {0}, добавляйся ко мне в друзья!"/>
+  <key id="shareButton" value="Делиться"/>
+  <key id="connectionHelp" value="Поддержка Объединении"/>
+  <key id="connectionReward" value="Объедините ваш аккаунт сейчас чтобы получить 5 гемов в подарок!"/>
+  <key id="JewelryFang" value="Ювелирная Мастерская"/>
+  <key id="JewelryFang_desc" value="Производить Драгоценности"/>
+  <key id="ButterflyBrooch" value="Брошь Бабочка"/>
+  <key id="RoseEarings" value="Сережки Роза"/>
+  <key id="DiamondNecklace" value="Бриллиантовое Колье"/>
+  <key id="CloverBracelet" value="Колье Счастливый Клевер"/>
+  <key id="BlackCat" value="Ms. Kat"/>
+  <key id="BlackCat_desc" value="Можно собрать Опыт"/>
+  <key id="Pigballoon" value="Мини Воздушный шар поросенок"/>
+  <key id="Sheepballoon" value="Мини Воздушный шар Ягненок"/>
+  <key id="Cowballoon" value="Мини Воздушный шар теленок"/>
+  <key id="Cockballoon" value="Мини Воздушный шар цыпленок"/>
+  <key id="freegift_selectFriend" value="Выберите друга"/>
+  <key id="freegift_canSelect" value="Доступно:"/>
+  <key id="freegift_alreadySelect" value="Выбрано:"/>
+  <key id="freegift_inputName" value="Имя Друга"/>
+  <key id="freegift_selectAll" value="Выбрать Все"/>
+  <key id="freegift_askGift" value="Требовать"/>
+  <key id="freegift_sendGift" value="Отправить"/>
+  <key id="freegift_sendSuccess" value="Сообщение отравлено!"/>
+  <key id="freegift_sendFailed" value="Ошибка при отправлении сообщения."/>
+  <key id="freegift_giftMsg" value="Выберите подарки которые вы хотите получить или отправить"/>
+  <key id="freegift_sendDate" value="{0} дней назад"/>
+  <key id="freegift_giftArrive" value="Подарок прибудет через:"/>
+  <key id="freegift_giftTip" value="Вы можете иметь не более 50 коробок. Они будут сохранены на 5 дней"/>
+  <key id="freegift_askTip" value="Каждый друг может запросить 1 подарок в день."/>
+  <key id="freegift_charm" value="Шарм"/>
+  <key id="freegift_comfirmCellMsg" value="Привет мой друг. Мне нужно {0}"/>
+  <key id="freegift_askFriend" value="Запросы Друзей"/>
+  <key id="freegift_comfirmTip" value="Запросы на подарки от друзей могут быть сохранены только на 3 дня."/>
+  <key id="freegift_send" value="Послать"/>
+  <key id="freegift_getreward" value="Получить"/>
+  <key id="freegift_box" value="Подарочная Коробка"/>
+  <key id="freegift_sendTip" value="Чем больше подарков вы отправите, тем больше подарков вы получите"/>
+  <key id="freegift_sendTitle " value="Отправить Подарки"/>
+  <key id="freegift_sendError" value="Вы уже отправили подарки всем друзьям на сегодня. Пожалуйста приходите завтра"/>
+  <key id="freegift_sendCellMsg" value="Здравствуйте, друзья!Отправить вам {0}!"/>
+  <key id="ExportTitle" value="Предпочтительная Обратная Связь"/>
+  <key id="ExportLogin" value="За накапливание входов в определенные дни можно получить награду!"/>
+  <key id="ExportLevel" value="За улучшение до определенных уровней можно получить награду!"/>
+  <key id="Exporttime" value="С сегодняшнего дня до 31 Декабря, 2013"/>
+  <key id="bindingSuccess" value="Успешно Объединено"/>
+  <key id="getUpdate" value="Проверить обновления"/>
+  <key id="trianFeedTitle" value="Поезд едет!"/>
+  <key id="trianFeedBody" value="Прийдите и помогите мне с заказом на Поезде!"/>
+  <key id="freegift_giftRequestMsg" value="Вот вам {0}."/>
+  <key id="freegift_giftRequestCoinMsg" value="Вот вам 100 монет."/>
+  <key id="speTreeIntroTitle" value="Посадка особого Фруктового Дерева"/>
+  <key id="specialTree" value="Магическое Фруктовое Дерево"/>
+  <key id="freegift_selectAllandSend" value="Выберите Все и Отправьте"/>
+  <key id="freegift_selectAllandAsk" value="Выберите Все и Требуйте"/>
+  <key id="introTip_bgIntro" value="Привет, я Энни, добро пожаловать в Happy Farm, давайте я вам покажу все вокруг!"/>
+  <key id="npcTip_harvestIntro" value="Настало време сбора урожая! Нажмите на Пшеницу чтобы начать сбор."/>
+  <key id="npcTip_plantIntro" value="Теперь, перетащите пшеницу на свободное поле чтобы посадить зерна."/>
+  <key id="npcTip_feedChick" value="Курицы устали, покормите их."/>
+  <key id="npcTip_harvestChick" value="Время собирать яйца!"/>
+  <key id="introTip_truckSoonBack" value="Грузовик скоро приедет с вашим первым доходом."/>
+  <key id="tutorial_displayTip1" value="1. Посадите один"/>
+  <key id="tutorial_displayTip2" value="2. Соберите"/>
+  <key id="tutorial_displayTip3" value="3. Получите два"/>
+  <key id="tomReady" value="Том готов к поиску!"/>
+  <key id="getGifts" value="У вас новый подарок!"/>
+  <key id="machineIsReady" value="{0} построено"/>
+<key id="" value="Продукции {0} сделаны!"/>
+  <key id="trainIsGoing" value="Поезд отправится через 3 часов"/>
+  <key id="friendHelped" value="Ваш друг надеется что вы сможете помочь оживить фруктовое дерево чтобы завершить заказ на поезд"/>
+  <key id="tradeReadyToCollect" value="Бизнес процветает! Собирайте ваши Золотые Монеты!"/>
+  <key id="feedLevel" value="Чтобы его расти, нужно достичь{0}Ур"/>
+  <key id="newUserPush1" value="Улучшите чтобы ощутить больше замечательной фермерской жизни и чтобы было больше друзей! Давайте!"/>
+  <key id="newUserPush2" value="Как новый фермер, вы должны заботиться о своей ферме регулярно. Возвращайтесь!"/>
+  <key id="oldUserPush" value="Эй, вернись и позаботься о своих животных!"/>
+  <key id="activityPush" value="Ожидается больше замечательных событии!"/>
+  <key id="SpecialTitle" value="Особые Ежедневные Предложения"/>
+  <key id="SpecialLbA" value="Каждый может купить только один раз!"/>
+  <key id="SpecialLbB" value="Добавление 5 особых предложении может получить дополнительную награду!"/>
+  <key id="SpecialLbC" value="Добавление 10 особых предложении может получить дополнительную награду!"/>
+  <key id="thanksletter_exist" value="Нельзя поменять, потому что у вас уже есть заказ по почте."/>
+  <key id="Event_Title" value="Доска Событии"/>
+  <key id="EventNo_Title" value="Нет Событии"/>
+  <key id="EventNo_Text" value="На данный момент нет доступных событии. Новые события будут скоро, поэтому проверяйте регулярно!"/>
+  <key id="EventNpc_Title" value="Бонус Посетителя"/>
+  <key id="EventNpc_Text" value="Помогите милой девушке! Во время события она согласна платить двойную сумму Золотых Монет за ваши фермерские продукты! Работайте усерднее!"/>
+  <key id="EventNpc_Award" value="Бонус!"/>
+  <key id="SpecialLbTime" value="Осталось Времени:"/>
+  <key id="EventFriend_Title" value="Пригласить Друга"/>
+  <key id="EventFriend_Text" value="Празднуйте вместе с друзьями! Во время события, вы можете получить замечательные награды за приглашение ваших Facebook друзей."/>
+  <key id="EventFriend_Request" value="Добавь меня в соседи! Мне нужна твоя помощь!"/>
+  <key id="EventFriend_Button" value="Присоединиться Сейчас"/>
+  <key id="EventFriend_Number" value="{0} Друзей"/>
+  <key id="EventGlobal_Title" value="Цели Личного События"/>
+  <key id="EventOver_Title" value="Предыдущее Глобальное Событие"/>
+  <key id="EventOver_Top" value="Топ Жертвователи"/>
+  <key id="AnimalHandbook" value="Иллюстрация Животных"/>
+  <key id="collect1" value="Первая Коллекция"/>
+  <key id="collect2" value="Вторая Коллекция"/>
+  <key id="RewardHandbook" value="Награда"/>
+  <key id="PigHandbook" value="Иллюстрация Поросенка"/>
+  <key id="AlpacaHandbook" value="Иллюстрация Альпака"/>
+  <key id="SilveryPig" value="Серебряная Статуя (Поросенок)"/>
+  <key id="PigStatue" value="Статуя Почета (Поросенок)"/>
+  <key id="SilveryPig_desc" value="Украсьте Свою ферму"/>
+  <key id="PigStatue_desc" value="Украсьте Свою ферму"/>
+  <key id="GentlemanPig" value="Частная Свинья"/>
+  <key id="ModernPig" value="Ландраская Свинья"/>
+  <key id="achievement31" value="Знаток Шарма"/>
+  <key id="charmExp_action" value="Харизма выдвижения{0}"/>
+  <key id="CrystalBall" value="Пряничный дом хрустальный шар"/>
+  <key id="CrystalBall_desc" value="Украсьте Свою ферму"/>
+  <key id="ChrismasTree" value="Рождественская елка"/>
+  <key id="ChrismasTree_desc" value="Украсьте Свою ферму"/>
+  <key id="ChristmasFlower" value="Пуансеттия"/>
+  <key id="ChristmasFlower_desc" value="Украсьте Свою ферму"/>
+  <key id="Snowdrift" value="Небольшой снег"/>
+  <key id="Snowdrift_desc" value="Украсьте Свою ферму"/>
+  <key id="SnowMan" value="Снеговик"/>
+  <key id="SnowMan_desc" value="Украсьте Свою ферму"/>
+  <key id="Sleigh" value="Рождество сани"/>
+  <key id="Sleigh_desc" value="Украсьте Свою ферму"/>
+  <key id="RedGiftBox" value="Красный Подарочная коробка"/>
+  <key id="RedGiftBox_desc" value="Украсьте Свою ферму"/>
+  <key id="ColorGiftBox" value="Подарок куча"/>
+  <key id="ColorGiftBox_desc" value="Украсьте Свою ферму"/>
+  <key id="IcePond" value="Замороженные пруд"/>
+  <key id="IcePond_desc" value="Украсьте Свою ферму"/>
+  <key id="ChristmasRailings" value="Рождество забор"/>
+  <key id="ChristmasRailings_desc" value="Украсьте Свою ферму"/>
+  <key id="ModernPig_desc" value="Ветчина / 1 час"/>
+  <key id="Store_levelOpen" value="нужно очарования{0}"/>
+  <key id="SilveryAlpaca" value="Серебряная статуя (альпака)"/>
+  <key id="SilveryAlpaca_desc" value="Украсьте Свою ферму"/>
+  <key id="AlpacaStatue" value="Честь статуя (альпака)"/>
+  <key id="AlpacaStatue_desc" value="Украсьте Свою ферму"/>
+  <key id="fbNeedFriend" value="Нужно {0} новых друзей чтобы разблокировать!"/>
+  <key id="frequentuse" value="Частое использование этой машины даст много звезд и наград"/>
+  <key id="upgradenow" value="Выиграйте еще одну звезду прямо сейчас"/>
+  <key id="allmaster" value="Опытная"/>
+  <key id="upgradeconfirm" value="Хотите купить еще одну Опытную Звезду сейчас?"/>
+  <key id="level1" value="Использование грузовика для транспортировки предметов произведенных {0} получат до 10% бонусных золотых монет"/>
+  <key id="level2" value="Использование грузовика для транспортировки предметов произведенных {0} получат до 10% бонусного Опыта."/>
+  <key id="level3" value="Время производства {0} сокращено до {1}%"/>
+  <key id="presentNoteTitle" value="Подарок за Возвращение"/>
+  <key id="presentNoteBody" value="Спасибо за возвращение на Ферму!"/>
+  <key id="WindMill" value="Мельница"/>
+  <key id="Winnower" value="Мельница"/>
+  <key id="ShoeFlowerPot" value="Сапог Горшок"/>
+  <key id="SnowTree" value="Снежное Дерево"/>
+  <key id="WishingPond" value="Фонтан Желании"/>
+  <key id="_forgetinfoLb" value="ЗЗаходите на вашу ферму каждый день чтобы получить супер награду - подарочную коробку!"/>
+  <key id="January" value="Январь"/>
+  <key id="February" value="Февраль"/>
+  <key id="March" value="Март"/>
+  <key id="April" value="Апрель"/>
+  <key id="May" value="Май"/>
+  <key id="June" value="Июнь"/>
+  <key id="July" value="Июль"/>
+  <key id="August" value="Август"/>
+  <key id="September" value="Сентябрь"/>
+  <key id="October" value="Октябрь"/>
+  <key id="November" value="Ноябрь"/>
+  <key id="December" value="Декабрь"/>
+  <key id="remedyLb" value="Хотите разблокировать этот день?"/>
+  <key id="fbShareTitle" value="Событие Глобальный Обмен"/>
+  <key id="fbShareDetail" value="Дорогие Друзья, это время для поддержки и обмена. Каждый получит Гемы и Награды;Подарочный Пакет Гемов будет доступен когда событие дойдет 150,000 обменов в общем."/>
+  <key id="G__TrainTitle" value="Срочный Заказ!"/>
+  <key id="G__Text" value="Нам нужно больше фермерских продуктов для фестиваля! Глобальное Событие: Пожалуйста выполните как можно больше заказов до крайнего срока. Ваши заказы  создает большую часть общих заказов. Пожалуйста работайте сообща со всеми фермерами со всего мира чтобы завершить задачи события! Вы будете хорошо награждены!"/>
+  <key id="G_Title" value="Цели Глобального События"/>
+  <key id="G_Top" value="Топ Жертвователи"/>
+  <key id="G_NoTitle" value="УЧАСТВОВАТЬ"/>
+  <key id="G__NoText" value="ВЫПОЛНИТЕ БОЛЬШЕ ЗАДАЧ ИНДИВИДУАЛЬНЫХ СОБЫТИИ ЧТОБЫ УЧАСТВОВАТЬ В ЭТОМ ГЛОБАЛЬНОМ СОБЫТИИ."/>
+  <key id="G_TopTitle" value="Предыдущее Глобальное Событие"/>
+  <key id="G_AwardText" value="Мы сделали это!"/>
+  <key id="G_AwardTitle" value="Жнецы удивлены нашей скоростью!"/>
+  <key id="G_AwardGem" value="ВСЕ ПОЛУЧАТ"/>
+  <key id="PineappleTree" value="Ананасовая Чаща"/>
+  <key id="Pineapple" value="Ананас"/>
+  <key id="Pitaya" value="Питайя"/>
+  <key id="PitayaTre" value="Кактус Питайя"/>
+  <key id="CoffeeTree" value="Кофейное Дерево"/>
+  <key id="CoffeeBeans" value="Кофейное Зерно"/>
+  <key id="PineappleSugar" value="Ананасовые сладости"/>
+  <key id="PitayaWine" value="Вино Питайя"/>
+  <key id="CoffeeIcecream" value="Кофейное мороженое"/>
+  <key id="SpecialForest" value="Удивительные деревья"/>
+  <key id="SpecialForestPlant" value="Растить особые деревья"/>
+  <key id="PineappleTree" value="Ананасовая Чаща"/>
+  <key id="Pineapple" value="Ананас"/>
+  <key id="Pitaya" value="Питайя"/>
+  <key id="PitayaTree" value="Кактус Питайя"/>
+  <key id="CoffeeTree" value="Кофейное Дерево"/>
+  <key id="CoffeeBeans" value="Кофейное Зерно"/>
+  <key id="PineappleSugar" value="Ананасовые сладости"/>
+  <key id="PitayaWine" value="Вино Питайя"/>
+  <key id="CoffeeIcecream" value="Кофейное мороженое"/>
+  <key id="SpecialForestPlant" value="Растить особые деревья"/>
+  <key id="Modernalpaca" value="Австралийская Альпака"/>
+  <key id="Mickeyalpaca" value="Микки Альпака"/>
+  <key id="Gentlemanalpaca" value="Радуга Альпака"/>
+  <key id="Modernalpaca_desc" value="Шерсть Альпака/2ч"/>
+  <key id="Gentlemanalpaca_desc" value="Шерсть Альпака/2ч"/>
+  <key id="charmIntroTf" value="Чтобы получить больше очков Шарма, вы можете помочь вашим друзьям с их фруктовыми деревьями и заказами поездов, спаривать ваших питомцев с питомцами друзей, и получить бесплатные подарки. Давайте!"/>
+  <key id="trainOrderFinished" value="Заказ уже сделан."/>
+  <key id="putInRightPlace" value="Тут недостаточно мест!"/>
+  <key id="CanNotClickNow" value="Невозможно нажать"/>
+  <key id="CanNotMoveNow" value="Невозможно передвинуть"/>
+  <key id="firstRechargeInfo2" value="Впервые перезарядки может получить 50 бесплатных алмазы"/>
+  <key id="worshipTitleLb" value="Бонус с Фермы"/>
+  <key id="worshipInfoLb" value="Посвятите ваши гемы ферме, и вы получите больше гемов!"/>
+  <key id="worshipNeedLb" value="Вы должны посвятить"/>
+  <key id="worshipGetLb" value="Вы получите"/>
+  <key id="worshipbtnLb" value="Посвятить"/>
+  <key id="orderLb" value="Осталось шансов:"/>
+  <key id="warnLb" value="Сегодняшние бонусы распределены, пожалуйста приходите завтра"/>
+  <key id="warnLb2" value="Вы богатый человек! Ферма хочет помочь нуждающимся игрокам! (Игроки у кого меньше чем 200 гемов)"/>
+  <key id="TipsBuy" value="Купить в Магазине"/>
+  <key id="TipsPair" value="Получить через Спаривание"/>
+  <key id="trainGuideFix" value="Теперь вы можете починить поезд. Когда поезд будет починен, вы получите много заказов."/>
+  <key id="trainGuideOrder" value="Поздравляем! Поезд починен. Теперь вы можете начать принимать заказы на поезда."/>
+  <key id="trainGuideScore" value="Это рейтинг очков поездов. Нажмите на него чтобы посмотреть ваше и исполнение друзей."/>
+  <key id="RelaxRoom" value="Дом Oтдыха"/>
+  <key id="RelaxRoom_desc" value="Делает расслабляющие напитки"/>
+  <key id="RoseMilk" value="Роза Чай с Молоком"/>
+  <key id="IcecreamMilk" value="Мороженое Чай с Молоком"/>
+  <key id="Mocha" value="Мока"/>
+  <key id="CaramelMacchiato" value="Карамель Маккиато"/>
+  <key id="TeaTree" value="Чайное Дерево"/>
+  <key id="train" value="Поезд"/>
+  <key id="teaLeaf" value="Чайные Листья"/>
+  <key id="taskTitleLb" value="Условие Задания:"/>
+  <key id="taskLb2" value="Завершить {0} заказа Грузовика"/>
+  <key id="taskLb3" value="Посадить {0} {1}"/>
+  <key id="taskLb4" value="Помочь {0} раза NPC"/>
+  <key id="taskLb5" value="Завершить {0} Заказ на Поезде"/>
+  <key id="taskLb6" value="Срубить {0} Дерева"/>
+  <key id="taskLb7" value="Посадите  {1}  {0} раз"/>
+  <key id="taskLb8" value="Сделайте  {1} {0} раз"/>
+  <key id="taskLb9" value="Посетить {0} Друзей"/>
+  <key id="taskLb10" value="Продать {0} предмета на Придорожном Магазине"/>
+  <key id="taskRewardsLb" value="Награды:"/>
+  <key id="nextTaskLb" value="Следующая Миссия:"/>
+  <key id="orderCoinLb" value="Золотые Монеты х2"/>
+  <key id="experienceLb" value="Опыт х2"/>
+  <key id="machiningLb" value="Время производства процессора -15%"/>
+  <key id="tiemsMaxLb" value="Вы использовали все миссии на сегодня; Пожалуйста возвращайтесь завтра."/>
+  <key id="cdKeyInput" value="Введите Код Активирования и выиграйте
+награду!"/>
+  <key id="gemRewardLimited" value="Все подарки на сегодня получены. Пожалуйста возвращайтесь завтра."/>
+  <key id="ge_everyone_got" value="{0}, привет! Спасибо всем за участие в Глобальном  Событии! Мы достигли успеха вместе! Пожалуйста примите эти подарки, спасибо вам за ваши пожертвования!"/>
+  <key id="ge_ranklist_award" value="{0}, Поздравляем! В последнем Глобальном Событии, ваш рейтинг {1}, пожалуйста примите награды, спасибо вам за ваши пожертвования!"/>
+  <key id="ge_contribute_activity" value="Яблочные Пироги обязательны на каникулах. Используйте Печь для Пирогов чтобы сделать как можно больше пирогов до назначенного срока! Получите хорошие подарки взамен!"/>
+  <key id="ge_contribute_btn" value="Пожертвовать"/>
+  <key id="newAniHouseTitle" value="Животное кабины"/>
+  <key id="newAniHouseLevelup" value="Обновление животных кабина была успешной"/>
+  <key id="Mushroom" value="Лесные грибы"/>
+  <key id="MushroomMeat" value="Гриль грибы"/>
+  <key id="PizzaTrue" value="Пицца"/>
+  <key id="Rabbithair" value="Кролик"/>
+  <key id="Rabbitshawl" value="Кролик меха платок"/>
+  <key id="HuaPig" value="Мини свинья"/>
+  <key id="HuaPig_desc" value="Ветчина/1 Час"/>
+  <key id="WanDouPig" value="Горох Свинья"/>
+  <key id="WanDouPig_desc" value="Ветчина/1 Час"/>
+  <key id="AnglePig" value="Ангел Свинья"/>
+  <key id="AnglePig_desc" value="Ветчина/1 Час"/>
+  <key id="WhiteRabbit" value="Китайский Белый Кролик"/>
+  <key id="WhiteRabbit_desc" value="Кролик / 2 часа"/>
+  <key id="GrayRabbit" value="Кролик Золушка"/>
+  <key id="GrayRabbit_desc" value="Кролик / 2 часа"/>
+  <key id="AngoraRabbit" value="Кролик Ангора"/>
+  <key id="AngoraRabbit_desc" value="Кролик / 2 часа"/>
+  <key id="BlackRabbit" value="Кролик Черная жемчужина"/>
+  <key id="BlackRabbit_desc" value="Кролик / 2 часа"/>
+  <key id="PandaRabbit" value="Гималайский Кролик"/>
+  <key id="PandaRabbit_desc" value="Кролик / 2 часа"/>
+  <key id="ChuiErRabbit" value="Американский Кролик Свисающие-уши"/>
+  <key id="YellowRabbit_desc" value="Кролик / 2 часа"/>
+  <key id="BaGeRabbit" value="Ошибок кролика"/>
+  <key id="BaGeRabbit_desc" value="Кролик / 2 часа"/>
+  <key id="MiniRabbit" value="Побег из тюрьмы кролика"/>
+  <key id="MiniRabbit_desc" value="Кролик / 2 часа"/>
+  <key id="secondDayPush" value="Ваш ферма нуждается в вашей помощи, вернуться, чтобы посмотреть на него."/>
+  <key id="waitTimevalue" value="Цирк также должны {0} часы на то {1} минут, чтобы прибыть в ваш город."/>
+  <key id="showAniChestTip" value="Это волшебное животное в груди, какое животное может произойти, конечно, вам нужно оплатить."/>
+  <key id="timeShopping" value="Ограниченное время специальное покупки"/>
+  <key id="CircusArriving0" value="Цирк пришел на ферму"/>
+  <key id="CircusArriving" value="Цирк вновь пришла на ферму, пойти и посмотреть, чтобы они принесли новые захватывающие бар!"/>
+  <key id="cdKeyRewardFail" value="Извините, но не могли получить"/>
+  <key id="gemRewardDetail" value="Поздравляем вы выиграли сегодня {0} драгоценных подарков"/>
+  <key id="firstBuyPackage" value="Стоимость пачки"/>
+  <key id="renwumingcheng1" value="Впервые перезарядки"/>
+  <key id="renwumingcheng2" value="Еще Друзья"/>
+  <key id="renwumingcheng3" value="Непрерывная посадки"/>
+  <key id="renwumingcheng4" value="Достигает 10"/>
+  <key id="renwumingcheng5" value="Пополнение отправить подарки"/>
+  <key id="renwumingcheng6" value="Пополнение отправить золото"/>
+  <key id="renwumingcheng7" value="Ежедневно перезарядки"/>
+  <key id="renwumingcheng8" value="Друзья подарки"/>
+  <key id="tiaozhuan" value="Прыгать"/>
+  <key id="clickHere" value="Я готов дать вам много маленьких подарков Ой, да ладно привести его ~"/>
+  <key id="addConcernTrade" value="1 Прямая войти в странице Happy Farm в фан Facebook добавил внимание"/>
+  <key id="clickPic" value="2 нажмите ниже Мне нравится обеспокоена Happy Farm Fan Page"/>
+  <key id="addConInfo" value="После добавления внимание, которое вы можете получить бесплатную регулярную выплату кодовой страницы вентилятора приз выкупной!Приходите обеспокоены этим!"/>
+  <key id="careInfo" value="Нажмите сюда, чтобы ввести код выкупа, о внимание к делу"/>
+  <key id="concerntrate" value="Мне нравится"/>
+  <key id="recommend" value="Рекомендуется"/>
+  <key id="addRecommendFriend" value="Добавить"/>
+  <key id="addRecommendAll" value="Добавить все"/>
+  <key id="OtherFriendListFullTip" value="Each other's friends list is full"/>
+  <key id="tutorial_GuideFinTip" value="Вот и все обучения на данный момент. Наслаждайтесь жизнью здесь и до скорой встречи!"/>
+  <key id="circusOpenTip" value="Цирк посетит ваш город после того как вы достигните {0} уровня."/>
+  <key id="circusNpcMessage" value="Эй вы там, мой цирк привез много разных милых животных в город. Приходите и взгляните!"/>
+  <key id="ShepherdDogTitle" value="Встряхните ваш телефон, и Овчарка Бобби будет к вашим услугам!"/>
+  <key id="ShepherdDogInfo1" value="Я могу помочь вам найти всех маленьких животных."/>
+  <key id="ShepherdDogInfo2" value="Я могу помочь вам найти сундуки сокровищ спрятанные на ферме."/>
+  <key id="animalNature_1" value="Веселый"/>
+  <key id="animalNature_2" value="Храбрый"/>
+  <key id="animalNature_3" value="Ленивый"/>
+  <key id="animalNature_4" value="Глупый"/>
+  <key id="animalNature_5" value="Робкий"/>
+  <key id="ShepherdDogMsg1" value="Эй, вы должны увидеть это!"/>
+  <key id="ShepherdDogMsg2" value="Хмм, закрыто..."/>
+  <key id="animalNatureDisc" value="{0} {1}"/>
+  <key id="ShepherdDogInfo3" value="Извините! Ничего не найдено..."/>
+  <key id="LoadingMsg29" value="Милый маленький кролик пришел на вашу ферму! Поторопитесь и верните его домой!"/>
+  <key id="LoadingMsg30" value="Каждые 30 минут лечится 1 Физическая Сила"/>
+  <key id="LoadingMsg31" value="Обращайте внимание на страницу Facebook, вы можете найти там последнюю информацию о событии!"/>
+  <key id="LoadingMsg32" value="Нажмите дважды на Хижину Животных чтобы собрать всех животных домой!"/>
+  <key id="LoadingMsg33" value="В Цирке, вы сможете купить особых и редких животных!"/>
+  <key id="LoadingMsg34" value="Помогая друзьям вы быстро увеличите ваш Шарм!"/>
+  <key id="LoadingMsg35" value="Во время сбора, вы можете найти маленьких животных. Уберите их и вы возможно найдете приятный сюрприз!"/>
+  <key id="LoadingMsg36" value="Когда вы в первый раз прикрепите ваш аккаунт на Facebook, вы получите 5 Гемов в подарок!"/>
+  <key id="LoadingMsg37" value="Заходите продолжительно 1 месяц чтобы получить много Гемов!"/>
+  <key id="LoadingMsg38" value="Все дворовые животные живут Хижине Животных~"/>
+  <key id="LoadingMsg39" value="Цикр прибывает каждые 6 часов!"/>
+  <key id="LoadingMsg40" value="Попросите ваших друзей убрать грибы! Вы получите награду!"/>
+  <key id="LoadingMsg41" value="Особняк будет меняться зависимо от вашего уровня!"/>
+  <key id="LoadingMsg42" value="Заходите каждый день чтобы получить маленький подарок!"/>
+  <key id="LoadingMsg43" value="Обращайте внимание на  уведомления события и будьте готовы к хорошим сюрпризам!"/>
+  <key id="LoadingMsg44" value="Вы можете использовать Хижину Животных чтобы продавать животных!"/>
+  <key id="HeartBalloon" value="Шарики Влюблюнных"/>
+  <key id="SweetLamp" value="Милая Лампа"/>
+  <key id="LovePool" value="Фантан Любви"/>
+  <key id="FBbindtitle0" value="Прикрепить Аккаунт"/>
+  <key id="FBbindinfo0" value="Дорогой друг, прикрепите ваш аккаунт для более высокого игрового опыта~~~"/>
+  <key id="FBbindtitle1" value="Играйте вместе"/>
+  <key id="FBbindinfo1" value="О! Кто там? Войдите в игру через Facebook и играйте с друзьями! Вы так же можете получить Гемы!~"/>
+  <key id="FBbindtitle2" value="Cвободные Самоцветы"/>
+  <key id="FBbindinfo2" value="Недостаточно Гемов? Войдите в игру через Facebook, получите бесплатные Гемы и играйте с друзьями~~~"/>
+  <key id="FBbindtitle3" value="Приглашайте друзей"/>
+  <key id="FBbindinfo3" value="Много друзей, игра более гладко! Добавление ближнего твоего, суждено стать друзьями и помогать друг другу, вместе с игрой!"/>
+  <key id="FBbindforbid" value="Больше не показывать"/>
+  <key id="7DayDetail" value="Заходи 7 дней в общем, и я буду твоим!"/>
+  <key id="7DayTitle" value="Сюрприз!"/>
+  <key id="npcTip_buyChickHouse" value="Перетащите курятник, чтобы открыть пространство"/>
+  <key id="npcTip_buyChick" value="Перетащите три птенцов в курятник"/>
+  <key id="facebookLogin" value="Используйте учетную запись Facebook, чтобы войти игры"/>
+  <key id="cdkey_error" value="Погашение введенный код неверен, пожалуйста, введите еще.~"/>
+  <key id="freeGifttext01" value="Недостаточно ресурсов чтобы завершить задание? Вы можете попросить друзей о помощи! Или используйте Гемы чтобы завершить незамедлительно.~"/>
+  <key id="freeGifttext02" value="Попросить помощи у друга"/>
+  <key id="circusText1" value="А? Что снаружи?"/>
+  <key id="circusText2" value="Хватить тянуть меня за уши~~~"/>
+  <key id="circusText3" value="Угадай кто я?"/>
+  <key id="circusText4" value="Мы можем использовать живот Дяди Баша как подушку~~~"/>
+  <key id="circusText5" value="Внутри так темно, мне страшно"/>
+  <key id="circusText6" value="Вам понравится мое выступление~~~"/>
+  <key id="circusText7" value="Мне приходится много ходит ежедневно, это так утомительно."/>
+  <key id="circusText8" value="Свинья соседа Ангела такой классный~~~"/>
+  <key id="circusTitleLb" value="Там могут быть милые животные которые вы захотите забрать с собой домой."/>
+  <key id="circusOneLb" value="1.Внимательно посмотрите на знак на коробке. У каждого животного есть своя коробка."/>
+  <key id="circusTwoLb" value="2.Нажмите на кнопку обновления, чтобы найти коробку которую вы хотите (Авто обновление каждые 30 минут)"/>
+  <key id="circusThreeLb" value="3.Купите 5 коробок, и тогда вы получите бесплатный шанс чтобы открыть Сундук сокровищ."/>
+  <key id="seedTip" value="Созреет через {0}"/>
+  <key id="foodTip" value="Собрана с {0}"/>
+  <key id="fruitTip" value="Собрано с {0}"/>
+  <key id="workShopTip" value="Произведено в {0}"/>
+  <key id="seedUpgradeTip" value="Используется чтобы улучшить ваш Хлебный Амбар"/>
+  <key id="mateUpgradeTip" value="Используется чтобы улучшить ваш Склад"/>
+  <key id="expendFarmTip" value="Используется чтобы увеличить вашу ферму"/>
+  <key id="100012_tip" value="Используется чтобы взорвать маленькие камни"/>
+  <key id="100013_tip" value="Используется чтобы взорвать большие камни"/>
+  <key id="100016_tip" value="Используется чтобы наполнить болото"/>
+  <key id="100010_tip" value="Используется чтобы резать маленькие деревья"/>
+  <key id="100011_tip" value="Используется чтобы резать большие деревья"/>
+  <key id="circusGuide1" value="Мой цирк здесь! Со всеми милыми животными. Но они не бесплатны."/>
+  <key id="circusGuide2" value="Но вы везунчик, вы все еще можете попробовать удачу еще раз."/>
+  <key id="circusGuideButton1" value="Сейчас"/>
+  <key id="circusGuideButton2" value="Попозже"/>
+  <key id="forFree" value="Бесплатно"/>
+  <key id="tutorial_donkeyGuideTip" value="Видите этого милого осла? Он хороший помощник на вашей ферме! С его помощью, вы можете купить все что угодно по лучшей цене!"/>
+  <key id="circusNpcTip" value="Привет! Мой друг! Мой цирк будет с тобой на какое то время. В свою благодарность, вот небольшой подарок для вас."/>
+  <key id="mysteriousBoxInfo" value="О, бедняжка. По моему нужно время чтобы исправить. Пожалуйста позаботьтесь о нем, ОК?"/>
+  <key id="mysteriousGift" value="Мистический подарок"/>
+  <key id="pigTitle" value="Забери меня домой"/>
+  <key id="pigOne" value="Свиньи расшевелят ферму, получите их бесплатно пополнив! Завершите следующие шаги и можете забрать меня домой ^_^"/>
+  <key id="pigtwo" value="1. Произвести одно пополнение Гема"/>
+  <key id="pigthree" value="2. Нажмите кнопку【Забери меня домой】"/>
+  <key id="pigInfo" value="Время на исходе. Забери меня домой, мой Лорд^_^"/>
+  <key id="piggoHome" value="Забери меня домой"/>
+  <key id="acceptAll" value="Принять все"/>
+  <key id="giftMsg" value="Подарки"/>
+  <key id="giftSendMsg" value="Подарки Друзьям"/>
+  <key id="giftRequestMsg" value="Запросы Друзей"/>
+  <key id="ignore" value="Игнорировать"/>
+  <key id="receiveAll" value="Требовать Все"/>
+  <key id="toExchange" value="Обменять"/>
+  <key id="interactionMsg" value="Взаимодействия"/>
+  <key id="msg_visit" value="{0} навестил ферму, немножко погулял и ушел."/>
+  <key id="msg_findChest" value="{0} нашел коробку сокровищ на Ферме!"/>
+  <key id="msg_mate" value="{0} нашел спаринг партнера для своих животных ^_^"/>
+  <key id="msg_thief" value="{0} взял несколько {1} с вашей фермы"/>
+  <key id="visitBack" value="Навестить"/>
+  <key id="reveiveAndSignAll" value="Подписаться на все"/>
+  <key id="versionUpdateInfo" value="Есть новая версия игры, загрузить сейчас?"/>
+  <key id="BloodBMW" value="Ферганская Лошадь"/>
+  <key id="BloodBMW_desc" value="Конский волос/3часа"/>
+  <key id="HipHopHorse" value="Хип-хоп Лошадь"/>
+  <key id="SnowHorse_desc" value="Конский волос/3часа"/>
+  <key id="GypsysHorse" value="Цыганская Лошадь"/>
+  <key id="GypsysHorse_desc" value="Конский волос/2.5часа"/>
+  <key id="Hanoverian" value="Ганноверская Лошадь"/>
+  <key id="Hanoverian_desc" value="Конский волос/2.5часа"/>
+  <key id="SnowHorse" value="Лошадь Снежинка"/>
+  <key id="SnowHorse_desc" value="Конский волос/2часа"/>
+  <key id="Shadowfax" value="Тень болезнь"/>
+  <key id="SnowHorse_desc" value="Конский волос/3часа"/>
+  <key id="Stallion" value="Арабская чистокровная"/>
+  <key id="SnowHorse_desc" value="Конский волос/3часа"/>
+  <key id="HorseHair" value="Конский волос"/>
+  <key id="HorseHair_desc" value="Конский волос/2часа"/>
+  <key id="HorseBag" value="Верховая мех мешок"/>
+  <key id="HorseBag_desc" value="Верховая мех мешок/2часа"/>
+  <key id="DailyBuyInfo" value="Ежедневно у вас есть один шанс купить замечательные предметы у меня."/>
+  <key id="giftTicket" value="Лотерейный Билет"/>
+  <key id="lottery_start" value="Начать Лотерею"/>
+  <key id="lottery_record" value="“{0}” испытал свою удачу в лотереи и выиграл {1}"/>
+  <key id="lottery_this_version" value="Топ Награды Раунда"/>
+  <key id="lottery_this_time" value="Топ Награды Лотереи"/>
+  <key id="congratulations" value="Поздравляю"/>
+  <key id="GoldRabbit" value="Честь статуя (Золотой Кролик)"/>
+  <key id="SilverRabbit" value="Честь статуя (серебро Кролик)"/>
+  <key id="SilverHorse" value="Честь статуя (серебро Лошадь)"/>
+  <key id="GoldHorse" value="Честь статуя (Цзиньмэнь)"/>
+  <key id="RainbowHorse" value="Фэнтези Радуга лошади"/>
+  <key id="RainbowHorse_desc" value="Золотые и опыт / 8 часа"/>
+  <key id="rainbowHorseAct0" value="Радуга светит из-за тебя"/>
+  <key id="rainbowHorseAct1" value="Пригласить трех друзей, пусть радуга лошадь воспроизвести славу!"/>
+  <key id="rainbowHorseAct2" value="Введите новых друзей партии рассматривается пригласить Удачу ~"/>
+  <key id="rainbowHorseAct3" value="Пожалуйста, введите пригласить Вашу человек игра UID, ограничить вход один раз (до 10), полученный после успешной аутентификации следующие подарки."/>
+  <key id="rainbowHorseAct4" value="Может быть, в следующий раз"/>
+  <key id="rainbowHorseAct6" value="Для ее заживления"/>
+  <key id="rainbowHorseAct7" value="Спасибо за мое исцеление!В качестве награды, я решил остаться, чтобы помочь вам построить ферму, я могу производить золото и опыт ох ~"/>
+  <key id="rainbowHorseAct8" value="Пользователь не существует"/>
+  <key id="rainbowHorseAct9" value="Друг, чтобы помочь мне ферму, конюшню можете получить, чтобы увидеть радугу вас!"/>
+  <key id="discountIntroInfo" value="Каждый день у вас есть шанс купить наградные детали от меня"/>
+  <key id="discountIntroInfo2" value="Каждая акция будет иметь для участия в {0} особым даром, чтобы занять время"/>
+  <key id="discountNumInfo" value="Количество участников:"/>
+  <key id="nextDiscountLb" value="Следующая специальная покупку"/>
+  <key id="disCountboxTip" value="Грудь может случайно открыл {0} - {1} алмазы"/>
+  <key id="circusText9" value="Я могу встречаться тысячу миль!"/>
+  <key id="circusText10" value="Я слышал, что у меня есть брат грязи лошадь ~"/>
+  <key id="circusText11" value="Мама сказала мне, что я был дракон становится ~"/>
+  <key id="circusText12" value="Мы создали новую группу!"/>
+  <key id="ge_contribute_activity_two" value="{0} фестиваль необходимости.В как можно больше, прежде чем срок подачи {0}!Для достижения личных целей, получите вознаграждение!"/>
+  <key id="EventNpc_Text2" value="Вы производите популярны!В ходе мероприятия, каждый завершенный грузовика заказы получат двойной опыт и монеты!"/>
+  <key id="ChildSwing" value="Качели детские"/>
+  <key id="Seesaw" value="Качели"/>
+  <key id="Slides" value="Детская площадка"/>
+  <key id="exchangeSuccessful" value="Поздравляем! Скоро наш почтальон доставит вам награды!"/>
+  <key id="EventNpc_Text3" value="Dica: dupla característica Bush durante o evento com inválido."/>
+  <key id="EventNpc_Text4" value="Заказы Двойные мероприятия продолжаются, временно не в состоянии купить Буша функцию йо!"/>
+  <key id="advertise_page1" value="Сегодняшняя особая сделка:"/>
+  <key id="advertise_page2" value="Лучшие награды в лотерее за этот раунд:"/>
+  <key id="rainbowHorseAct10" value="Пожалуйста помогите мне! Когда время истечет, я исчезну и ты никогда не увидишь меня!"/>
+  <key id="lottery_tip1" value="1. Топ Награды Раунда: Лучшая возможная награда которая может появиться при каждом обновлении."/>
+  <key id="lottery_tip2" value="2. Топ Награды Лотереи: Лучшая награда показанная на колесе фортуны."/>
+  <key id="lottery_tip3" value="3. Вы можете насладиться бесплатной лотереей каждый день, не забывайте проверять! Если у вас недостаточно лотерейных билетов, вы можете потратить 2 Гемы для еще одного шанса."/>
+  <key id="lottery_tip4" value="4. Прокрутите Колесо Фортуны чтобы начать розыгрыш."/>
+  <key id="openbox" value="Откройте сундук сокровищ и получите один из следующих Лошадей:"/>
+  <key id="free" value="Бесплатно"/>
+  <key id="orderCarfirstOpen" value="Выберите заказ слева"/>
+  <key id="attentionText" value="Вы уверены, что хотите отменить внимание?"/>
+  <key id="title_farmHarv" value="Пожинать"/>
+  <key id="title_farmPla" value="Сеять"/>
+  <key id="title_farmSche" value="Закончить сбор"/>
+  <key id="npcTip_caress" value="Нажмите на свинью, перенесите сердце на свинью чтобы погладить."/>
+  <key id="introTip_mating" value="Свиньям требуется постоянная забота. Когда о нич заботятся, они могут спариваться и делать новых поросят."/>
+  <key id="npcTip_mating" value="Нажмите снова на свинью, затем на знак сердечка чтобы выбрать свиней для спаривания."/>
+  <key id="introTip_nextFarmland" value="Давайте теперь подготовим еду для некоторых новорожденных поросят."/>
+  <key id="introTip_nextAnimal" value="Зернам нужно время чтобы вырасти. Теперь, давайте узнаем побольше насчет животных."/>
+  <key id="title_buyChickHouse" value="Постройте Курятник"/>
+  <key id="title_buyChick" value="Купите курицу"/>
+  <key id="npcTip_buyChick2" value="Давай купим еще одну курицу"/>
+  <key id="npcTip_buyChick3" value="Как насчет третьей курицы?"/>
+  <key id="title_feedChick" value="Кормление"/>
+  <key id="npcTip_speedChick1" value="Нажмите на курицу чтобы ускорить производство"/>
+  <key id="npcTip_speedChick2" value="Хорошая работа! Давайте теперь ускорим другую курицу."/>
+  <key id="npcTip_speedChick3" value="Теперь ускорьте третью курицу."/>
+  <key id="title_harvestChick" value="Собрать яйца"/>
+  <key id="introTip_buyBakery" value="Великолепно! Давайте превратим все это зерно в хлеб с новой пекарней!"/>
+  <key id="npcTip_buyBakery" value="Нажмите на магазин в левом нижнем углу чтобы купить пекарню"/>
+  <key id="npcTip_speedBakery" value="Дождитесь окончания постройки или же используйте гемы для ускорения."/>
+  <key id="npcTip_toastBread" value="Нажмите на пекарню и перетащите хлеб на строку производства"/>
+  <key id="npcTip_speedBread" value="Нажмите на кнопку ускорения ниже Хлеба чтобы закончить выпечку немедленно!"/>
+  <key id="introTip_buyFeedMill" value="Классно! Теперь, не дайте своим животным голодать - постройте Комбикорм."/>
+  <key id="npcTip_buyFeedMill" value="Нажмите на магазин и купите Комбикорм"/>
+  <key id="npcTip_waitLevel4" value="Когда вы повысите уровень, вы можете купить больше продуктов и собирать больше Еды, Яиц и Хлеба!"/>
+  <key id="introTip_truckCome" value="Маленький грузовик тут~ Выполните заказы чтобы получить Золото и Опыт! Будьте готовы к потоку заказов!"/>
+  <key id="npcTip_firstOrder" value="Нажмите на доску заказов или грузовик чтобы завершить ваш первый заказ!"/>
+  <key id="ORDER" value="Заказ"/>
+  <key id="introTip_secondOrder" value="Наши свежие продукты не соответствуют требованиям! Давайте выполним другой заказ!"/>
+  <key id="introTip_continue" value="Вы очень хорошо справляетесь с этим! Продолжайте фермерство и принимать заказы!"/>
+  <key id="npcTip_whoIsHim" value="Кто этот парень?"/>
+  <key id="npcTip_neighber" value="Эй там! Я Bush, ваш сосед! Если вам понадобятся инструменты или продукты, дайте мне знать!"/>
+  <key id="introTip_goFriendHome" value="Мы могли бы попросить у него несколько ресурсов. Посетите ферму Bush!"/>
+  <key id="npcTip_clickFriBtn" value="Нажмите на кнопку Друзья в правом нижнем углу"/>
+  <key id="introTip_welcome" value="Добро пожаловать на мою ферму! Не забудьте посетить мой придорожный магазин. У меня есть несколько хороших товаров со скидкой!"/>
+  <key id="npcTip_clickTradeShop" value="Нажмите на придорожный магазин Bush и посмотрите на его предложения!"/>
+  <key id="introTip_welcomeComeAgain" value="Спасибо за визит! Помните, вы можете посетить меня или ваших друзей в любое время!"/>
+  <key id="introTip_invistFriend" value="Уау! Bush хороший помощник! Вы можете найти ваших друзей в строке друзей. Так же вы можете добавить больше друзей как соседей в Game Center!"/>
+  <key id="orderCarfirstOpen" value="Выберите заказ слева"/>
+  <key id="title_care" value="Петтинг свинья"/>
+  <key id="npcTip_goHome" value="Нажмите на нижний левый угол, чтобы вернуться на ферму"/>
+  <key id="notifytip01" value="Дорогие друзья, ваши животные соскучались по вам!"/>
+  <key id="notifytip02" value="Стамина полностью восстановлена, используйте свою силу по назначению!"/>
+  <key id="notifytip03" value="Цирк приехал на вашу Ферму"/>
+  <key id="notifytip04" value="Цирк уезжает. Не упустите последний шанс купить больше животных."/>
+  <key id="notifytip05" value="Поезд отъезжает. Поторопитесь со своими заказами!"/>
+  <key id="notifytip06" value="Все культуры могут быть собраны!"/>
+  <key id="notifytip07" value="Все ваши машины завершили производства, идите и проверьте вашу ферму."/>
+  <key id="notifytip08" value="{0} готов для сбора!"/>
+  <key id="notifytip09" value="Событие с ограниченным временем и с особыми наградами началось!"/>
+  <key id="notifytip10" value="Ваш придорожный рынок пуст. Пополните его товарами!"/>
+  <key id="notifytip11" value="{0} завершено. Идите и наслаждайтесь продукциями!"/>
+  <key id="notifytip12" value="Том готов к поиску!"/>
+  <key id="notifytip13" value="Ваш друг посетил вашу ферму, идите и посмотрите не сделал ли он ничего плохого!"/>
+  <key id="notifytip14" value="{0} поможет тебе завершить Заказ на поезде!"/>
+  <key id="limitTitle" value="Глобальная распродажа"/>
+  <key id="limitInfo" value="У меня в семье тоже есть супермен! Вообще по миру их всего {0}, посмотрим кто везучий и сможет достать нас! "/>
+  <key id="limitSold" value="Продано:"/>
+  <key id="limitSurplus" value="Осталось"/>
+  <key id="limitPanicBuy" value="Распродажа"/>
+  <key id="limitSoldOut" value="Продано"/>
+  <key id="WishingTitle1" value="Починить фонтан желаний"/>
+  <key id="WishingDesc1" value="Милый Единорог пришел на ферму с Фонтаном Желании! Он может выполнить все ваши желания~ Фонтан немного поврежден. Соберите следующие материалы чтобы починить его!"/>
+  <key id="WishingBtn1" value="Быстрая починка"/>
+  <key id="WishingTitle2" value="Загадать желание"/>
+  <key id="WishingTips1" value="Желаемые предметы"/>
+  <key id="WishingBtn2" value="Желание"/>
+  <key id="WishingDesc2" value="Время желании: {0} часов"/>
+  <key id="WishingDesc3" value="Переместите желаемые предметы в пузырь"/>
+  <key id="WishingTips2" value="Нужны золотые монеты:"/>
+  <key id="WishingDesc4" value="Введение Фонтана Желании:"/>
+  <key id="WishingDesc5" value="1. Переместите желаемые предметы в пузырь"/>
+  <key id="WishingDesc6" value="2. Потратить несколько золотых монет чтобы загадать желание. Онo исполнится через некоторое время"/>
+  <key id="WishingDesc8" value="3. Фонтан Желании может быть улучшен. Время желании уменьшается с каждой звездой полученной за уровень"/>
+  <key id="ChocolateFountain" value="Шоколадный Фонтан"/>
+  <key id="RaspberryPerfume" value="Малиновый Парфюм "/>
+  <key id="GrapeSugar" value="Виноградное Желе"/>
+  <key id="ChocolatePopcorn" value="Шоколадный Попкорн "/>
+  <key id="ChocolateApple" value="Шоколадное Яблоко"/>
+  <key id="ChocolateStrawBreey" value="Шоколадная Клубника"/>
+  <key id="WishingDesc9" value="Чем больше желании вы сделаете, тем выше звезда уровня у вас будет. Каждый раз когда звезда уровня будет увеличиваться, время желании будет сокращена на 4 часа."/>
+  <key id="WishingDesc10" value="Желания сбудутся через: {0} часов"/>
+  <key id="levelInfo_trainRank" value="Чем выше Рейтинг Заказов, тем богаче Награды!"/>
+  <key id="title_aniSche" value="Подсказка для производства свиней"/>
+  <key id="title_proBread" value="Произвести Хлеб"/>
+  <key id="levelInfo_orderCar" value="Заказ Грузовика!"/>
+  <key id="levelInfo_achieve" value="Основное Строительство"/>
+  <key id="cdkeydlg0" value="Поздравляем вы получили"/>
+  <key id="cdkeydlg1" value="Получить и поделиться"/>
+  <key id="cdkeydlg2" value="Я открыл бесплатную Тайную Упаковку Подарка в Happy Farm! Прийдите и откройте тоже!"/>
+  <key id="levelInfo_soltMachine" value="Лотерея! Один бесплатный шанс каждый день! Получите хорошие подарки здесь!"/>
+  <key id="levelInfo_garbage" value="Ферма бурно развивается! Нам нужно больше земли для расширения нашего бизнеса!"/>
+  <key id="levelInfo_market" value="Деньги! Делаем больше денег! Торгуйтесь с вашими друзьями и получите Золотые Монеты!"/>
+  <key id="levelInfo_news" value="Мне нужно больше продуктов! Такая своевременная помощь!"/>
+  <key id="levelInfo_circus" value="У Цирка много сюрпризов для тебя. Не хотите обнять милого питомца?~~"/>
+  <key id="levelInfo_train" value="Поезд привозит вам много заказов~ Выполните их чтобы получить много Золотых Монет и приятных сюрпризов!"/>
+  <key id="levelInfo_enlargeHome" value="Ферма бурно развивается! Нам нужно больше земли для расширения нашего бизнеса!"/>
+  <key id="levelInfo_mine" value="Это наша шахта! Вы можете добывать там железо, серебро и даже золото!"/>
+  <key id="levelInfo_peddler" value="Уау~~ Мой Лорд! Я могу помочь вам найти все что хотите!"/>
+  <key id="level_open" value="Откроется на {0} Ур."/>
+  <key id="WishWell" value="Фонтана Желании"/>
+  <key id="SuperPig" value="Супер-свинью"/>
+  <key id="Recovery" value="Стамина заполнена! Идите и украдите урожай или ласку ваших друзей~"/>
+  <key id="Login" value="Хотите расцветающий бизнес? Идите и подружитесь с другими фермерами и торгуйтесь!"/>
+  <key id="Recovery1" value="Восстановить"/>
+  <key id="Recovery2" value="Получить {1} ХП после {0} "/>
+  <key id="Attention" value="Следить немедленно"/>
+  <key id="Exchange_code" value="Введите код обмена"/>
+  <key id="Upgrade" value="Улучшение"/>
+  <key id="Diamonds_Upper_limit" value="Лимит {50}"/>
+  <key id="Attention1" value="Присоединитесь к акции на странице сообщества игры в Facebook и получите код лицензии!"/>
+  <key id="exchangeSuccessful" value="Поздравляем! Скоро наш почтальон доставит вам награды!"/>
+  <key id="ChocolateFountain_desc" value="Сделайте вкусные шоколадные продукты"/>
+  <key id="animalBookInfo" value="Супер-свинья Ограничена"/>
+  <key id="Trampoline" value="Трамплин"/>
+  <key id="animal_rides_desc" value="Развлекательные комплексы для животных (можно поместить в Парк Животных)"/>
+  <key id="advertise_page3" value="Развлекательные сооружения для животных"/>
+  <key id="Fund_propaganda" value="Вы можете купить Финансовый План Новичка до достижения 21 Ур. После покупки, достигните требуемых уровней чтобы получить награды Алмазы! Я могу продать эти предметы только игрокам ниже 21 уровня. Ваш доход выростит до 600% - чего вы ждете?"/>
+  <key id="Fund_propaganda2" value="Вы купили Финансовый План Новичка. Достигните опредленных уровней и получите свои награды"/>
+  <key id="Fund_title" value="Фонд Роста Новичка"/>
+  <key id="Fund_lingqu" value="Собрать"/>
+  <key id="Fund_buy" value="Купить за $9.99"/>
+  <key id="Wishcoin" value="{0}/{1}Золотая Монета"/>
+  <key id="peddlerIntro_npc" value="Этот прекрасный осел ваш помощник на ферме~~ Он в мгновение найдет все что вам понадобится!"/>
+  <key id="peddlerIntro_donkey" value="Я Том! Я могу помочь тебе найти все предметы которые тебе нужны. Я буду ждать тебя возле дороги."/>
+  <key id="peddlerIntro_title" value="Я делаю это так"/>
+  <key id="npcTip_truckBackGetReward" value="Дождитесь грузовика чтобы вернуться и нажмите на него чтобы получить Награды"/>
+  <key id="title_buyChickHouse" value="Купить Курятник"/>
+  <key id="farm_info" value="Информация"/>
+  <key id="farm_name" value="Имя"/>
+  <key id="choose_portrait" value="Выбрать"/>
+  <key id="rename" value="Изменить"/>
+  <key id="change_portraitAndName" value="Изменить портрет &amp; имя"/>
+  <key id="WishWellOpen" value="Вы можете открыть больше пузырей чтобы загадать несколько желании в одно время!"/>
+  <key id="HipHopHorse_desc" value="Horsehair/3Hours"/>
+  <key id="facebook_login" value="Войти"/>
+  <key id="shop_houseFirst" value="Надо купить сперва {0} только потом можно купить {1}"/>
+  <key id="advertise_page4" value="Ограниченные скидки на Супер - Свиней!"/>
+  <key id="HeartTree" value="Дерево в форме Сердца"/>
+  <key id="Mischief" value="Подарок Проказника"/>
+  <key id="mating_tip1" value="Животное спаривается и вы не можете его сейчас продать~"/>
+  <key id="mating_tip2" value="Животное играется и вы не можете его сейчас продать~"/>
+  <key id="capacityPercentLb" value="Объем Склада:"/>
+  <key id="tasktip1" value="Вы получите 1 награду за каждые 3 выполненные миссии. Чем больше миссии выполните тем лучше будет награда!"/>
+  <key id="tasktip2" value="Очки солнечных лучей могут ваши заказы, ускорьте процесс и обменяйте на особые украшения"/>
+  <key id="tasktip3" value="Миссия даст вам очки Солнечных лучей, так же как и Гемы, Золотые Монеты и ХП"/>
+  <key id="tasktip4" value="Вы можете удалить миссии которые вам не нравятся. Новые миссии появятся через некоторое время."/>
+  <key id="task_complete" value="Миссия Завершена"/>
+  <key id="task_point" value="Очки"/>
+  <key id="task_exp" value="Опыт"/>
+  <key id="advertise_frontPage" value="Оптимизировано открытие Сундука Сокровищ Цирка！"/>
+  <key id="activityLink" value="Присоединяйтесь к конкурсу головоломок на фан странице Facebook! Выставляйте фотки своих ферм и собирайте Лайки у ваших друзей чтобы выиграть ценные награды! Дайте всему миру шанс увидеть вас!"/>
+  <key id="mushroomFeedTitle" value="Чистка Фермы"/>
+  <key id="mushroomFeedBody" value="Дорогие друзья, пожалуйста помогите мне убрать все сорняки и грибы с моей фермы!"/>
+  <key id="taskLb11" value="Посетите Друга и возьмите {0} предметов"/>
+  <key id="taskLb12" value="Покрутите Колесо Фортуны {0} раз"/>
+  <key id="taskLb13" value="Откройте Сундук Сокровищ {0} раз"/>
+  <key id="taskLb14" value="Купите {0} раз в Цирке"/>
+  <key id="spePrice" value="Sale"/>
+  <key id="exchangeGift_sucTip" value="Успешно обменено! Мистер Кенгуру, наш посыльный, скоро доставит вам посылку!"/>
+  <key id="taskLb15" value="Уберите деревья и грибы {0} раз"/>
+  <key id="taskLb16" value="Приносите ваши животные чтобы спаривались с животными ваших друзей {0} раз"/>
+  <key id="taskLb17" value="Оживите фруктовое дерево друга {0} раз"/>
+  <key id="unLockcountatlevel" value="No. {1} will be unlocked at Lv.{0}"/>
+  <key id="HeartBrooch" value="Брошь в форме сердца"/>
+  <key id="AngelNecklace" value="Ожерелье Ангела"/>
+  <key id="Diamondring" value="Бриллиантовое кольцо"/>
+  <key id="setting_voice" value="Звук"/>
+  <key id="setting_music" value="Фоновый звук"/>
+  <key id="setting_lang" value="Язык"/>
+  <key id="setting_help" value="Помощь"/>
+  <key id="changeOkTip" value="Успешно изменен!"/>
+  <key id="vipCard" value="Карта"/>
+  <key id="vipCard1" value="Золотой VIP"/>
+  <key id="vipCard2" value="Бриллиантовый VIP"/>
+  <key id="vipCard3" value="Платиновый VIP"/>
+  <key id="vipCard4" value="Высший VIP"/>
+  <key id="vipCard5" value="VIP Опыт"/>
+  <key id="vipCard6" value="VIP Подарки"/>
+  <key id="vipMyCard" value="Моя VIP Карта"/>
+  <key id="vipCardOpen" value="Открыть"/>
+  <key id="vipCardReward" value="Принять подарок"/>
+  <key id="vipCardUp" value="VIP Улучшение"/>
+  <key id="vipCardTask1" value="Ежедневно бесплатно ускоряйте {0} раз машины производства"/>
+  <key id="vipCardTask8" value="Ежедневно бесплатно ускоряйте {0} раз фонтан желании"/>
+  <key id="vipCardTask6" value="Попросить помощи в заказах на поезде +1"/>
+  <key id="vipCardTask5" value="Обновление заказа грузовиков - 10 минут"/>
+  <key id="vipCardTask3" value="Ежедневно можно открыть {0} клубных сундуков страхования "/>
+  <key id="vipCardTask10" value="Ежедневно бесплатно обновляйте цирк {0} раз"/>
+  <key id="vipCardTask2" value="{0} бесплатных Гемов ежедневно "/>
+  <key id="vipCardTask9" value="Цена на Тома -скидка до 50%"/>
+  <key id="vipCardTaskmore" value="Скоро будет больше привилегий!"/>
+  <key id="eastereggs_t1" value="Христос Воскрес "/>
+  <key id="eastereggs_t2" value="Возможно собрать Пасхальные яйца когда собираете яйца во время события, соберите 5 видов Пасхальных яиц и получите Полосатого Кролика! Собирайте больше Пасхальных яиц для обмена!"/>
+  <key id="eastereggs_t3" value="Получено {0}"/>
+  <key id="eastereggs_t4" value="Подсказка: Пасхальные яйца уйдут после праздника. "/>
+  <key id="TigerRabbit" value="Полосатый Кролик"/>
+  <key id="vipCardTip" value="Вы уже {0} и вам не нужно это!"/>
+  <key id="fbinfo" value="Соединитесь с Facebook "/>
+  <key id="diadetail" value="Детали"/>
+  <key id="gift" value="Отправить"/>
+  <key id="giftagain" value="Наградить снова\n{0}"/>
+  <key id="invitebtn" value="Пригласите Друзей с Facebook"/>
+  <key id="invitedinfo" value="Приглашенные Друзья:"/>
+  <key id="windupgrade" value="Улучшить Ветряную Мельницу"/>
+  <key id="comingsoon" value="Скоро"/>
+  <key id="upinfo" value="За день вы можете собрать только {0} гемов. Пожалуйста улучшите Ветряную Мельницу чтоб собирать больше."/>
+  <key id="Received" value="Получено"/>
+  <key id="OutTime" value="Истекло "/>
+  <key id="ArenaTime1" value="Время Сбора:{0}"/>
+  <key id="mywind" value="Моя Ветряная Мельница "/>
+  <key id="giftdetail2" value="Детали"/>
+  <key id="guideend" value="Take a walk and check new buildings!"/>
+  <key id="repaircont" value="Oh, No!Windmill damaged!"/>
+  <key id="repairtitle" value="Repairing windmills"/>
+  <key id="newAniCnt" value="Количество животных"/>
+  <key id="canMateAniCnt" value="Количество доступных животных для спаривания"/>
+  <key id="newItem" value="New"/>
+  <key id="UnLock" value="Открыть"/>
+  <key id="pia" value="Шлепок"/>
+  <key id="AnnouncementTitle" value="Чаевые"/>
+  <key id="AnnouncementDesc1" value="Уважаемый Фермер:\n\n"/>
+  <key id="AnnouncementDesc2" value="Добавить друзей, чтобы привыкнуть к функции мельница Diamond Award внутри немного, между друзьями также может дать каждый алмаз его!Быстро пойти и посмотреть ~\n\n"/>
+  <key id="AnnouncementDesc3" value="Кроме того, вы получите алмазы мы с разбором, спешите получить его ~"/>
+  <key id="FreeGet" value="Получи бесплатно"/>
+  <key id="PutNow" value="Поместить сейчас"/>
+  <key id="InviteFr" value="Пригласить Друга"/>
+  <key id="InviGift" value="Награда за приглашение"/>
+  <key id="InviInfo" value="Приглашение друзей/прием друзей принесет вам Пригласительный подарок! \n Введите игровой ID приглашающего (доступно до 10-го уровня) и получите большую награду!"/>
+  <key id="GetInfo" value="Можно получить только один раз!"/>
+  <key id="GetNow2" value="Немедленно получить"/>
+  <key id="SelectPush" value="Выберите друзей, которых вы хотите пригласить:"/>
+  <key id="All" value="Выбрать все"/>
+  <key id="PushNote" value="Подсказка: Вы можете пригласить не больше 50 друзей."/>
+  <key id="HeadBand" value="Кроличья Лента"/>
+  <key id="Blanket" value="Кроличье Одеяло"/>
+  <key id="Bows" value="Лук"/>
+  <key id="Brush" value="Расческа"/>
+  <key id="FurMachine" value="Обработчик Меха"/>
+  <key id="GemGet" value="Привет! Я получил гемы от {0} и отослал несколько гемов в замен. Спасибо!"/>
+  <key id="TimeLimit" value="Время Отправки Гемов: {0}"/>
+  <key id="RepairWind" value="С починкой Мельницы, вы и ваши Facebook друзья могут посылать бесплатные подарки друг другу каждый день! Вы можете получить больше подарков если улучшите Мельницу, что немного тяжело но стоит этого!"/>
+  <key id="mailbox_empty" value="Пока новостей нет, скорее заходите к Вашим друзьям погулять, это так же может принести Вам кое-какую пользу!"/>
+  <key id="rewardlost" value="The Gem you sent {0} days ago will expire, please collect it within 24 hours."/>
+  <key id="winnowerInfo4" value="This area displays your Facebook friends, invite your friends to see them here."/>
+  <key id="mailbox_thief" value="Украдено"/>
+  <key id="mailbox_sendGift" value="Запрос Принят"/>
+  <key id="mailbox_thanksLetter" value="Благодарственное Письмо"/>
+  <key id="mailbox_askForGift" value="Просьба о Помощи"/>
+  <key id="mailbox_breed" value="Вязка Прошла Успешно"/>
+  <key id="mailbox_GoToFriendHome" value="Проведать"/>
+  <key id="friendcare" value="{0}Стать ваши поклонники~"/>
+  <key id="send_time" value="{0} дней {1} часов назад"/>
+  <key id="rechargeDis_confirTitle" value="Временная Супер Скидка!"/>
+  <key id="rechargeDis_chanceLb" value="Эта скидка только один раз!"/>
+  <key id="rechargeDis_disTip" value="40% Скидка "/>
+  <key id="rechargeDis_chanceLb2" value="Не пропустите! "/>
+  <key id="rechargeDis_showLb" value="Хотите еще раз посмотреть скидку?"/>
+  <key id="rechargeDis_btnCan" value="Игнорировать "/>
+  <key id="rechargeDis_btnOk" value="Посмотреть "/>
+  <key id="carnation_t1" value="Звонок любви"/>
+  <key id="carnation_t2" value="Урожая во время события, вероятно, получить гвоздики, мощеные вместе могут обмениваться букет из гвоздики Букет 5 цветов гвоздики! Получить 5 букеты гвоздик на свободный балет свинья Oh ~"/>
+  <key id="carnation_t3" value="Совет: по завершении мероприятия, гвоздики пойдут прочь Oh, не теряя времени в Сингапуре сейчас!"/>
+  <key id="carnation_t4" value="Я - очень милая Свинка-балерина. Давайте я станцую для Вас!"/>
+  <key id="Carnation" value="Букет гвоздик"/>
+  <key id="BalletPig" value="Свиньи балерина"/>
+  <key id="wfriendSelectUITitle" value="Реферер"/>
+  <key id="wfriendSelectUIinfo1" value="Пожалуйста выберите своего реферера, ваша награда:"/>
+  <key id="wfriendSelectUIinfo2" value="Введите игровой  UID реферера"/>
+  <key id="upgradeMaterialTip" value="Вы можете получить это через сундуки, награждения за апгрейд и урожай."/>
+  <key id="energy" value="ХП"/>
+  <key id="vipCardTitle1" value="Купить"/>
+  <key id="vipCardTitle2" value="Привилегия"/>
+  <key id="vipCardTitle3" value="Мой VIP"/>
+  <key id="vipCardTitle4" value="{0} день"/>
+  <key id="vipCardTitle5" value="Ограничено"/>
+  <key id="vipCard8" value="{0}"/>
+  <key id="vipCardTask7" value="Каждый день бесплатная лотерея 3 раза"/>
+  <key id="vipCardTask30" value="Выполнять ежедневно {0} желании сразу"/>
+  <key id="vipCardTitle6" value="Мечта сбылась"/>
+  <key id="vipCardTitle7" value="Время сокращено на {0} минут"/>
+  <key id="vipCardTitle8" value="Вы действительно согласны потратить {0} самоцветов, чтобы получить {1}-дневный VIP-статус?"/>
+  <key id="vipCardTitle10" value="Поздравляем, теперь вы VIP,вы получили {0} -дневный статус VIP!"/>
+  <key id="levelInfo_wishWell" value="Треви удовлетворять вы желаете ~"/>
+  <key id="levelInfo_vip" value="Более эксклюзивные VIP привилегии и наслаждайтесь! ~"/>
+  <key id="smallAniMateTip" value="Я был в возрасте, Ах ~"/>
+  <key id="careAnotherTip" value="Вам нужно ласкать других взрослых {0} ~"/>
+  <key id="carComeFrom" value="Из"/>
+  <key id="carNeighbor" value="Сосед"/>
+  <key id="carBank" value="Банк"/>
+  <key id="carCircus" value="Цирк"/>
+  <key id="carSchool" value="Школа"/>
+  <key id="mateActivityIntro" value="Событие сезон спаривание животных на носу, расход энергии на уход будет сокращен в два раза"/>
+  <key id="mateRandInfo" value="Рейтинг глобального спаривания животных"/>
+  <key id="mateIntroInfo" value="Вот и снова пришло время сезона спаривания животных. Уход за вашими животными во время этого периода,  расход энергии будет сокращен в два раза! Мы организовали глобальное событие спаривание животных, оставайтесь с нами!"/>
+  <key id="mateRewardInfo1" value="Войдите в игру снова чтобы обновить рейтинги!"/>
+  <key id="mateBoardTitle" value="Сезон спаривания животных"/>
+  <key id="matePage" value="Найдите вторую половинку вашего животного, производите больше животных!"/>
+  <key id="mateRewardInfo" value="В течении 48 часов по завершению события, заберите награду!"/>
+  <key id="carSchool" value="Школа"/>
+  <key id="allFriends" value="Все друзья"/>
+  <key id="mutualConcern" value="взаимный интерес"/>
+  <key id="myAttention" value="Поклонники"/>
+  <key id="givemsg" value="Оставить сообщение"/>
+  <key id="comingsoon" value="Эта функция еще не открыты, так что следите за обновлениями!"/>
+  <key id="mailbox_GoToFriendHome" value="Проведать"/>
+  <key id="mailboxMsg_thief" value="Ферма {0} вы украли его!"/>
+  <key id="mailboxMsg_sendGift" value="{0}, чтобы помочь вам выбрать!"/>
+  <key id="mailboxMsg_thanksLetter" value="{0} направил ноту Спасибо вам ~"/>
+  <key id="mailboxMsg_breed" value="{0} мало спаривания животных на вашей ферме друзей ~"/>
+  <key id="friendcare" value="{0}Стать ваши поклонники~"/>
+  <key id="headImgSrc" value="Загрузить аватар"/>
+  <key id="takePhotoTip" value="фотография"/>
+  <key id="choosePhotoTip" value="Сотовый телефон: фотоальбом"/>
+  <key id="delete" value="Удалять"/>
+  <key id="setAsHeadImg" value="Установить в качестве аватар"/>
+  <key id="Hive" value="Улей"/>
+  <key id="Hive_desc" value="Делает мед"/>
+  <key id="StapleMaker" value="Обработчик продуктов питания"/>
+  <key id="StapleMaker_desc" value="Делает продукты питания"/>
+  <key id="SweetMaker" value="Обработчик десерта"/>
+  <key id="SweetMaker_desc" value="Делает десерт"/>
+  <key id="Honey_Lavender" value="Мед Лаванда"/>
+  <key id="Honey_Rose" value="Мед Роза"/>
+  <key id="Honey_Mix" value="Смешанный Мед из Лаванды и Розы"/>
+  <key id="Paste" value="Паста"/>
+  <key id="Fiber_Bread" value="Волокненный Хлеб"/>
+  <key id="Scones_Apple" value="Булочки с яблоками"/>
+  <key id="Pie_Mix" value="Мед Роза Тыквенный Пирог"/>
+  <key id="Cake_Lowfat" value="Обезжиренный Кекс"/>
+  <key id="Biscuit_RoseMilk" value="Роза Молочное Печенье"/>
+  <key id="Biscuit_Chocolate" value="Шоколадное Печенье"/>
+  <key id="IceCream_Honey" value="Мед Лаванда Мороженое"/>
+  <key id="Jelly_Raspberry" value="Малинового желе"/>
+  <key id="Cupcakes_Fruitmilk" value="Фруктово-Молочное Пирожное"/>
+  <key id="Yogurt_Raspberry" value="Малиновый Йогурт"/>
+  <key id="Sugar_Switzerland" value="Швейцарские молочно-ананасовые конфеты"/>
+  <key id="Cake_Rainbow" value="Радужный торт"/>
+  <key id="Quiche_Carrot" value="Вкусный морковный пирог с заварным кремом"/>
+  <key id="Tart_Grapes" value="Яичный пирог"/>
+  <key id="friendcare" value="{0} стал вашим фанатом"/>
+  <key id="nearby" value="Неподалеку"/>
+  <key id="comingsoon" value="Эта возможность еще не активирована, оставайтесь с нами!"/>
+  <key id="headImgSrc" value="Загрузить Фото для Профиля"/>
+  <key id="takePhotoTip" value="Камера"/>
+  <key id="choosePhotoTip" value="Альбом"/>
+  <key id="delete" value="Удалить"/>
+  <key id="setAsHeadImg" value="Установить как Фото для Профиля"/>
+  <key id="infoTitle" value="Персональная Информация"/>
+  <key id="cancelfollow" value="Перестать следить"/>
+  <key id="pintutitle1" value="Характеристика"/>
+  <key id="pintutitle2" value="Информация о питомце"/>
+  <key id="pintutitle3" value="Имя"/>
+  <key id="pintutitle4" value="Редкость"/>
+  <key id="pintutitle5" value="Звездный рейтинг"/>
+  <key id="pintubook1" value="Вы уверены, что хотите потратить {0} гемов, чтобы активировать этот раздел?"/>
+  <key id="pintubook2" value="Вы уверены, что хотите потратить {0} гемов, чтобы получить животное: {1}?"/>
+  <key id="pintubook3" value="Нажмите , потратить Золотые Монеты чтобы продолжить"/>
+  <key id="pintuinfo1" value="Нажмите , потратить Гемы, чтобы активировать"/>
+  <key id="allFriends" value="Все друзья"/>
+  <key id="mutualConcern" value="Взаимное следование"/>
+  <key id="myAttention" value="Фанаты"/>
+  <key id="farm_info" value="Краткое описание"/>
+  <key id="allFriends" value="Все друзья"/>
+  <key id="mutualConcern" value="Взаимное следование"/>
+  <key id="GemsConfirm1" value="Вы уверены что хотите потратить {0} Гемов?"/>
+  <key id="GemsConfirm2" value="Подсказка"/>
+  <key id="Animal_house_tip" value="Привет мой дорогой друг. Смотри! Это интересней чем когда либо"/>
+  <key id="Animal_house_tip1" value="1. Та толстая книга это Иллюстрация Животных;"/>
+  <key id="Animal_house_tip2" value="2. Новые животные будут автоматически приносить соответствующие трофеи. Чем больше видов у вас, тем лучше будут выглядеть трофеи;"/>
+  <key id="Animal_house_tip3" value="3. Чем больше животные будут спариваться, тем дальше они будут от своих детей;"/>
+  <key id="Animal_house_tip4" value="4. Животные становятся грязными, не забывай их мыть. Нажми на большой водоем и животные умоются; Заметьте, животные не могут спариваться когда они грязные;"/>
+  <key id="Animal_house_tip5" value="5. Положите выбранных животных в Сад Любви, он может быть использован вашими друзьями, и так же увеличивать ваш Опыт и Шарм; Некоторые животные приходят в Сад Любви сами по себе! Животные становятся грязными после использования их 5 раз в саду, не забывайте вытаскивать их и хорошенько мыть;"/>
+  <key id="Animal_house_tip6" value="6.Нажмите на гламурные ворота чтобы включить или выключить их, животные выйдут поиграть когда это будет открыто;"/>
+  <key id="Animal_house_tip7" value="7.&quot;Колокол Ассамблеи&quot; находится снаружи Парка Животных. Нажмите чтоб зазвонить в колокола и животные придут услышав зов;"/>
+  <key id="Animal_house_tip8" value="8. Здания в Парке Животных нельзя перемещать в данный момент, простите за неудобства."/>
+  <key id="Animal_mating_confirm1" value="Их животное грязное, хотите потратить 5 Гем чтоб его помыть и начать спариваться после?"/>
+  <key id="Animal_mating_confirm2" value="Ваше животное грязное. Пожалуйста помойте его до того как спариваться."/>
+  <key id="Animal_mating_button1" value="Идите к нему домой"/>
+  <key id="Animal_mating_name" value="Моей фермы"/>
+  <key id="Animal_mating_tip1" value="1. После того как ваше животное спаривалось, Уровень Заботы будет очищен."/>
+  <key id="Animal_mating_tip2" value="2. Вы можете потратить Гем чтоб помочь вашим друзьям помыть их животных, или же попросите ваших друзей зарегистрироваться и получить бесплатную возможность помыть животное."/>
+  <key id="Animal_mating_tip3" value="3. Если ваши животные грязные, пожалуйста помойте их перед спаривания."/>
+  <key id="Animal_mating_tip4" value="4. При спаривании с животным вашего друга, ваше животное будет иногда играть у твоих друзей."/>
+  <key id="Animal_house_buy" value="Потратьте {0} Гем и эти красивые декорации ваши"/>
+  <key id="Animal_house_animal_tip" value="Я {1} из фермы {0}, Нажмите на меня два раза чтоб я пошел к себе на ферму и игрался!"/>
+  <key id="Animal_house_swiming" value="Извините, одновременно могут умываться только 10 животных"/>
+  <key id="mating_error_tip" value="Там не существует каких-либо текущих спаривания животных или животных, которые не растут, принимая ванну или батут."/>
+  <key id="noOneLeaveMsgTip" value="Нет сообщений~"/>
+  <key id="delConfirmTip" value="Вы уверены что хотите удалить это сообщение?"/>
+  <key id="privateSend" value="Отправить личное сообщение"/>
+  <key id="whisper" value="Прошептать"/>
+  <key id="pintu001" value="Завершенность"/>
+  <key id="Animal_sell_error" value="Animals can not now sell (bathing, mating, playing trampoline)"/>
+  <key id="resourceNotEnoughIN" value="Нужно еще {0} Золотых Монет! Вы можете использовать гемы для обмена на другие ресурсы."/>
+  <key id="OpenPosition" value="Включить GPS"/>
+  <key id="ClosePosition" value="Выключить GPS"/>
+  <key id="Seek" value="Поиск..."/>
+  <key id="mailbox_ignore" value="Игнорировать"/>
+  <key id="shareSend" value="Успешно поделился!"/>
+  <key id="pintutext004" value="Вам нужно потратить  {0} Золотых Монет каждый раз когда вы перемещаете"/>
+  <key id="cashconfirm3" value="Нажмите еще раз для подтверждения"/>
+  <key id="cashconfirm2" value="Нажмите два раза для подтверждения"/>
+  <key id="cashconfirm1" value="Использовать гем для подтверждения"/>
+  <key id="FootballStatue" value="Футбольная Статуя"/>
+  <key id="FootballPigs" value="Свинка-Футболистка"/>
+  <key id="FootballField" value="Футбольное поле"/>
+  <key id="World_Cup_Guide_1" value="Пренебрегаете Чемпионатом мира?"/>
+  <key id="World_Cup_Guide_2" value="Вы теперь рефери, выгоните всех игроков и Чемпионат мира закончится!"/>
+  <key id="World_Cup_Guide_3" value="Скоро начнется популяризация футбола....."/>
+  <key id="Red_Carded_Title" value="Выгнать"/>
+  <key id="Red_carded_Text" value="Люди игнорят вас из за футбольного матча? Выгоните всех футболистов, аха!"/>
+  <key id="Tick_Out" value="Выгнан"/>
+  <key id="World_Cup_Activity_Help_Text1" value="Красная карточка: Для того чтобы выгонять игроков с поля, вы можете ее получить при собирании урожая"/>
+  <key id="World_Cup_Activity_Help_Text2" value="Игрок: Может получить красную карточку. Вы можете получить награду каждый раз когда будете выгонять 8 игроков"/>
+  <key id="World_Cup_Activity_Help_Text3" value="Награда: 4 типа наград вам на выбор ^_^"/>
+  <key id="Fuleco" value="Брат Фортуна"/>
+  <key id="Week_CharmRank_Title" value="Еженедельный Рейтинг Шарма"/>
+  <key id="CharmRank_Title" value="Общий Рейтинг Шарма"/>
+  <key id="Week_Charm" value="Еженедельный Шарм"/>
+  <key id="Last_WeekChampion_Reward_Text" value="Награда для Чемпиона прошлой недели {0}: {1}!"/>
+  <key id="Balance_Time" value="Аккаунты будут сбалансированы через {0} дня"/>
+  <key id="World_Cup" value="2014FIFA WORLD CUP"/>
+  <key id="con_gift0" value="Отправить подарок"/>
+  <key id="con_gift1" value="Выбрать подарок"/>
+  <key id="con_gift2" value="Бутик"/>
+  <key id="con_gift3" value="Отправьте этот подарок чтобы получить {0}"/>
+  <key id="con_gift4" value="{0} для вас, надеюсь вам понравится ^^"/>
+  <key id="con_gift5" value="Отправлено успешно!"/>
+  <key id="con_gift6" value="Подарок был отправлен на почту вашего друга~"/>
+  <key id="con_gift7" value="{0} отправил вам подарок"/>
+  <key id="SpeBirdNest" value="Счастливое Гнездо"/>
+  <key id="SpeBirdNest_desc" value="Семья Птиц"/>
+  <key id="SpeFireWorks" value="Романтические фейерверки "/>
+  <key id="SpeFireWorks_desc" value="Украсить Небо"/>
+  <key id="infotip1" value="Текущий Шарм {0}"/>
+  <key id="infotip2" value="Помогай друзьям и спаривай животных для увеличения Шарма"/>
+  <key id="infotip3" value="Уровень Опыта: {0}"/>
+  <key id="infotip4" value="Чтобы перейти на новый уровень требуется {0}"/>
+  <key id="infotip5" value="Стройте новые здания и завершайте заказы чтобы увеличить Опыт"/>
+  <key id="reward_hint" value="ТОП 100 Еженедельного Глобального Рейтинга получат:"/>
+  <key id="reward_rank" value="No.{0}: "/>
+  <key id="unNeartip" value="Нет людей поблизости"/>
+  <key id="unlikeTip" value="Вы не подписаны на него/нее"/>
+  <key id="cannotSendNullContext" value="Отправить содержание не может быть пустым"/>
+  <key id="genderchoose" value="выбор пола"/>
+  <key id="wsNotConstructed" value="{0} не был закончен"/>
+  <key id="wsNeedConstruct" value="Пожалуйста,сначала постройте {0}"/>
+  <key id="wsNotUnlocked" value="{0} все еще закрыт"/>
+  <key id="exceedTip" value="Ввод текста не может превышать {0} слова"/>
+  <key id="get_pre_reward" value="Вы должны получить предыдущую награду "/>
+  <key id="YellowPig_info" value="Раунд, желтое тело и розовые щеки"/>
+  <key id="BlackPig_info" value="Темная кожа, тонкие глаза, деликатные сережки - у этого парня уникальный стиль."/>
+  <key id="MixPig_info" value="Его сила в зубах, корона символизирует его статус. Часто он выкидывает ее."/>
+  <key id="ModernPig_info" value="Он известен своими вьющимися волосами. Посмотри! Они такие длинные что закрывают его глаза!"/>
+  <key id="GentlemanPig_info" value="&quot;Я солдат!&quot; Но даже военный шлем и бронежилет не могут скрыть какой он милый.~~"/>
+  <key id="HuaPig_info" value="Какое милое и красивое лицо! Эта красота достойна уникальных декораций."/>
+  <key id="WanDouPig_info" value="Осторожно! На лице у этого зеленого парня в рабочем шлеме что-то не то!"/>
+  <key id="AnglePig_info" value="Это милейшая девушка с маленькими крылышками что могут позволить ей летать!"/>
+  <key id="SuperPig_info" value="Одет в костюм Супермена, он чемпион правосудия и защитник планеты."/>
+  <key id="BalletPig_info" value="Я не могу поверить что она может танцевать балет! Ее костюм такой милый, и на ней головной убор маленькой принцессы."/>
+  <key id="FootballPigs_info" value="У этого красивый кудрявый игрок хорошая техника он знает как жонглировать мячами!"/>
+  <key id="WhiteRabbit_info" value="Маленький Белый Кролик с плюшевыми ушами. Эго красные глазки такие милые!"/>
+  <key id="GrayRabbit_info" value="Кто сказал, что  Золушка не был прекрасной? Посмотрите на нашу красивую крольчиху Золушку!"/>
+  <key id="AngoraRabbit_info" value="Его глаза полностью спрятаны под волосами."/>
+  <key id="BlackRabbit_info" value="Такое милое тело, как прекрасная жемчужина."/>
+  <key id="PandaRabbit_info" value="Выглядит как панда, с таким особенным мехом. У него такие яркие глаза!"/>
+  <key id="ChuiErRabbit_info" value="Большие свисающие уши и короткий закругленный хвост неописуемо милы!"/>
+  <key id="BaGeRabbit_info" value="Кролик Роджер и Багз Банни должно быть родственники - выглядят так похоже!"/>
+  <key id="MiniRabbit_info" value="Этот милый и шаловливый паренек носит необычную одежду! Посмотри, его уши связаны вместе!"/>
+  <key id="TigerRabbit_info" value="Это тигр или кролик? Этот милый парень просто носит тигринную шкуру."/>
+  <key id="BloodBMW_info" value="Этот энергичный конь с белым пятном на лбу - довольно быстрый скакун."/>
+  <key id="HipHopHorse_info" value="Тебе нравится рок или хип-хоп? Этой лошадке точно нравится, никогда не появляется без наушников!"/>
+  <key id="GypsysHorse_info" value="Розовое тело и длинная грива выглядят величественно и красиво"/>
+  <key id="Hanoverian_info" value="Крепкое, темно-коричневое создание."/>
+  <key id="SnowHorse_info" value="С беловатыми лепестками, укращающими ее тело, она выглядит как фея в снегу."/>
+  <key id="Shadowfax_info" value="Черные и белые полосы? Это должно быть зебра!"/>
+  <key id="Stallion_info" value="Этот парень в белом должно быть сам Прекрасный Принц!"/>
+  <key id="RainbowHorse_info" value="Голубое тело, так классно, грива и хвост выглядит как радуга, очень красиво."/>
+  <key id="Whitealpaca_info" value="Этому белому, глупо выглядящему парню и правда нравится жевать траву..."/>
+  <key id="Brownalpaca_info" value="Огромные глаза, красные щеки, хвост как леденец... и нос мрковкой!"/>
+  <key id="Blackalpaca_info" value="Этот такой романтичный! Красивая прическа и роза во рту!"/>
+  <key id="Modernalpaca_info" value="Этот парень с характерным окрасом, носящий шляпу и курящий трубку. "/>
+  <key id="Gentlemanalpaca_info" value="Ты видел радужный шарф? У альпаки есть такой, а еще есть радужные носки и хвост!"/>
+  <key id="Colorfulalpaca_info" value="Очень манящий цвет сладкой ваты, с парой маленьких крыльев и ангельским ореолом над головой."/>
+  <key id="Mickeyalpaca_info" value="Если вам нравится Disney, то должен нравиться и Микки Маус! Его большие уши и круглый нос выглядят очень шаловливо!"/>
+  <key id="Barbiealpaca_info" value="Милая Прринцесса Барби носит корону. Ее большие сияющие глаза красивы так же как и цветочный хвост."/>
+  <key id="Clownalpaca_info" value="Прекрасная клоунская шляпа, красный нос и милая одежда точно развеселит Вас!"/>
+  <key id="Beach_chair" value="Шезлонг"/>
+  <key id="The_water_slides" value="Водяная Горка"/>
+  <key id="Building_the_manor" value="Построить Виллу"/>
+  <key id="Building_the_manor_tip" value="Вы хотите потратить {0} Гемов чтобы установить это украшение?"/>
+  <key id="The_statue_info1" value="Получите 4 печати, чтобы сделать статую доступной"/>
+  <key id="The_statue_info2" value="Получите 8 печатей, чтобы сделать статую доступной"/>
+  <key id="Barbiealpaca" value="Альпака Барби"/>
+  <key id="Rockalpaca" value="Альпака Элвис"/>
+  <key id="Clownalpaca" value="Альпака Клоун"/>
+  <key id="helpTip" value="Ваша функция локации выключена: Убедитесь что вы включили функцию локации в вашем телефоне, [Настройки]-&gt;[Персональное]-&gt;[Функция Локации], и разрешите &quot;Happy Farm&quot; использовать вашу локацию."/>
+  <key id="MagicScarecrowW" value="Волшебное Пугало (муж.)"/>
+  <key id="MagicScarecrowM" value="Волшебное Пугало (жен.)"/>
+  <key id="DealsSend" value="Супер Сделка"/>
+  <key id="DealsSendTest" value="Приобретите пакет супер подарков чтобы получить Альпаку Мечту"/>
+  <key id="DealsSendTips" value="После приобретения, не забывайте подать заявку для Альпаки Мечты"/>
+  <key id="had_send_msg" value="Отправлено на его доску объявлении"/>
+  <key id="last_week" value="На прошлой неделе"/>
+  <key id="current_week" value="На этой неделе"/>
+  <key id="newAddFriendSuccessMsg" value="Вы и ваши фаны теперь Друзья."/>
+  <key id="newAddCareSuccessMsg" value="Вы стали его/ее фаном"/>
+  <key id="newFullFriendListMsg" value="Ваш список друзей заполнен. (лимит 50)"/>
+  <key id="boy" value="Муж."/>
+  <key id="girl" value="Жен."/>
+  <key id="allPeople" value="все"/>
+  <key id="football_popcorn" value="Попкорн под футбол"/>
+  <key id="brazil_beer" value="Бразильское пиво"/>
+  <key id="football_fan_head" value="Фан-шляпа"/>
+  <key id="football_jersey" value="Футбольная форма"/>
+  <key id="brazil_barbecue" value="Бразильский шашлык"/>
+  <key id="rio_fort_glory" value="Мячбургер"/>
+  <key id="hot_brazil_drink" value="Напиток &quot;Горячая Самба&quot;"/>
+  <key id="worldCup_cake" value="Чизкейк под Чемпионат Мира"/>
+  <key id="football_ball" value="Футбольный шарик"/>
+  <key id="football_rail" value="Улица футбола"/>
+  <key id="color_football_lamp" value="Свечи под футбол"/>
+  <key id="hot_brazil_flag" value="Флаг Горячей Самбы"/>
+  <key id="football_flower" value="Футбольные цветы"/>
+  <key id="from_worldCup" value="из Чемпионата Мира"/>
+  <key id="fooball_baby_tip" value="Футбол никак не станет важнее того, чтобы вы отлично повеселились!"/>
+  <key id="football_transfer" value="Поставить футбол"/>
+  <key id="worldCup_2_hint" value="Когда вы полностью опустошите свой заказ, дадим вам в подарок маленький футбольный мяч, этот мяч затем можно будет обменять на понравившуюся вам вещь~"/>
+  <key id="go_to_order" value="Осмотреть"/>
+  <key id="server_error2" value="Время подключения к серверу закончилось, пожалуйста попробуйте еще раз~"/>
+  <key id="server_error3" value="Мы очень стараемся но, кажись ваш интернет очень слабый!~"/>
+  <key id="workshopStar_0" value="Каждый день можно обращаться к {0} друзьям(гу) за коробкой передачи"/>
+  <key id="workshopStar_1" value="Каждый день коробку передачи можно дарить {0} друзьям(гу)"/>
+  <key id="workshopStar_2" value="5% вероятность удвоения выведите заготовки"/>
+  <key id="workshopStar_3" value="Поздравляю, машина обновить успех!"/>
+  <key id="workshopStar_4" value="Отправить Вверх раз {0} ежедневные запросы!"/>
+  <key id="gear" value="Передача"/>
+  <key id="pintu004" value="Тяжелая игра"/>
+  <key id="pintu005" value="Оставайтесь с нами"/>
+  <key id="pintu006" value="Пазл успешно получил {0}, вы уверены что хотите потратить {1} Гем чтобы начать все заново?"/>
+  <key id="Flag_br" value="флаг Бразилии"/>
+  <key id="Flag_mx" value="флаг Мексики"/>
+  <key id="Flag_cl" value="флаг Чили"/>
+  <key id="Flag_nl" value="флаг Голландии"/>
+  <key id="Flag_co" value="флаг Колумбии"/>
+  <key id="Flag_gr" value="флаг Греции"/>
+  <key id="Flag_uy" value="флаг Уругвая"/>
+  <key id="Flag_cr" value="флаг Коста-Рики"/>
+  <key id="Flag_fr" value="флаг Франции"/>
+  <key id="Flag_ch" value="флаг Швейцарии"/>
+  <key id="Flag_ng" value="флаг Нигерии"/>
+  <key id="Flag_ar" value="флаг Аргентины"/>
+  <key id="Flag_de" value="флаг Германии"/>
+  <key id="Flag_dz" value="флаг Алжира"/>
+  <key id="Flag_be" value="флаг Бельгии"/>
+  <key id="Flag_en" value="флаг США"/>
+  <key id="news_flag" value="Поддержите свою любимую команду!"/>
+  <key id="workshopGearInfo" value="Hello, we updated machines' star-up mode. Now you can star-up with Gears! You can ask your friends for Gears. Sending Gears to friends is free."/>
+  <key id="Rockalpaca_info" value="С Элвисом в качестве лидера и рок-музыкой в душе, танец под ритм - это все для чего он живет."/>
+  <key id="Farmeralpaca_info" value="С соломенной шляпой на голове и закрученными усами, ну разве он не самый старательный в семье альпак?"/>
+  <key id="limittip" value="Каждое животное может продаваться только в количестве {0} каждый день, и только на  {1}  дней. Поторопитесь!"/>
+  <key id="limittip1" value="Фермеры - самые красивые в мире!"/>
+  <key id="limittip2" value="Давайте зажигать под музыку!"/>
+  <key id="limitSoldOutIn" value="Распродано"/>
+  <key id="diaoyuinfo1" value="Fishing will be available very soon, stay tuned!"/>
+  <key id="Decoration_Interaction_tip" value="Замечание: это игровой комплекс для животных"/>
+  <key id="Corsair" value="Пиратский корабль"/>
+  <key id="Sandpile" value="Песочный замок"/>
+  <key id="Shakes" value="Аттракцион Качалка"/>
+  <key id="Farmeralpaca" value="Альпака Фермер"/>
+  <key id="Colorfulalpaca" value="Альпака Мечта"/>
+  <key id="sunLimitTip" value="The sun value limit is 100."/>
+  <key id="diaoyu1" value="Отлично, вы получаете {0}!"/>
+  <key id="diaoyu2" value="Счастливчик! Вы получили шанс купить редкий {0}, не упустите его!"/>
+  <key id="diaoyu3" value="Рыбалка"/>
+  <key id="diaoyu4" value="Поздравляю"/>
+  <key id="diaoyu5" value="Удочка"/>
+  <key id="diaoyu_fish1" value="Луциан"/>
+  <key id="diaoyu_fish2" value="Иглобрюх"/>
+  <key id="diaoyu_fish3" value="Морской лещ"/>
+  <key id="diaoyu_fish4" value="Альбула"/>
+  <key id="diaoyu_fish5" value="Цветохвост"/>
+  <key id="diaoyu_fish6" value="Карпоед"/>
+  <key id="diaoyuinfo1" value="Рыбалка скоро станет доступна, оставайтесь с нами!"/>
+  <key id="Fish_library" value="Магазин Все для Рыбалки"/>
+  <key id="Red_lure" value="Красная наживка"/>
+  <key id="Green_lure" value="Зеленая наживка"/>
+  <key id="Blue_lure" value="Голубая наживка"/>
+  <key id="Yellow_lure" value="Желтая наживка"/>
+  <key id="Purple_lure" value="Пурпурная наживка"/>
+  <key id="Bait_machine" value="Переработчик наживок"/>
+  <key id="Pearl" value="Жемчужина"/>
+  <key id="BarbedWire" value="Колючая проволока"/>
+  <key id="Float" value="Поплавок"/>
+  <key id="Rope" value="Веревка"/>
+  <key id="Fisheries1" value="Мелководье"/>
+  <key id="Fisheries2" value="Зона камышей"/>
+  <key id="Fisheries3" value="Глубокая вода"/>
+  <key id="Fisheries4" value="Бассейн Лотуса"/>
+  <key id="Fisheriesinfo1" value="Откройте пруд рыбалки"/>
+  <key id="Fisheriesinfo2" value="Новые очаровательные рыбки ждут вас в пруду."/>
+  <key id="diaoyunpcinfo1" value="Как рыбачить?"/>
+  <key id="diaoyu6" value="Для нового заказа нужен {0}. Вы можете приобрести его за несколько гемов."/>
+  <key id="diaoyuinfo3" value="Переработчик наживок построена! Теперь создайте Красная наживка"/>
+  <key id="diaoyuinfo4" value="Замечательно! Вы получили Луциан и сможете завершить заказ!"/>
+  <key id="diaoyuinfo5" value="Для рыбалки нужна наживка. Постройте Переработчик наживок"/>
+  <key id="diaoyuinfo2" value="Поздравляем! Вы получили Луциан. Теперь вам нужно Цветная рыба чтобы завершить новый заказ, идите на рыбалку!"/>
+  <key id="rechagrgeNewInfo" value="Оплатите $4.99 и получите 110 гемов!"/>
+  <key id="rechargeNewTitle" value="Пополнение скидкой"/>
+  <key id="diaoyuifish_tip" value="Рыбачить на рыбалке"/>
+  <key id="diaoyuifish_tip1" value="Используется для апгрейда вашего {0}"/>
+  <key id="Pearl_tip" value="Используется чтобы сделать {0}"/>
+  <key id="levelInfo_fishpond" value="Есть некоторые редкие рыбы. Поймай их и закончи заказы, чтобы получить жемчужины."/>
+  <key id="levelInfo_fishpond1" value="Рыбу нужно держать в доме для рыб. "/>
+  <key id="levelInfo_fishpond2" value="Много рыбы в вашем альбоме для коллекции."/>
+  <key id="levelInfo_fishpond280001" value="Вернуть наживки здесь"/>
+  <key id="diaoyu_fish3" value="Сапфировая рыба"/>
+  <key id="diaoyu_fish5" value="Цветная рыба"/>
+  <key id="diaoyu_fish6" value="Зеленая гигантская рыба"/>
+  <key id="windguideinfo" value="Возможность отправки гемов друзьям закончится через {0} дней, но вы можете обмениваться подарками вместо этого!"/>
+  <key id="winnowertips" value="Не получается отправить подарок другу потому что у него устаревшая версия игры. Напомните ему/ей загрузить последнюю версию игры~"/>
+  <key id="windguide" value="Поздравляем! У вас есть новое здание - Ветреная мельница! Вы можете здесь собирать бесплатные подарки каждый день! Украсьте ими свою ферму! "/>
+  <key id="repaircont2" value="Какие-то неполадки с ветреной мельницей, пожалуйста войдите в Facebook что бы исправить это! Обновив ветреную мельницу вы каждый день можете получать больше бесплатных подарков!"/>
+  <key id="diano" value="Несобранных Подарков за сегодня:"/>
+  <key id="giftedinfo" value="Собранные Подарки за сегодня: {0}"/>
+  <key id="giftdetail" value="Сегодня Подарки пришли от:"/>
+  <key id="inviteinfo" value="Привет! Я играю в замечательную игру - Happy Farm! Присоединяйся ко мне! Мы можем обмениваться бесплатными подарками между собой!"/>
+  <key id="UpInfo" value="Ветреная Мельница уровня {0} может вам дать подарок не больше чем {1} раз(а) в день!"/>
+  <key id="UpInfo2" value="Обновите свою ветреную мельницу, что бы получать {0} подарков каждый день!"/>
+  <key id="FreeInfo" value="Примечание: Возможность отправки гемов друзьям скоро закончится, но вы можете отправлять Передача друг другу! \n Больше замечательных подарков уже в пути!"/>
+  <key id="winnowerInfo2" value="Срок подарков подаренных вам {0} дней назад истек"/>
+  <key id="winnowerInfo3" value="прислал вам подарок. Вы также можете отправлять подарки~"/>
+  <key id="levelInfo_winnower" value="Отправьте подарки друзьям через Ветреную мельницу~~"/>
+  <key id="Guard_Content" value="Накорми меня, я смогу защитить твою ферму и никто не украдет у тебя!"/>
+  <key id="Guard_Hint" value="Потрясите ваше устройство, и я начну искать сокровища~"/>
+  <key id="No_Steal_Hint" value="Воу~ Не прилично брать чужие вещи когда мастера нет дома!"/>
+  <key id="News_Guard_Hint" value="Акита дарит вам удивительную функцию!"/>
+  <key id="Guarding_State" value="Я все еще на охране своего долга. Я отдохну когда смена закончится!"/>
+  <key id="mateHouse_Name" value="Дерево любви"/>
+  <key id="mateHouse_Choose" value="Выберите животное"/>
+  <key id="mateHouse_dragAnimal" value="Перетащите животное к Дереву любви чтобы спаривать"/>
+  <key id="mateHouse_Gain" value="Получить"/>
+  <key id="mateHouse_domate" value="Спаривание"/>
+  <key id="mateHouse_dospeedup" value="Ответы будут скоро"/>
+  <key id="mateHouse_speeduptip" value="Каких {0} деток  будут производить ваши {0} животные?"/>
+  <key id="mateHouse_nothanks" value="Покинуть"/>
+  <key id="mateHouse_productCount" value="Выход"/>
+  <key id="mateHouse_one" value="Один"/>
+  <key id="mateHouse_two" value="Двойня"/>
+  <key id="mateHouse_petratehigh" value="Скорее всего"/>
+  <key id="mateHouse_petratemiddle" value="Вероятно"/>
+  <key id="mateHouse_petratelow" value="Вряд ли"/>
+  <key id="mateHouse_petaddrate" value="Увеличить"/>
+  <key id="animaltype_pig" value="Свинья"/>
+  <key id="animaltype_rabbit" value="Кролик"/>
+  <key id="animaltype_horse" value="Лошадь"/>
+  <key id="animaltype_alpaca" value="Альпака"/>
+  <key id="animaltype_chick" value="Курица"/>
+  <key id="holystone" value="Cupid's heart"/>
+  <key id="holystone_tip" value="The treasure box can get"/>
+  <key id="petAddTopError" value="The probability is very high."/>
+  <key id="Data_Loading_Desc" value="Data synchronization, Please Wait ..."/>
+  <key id="pintuinfo2" value="По завершению 50% можно увидеть имя животного"/>
+  <key id="pintuinfo3" value="Нажмите на один шаг каждый восстановление 45 минут"/>
+  <key id="pintutips1" value="Вы уверены что хотите потратить {0} гемов чтобы перейти на следующий уровень?"/>
+  <key id="pintubtn" value="Получить сразу"/>
+  <key id="pintuname" value="Имя: ? можно увидеть 50%"/>
+  <key id="pintuinfo4" value="Когда характеристика дойдет до 100% можно бесплатно открыть серый раздел"/>
+  <key id="pintuwalk" value="Количество ходов:"/>
+  <key id="gemsmachine" value="Банк будет приобретать продукты с гемами"/>
+  <key id="buyPet_action" value="Используйте купоны чтобы купить {0} котов и собак"/>
+  <key id="pintu002" value="Спасите глупенькую свинью"/>
+  <key id="pintutips3" value="Помогите глупенькой свинье потерявшей дорогу, и получите самое новое маленькое животное!"/>
+  <key id="newbox_9" value="Магический Ящик"/>
+  <key id="newbox_10" value="Победите вредную обезьяну и получите супер призы! Станьте счастливчиком!"/>
+  <key id="marketAdd" value="Реклама"/>
+  <key id="newCircusBox" value="Сундук животных"/>
+  <key id="gotoLb" value="Проверить"/>
+  <key id="Exchange1" value="Обмен медали"/>
+  <key id="newbox_0" value="Угадайте, что в ящиках? Давайте на спор! Вы можете найти огромный сюрприз в последнем ящике! Если победишь меня, он будет твоим! Попробуй~"/>
+  <key id="newbox_1" value="Хмм, храброй парень! Теперь правила: 1. Если Вы находите что-то хорошее, можете оставить себе. 2. Но если Вы найдете одну из наших обезьян, тогда все, что Вы нашли перейдет ко мне!"/>
+  <key id="newbox_2" value="Ой! Вот неудача! Теперь все Ваши вещи будут моими! Не расстраивайтесь! Ю-ху!"/>
+  <key id="newbox_3" value="Отлично! Вы получили следующее:"/>
+  <key id="newbox_4" value="Открыть сейчас"/>
+  <key id="newbox_5" value="Открыть все"/>
+  <key id="newbox_6" value="Забрать текущие призы"/>
+  <key id="newbox_8" value="Оставить один случайный приз"/>
+  <key id="babyAni" value="Малыш"/>
+  <key id="baby_intro" value="Нуждается в питание и в касании"/>
+  <key id="canmate_title" value="Он вырос!"/>
+  <key id="canmate_intro_" value="Через спаривание вы сможете получить новых животных!"/>
+  <key id="adultAni" value="Взрослый"/>
+  <key id="adult_intro" value="Спариваемый"/>
+  <key id="seniorAni" value="Передовой"/>
+  <key id="senior_intro" value="Доступный"/>
+  <key id="canExchange_title" value="Ваша хорошая забота сделает из них передовых животных"/>
+  <key id="canExchange_intro" value="Говорят что хороший друг из Цирка готов принять передовых животных и обменять их на более редких. Идите взгляните!"/>
+  <key id="seniorAniTip" value="Передовые {0}"/>
+  <key id="toSeniorTip" value="Накормите {0} раз чтобы улучшить"/>
+  <key id="noSeniorTip" value="У вас нет передовых животных~"/>
+  <key id="aniHouseFullTip" value="Хижина Животных достигла предела, улучшите чтобы вмешать больше животных!"/>
+  <key id="seniorHouseFullTip" value="Склад достиг предела, улучшите прежде чем хранить животных!"/>
+  <key id="seniorHouse" value="Склад"/>
+  <key id="deposit" value="Хранить"/>
+  <key id="myEx" value="Мой обмен"/>
+  <key id="getExCoin" value="Получить монеты обмена"/>
+  <key id="mySeniorAni" value="Мое передовое животное"/>
+  <key id="mySeniorAni_des" value="Продажа передовых животных даст вам монеты обмена"/>
+  <key id="exNewAni" value="Обменять"/>
+  <key id="exNewAni_des" value="За монеты обмена вы сможете обменять на редкие животные!"/>
+  <key id="noThisSeniorAni" value="У вас нет передовых животных!"/>
+  <key id="getInstant" value="Получить сейчас"/>
+  <key id="exAniConfirmTip" value="Для получения этого животного нужны Монеты Обмена. Хотите продолжить?"/>
+  <key id="aniSellConfirmTip" value="Это редкое животное. Уверены что хотите продать его?"/>
+  <key id="cannotBuyTip" value="Животные не разрешили купить прямой!"/>
+  <key id="ScoutPig" value="Свинка Скаут"/>
+  <key id="ScoutPig_info" value="Здоровый поросенок, который любит приключения и водный спорт."/>
+  <key id="NativePig_info" value="Удивительная свинка, которая имеет острый глаз и нюх. "/>
+  <key id="LionsPig" value="Свинка Симба"/>
+  <key id="LionsPig_info" value="Храбрый король, который преодолевает вызовы жизни, смерти, любви и ответственности."/>
+  <key id="PunkPig" value="Свинка Панк"/>
+  <key id="PunkPig_info" value="Под внешностью бунтаря скрывается чистое сердце."/>
+  <key id="RaccoonsPig" value="Свинка Енот"/>
+  <key id="RaccoonsPig_info" value="Поросенок с красивой шубкой, который любит опрятность."/>
+  <key id="ZombiePig" value="Свинка Зомби"/>
+  <key id="ZombiePig_info" value="Древний загадочный поросенок из Китая"/>
+  <key id="CowsPig" value="Свинка Молочник"/>
+  <key id="CowsPig_info" value="Производит молоко, но внешность куда слаще молока."/>
+  <key id="HalloweenPig" value="Свинка Хэллоуинка"/>
+  <key id="HalloweenPig_info" value="Настойчивый поросенок всегда носит костюм, так как любит Хэлоуин."/>
+  <key id="ExNewAniNew" value="Функция &quot;Получить&quot; разблокирована. Новый Цирк ждет тебя!"/>
+  <key id="openfishtitle" value="Открыть пруд для рыбалки"/>
+  <key id="openfishinfo1" value="Соберите следующие вещи чтобы вернуть рыбалку! Давай рыбачить вместе!"/>
+  <key id="getfish" value="Здорово, ты получаешь {0} фунтов {1}!"/>
+  <key id="fishing" value="Продолжить"/>
+  <key id="errorfish" value="Какая жалость. {0} фунтов {1} пропало! Попробуй еще раз с {2}% шансом! "/>
+  <key id="againfish" value="Попробуй снова"/>
+  <key id="errorfish2" value="К сожалению, эта рыба слишком хитер, был странствующий ~"/>
+  <key id="fishorder" value="От продавца рыбы"/>
+  <key id="FishingZone" value="Область для рыбалки:{0}"/>
+  <key id="fishRewarded" value="Получить награду:{0}"/>
+  <key id="HighestRecord" value="Лучший рекорд: {0} фунтов"/>
+  <key id="WeightChart" value="Рейтинг по весу"/>
+  <key id="diaoyuinfo11" value="Давайте делать некоторые подготовительные работы!"/>
+  <key id="openfishfinish" value="Рыбалка окончена! Пошли рыбачить сейчас!"/>
+  <key id="diaoyuinfo7" value="Кликните по пруду чтобы начать рыбачить."/>
+  <key id="Boss_lure" value="Ван живца"/>
+  <key id="Boss_fish1" value="Ван мелкой рыбы вода"/>
+  <key id="Boss_fish2" value="Ван тростника рыбы"/>
+  <key id="Boss_fish3" value="Ван глубоководная рыба"/>
+  <key id="Boss_fish4" value="Лотос Рыба Король"/>
+  <key id="lbsfish" value="{0} фунтов"/>
+  <key id="achievement32" value="Мастер Рыбалки"/>
+  <key id="fish_action" value="Получите {0} рыб всего с наживками"/>
+  <key id="achievement33" value="Большая Рыба Терминатор"/>
+  <key id="updateFishWeight_action" value="Получить {0} футовую рыбу"/>
+  <key id="achievement34" value="Причал Рыбака"/>
+  <key id="expfish_action" value="Увеличить область для рыбалки {0} раз"/>
+  <key id="achievement35" value="Лучший рыбак"/>
+  <key id="updateFishDay_action" value="Рыба за {0} дней "/>
+  <key id="achievement36" value="Босс Терминатор"/>
+  <key id="updateBossFish_action" value="Получить {0} Рыб Боссов с наживками"/>
+  <key id="sorry" value="К сожалению!"/>
+  <key id="opennewfish" value="Скоро откроются новые площадки для рыболовства"/>
+  <key id="oldmantips1" value="Когда поплавок начнет трясти на воде, это означает что самое время вытащить удочку"/>
+  <key id="oldmantips2" value="Чем позже вы вытяните удочку, тем тяжелее будет рыба!"/>
+  <key id="oldmantips3" value="Количество рыболовства ограничено, не забывайте проверять~"/>
+  <key id="oldmantips4" value="Сколько у Королевских Рыб?"/>
+  <key id="oldmantips5" value="У кого то есть 50 фунтовая рыба!"/>
+  <key id="diaoyu_fishing3" value="Рыба танки полные, пик обновить рыбу держите его!"/>
+  <key id="aniExTip" value="Передовое животное\nКак только покормите животное {0}, животное улучшиться до Передового животного.\n Склад\nНажмите на &quot;Хранить&quot;, чтобы положить Передовое животное в Склад. \nПередовое животное в складу не занимает места."/>
+  <key id="NativePig" value="Красная Свинья"/>
+  <key id="alreadySatisfied" value="Текущие условия были выполнены"/>
+  <key id="NoChart" value="Не в списке"/>
+  <key id="fishMachine" value="Обработчик рыбного мяса"/>
+  <key id="makeNumKey" value="Произвести {0}"/>
+  <key id="make" value="Произвести"/>
+  <key id="CannedFish" value="Рыбные консервы"/>
+  <key id="Sashimi" value="Рыбная Мякоть"/>
+  <key id="fishMachineNum" value="Обработчик рыбного мяса Достиг наибольшего объема производства"/>
+  <key id="fishMachineLess" value="Не осталось рыб для обработки, сначала поймайте ее!"/>
+  <key id="BarbecueFish" value="Жареная Рыба"/>
+  <key id="FriedFish" value="Рыбный Стейк"/>
+  <key id="FishboneFishbone" value="Ожерелье из Рыбной кости"/>
+  <key id="FishSoup" value="Рыбный Суп"/>
+  <key id="FishPlatter" value="Рыбное Блюдо"/>
+  <key id="FishboneBracelet" value="Браслет из Рыбной Кости"/>
+  <key id="ChangeFishRodTips5" value="Нажав я могу изменить удочку!"/>
+  <key id="ChangeFishRodTips6" value="{0} можно использовать еще 1 раз~"/>
+  <key id="ChangeFishRodTitle" value="Заменить удочку"/>
+  <key id="FishingLine" value="Линия рыболовства"/>
+  <key id="Reel" value="Катушка"/>
+  <key id="fish_line_Tips" value="Улучшите вероятность ловли рыбы:"/>
+  <key id="fish_rod_Tips" value="Увеличьте вес пойманной рыбы:"/>
+  <key id="fish_reel_Tips" value="Увеличьте время рыболовли:"/>
+  <key id="ChangeFishRodTips4" value="Допустимое количество:"/>
+  <key id="FishingLine1" value="Плетенная линия"/>
+  <key id="FishingLine2" value="Углеродная линия"/>
+  <key id="FishingLine3" value="Синтетическая линия"/>
+  <key id="FishingLine4" value="Нейлоновая линия"/>
+  <key id="FishingLine5" value="Стальной кабель"/>
+  <key id="FishingLine6" value="Керамическая линия"/>
+  <key id="Reel1" value="Обычная катушка"/>
+  <key id="Reel2" value="ЭВА Экологическая катушка"/>
+  <key id="Reel3" value="Оловянная катушка"/>
+  <key id="Reel4" value="Стальное барабанное колесо"/>
+  <key id="Reel5" value="Барабанное колесо из полного металла"/>
+  <key id="Reel6" value="Барабанное колесо из сплава"/>
+  <key id="FishingRod1" value="Бамбуковая удочка"/>
+  <key id="FishingRod2" value="Стеклянная удочка"/>
+  <key id="FishingRod3" value="Углеродная удочка"/>
+  <key id="FishingRod4" value="Волоконная удочка"/>
+  <key id="FishingRod5" value="Нано удочка"/>
+  <key id="FishingRod6" value="Титановая удочка"/>
+  <key id="SaleInfo" value="Супер привлекательная акция, у вас только один шанс на покупку!"/>
+  <key id="TotalConsumerTitle" value="Сезон покупок"/>
+  <key id="TotalConsumerTime" value="Отсчет:"/>
+  <key id="TotalConsumerDesc1" value="Вы насладитесь не только покупками, но и бесплатными подарками!"/>
+  <key id="TotalConsumerDesc2" value="Награды за использование {0} гемов"/>
+  <key id="setting_push" value="Командный Тон"/>
+  <key id="setting_more" value="Больше"/>
+  <key id="setting_Advanced" value="Передовое"/>
+  <key id="setting_push1" value="уведомления о Ферма"/>
+  <key id="setting_push1_1" value="уведомления о Культура"/>
+  <key id="setting_push1_2" value="уведомления о Животные"/>
+  <key id="setting_push1_3" value="уведомления о Придорожный Магазин"/>
+  <key id="setting_push1_4" value="уведомления о Машины"/>
+  <key id="setting_push1_5" value="уведомления о Заказы Поезда"/>
+  <key id="setting_push1_6" value="уведомления о События"/>
+  <key id="setting_push1_7" value="уведомления о Том"/>
+  <key id="setting_push1_8" value="уведомления о Друзья"/>
+  <key id="setting_push1_9" value="уведомления о Цирк"/>
+  <key id="setting_push1_10" value="уведомления о Другое"/>
+  <key id="setting_push2" value="уведомления о Рыболовство"/>
+  <key id="setting_push2_1" value="уведомления о Рыбалка"/>
+  <key id="setting_pushdesc2_1" value="Теперь вы можете рыбачить у себя в пруду!"/>
+  <key id="setting_pushdesc2_2" value="Кто то побил ваш рекорд! Взгляните кто это сделал!"/>
+  <key id="Cactus" value="Кактус"/>
+  <key id="Hammocks" value="Гамаки"/>
+  <key id="Stove" value="Плита"/>
+  <key id="Clothesline" value="Бельевой леер"/>
+  <key id="StoneRoad" value="Каменная дорога"/>
+  <key id="CactusJelly" value="Кактусовое Желе"/>
+  <key id="CactusWine" value="Кактусовое Вино"/>
+  <key id="CactusJuice" value="Кактусовый Сок"/>
+  <key id="ChocolateCactus" value="Шоколадный Кактус"/>
+  <key id="Rice" value="Посевной Рис"/>
+  <key id="ProcessorMaker" value="Меха Обработчик  Машина"/>
+  <key id="TrainInfo" value="Во благо большинству игроков, ме оптимизировали правила получения наград рейтинга поездов, Игроки которые еще не забрали свои награды, поспешите и заберите свои текущие награды."/>
+  <key id="TrainInfo_1" value="1. Глобальный рейтинг увеличен до 1000-го места."/>
+  <key id="TrainInfo_2" value="2. Убрана глобальная награда за участие."/>
+  <key id="TrainInfo_3" value="3. Более точно про награды:"/>
+  <key id="TrainInfo_4" value="{0}-ое место: {1} Гем(ов)."/>
+  <key id="setting_tipsIOS" value="Для получения уведомлении, надо перейти в Настройки->Центр уведомлении, включить Happy Farm"/>
+  <key id="setting_tipsAndroid" value="Начиная с версии Android2.5.9 для получения уведомлении, необходимо открыть следующую функцию: Настройки->Пункт Управлении->Happy Farm->показать Уведомления"/>
+  <key id="Sunflower" value="Подсолнух"/>
+  <key id="SunflowerBiscuits" value="Подсолнечные хлопушки"/>
+  <key id="SunflowerPerfume" value="Подсолнечные духи"/>
+  <key id="SunflowerOil" value="Подсолнечное масло"/>
+  <key id="_forgetinfoLb_Text" value="Поздравляем! Вы выиграли последнюю награду за продолжительное посещение игры!"/>
+  <key id="Fans_title" value="Лагерь фанатов"/>
+  <key id="Fans_desc" value="Пожалуйста проверьте последнее события:"/>
+  <key id="Newcomers_title" value="Помочь вам расти"/>
+  <key id="Newcomers_desc" value="В ходе мероприятия, достиг уровня {0} класса, {1} уровень, класс {2} может получить подарок соответствуют соответственно!"/>
+  <key id="Newcomers_packs" value=" пакеты {0} уровня"/>
+  <key id="Treasure_title" value="Ищите сокровища вместе с друзьями"/>
+  <key id="Treasure_info1" value="{0} приглашает вас на охоту за сокровищами!"/>
+  <key id="Treasure_btn2" value="Согласен"/>
+  <key id="Treasure_info2" value="{0} приглашает вас на охоту за сокровищами! Пойдете?"/>
+  <key id="Treasure_desc2" value="Завершите заказы чтобы получить Карту Сокровищ!"/>
+  <key id="Treasure_btn3" value="Начать Охоту"/>
+  <key id="Treasure_reconfirmed2" value="Недостаточно ресурсов чтобы завершить заказы? Потратьте Гемы чтобы завершить быстро!"/>
+  <key id="Treasure_reconfirmed3" value="Изменение друга очистит ваш расчет заказа, продолжить?"/>
+  <key id="Treasure_tips1" value="Нужно {0}"/>
+  <key id="Treasure_details1" value="Завершайте заказы чтобы получить фрагменты Карты Сокровищ"/>
+  <key id="Treasure_details2" value="Завершайте Карты Сокровищ чтобы получить сундуки сокровищ"/>
+  <key id="Treasure_details3" value="Приглашайте друзей чтобы охотиться за сокровищами"/>
+  <key id="Treasure_details4" value="Пригласите успешно друзей, и получите дополнительные награды"/>
+  <key id="Treasure_haveFriends" value="Этот друг уже нашел партнера для охоты за сокровищами! Попробуйте кого нибудь другого~"/>
+  <key id="Treasure_NoFriends" value="Нет доступных друзей для выбора. Начните свое путешествие сами и может встретите кого нибудь по дороге!"/>
+  <key id="WeekPaiHang" value="1, увеличился Global Rankings неделю поезд турнирную таблицу.\n2, на неделю, в общей сложности поездов заказов неотъемлемой глобальный рейтинг верхней 1000 рейтинге может получить награды.\n3, в списке неделю, просто заполните вторую заказы на поезд, вы можете еженедельно получать присудить участия диаграмма пять сверло.\n4, неделя, заканчивающаяся список на этой неделе, и начать выпускать начисляются бонусные баллы удаленные.\n5, награда не одну неделю, что на этой неделе, на прошлой неделе издал награду, и так цикл.\n6, топ тысячу награды следующим образом: \nпервый: 100 Алмазный \n Глава 2: 80 алмаз \nРаздел 3: 60 алмаз \n Глава 4-6: 50 алмаз \n 7-18 10: 40 алмаз \n Раздел 11-50: 30 алмаз \n Раздел 51-100: 20 алмаз \n Раздел 101-1000 Имя: 10 бриллиантов"/>
+  <key id="had_invite_friend" value="Охота за сокровищами началась, вы уже не можете принять приглашение друга!"/>
+  <key id="Fans_desc2" value="Получить бесплатный код для приза:"/>
+  <key id="Scallop" value="Гребешок"/>
+  <key id="Clams" value="Моллюск"/>
+  <key id="Bangzhu" value="Жемчуг Мидии"/>
+  <key id="Tortoise" value="Черепаха"/>
+  <key id="Crayfish" value="Лобстер"/>
+  <key id="Crab" value="Краб"/>
+  <key id="SpicyLobster" value="Острый Лобстер"/>
+  <key id="SteamedCrabs" value="Краб на Пару"/>
+  <key id="SteamingClams" value="Вареные яйца с моллюсками"/>
+  <key id="SteamedScallops" value="Гребешки на Пару"/>
+  <key id="TurtleSoup" value="Черепаший Суп"/>
+  <key id="PearlNecklace" value="Ожерелье из Жемчуга"/>
+  <key id="LittleNets" value="Маленькая рыболовная сеть"/>
+  <key id="OrdinaryNets" value="Обычная рыболовная сеть"/>
+  <key id="LuxuryNets" value="Люксовая рыболовная сеть"/>
+  <key id="NetProcessingMachine" value="Машина рыболовной сети"/>
+  <key id="SeafoodProcessingMachines" value="Обработчик Морской Еды"/>
+  <key id="CatchOn" value="Классно, вы поймали:"/>
+  <key id="WaitTime" value="Время ожидания"/>
+  <key id="HoneyFish" value="Медовая Рыба"/>
+  <key id="FriedFishRow" value="Рыбный Стейк"/>
+  <key id="SeafoodNoodles" value="Паста из Морепродуктов"/>
+  <key id="FishSoup" value="Суп из Рыбных Шариков"/>
+  <key id="FishTacos" value="Рыбное Тако"/>
+  <key id="FishBurger" value="Рыбный Бургер"/>
+  <key id="SteamedFish" value="Рыба на пару"/>
+  <key id="CannedFish" value="Рыбные консервы"/>
+  <key id="Sushi" value="Суши"/>
+  <key id="Ceviche" value="Севиче"/>
+  <key id="FishScaleCollagenCapsules" value="Капсулы Рыбнога Коллагена"/>
+  <key id="RetroScaleBracelet" value="Ретро Браслет из Чешуи"/>
+  <key id="NobleScaleShoes" value="Классические Шпильки из Чешуи"/>
+  <key id="ToothBoneNecklace" value="Ожерелье из Клыка"/>
+  <key id="WSJ_Rules" value="1, во время мероприятия, культуры имеют шанс получить Хэллоуин конфеты.\n2, использование Хэллоуин конфеты и тыквы кабриолет экзорцизма сиропа.\n3, использование экзорцизма зелья уничтожить зомби, потребляют разное количество экзорцизма сиропа соответствии уровнях зомби.\n4, уничтожить зомби награды или магический кристалл.\n5, использование магический кристалл можно обменять на украшения.\n6, после получения первых три украшения, вы можете получить бесплатный четвёртое украшение.\n7, четвертый украшения только получать один раз украсили переднюю три раза ограниченное конвертируемости.8, Хэллоуин конфеты, Exorcism зелья и магический кристалл не торгуются."/>
+  <key id="WSJ_Candy" value="Хэллоуин конфеты"/>
+  <key id="WSJ_Potion" value="Экзорцизм сироп"/>
+  <key id="WSJ_Spar" value="Магический кристалл"/>
+  <key id="WSJ_CZombie" value="Первичные зомби"/>
+  <key id="WSJ_ZZombie" value="Промежуточные зомби"/>
+  <key id="WSJ_GZombie" value="Старшие зомби"/>
+  <key id="WSJ_Story" value="Хэллоуин, Чжу Лин светское, зомби уже запутался армию прямо с фермы!"/>
+  <key id="WSJ_Theme" value="Ликвидации Зомби"/>
+  <key id="WSJ_Pumpkins1" value="Тыквы"/>
+  <key id="WSJ_Pumpkins2" value="Смешные тыквы"/>
+  <key id="WSJ_Ghost" value="Призрак Tree"/>
+  <key id="WSJ_Witch" value="Злая ведьма"/>
+  <key id="levelInfo_fishpond280002" value="Здесь можно производить морепродукты."/>
+  <key id="levelInfo_fishpond280003" value="Здесь можно делать рыболовные сети."/>
+  <key id="OpenMachine" value="Открыть {0}"/>
+  <key id="BuildingMachineCoin" value="Хотите использовать {0} Золота чтобы открыть этот Обработчик? "/>
+  <key id="WSJ_Buy" value="Зелье Экзорцизма куплено!"/>
+  <key id="WSJ_DuiHuan" value="Обменено!"/>
+  <key id="WSJ_NoBuy" value="Вы не экзорцизма зелье!"/>
+  <key id="CaptureNumber" value="Поймано: {0}"/>
+  <key id="NumberRankings" value="Рейтинг количества"/>
+  <key id="Number" value="{0}"/>
+  <key id="Ghost" value="Шар Призрак"/>
+  <key id="Monster" value="Монстр Кустарник"/>
+  <key id="DYFishing" value="Эй! Дружище! Пойдем запасимся рыбой, тем тяжелее рыба тем лучше! Зимой, цены на рыбу сильно возрастут, я в этом уверен. Завершите Глобальное Событие вместе с Фермерами со всего мира и получите плодотворные награды! Гемы ждут вас!"/>
+  <key id="Sandcastle" value="Песочный замок"/>
+  
+  <key id="ChristmasRepairTitle" value="Починить санки"/>
+  <key id="ChristmasRepairDesc1" value="Мои санки сломались,помоги мне починить их! В качестве награды я подарю тебе рождественский подарок."/>
+  <key id="ChristmasRepairBtn1" value="Перейти к ремонту"/>
+  <key id="ChristmasRepairDesc3" value="Можно получить после того как срубил фруктовое дерево"/>
+  <key id="ChristmasRepairDesc4" value="Можно получить при сборе урожая"/>
+  <key id="ChristmasRepairDesc5" value="Можно получить при сборе дичи"/>
+  <key id="ChristmasRepairDesc6" value="Можно получить при ремонте санок с помощью материалов"/>
+  <key id="ChristmasRepairDesc7" value="После получения первых трех наград получаете один бесплатно."/>
+  
+  <key id="ChristmasPig" value="Рождественская свинка"/>
+  <key id="ElkAlpaca" value="Олени Альпака"/>
+  <key id="ChristmasColorfulTree" value="Красочная Ёлка"/>
+  <key id="ChristmasSnowMan" value="Джентельмен Снеговик"/>
+  <key id="ChristmasSnowWoman" value="Леди Снеговин"/>
+  <key id="Snowmobile" value="Рождественские сани"/>
+  <key id="ChristmasSantaClaus" value="Санта Клаус"/>
+  <key id="IcePool" value="Ледяной бассейн"/>
+  <key id="ChristmasFence" value="Рождественский Забор"/>
+  <key id="SnowBall" value="Снежок"/>
+  <key id="MistletoeTree" value="Омела"/>
+  <key id="LittleCandyTree" value="Конфетное Дерево"/>
+  <key id="BigCandyTree" value="Волшебное Конфетное Дерево"/>
+  <key id="ChristmasStockingSpree" value="Рождественская Подарочная Упаковка"/>
+  
+  <key id="ChristmasGiftExchange" value="Обмен Рождественских подарков"/>
+  <key id="ChristmasRepairDesc2" value="Вы можете получить это собирая продукты из машин;"/>
+  <key id="ChristmasRepairTips" value="Недостаточно материалов, нельзя починить"/>
+  <key id="ChristmasBells" value="Рождественский Колокольчик"/>
+  
+  <key id="ElkAlpaca_info" value="Эксклюзивный подарок на Рождество 2014, очень редкое животное.Вы должны его приобрести!"/>
+  <key id="Pay_Xmasalpaca_1" value="Награды за пополнение"/>
+  <key id="Pay_Xmasalpaca_4" value="Пополните за раз $9.99 и получите его бесплатно!"/>
+  <key id="Pay_Xmasalpaca_5" value="Заберите меня с собой после пополнения"/>
+  <key id="2ChristmasCard1" value="В предверии Рождества, мы дарим вам {Волшебное Конфетное Дерево}, счастливого Рождества!"/>
+  <key id="2ChristmasCard2" value="От Happy Farm"/>
+  <key id="2ChristmasSnowflake" value="Награда на этот раз:"/>
+  <key id="2ChristmasTitle" value="Украсить рождественскую елку"/>
+  <key id="2ChristmasSnowmanTip1" value="Завершите миссию от Санта Клауса, выигрывайте рождественский носок, украшайте рождественскую елку, и получайте много призов."/>
+  <key id="2ChristmasSnowmanTip2" value="Выполни мое задание и получи Рождественский носок!"/>
+  <key id="2ChristmasBtn1" value="Подберите задание"/>
+  <key id="2ChristmasTitle2" value="Описание события"/>
+  <key id="2ChristmasDesc1" value="Рождественский носок: Можете получить по завершению задания Санта Клауса"/>
+  <key id="2ChristmasDesc2" value="Материалы для украшения рождественской елки: Соберите достаточное количество рождественских носков для украшения рождественской елку."/>
+  <key id="2ChristmasDesc3" value="Рождественский подарок: После украшения рождественского дерева получите подарок."/>
+  <key id="2ChristmasDesc4" value="Рождественская елка: после того как полностью ее украсите, можете получить красочную рождественскую елку."/>
+  <key id="2ChristmasTree" value="Получите вашу украшенную рождественскую елку:"/>
+  
+  <key id="ChristmasHorse" value="Рождественское пони"/>
+  <key id="ChristmasHorse_info" value="В красном платке, в красных носочках, идет по белому снегу, очень красиво!"/>
+  <key id="ChristmasColorfulTree1" value="Рождественская елка"/>
+  <key id="ChristmasColorfulTree2" value="Рождественская елка благодарения"/>
+  
+  <key id="2ChristmasOrder1" value="Говорят что ваша ферма богата предметами, можете помочь мне подготовить подарки?"/>
+  <key id="2ChristmasOrder2" value="Ноебходимо: {0} часов"/>
+  <key id="2ChristmasOrder3" value="Санта Клаус раздает подарки"/>
+  <key id="2ChristmasOrder4" value="Санта Клаус отдыхает"/>
+  <key id="2ChristmasOrder5" value="До возвращения Санта Клауса: {0} ч {1} мин."/>
+  <key id="2ChristmasOrder6" value="Санта Клаус скоро вернется"/>
+  <key id="2ChristmasOrder8" value="Я хочу приготовить подарки:"/>
+  <key id="2ChristmasOrder9" value="Первые 5000 получат:"/>
+
+  <key id="TwoYearTitle1" value="Нам 2 года!"/>
+  <key id="TwoYearDesc1" value="Спасибо Вам за время проведенное вместе. Делаем вам отлично провести время во второй юбилей Happy Farm! Да начнется праздник."/>
+  <key id="TwoYearBtn1" value="Забрать юбилейный подарок!"/>
+  <key id="TwoYearBtn2" value="Открыть таинственный ящик с сокровищами."/>
+  <key id="TwoYearBtn3" value="Половину сувениров уже раздали"/>
+  <key id="TwoYearDesc2_1" value="Во время юбилея Happy Farm будет отправлять вам загадочных зверей. Он уже в поезде на пути сюда. Отправьте письмо чтобы запросить его. "/>
+  <key id="TwoYearDesc2_2" value="Замечание: получите письма из мастерской"/>
+  <key id="TwoYearDesc3" value="{0} дней  {1} часов"/>
+  <key id="TwoYearDesc4" value="Мы можем ускорить на  {0} часов за каждое используемое письмо&#10; "/>
+  <key id="TwoYearBtn4" value="Срочно"/>
+  <key id="TwoYearDesc5" value="Есть еще больше сундуков с сокровищами, но к ним нужны ключи чтобы открыть. Ключи спрятаны в в фруктовых деревьях или под грибами. Срубите их или можно получить их от друзей."/>
+  <key id="TwoYearDesc6" value="Замечание: вы должны подождать {0} часов после открытия загадочного сундука прежде чем открывать следующий."/>
+  <key id="TwoYearDesc7" value="Завершено"/>
+  
+  <key id="Envelope" value="Конверт"/>
+  <key id="Feather_Turkey" value="Перо"/>
+  <key id="Mask" value="Маска с перьями"/>
+  <key id="Fan" value="Веер с перьями"/>
+  <key id="Shakes_Dolphin" value="Дрожащий Дельфин"/>
+  <key id="Shakes_Aircraft" value="Дрожащий самолет"/>
+  <key id="Turkey_White" value="Бронзовая индейка"/>
+  <key id="Turkey_Gray" value="Индейка нигла"/>
+  <key id="Turkey_Black" value="Индейка Бетина"/>
+  <key id="Turkey_Red" value="Бопенг индейка "/>
+  <key id="Turkey_Color" value="Индейка Наледженси"/>
+  <key id="SilveryTurkey" value="Серебряная статуя (Индейка)"/>
+  <key id="TurkeyStatue" value="Статуя чести (Индейка)"/>
+  <key id="SilveryTurkey_desc" value="Украсьте Свою ферму"/>
+  <key id="TurkeyStatue_desc" value="Украсьте Свою ферму"/>
+  <key id="Turkey_White_info" value="Тело бронзового цвета, когда смотришь из далека, очень похож на статую!;"/>
+  <key id="Turkey_Gray_info" value=" Шерсть белоснежная как снег, огромный хвост феером~"/>
+  <key id="Turkey_Black_info" value="Бог дал ему черное тело, черную душу, но он использует это чтобы найти светлость..."/>
+  <key id="Turkey_Red_info" value="Он весь в праздничных цветах, от него так и светит новым годом!"/>
+  <key id="Turkey_Color_info" value="Радуга? Даже радуга не сможет описать его цвета? Такой красочный и красивый!"/>
+  
+  <key id="diaoyuinfo6" value="Нам 2 года!"/>
+</module>
+</root>

@@ -1,0 +1,33 @@
+
+BlackberryTree.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tu/BlackberryTree
+  rotate: false
+  xy: 251, 89
+  size: 65, 59
+  orig: 65, 65
+  offset: 0, 0
+  index: -1
+tu/BlackberryTree1
+  rotate: false
+  xy: 144, 43
+  size: 105, 105
+  orig: 110, 105
+  offset: 5, 0
+  index: -1
+tu/BlackberryTree2
+  rotate: false
+  xy: 2, 2
+  size: 140, 146
+  orig: 142, 147
+  offset: 2, 0
+  index: -1
+tu/BlackberryTree3
+  rotate: false
+  xy: 144, 15
+  size: 25, 26
+  orig: 25, 26
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,103 @@
+
+TutorialBuyChick.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Png/Chicken2_1
+  rotate: false
+  xy: 326, 102
+  size: 18, 42
+  orig: 18, 42
+  offset: 0, 0
+  index: -1
+Png/Chicken2_2
+  rotate: false
+  xy: 326, 146
+  size: 39, 27
+  orig: 39, 27
+  offset: 0, 0
+  index: -1
+Png/Chicken2_3
+  rotate: true
+  xy: 346, 114
+  size: 30, 15
+  orig: 30, 15
+  offset: 0, 0
+  index: -1
+Png/Hand
+  rotate: true
+  xy: 263, 10
+  size: 73, 68
+  orig: 73, 68
+  offset: 0, 0
+  index: -1
+Png/House1
+  rotate: false
+  xy: 183, 10
+  size: 78, 73
+  orig: 78, 78
+  offset: 0, 0
+  index: -1
+Png/House2
+  rotate: true
+  xy: 119, 3
+  size: 64, 59
+  orig: 66, 59
+  offset: 0, 0
+  index: -1
+Png/House3
+  rotate: true
+  xy: 2, 2
+  size: 60, 114
+  orig: 60, 114
+  offset: 0, 0
+  index: -1
+Png/House4
+  rotate: true
+  xy: 183, 130
+  size: 43, 141
+  orig: 43, 142
+  offset: 0, 0
+  index: -1
+Png/House5
+  rotate: false
+  xy: 212, 175
+  size: 165, 202
+  orig: 165, 202
+  offset: 0, 0
+  index: -1
+Png/House6
+  rotate: true
+  xy: 183, 85
+  size: 43, 141
+  orig: 43, 141
+  offset: 0, 0
+  index: -1
+Png/House7
+  rotate: false
+  xy: 119, 69
+  size: 62, 114
+  orig: 62, 114
+  offset: 0, 0
+  index: -1
+Png/Shadow
+  rotate: false
+  xy: 183, 180
+  size: 7, 3
+  orig: 9, 5
+  offset: 1, 1
+  index: -1
+Png/Shop
+  rotate: false
+  xy: 2, 64
+  size: 115, 119
+  orig: 115, 120
+  offset: 0, 0
+  index: -1
+Png/Store-panel2
+  rotate: false
+  xy: 2, 185
+  size: 208, 192
+  orig: 210, 192
+  offset: 1, 0
+  index: -1

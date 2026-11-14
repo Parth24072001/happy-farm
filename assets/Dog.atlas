@@ -1,0 +1,187 @@
+
+Dog.png
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+DogPng/Body1
+  rotate: false
+  xy: 121, 48
+  size: 27, 28
+  orig: 27, 28
+  offset: 0, 0
+  index: -1
+DogPng/Body2
+  rotate: false
+  xy: 202, 51
+  size: 26, 25
+  orig: 26, 25
+  offset: 0, 0
+  index: -1
+DogPng/Body3
+  rotate: false
+  xy: 47, 42
+  size: 41, 34
+  orig: 41, 34
+  offset: 0, 0
+  index: -1
+DogPng/ClawB
+  rotate: false
+  xy: 22, 4
+  size: 18, 11
+  orig: 18, 11
+  offset: 0, 0
+  index: -1
+DogPng/ClawF
+  rotate: false
+  xy: 2, 3
+  size: 18, 12
+  orig: 18, 12
+  offset: 0, 0
+  index: -1
+DogPng/Ear1
+  rotate: false
+  xy: 90, 2
+  size: 8, 17
+  orig: 8, 17
+  offset: 0, 0
+  index: -1
+DogPng/Ear2
+  rotate: false
+  xy: 165, 23
+  size: 9, 18
+  orig: 9, 18
+  offset: 0, 0
+  index: -1
+DogPng/Eye1
+  rotate: false
+  xy: 143, 3
+  size: 16, 12
+  orig: 16, 12
+  offset: 0, 0
+  index: -1
+DogPng/Eye2
+  rotate: false
+  xy: 177, 31
+  size: 16, 12
+  orig: 16, 12
+  offset: 0, 0
+  index: -1
+DogPng/Eye3
+  rotate: false
+  xy: 176, 17
+  size: 16, 12
+  orig: 16, 12
+  offset: 0, 0
+  index: -1
+DogPng/Eye4
+  rotate: false
+  xy: 161, 3
+  size: 16, 12
+  orig: 16, 12
+  offset: 0, 0
+  index: -1
+DogPng/Food
+  rotate: false
+  xy: 2, 17
+  size: 43, 59
+  orig: 43, 59
+  offset: 0, 0
+  index: -1
+DogPng/Food2
+  rotate: false
+  xy: 69, 7
+  size: 19, 33
+  orig: 19, 33
+  offset: 0, 0
+  index: -1
+DogPng/Head
+  rotate: false
+  xy: 90, 46
+  size: 29, 30
+  orig: 29, 30
+  offset: 0, 0
+  index: -1
+DogPng/LegLB
+  rotate: false
+  xy: 109, 23
+  size: 10, 21
+  orig: 10, 21
+  offset: 0, 0
+  index: -1
+DogPng/LegLF
+  rotate: false
+  xy: 153, 20
+  size: 10, 21
+  orig: 10, 21
+  offset: 0, 0
+  index: -1
+DogPng/LegMB
+  rotate: false
+  xy: 42, 4
+  size: 16, 9
+  orig: 16, 9
+  offset: 0, 0
+  index: -1
+DogPng/LegUB
+  rotate: false
+  xy: 90, 21
+  size: 17, 23
+  orig: 17, 23
+  offset: 0, 0
+  index: -1
+DogPng/LegUF
+  rotate: false
+  xy: 47, 15
+  size: 20, 25
+  orig: 20, 25
+  offset: 0, 0
+  index: -1
+DogPng/Mouth
+  rotate: false
+  xy: 202, 6
+  size: 18, 43
+  orig: 18, 43
+  offset: 0, 0
+  index: -1
+DogPng/Neck
+  rotate: false
+  xy: 150, 43
+  size: 25, 33
+  orig: 25, 33
+  offset: 0, 0
+  index: -1
+DogPng/Nose
+  rotate: false
+  xy: 121, 2
+  size: 20, 44
+  orig: 20, 44
+  offset: 0, 0
+  index: -1
+DogPng/Shadow
+  rotate: false
+  xy: 179, 11
+  size: 10, 4
+  orig: 10, 4
+  offset: 0, 0
+  index: -1
+DogPng/Tail
+  rotate: false
+  xy: 177, 45
+  size: 23, 31
+  orig: 23, 31
+  offset: 0, 0
+  index: -1
+DogPng/Tongue
+  rotate: false
+  xy: 109, 6
+  size: 10, 15
+  orig: 10, 15
+  offset: 0, 0
+  index: -1
+DogPng/Tongue2
+  rotate: false
+  xy: 143, 17
+  size: 8, 24
+  orig: 8, 24
+  offset: 0, 0
+  index: -1

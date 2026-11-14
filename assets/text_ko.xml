@@ -1,0 +1,2528 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root locale="text_ko" revision="1">
+<module name="All">
+  <key id="gameName" value="해피팜"/>
+  <key id="workshopIsFull" value="생산대열이 가득 찼습니다."/>
+  <key id="workshopRipeFull" value="최대치에 도달했습니다. 우선 수확하십시오."/>
+  <key id="energyTooltip" value="{0}/{1}"/>
+  <key id="levelTooltip" value="{0}/{1}"/>
+  <key id="coinTooltip" value="골드:{0}"/>
+  <key id="essenceTooltip" value="음식:{0}"/>
+  <key id="zoomInTooltip" value="확대"/>
+  <key id="zoomOutTooltip" value="축소"/>
+  <key id="fullscreenTooltip" value="풀 스크린"/>
+  <key id="settingsTooltip" value="설정"/>
+  <key id="musicTooltip" value="음악"/>
+  <key id="soundTooltip" value="사운드"/>
+  <key id="populationText" value="{0}/{1}"/>
+  <key id="points" value="다이아몬드"/>
+  <key id="coin" value="골드"/>
+  <key id="Farm" value="밭"/>
+  <key id="CowHouse" value="외양간"/>
+  <key id="ChickHouse" value="닭우리"/>
+  <key id="PigHouse" value="돼지우리"/>
+  <key id="SheepHouse" value="양 우리"/>
+  <key id="GoatHouse" value="염소 우리"/>
+  <key id="SwanHouse" value="백조 호수"/>
+  <key id="FeedMill" value="사료기계"/>
+  <key id="Bakery" value="빵기계"/>
+  <key id="Dairy" value="우유제품공장"/>
+  <key id="SugarMill" value="사탕제조기계"/>
+  <key id="PopcornPot" value="팝콘기계"/>
+  <key id="BBQGrill" value="바베큐기"/>
+  <key id="PieOven" value="가공기 보내기"/>
+  <key id="Loom" value="방직기"/>
+  <key id="Ore" value="광산동굴"/>
+  <key id="CakeOven" value="케익기계"/>
+  <key id="PerfumeMaker" value="향수기계"/>
+  <key id="Smelter" value="광석기계"/>
+  <key id="BeerMaker" value="맥주기계"/>
+  <key id="CandyMaker" value="사탕기계"/>
+  <key id="GreenHaystack" value="초록풀 더미"/>
+  <key id="Box" value="상자"/>
+  <key id="YellowHaystack" value="노랑풀 더미"/>
+  <key id="Garden" value="꽃밭"/>
+  <key id="Scarecrow" value="허수아비"/>
+  <key id="Bucket" value="술통"/>
+  <key id="StoreRoad" value="자갈길"/>
+  <key id="Wheelbarrow" value="수레"/>
+  <key id="Cactus" value="선인장"/>
+  <key id="StoreWall" value="돌담벽"/>
+  <key id="StoreWallRight" value="돌담벽"/>
+  <key id="StreetLamp" value="가로등"/>
+  <key id="FountainPool" value="분수"/>
+  <key id="FlowerPot" value="화분"/>
+  <key id="BambooFence" value="풀숲"/>
+  <key id="BambooFenceRight" value="풀숲"/>
+  <key id="FreshHay" value="건초"/>
+  <key id="Pavilion" value="정자"/>
+  <key id="Bench" value="벤치"/>
+  <key id="Sunflower" value="해바라기"/>
+  <key id="Streetlight" value="옛날식 등"/>
+  <key id="BirdNest" value="새둥지"/>
+  <key id="WheelbarrowFlower" value="꽃수레"/>
+  <key id="Cow" value="젖소"/>
+  <key id="Chick" value="암닭"/>
+  <key id="Pig" value="돼지"/>
+  <key id="Sheep" value="양"/>
+  <key id="Goat" value="염소"/>
+  <key id="Swan" value="백조"/>
+  <key id="cowfood" value="소사료"/>
+  <key id="chickfood" value="닭사료"/>
+  <key id="pigfood" value="돼지사료"/>
+  <key id="sheepfood" value="양사료"/>
+  <key id="goatfood" value="염소사료"/>
+  <key id="swanfood" value="백조사료"/>
+  <key id="egg" value="계란"/>
+  <key id="milk" value="우유"/>
+  <key id="GoatMilk" value="염소우유"/>
+  <key id="feather" value="백조깃털"/>
+  <key id="bacon" value="베이컨"/>
+  <key id="wool" value="양털"/>
+  <key id="Bread" value="빵"/>
+  <key id="Cream" value="생크림"/>
+  <key id="Tortillas" value="옥수수빵"/>
+  <key id="Cookies" value="쿠키"/>
+  <key id="BrownSugar" value="흑설탕"/>
+  <key id="WhiteSugar" value="백설탕"/>
+  <key id="Syrup" value="시럽"/>
+  <key id="CarrotPie" value="당근파이"/>
+  <key id="PumpkinPie" value="호박파이"/>
+  <key id="BaconPie" value="베이컨파이"/>
+  <key id="ApplePie" value="애플파이"/>
+  <key id="GoatPie" value="염소우유치즈파이"/>
+  <key id="Hamburger" value="햄버거"/>
+  <key id="Pizza" value="전"/>
+  <key id="BaconEgg" value="베이컨계란"/>
+  <key id="Popcorn" value="팝콘"/>
+  <key id="ButterPopcorn" value="버터팝콘"/>
+  <key id="Butter" value="버터"/>
+  <key id="Cheese" value="치즈"/>
+  <key id="GoatCheese" value="염소우유치즈"/>
+  <key id="Sweater" value="흰 스웨터"/>
+  <key id="BlueWoollyHat" value="파란털모자"/>
+  <key id="BlueSweater" value="파란 스웨터"/>
+  <key id="Gloves" value="장갑"/>
+  <key id="Scarf" value="목수건"/>
+  <key id="CarrotCake" value="당근 케이크"/>
+  <key id="CreamCake" value="크림 케이크"/>
+  <key id="CherryCake" value="체리 케이크"/>
+  <key id="CheeseCake" value="치즈 케이크"/>
+  <key id="RosePerfume" value="장미 향수"/>
+  <key id="SilverBar" value="은괴"/>
+  <key id="GoldBar" value="금괴"/>
+  <key id="PlatinumBar" value="백금괴"/>
+  <key id="SilverOre" value="은광석"/>
+  <key id="GoldOre" value="금광석"/>
+  <key id="PlatinumOre" value="백금광석"/>
+  <key id="Beer" value="맥주"/>
+  <key id="BakedTomato" value="구운 토마토"/>
+  <key id="ChilliPopcorn" value="고추 팝콘"/>
+  <key id="Caramel" value="우유사탕"/>
+  <key id="Sugus" value="스위스사탕"/>
+  <key id="RainbowCandy" value="무지개사탕"/>
+  <key id="Wheat" value="보리"/>
+  <key id="Corn" value="옥수수"/>
+  <key id="Carrot" value="당근"/>
+  <key id="Soybean" value="완두콩"/>
+  <key id="Cane" value="사탕수수"/>
+  <key id="Lavender" value="라벤더"/>
+  <key id="Pumpkin" value="호박"/>
+  <key id="Rose" value="장미"/>
+  <key id="Lupulus" value="홉"/>
+  <key id="Capsicum" value="고추"/>
+  <key id="Tomato" value="토마토"/>
+  <key id="Apple" value="사과"/>
+  <key id="Raspberry" value="복분자"/>
+  <key id="Cherry" value="앵두나무"/>
+  <key id="Blackberry" value="블랙베리"/>
+  <key id="AppleTree" value="사과 나무"/>
+  <key id="RaspberryTree" value="복분자나무"/>
+  <key id="CherryTree" value="앵두나무"/>
+  <key id="BlackberryTree" value="블랙베리나무"/>
+  <key id="CocoaTree" value="코코아나무"/>
+  <key id="Farm_desc" value="농작물심기"/>
+  <key id="CowHouse_desc" value="젖소 5마리를 키울수 있습니다."/>
+  <key id="ChickHouse_desc" value="닭 6마리를 키울수 있습니다."/>
+  <key id="PigHouse_desc" value="돼지 5마리를 키울수 있습니다."/>
+  <key id="SheepHouse_desc" value="양 5마리를 키울수 있습니다"/>
+  <key id="GoatHouse_desc" value="염소 4마리를 키울 수 있습니다."/>
+  <key id="cowfood_desc" value="젖소 먹이주기"/>
+  <key id="chickfood_desc" value="암닭 먹이주기"/>
+  <key id="FeedMill_desc" value="동물사료 생산하기"/>
+  <key id="Bakery_desc" value="구운제품"/>
+  <key id="Dairy_desc" value="우유제품 생산하기"/>
+  <key id="SugarMill_desc" value="사탕 생산하기"/>
+  <key id="PopcornPot_desc" value="팝콘 만들기"/>
+  <key id="BBQGrill_desc" value="음식 굽기"/>
+  <key id="PieOven_desc" value="파이 굽기"/>
+  <key id="Loom_desc" value="옷 뜨기"/>
+  <key id="CakeOven_desc" value="케이크 굽기"/>
+  <key id="PerfumeMaker_desc" value="향수 생산하기"/>
+  <key id="Smelter_desc" value="광석 생산하기"/>
+  <key id="BeerMaker_desc" value="맥주 생산하기"/>
+  <key id="CandyMaker_desc" value="사탕 생산하기"/>
+  <key id="Bench_desc" value="당신의 농장을 꾸밉니다."/>
+  <key id="Cow_desc" value="우유/1시간"/>
+  <key id="Chick_desc" value="계란/20분"/>
+  <key id="Pig_desc" value="베이컨/4시간"/>
+  <key id="Sheep_desc" value="양털/6시간"/>
+  <key id="Goat_desc" value="산양젖/8시간"/>
+  <key id="Bread_desc" value="판매가능"/>
+  <key id="Cream_desc" value="판매가능"/>
+  <key id="AppleTree_desc" value="3번 수집할 수 있습니다."/>
+  <key id="GrapeTree_desc" value="3번 수집할 수 있습니다."/>
+  <key id="RaspberryTree_desc" value="3번 수집할 수 있습니다."/>
+  <key id="CherryTree_desc" value="3번 수집할 수 있습니다."/>
+  <key id="BlackberryTree_desc" value="3번 수집할 수 있습니다."/>
+  <key id="CocoaTree_desc" value="3번 수집할 수 있습니다."/>
+  <key id="nail" value="압정"/>
+  <key id="screw" value="작은 나사"/>
+  <key id="plank" value="널판지"/>
+  <key id="wood" value="목재"/>
+  <key id="bolt" value="큰 나사"/>
+  <key id="tape" value="테이프"/>
+  <key id="axe" value="도끼"/>
+  <key id="saw" value="톱"/>
+  <key id="explosive" value="화약"/>
+  <key id="bomb" value="폭탄"/>
+  <key id="shovel" value="삽"/>
+  <key id="SeedStorage" value="양식창고"/>
+  <key id="MaterialStorage" value="화물창고"/>
+  <key id="crop" value="농작물"/>
+  <key id="facebook-CONNECT" value="페이스북에 연결하기"/>
+  <key id="CHANGE FARM NAME" value="농장 이름 바꾸기"/>
+  <key id="HELP AND FEEDBACK" value="도움말"/>
+  <key id="setting" value="설정"/>
+  <key id="About" value="about"/>
+  <key id="Language" value="언어 선택하기"/>
+  <key id="AboutContent" value="저작권자:ELEX\n  개발자:Higame팀"/>
+  <key id="friends" value="친구"/>
+  <key id="follows" value="팔로워"/>
+  <key id="Follow Count" value="팔로워 수"/>
+  <key id="Here you will find people following you!" value="당신을 팔로잉 하는 사람들 입니다!"/>
+  <key id="marketPopupCreateTip" value="상품 추가"/>
+  <key id="marketPopupPriceTip" value="가격"/>
+  <key id="marketPopupNewsButton" value="추가"/>
+  <key id="marketPopupAd" value="광고 내보내기:3시간"/>
+  <key id="marketPopupAdCool" value="무료 광고 개방:"/>
+  <key id="marketPopupNewsTip" value="신문에 광고 내보내기"/>
+  <key id="marketTradeInfoTitle" value="편집"/>
+  <key id="Sold" value="매출"/>
+  <key id="levelNotEnough" value="필요레벨{0}"/>
+  <key id="openLevel" value="{0}레벨이 되여야만 해당 기능이 열립니다."/>
+  <key id="exp" value="경험치"/>
+  <key id="levelUp" value="업그레이드"/>
+  <key id="levelUpInfo" value="{0}레벨에 도달하셨습니다. 축하드립니다!"/>
+  <key id="levelUpUnlock" value="다음 보상를 획득하였습니다"/>
+  <key id="comingSoon" value="곧 열립니다~"/>
+  <key id="energyall" value="에너지 충천하기"/>
+  <key id="achievement1" value="계란이 제일 맛있어~"/>
+  <key id="achievement2" value="우유 마시기를 좋아해요!"/>
+  <key id="achievement3" value="주문의 달인"/>
+  <key id="achievement4" value="닭 기르기를 좋아해요."/>
+  <key id="achievement5" value="소 기르기를 좋아해요."/>
+  <key id="achievement6" value="보리 전문가 입니다."/>
+  <key id="achievement7" value="옥수수폭탄"/>
+  <key id="achievement8" value="나는 무우머리를 하고 있어요~"/>
+  <key id="achievement9" value="빵은 만들어 질거에요"/>
+  <key id="achievement10" value="크림이 너무 맛있어요!"/>
+  <key id="achievement11" value="농장 전체"/>
+  <key id="achievement12" value="다정한 농장주인"/>
+  <key id="achievement13" value="상인"/>
+  <key id="achievement14" value="다정한 농장친구들"/>
+  <key id="achievement15" value="아주 많은 계란"/>
+  <key id="achievement16" value="아주 많은 우유"/>
+  <key id="achievement17" value="아주 많은 베이컨"/>
+  <key id="achievement18" value="아주 많은 농작물"/>
+  <key id="collect_action" value="{0}를 {1}개 모으기"/>
+  <key id="make_action" value="{0}를 {1}개 만들기"/>
+  <key id="steal_action" value="{0}을 {1}개 수확하기"/>
+  <key id="order_action" value="주문을 {0}번 완성하기"/>
+  <key id="buyMachine_action" value="기계를 {0}대 만들기"/>
+  <key id="deal_action" value="찾아온 NPC와 거래 {0}번 완성하기"/>
+  <key id="earn_action" value="나의 시장에서 {0}골드 벌기"/>
+  <key id="own_action" value="{0}를 {1}개 보유하기"/>
+  <key id="completed" value="완성도: "/>
+  <key id="farm_score" value="주문 점수: "/>
+  <key id="get_reward" value="보너스 수령"/>
+  <key id="canReward" value="주문 보상을 획득할수 있게 되었습니다. 축하드립니다!"/>
+  <key id="building_click_collect" value="수집"/>
+  <key id="building_click_finish" value="즉시 완성"/>
+  <key id="building_click_move" value="이동"/>
+  <key id="building_click_upgrade" value="용량 늘리기"/>
+  <key id="skillBuySkillButton" value="구입"/>
+  <key id="levelUpButton" value="용량 늘리기"/>
+  <key id="guiBuildButton" value="구입/건축"/>
+  <key id="guiInviteFriendButton" value="친구 초대"/>
+  <key id="guiReturnhomeButton" value="집으로 돌아가기"/>
+  <key id="guiBagButton" value="배낭"/>
+  <key id="guiHandleButton" value="조작"/>
+  <key id="guiCancelButton" value="취소"/>
+  <key id="stopWorkButton" value="작업중지"/>
+  <key id="askForhelpButton" value="도움 요청하기"/>
+  <key id="finishButton" value="{0}필요합니다"/>
+  <key id="govermentUseMoneyButton" value="{0}사용하기"/>
+  <key id="govermentShareReminderButton" value="친구에게 알리기"/>
+  <key id="dontStopWorkButton" value="계속하세요"/>
+  <key id="StopBuildingWorkButton" value="생산중지"/>
+  <key id="finishConstructButton" value="바로 완성"/>
+  <key id="visitFriendButton" value="방문"/>
+  <key id="collectButton" value="수집"/>
+  <key id="need_resource" value="자원이 더 필요합니다."/>
+  <key id="need_resource_explain" value="친구한테 부탁하거나 직접 구입하기"/>
+  <key id="need_resource_dynic" value="친구한테 자랑하기"/>
+  <key id="need_resource_buy" value="소비{0}"/>
+  <key id="total" value="합계"/>
+  <key id="buyEnergyBtn" value="{energy}구입"/>
+  <key id="pillageBuff" value="건물의 생산량을 {0}%향상시킴"/>
+  <key id="chooseCardWin" value="아직 추첨기회가 1번 있습니다."/>
+  <key id="chooseCardLose" value="추첨기회가 0번 있습니다."/>
+  <key id="clickToCollectTip" value="클릭하여{1}을 {0}개 수확하기"/>
+  <key id="clickToMoveTip" value="클릭하여 이동"/>
+  <key id="clickToDestroyTip" value="클릭하여 부수기"/>
+  <key id="clickToPlantTip" value="클릭하여 농작물 심기"/>
+  <key id="clickToEsTip" value="클릭하여 {essence}생산하기"/>
+  <key id="clickToWoodTip" value="클릭하여 벌목 시작"/>
+  <key id="clickToGemTip" value="클릭하여 광석 생산하기"/>
+  <key id="clickToRepairTip" value="클릭하여 복구하기"/>
+  <key id="clickToSpeedupTip" value="클릭하여 즉시 완성하기"/>
+  <key id="clickToCleanupTip" value="클릭하여 마른 농작물 청소"/>
+  <key id="clickToSellTip" value="클릭하여 팔 아이템 선택"/>
+  <key id="clickToCleanTip" value="클릭하여 쓰레기 청소하기"/>
+  <key id="clickToStartProtectTip" value="클릭하여 보호시간을 시작하거나 연장하기"/>
+  <key id="moveOnfriendinvadeiconTip" value="협조 필요"/>
+  <key id="gohomeTip" value="집으로 돌아가기"/>
+  <key id="buildingNotReadyToClick" value="건물 건축중"/>
+  <key id="industryBuildingTips" value="클릭하여 더욱 많은 조작 획득하기"/>
+  <key id="clickToHelpbuildTip" value="클릭하여 건축 도와주기"/>
+  <key id="clickToHelpSpeedupTip" value="클릭하여 설명 빨리보기"/>
+  <key id="clickToHelpCollectTip" value="클릭하여 수확 도와주기"/>
+  <key id="clickToHelpReviveTip" value="클릭하여 부활 도와주기"/>
+  <key id="clickToHelpCleanTip" value="클릭하여 쓰레기 청소 도와주기"/>
+  <key id="marketPopupForSale" value="매출"/>
+  <key id="marketPopupForBuy" value="쇼핑 카트"/>
+  <key id="marketPopupRemove" value="제거"/>
+  <key id="marketPopupQuantity" value="개수"/>
+  <key id="marketPopupAddAll" value="전부추가"/>
+  <key id="marketPopupConfirm" value="확인"/>
+  <key id="marketPopupTotalCost" value="총 가격"/>
+  <key id="marketPopupMyItems" value="내 아이템"/>
+  <key id="marketPopupSelectItem" value="물건울 하나 선택하기"/>
+  <key id="mymarket" value="나의"/>
+  <key id="friendmarket" value="친구의"/>
+  <key id="marketPopupTitle" value=" 시장"/>
+  <key id="newShopPopupTitle" value="상점"/>
+  <key id="marketPopupSelectedButton" value="선택"/>
+  <key id="govermentPopupUnfinishTitle" value="건물 직원 모집하기"/>
+  <key id="expasionPopupBond" value="{0}레벨이 필요함"/>
+  <key id="PvePopupProgress" value="{0}/{1}"/>
+  <key id="buyAllUseMoney" value="{0}를 전부 구입"/>
+  <key id="close" value="닫기"/>
+  <key id="finished" value="완성"/>
+  <key id="accept" value="접수"/>
+  <key id="islandDetail" value="디테일"/>
+  <key id="continue" value="계속"/>
+  <key id="move" value="이동"/>
+  <key id="clear" value="삭제"/>
+  <key id="cancel" value="취소"/>
+  <key id="ok" value="확인"/>
+  <key id="and" value="AND"/>
+  <key id="requireExitGame" value="로그아웃 하십니까?"/>
+  <key id="next" value="다음"/>
+  <key id="select" value="선택"/>
+  <key id="invite" value="초대"/>
+  <key id="inviteTooltip" value="친구 초대"/>
+  <key id="friend" value="친구"/>
+  <key id="back" value="뒤로"/>
+  <key id="ask_help" value="친구의 도움"/>
+  <key id="buy" value="상점"/>
+  <key id="packTitle" value="배낭"/>
+  <key id="not_placeable" value="배치 불가"/>
+  <key id="loading" value="로딩중 입니다, 잠시만 기다려 주세요..."/>
+  <key id="access_waring" value="유저가 가득찼습니다!"/>
+  <key id="defensingHours" value="+6시간"/>
+  <key id="canNotHelpToday" value="오늘은 더 도와줄수 없습니다."/>
+  <key id="buildingStatusGetting" value="포획중"/>
+  <key id="buildingStatusHarvesting" value="수확중"/>
+  <key id="buildingStatusClearing" value="작업중"/>
+  <key id="buildingStatusPouring" value="건축중"/>
+  <key id="buildingStatusFinishing" value="건축마무리중"/>
+  <key id="buildingStatusProducting" value="준비완료"/>
+  <key id="helpStatusbuild" value="건축중"/>
+  <key id="helpStatusspeedup" value="가속중"/>
+  <key id="helpStatusharvest" value="수확중"/>
+  <key id="helpStatusrevive" value="급수중"/>
+  <key id="helpStatusclean" value="청소중"/>
+  <key id="friendPanelVisitText" value="클릭하여 방문하기"/>
+  <key id="produce" value="생산"/>
+  <key id="produceing" value="생산중"/>
+  <key id="producePannelProduceTime" value="생산시간"/>
+  <key id="petProducePannelResource" value="자원소모"/>
+  <key id="industryProducePannelResource" value="투자"/>
+  <key id="industryProducePannelProduce" value="수입"/>
+  <key id="timeSencond" value="초"/>
+  <key id="timeMinute" value="분"/>
+  <key id="timeHour" value="시간"/>
+  <key id="timeDay" value="일"/>
+  <key id="default" value="확인"/>
+  <key id="reward" value="보상"/>
+  <key id="server_error" value="네트워크 오류! 게임을 새로고침 해주십시오."/>
+  <key id="needNewVersions" value="버전이 너무 낮습니다. 게임을 업데이트 해주십시오."/>
+  <key id="refresh_game" value="새로고침 해주십시오"/>
+  <key id="getfromfriend" value="친구에게 부탁하기"/>
+  <key id="buyformoney" value="소비"/>
+  <key id="extendButton" value="개척"/>
+  <key id="buyforresource" value="구입"/>
+  <key id="unLockformoney" value="열기에 소모"/>
+  <key id="requires" value="필요"/>
+  <key id="population" value="인구"/>
+  <key id="requiresLevel" value="필요한레벨:"/>
+  <key id="ownCount" value="보유:"/>
+  <key id="discardConfirm" value="{0}를 버립니까? 환불은 없습니다~."/>
+  <key id="discard" value="버리기"/>
+  <key id="buyMineConfirm" value="광굴에서는 화약, 폭탄과 삽으로 광석을 채굴할수 있습니다. 광굴을 열려면 26000골드가 필요합니다."/>
+  <key id="unlockTrainConfirm" value="작은 기차로 많은 이익을 볼수있습니다. 지금 바로 기차를 고쳐볼까요? 16000골드가 필요합니다."/>
+  <key id="giveUpTrainOrder" value="이번 기차 주문을 취소하시겠습니까?"/>
+  <key id="needToRepairTrain" value="기차를 고치면 정류장을 사용할수 있습니다!"/>
+  <key id="nextTrainOrder" value="다음 기차 주문"/>
+  <key id="TrainLeave" value="기차가 떠났어요"/>
+  <key id="TrainRepair" value="고치기"/>
+  <key id="AskForHelp" value="도움 요청하기"/>
+  <key id="GetNow" value="바로 획득"/>
+  <key id="LoadCargo" value="화물 싣기"/>
+  <key id="CompleteOrder" value="보상 완료"/>
+  <key id="startGrub" value="광굴 열기"/>
+  <key id="requiresBuildingLevel" value="{0}레벨의 {1}가 필요함"/>
+  <key id="maxLevelError" value="최고레벨에 도달하였습니다."/>
+  <key id="hasBeenBuilded" value="이미 건설하였습니다"/>
+  <key id="requiresOwn" value="필요한것:"/>
+  <key id="place" value="배치"/>
+  <key id="allalreayplaced" value="전부 배치완료"/>
+  <key id="mei" value="매"/>
+  <key id="needmore" value="더욱 많은 $$가 필요함"/>
+  <key id="require_explain" value="더욱 많은 $$가 필요합니다. 친구에게 부탁하거나 {points}구입을 통해 구입하세요."/>
+  <key id="askforfriend" value="친구에게 부탁하기"/>
+  <key id="requesttofriend" value="친구의 도움"/>
+  <key id="buyForSomeMoney" value="{0}"/>
+  <key id="buySomeResource" value="{0}의 {1}을 구입"/>
+  <key id="moneyNotEnoughTips" value="{points}가 부족합니다. {points}를 구입해주십시오."/>
+  <key id="finishedQuest" value="목표 달성!"/>
+  <key id="addPet" value="새로추가"/>
+  <key id="max_energy_tips" value="최대{energy}을 초과하였습니다."/>
+  <key id="build" value="상점"/>
+  <key id="orderBuild" value="주문서"/>
+  <key id="achievements" value="주문"/>
+  <key id="friendReq" value="친구신청"/>
+  <key id="myGameUid" value="당신의 게임아이디:{0}"/>
+  <key id="friendUid" value="친구의 게임아이디:"/>
+  <key id="friAlready" value="상대방은 이미 당신의 친구입니다"/>
+  <key id="agree" value="접수"/>
+  <key id="refuse" value="거절"/>
+  <key id="addFriendSuccess" value="친구신청을 보냈습니다"/>
+  <key id="addFriendfail" value="해당 친구 아이디를 찾을수 없습니다."/>
+  <key id="addFriend" value="친구 추가"/>
+  <key id="MyFarm" value="나의 농장"/>
+  <key id="noAdvertisement" value="업데이트 내용이 없습니다. 잠시후에 다시 확인하세요."/>
+  <key id="buildSheetText_0" value="밭/외양간"/>
+  <key id="buildSheetText_1" value="씨앗/어린동물"/>
+  <key id="buildSheetText_2" value="창고/가공기계"/>
+  <key id="buildSheetText_3" value="과일나무"/>
+  <key id="buildSheetText_4" value="장식"/>
+  <key id="bagsheet_1" value="건물"/>
+  <key id="bagsheet_2" value="장식"/>
+  <key id="bagsheet_6" value="광석"/>
+  <key id="bagsheet_7" value="재료"/>
+  <key id="bagsheet_8" value="배낭"/>
+  <key id="bonusCoinText" value="보상:+{0}{coin}！"/>
+  <key id="cleanupText" value="{0}을 치워{1}{coin}을 획득할 수 있습니다"/>
+  <key id="buycash" value="남은 {points}로는 구입하기에 부족합니다. 충전할까요?"/>
+  <key id="friendGiftTitle" value="선물"/>
+  <key id="friendGiftInfo" value="다음 선물을 받으셨습니다."/>
+  <key id="quest_remind" value="순조롭게 진행중!"/>
+  <key id="quest_get" value="새로운 미션"/>
+  <key id="expansion_info" value="클릭하여 확장"/>
+  <key id="battleMapInition" value="준비중"/>
+  <key id="gohome" value="농장으로 돌아가기"/>
+  <key id="Paycash" value="{0}{points}지불하기"/>
+  <key id="Paycash1" value="물자를 보충하는데 {0}소모함"/>
+  <key id="ArenaTime" value="수령시간"/>
+  <key id="TheArenaRewards" value="랭킹보상"/>
+  <key id="CurrentRank" value="현재랭킹"/>
+  <key id="ArenaTop" value="랭킹"/>
+  <key id="Level" value="레벨"/>
+  <key id="ArenaStart" value="도전"/>
+  <key id="UnitConfiguration_1" value="Setting 저장하기"/>
+  <key id="ArenaStart2" value="더 많은 기회"/>
+  <key id="ArenaStart3" value="시간 단축"/>
+  <key id="Name" value="유저이름"/>
+  <key id="Receive" value="수령"/>
+  <key id="Received" value="수령완료"/>
+  <key id="Page up" value="뒤로"/>
+  <key id="Next page" value="다음"/>
+  <key id="exchange" value="교환"/>
+  <key id="TOPlevel" value="랭킹 20위이내"/>
+  <key id="logindays" value="{0}일째"/>
+  <key id="upgradeToLevel" value="{0}레벨에 도달"/>
+  <key id="ReceiveSuc" value="수집 성공"/>
+  <key id="ActivityPay3" value="{0}{points}"/>
+  <key id="errorCode1201" value="레벨이 부족합니다."/>
+  <key id="errorCode1202" value="{coin} 이 부족합니다."/>
+  <key id="errorCode1203" value="{points}가 부족합니다."/>
+  <key id="errorCode1204" value="{energy}가 부족합니다."/>
+  <key id="errorCode1205" value="{essence}가 부족합니다."/>
+  <key id="errorCode1210" value="오늘 이미 수령하셨습니다."/>
+  <key id="errorCode1301" value="잠금해제 조건 미달"/>
+  <key id="errorCode1302" value="해당 건물수량이 최대치에 도달하였습니다."/>
+  <key id="errorCode1303" value="건물을 찾을수 없습니다."/>
+  <key id="errorCode1304" value="건물을 찾을수 없습니다."/>
+  <key id="errorCode1308" value="수확시간이 아직 되지 않았습니다."/>
+  <key id="errorCode1309" value="이미 생산하고 있습니다."/>
+  <key id="errorCode1311" value="제품을 찾을수 없습니다."/>
+  <key id="sell" value="매출"/>
+  <key id="sell_confirm" value="매출확인"/>
+  <key id="sell_coin" value="획득"/>
+  <key id="recharge" value="충전"/>
+  <key id="jinxu" value="필요량:"/>
+  <key id="xinshoutitle" value="초보 보너스"/>
+  <key id="shouchongtitle" value="첫 충전 보너스"/>
+  <key id="seedStorageFullInfo" value="양식창고가 가득찼습니다. 양식창고를 업그레이드 하면 용량을 늘일수 있습니다."/>
+  <key id="materialStorageFullInfo" value="화물창고가 가득찼습니다. 화물창고를 업그레이드 하면 용량을 늘일수 있습니다."/>
+  <key id="seedStorageMaxInfo" value="양식창고가 가득찼습니다. 양식창고를 정리 정돈한후 수확해 주십시오."/>
+  <key id="materialStorageMaxInfo" value="화물창고가 가득찼습니다. 화물창고를 정리 정돈한후 수확해 주십시오."/>
+  <key id="seedStorageFullToClick" value="양식창고가 가득찼습니다."/>
+  <key id="materialStorageFullToClick" value="화물창고가 가득찼습니다."/>
+  <key id="FoodNotEnoughTip" value="사료가 부족합니다. 먹일수 없습니다."/>
+  <key id="hungry" value="배고픔"/>
+  <key id="ready to collect" value="수확준비"/>
+  <key id="need expanded" value="확장이 필요합니다."/>
+  <key id="clickToPlantTip" value="드래그하여 심기"/>
+  <key id="empty" value="여가"/>
+  <key id="waiting" value="잠시만 기다려주세요..."/>
+  <key id="speedtext" value="즉시 완성"/>
+  <key id="cowfood" value="소여물"/>
+  <key id="days" value="일"/>
+  <key id="hours" value="시간"/>
+  <key id="minutes" value="분"/>
+  <key id="secondes" value="초"/>
+  <key id="coinNotEnough" value="골드가 부족합니다."/>
+  <key id="moneyNotEnough" value="다이아몬드가 부족합니다."/>
+  <key id="resourceNotEnough" value="자원이 부족합니다. 구입하여 계속 하실수 있습니다."/>
+  <key id="resourceIsLast" value="농작물이 하나밖에 남지 않았습니다. 생산하실것입니까?"/>
+  <key id="startAction" value="진행"/>
+  <key id="warn" value="경고"/>
+  <key id="resource not enough" value="{0}이 부족합니다."/>
+  <key id="not enough storage" value="창고 여가공간이 부족합니다."/>
+  <key id="storageCapacity" value="창고용량:{0}/{1}"/>
+  <key id="increase_storage_to" value="용량을 {0}로 확장"/>
+  <key id="cashChestAction" value="보물함 열기"/>
+  <key id="locked" value="잠금완료!"/>
+  <key id="lockedAction" value="찾으신 미스테리 보물함이 잠겨져있습니다. 다이아몬드로 열수 있습니다."/>
+  <key id="onStartPay" value="지불중..."/>
+  <key id="onCheckingPay" value="지불검증..."/>
+  <key id="recharge_title_coin" value="골드 구매"/>
+  <key id="recharge_coin0" value="골드 한줌"/>
+  <key id="recharge_coin1" value="골드 한팩"/>
+  <key id="recharge_coin2" value="골드 한주머니"/>
+  <key id="recharge_coin3" value="골드 한통"/>
+  <key id="recharge_coin4" value="골드 한궤짝"/>
+  <key id="recharge_coin5" value="골드 한박스"/>
+  <key id="recharge_title_cash" value="다이아몬드 구매"/>
+  <key id="recharge_cash0" value="다이아몬드 한줌"/>
+  <key id="recharge_cash1" value="다이아몬드 한팩"/>
+  <key id="recharge_cash2" value="다이아몬드 한주머니"/>
+  <key id="recharge_cash3" value="다이아몬드 한통"/>
+  <key id="recharge_cash4" value="다이아몬드 한궤짝"/>
+  <key id="recharge_cash5" value="다이아몬드 한박스"/>
+  <key id="order_waitTime" value="잠시만 기다려주세요..."/>
+  <key id="order_waitInfo" value="지금은 주문을 접수할 수 없습니다.기다리시거나 즉시완성하기를 해주세요."/>
+  <key id="g_order_title" value="재료를 구입하고 싶어요"/>
+  <key id="g_order_info" value="현재 보유량:"/>
+  <key id="g_order_yes" value="여기 있습니다"/>
+  <key id="g_order_no" value="죄송해요 드릴수 없어요"/>
+  <key id="g_order_wait" value="나중에 다시 오세요"/>
+  <key id="peddlersBeginInfoText" value="저는 톰이에요,저는 가장빠른 속도로 가장 저렴하게 당신이 원하는 모든 물건을 찾아올수 있어요.저의 서비스를 체험해 보시겠습니까?"/>
+  <key id="peddlersBeginBtnText" value="한번 사용해 보기"/>
+  <key id="peddlersBackInfoText" value="이것들 모두 제가 찾아온 물건들이에요.어느것을 원하세요?"/>
+  <key id="peddlersBackCntText" value="남은 사용시간:{0}"/>
+  <key id="peddlersBackBtntext" value="선택안함"/>
+  <key id="peddlersBuyTimesInfoText" value="다시 저를 찾아주실 겁니까?"/>
+  <key id="peddlersBuyTimesbuyCellText" value="{0}일"/>
+  <key id="peddlersBuyTimesThankCellText" value="아니요, 감사합니다"/>
+  <key id="peddlersChooseTitleText" value="무엇을 찾아드릴가요?"/>
+  <key id="peddlersChooseBtnText" value="찾기"/>
+  <key id="peddlersRestInfoText" value="Zzz...휴식이 필요해요..."/>
+  <key id="peddlersRestTimeText" value="다음 사용시간:{0}"/>
+  <key id="notFriend" value="해당 유저와 아직 친구가 아닙니다. 친구로 추가하세요!"/>
+  <key id="energyNotEnough" value="체력이 부족하네요"/>
+  <key id="cantThief" value="얼마 남지 않았어요, 조금만 남겨주실래요~"/>
+  <key id="stateNot" value="이미 여러번 다른분들이 가져가 더는 가져갈 수 없어요."/>
+  <key id="thiefLevel" value="{0}레벨에 도달해야 물건을 가져갈수 있습니다. 어서 업그레이드 하시죠!"/>
+  <key id="thiefTitle" value="유저정보"/>
+  <key id="thiefItemTitle" value="{0}의 농장"/>
+  <key id="thiefItemBtnTF" value="친구 농장으로"/>
+  <key id="thiefItemTimeTF" value="수확시간：{0}"/>
+  <key id="farmBeThief" value="논밭을 이미 수확하였어요."/>
+  <key id="patureBeThief" value="동물을 이미 수확하였어요."/>
+  <key id="subtext01" value="문의제출"/>
+  <key id="subtext02" value="알림: 게임에서 발생한 문제를 간략하게 입력하여 주시기 바랍니다. 저희가 최대한 빨리 확인하여 드리겠습니다. 감사합니다."/>
+  <key id="subtext03" value="문의유형"/>
+  <key id="subtext04" value="게임문의내용"/>
+  <key id="subtext05" value="메일"/>
+  <key id="subtext06" value="제출"/>
+  <key id="subtext07" value="여기에 문의 내용을 입력하세요."/>
+  <key id="subtext09" value="메일 주소의 형식이 정확하지 않습니다."/>
+  <key id="subtext10" value="내용을 입력하여 주세요."/>
+  <key id="inviteFriendTitle" value="친구 초대"/>
+  <key id="inviteFriendinfo1" value="어서 친구분들도 초대해오시죠! 많이 초대할수록 받을수 있는 보상도 더욱 많습니다."/>
+  <key id="inviteFriendinfo2" value="당신의 초대코드:"/>
+  <key id="inviteFriendinfo4" value="다음 방식으로 친구를 초대할수 있습니다."/>
+  <key id="friendRewardinfo1" value="조건"/>
+  <key id="friendRewardinfo2" value="초대자"/>
+  <key id="friendRewardinfo3" value="초대받은이"/>
+  <key id="friendRewardinfo4" value="성공적으로 친구를 {0}명 초대하기"/>
+  <key id="friendRewardinfo5" value="현재친구수 {0}"/>
+  <key id="deleteFriendConfirm" value="친구를 삭제합니까?"/>
+  <key id="cocAdInfo" value="전 세계를 뒤흔들 용의제국이 드디어 오늘 출시하였습니다! 제국의 왕의 휘황찬란함을 바로 느껴보시죠! 게임에 가입하면 농장 다이아몬드 10개를 드립니다"/>
+  <key id="rewardgain" value="보상을 수령하셨습니다. 축하드립니다!"/>
+  <key id="StartRoll" value="시작"/>
+  <key id="LotteryDrawAgain" value="다시 추첨하기"/>
+  <key id="maintenance" value="시스템 점검 중입니다,잠시만 기다려주세요..."/>
+  <key id="noChanceToGain" value="오늘의 기회를 전부 다 썼습니다. 내일 다시 오세요~"/>
+  <key id="evaluateInfo" value="해피팜에서 만나게되여 반갑습니다~저희에게 평가를 남겨주세요.당신의 지지는 저희에게 큰 힘이 됩니다. 고맙습니다!"/>
+  <key id="renameYourFarm" value="농장의 이름을 지어주세요"/>
+  <key id="unLockatlevel" value="{0}레벨 잠금해제"/>
+  <key id="codeActTitle" value="선물수령"/>
+  <key id="codeActinfo0" value="친구분께서 공유한 초대코드를 입력하여 아래 아이템을 획득합니다."/>
+  <key id="codeActinfo1" value="초대코드 입력:"/>
+  <key id="getReward" value="수령"/>
+  <key id="textError" value="파일유형이 정확하지 않습니다."/>
+  <key id="twiceToQuit" value="뒤로 버튼을 다시 한번 클릭하세요."/>
+  <key id="Ale" value="보리맥주"/>
+  <key id="Strawberry" value="딸기"/>
+  <key id="CitruslimonTree" value="레몬나무"/>
+  <key id="CitruslimonTree_desc" value="3번 수집하기"/>
+  <key id="IceCreamMaker" value="아이스크림기계"/>
+  <key id="IceCreamMaker_desc" value="아이스크림 생산하기"/>
+  <key id="Citruslimon" value="레몬"/>
+  <key id="VanillaIceCream" value="바닐라아이스크림"/>
+  <key id="LemonPopsicle" value="레몬 아이스크림"/>
+  <key id="StrawberryIceCream" value="딸기아이스크림"/>
+  <key id="LavenderPerfume" value="라벤드향수"/>
+  <key id="StrawberryCake" value="딸기 케익"/>
+  <key id="RaspberryBread" value="복분자빵"/>
+  <key id="BlackberryBread" value="블랙베리빵"/>
+  <key id="feedshop1" value="상품 판매 소식을 친구들에게 알려주세요~"/>
+  <key id="feedshop2" value="판매!"/>
+  <key id="feedshop3" value="어서 구경하러 오세요~여기서 당신의 물건을 판매하셔도 됩니다!"/>
+  <key id="invistFriendTitle" value="친구 초대"/>
+  <key id="invistFriend" value="초대"/>
+  <key id="InviteFriendTip" value="친구 한명을 추가할때마다 다이아몬드*1개 획득할 수 있습니다. 많이 초대할 수록 다이아몬드를 많이 받을 수 있습니다.50 다이아몬드에 일어나!"/>
+  <key id="FriendGameIDTip" value="친구 게임 아이디"/>
+  <key id="MyGameIDTip" value="나의 게임 아이디"/>
+  <key id="addFriendBtnText" value="친구 추가"/>
+  <key id="copyGameIDBtnText" value="아이디 복사하기"/>
+  <key id="getRewardBtnText" value="수령"/>
+  <key id="InviteMethodTip" value="아래 방법으로 친구를 초대할 수 있습니다."/>
+  <key id="copyGameID" value="전 해피팜을 플레이하고 있어요. 서로 도우면서 함께 플레이해요. 저의 게임 아이디는 {0} 입니다. 친구가 되어 주세요~"/>
+  <key id="agreeAddFriendTip" value="친구를 성공적으로 추가하여 획득한 보상: 다이아몬드  {0}"/>
+  <key id="inputFriendUidTip" value="정확한 친구아이디를 입력하세요."/>
+  <key id="giveRewardTip" value="축하해요~ 획득할 수 있는 보석수량 +1"/>
+  <key id="FriendListFullTip" value="친구목록이 꽉 찼습니다."/>
+  <key id="OldFriendTip" value="친구였던 분입니다. 다시 보석을 선물받으실수 없습니다."/>
+  <key id="BlackberryCake" value="블랙베리 케익"/>
+  <key id="visitingChest" value="친구를 방문하는 것 으로도 보물함을 열수 있습니다."/>
+  <key id="DailyDeal" value="할인판매"/>
+  <key id="Offers" value="20%-OFF"/>
+  <key id="BuyAtimes" value="1번만 구입할 수 있습니다."/>
+  <key id="Timeleft" value="남은 구입 시간"/>
+  <key id="msg0" value="해피팜에 대한 건의와 도움말을 보내주셔서 감사합니다.겸손히 받아들이고 더욱 좋은 게임을 만들도록 열심히 노력하겠습니다."/>
+  <key id="msg1" value="해피팜 고객서비스 연락처:"/>
+  <key id="msg2" value="페이스북 팬 페이지: https://www.facebook.com/pocketfarm.hd"/>
+  <key id="msg3" value="CS 메일주소: cs4happyfarm@gmail.com"/>
+  <key id="msg4" value="운영자 모집: http://tiny.cc/aa5y4w"/>
+  <key id="type" value="유형선택"/>
+  <key id="payment" value="결제문의"/>
+  <key id="report" value="버그제보"/>
+  <key id="comment" value="건의"/>
+  <key id="issues" value="기타문의"/>
+  <key id="GotoVisitFri" value="친구분이 당신의 농장으로 놀러왔네요, 뭘 하러 왔는지 가보시죠~"/>
+  <key id="AllCropRipe" value="농작물이 다 익었습니다. 수확할수 있습니다."/>
+  <key id="AllMachineProReady" value="기계로 만드는 제품들이 전부 생산완료 되였습니다. 농장으로 어서 가보시죠."/>
+  <key id="AllGoogsSelled" value="시장에 둔 물건들이 다 팔렸습니다. 농장으로 들어가 골드를 받으시죠."/>
+  <key id="ThreeDaysNoLogin" value="농장이 완전 수라장이 되였네요. 어서 정리하셔야 합니다."/>
+  <key id="AnimalProAllReady" value="{0}생산이 전부 완료되였습니다. 수확할수 있습니다."/>
+  <key id="callus" value="문의제출"/>
+  <key id="contact" value="저희들한테 연락하기"/>
+  <key id="TrainScoreTitle" value="포인트 랭킹"/>
+  <key id="TrainScoreFriR" value="친구 랭킹"/>
+  <key id="TrainScoreSevR" value="전체유저 랭킹"/>
+  <key id="TrainScoreInfo" value="일요일에 수령할수 있습니다."/>
+  <key id="TrainScoreInfo2" value="랭킹순위가 높을수록 좋은 보상이 나옵니다."/>
+  <key id="DogHouse" value="개집"/>
+  <key id="DogHouse_desc" value="강아지를 3마리 키울 수 있습니다."/>
+  <key id="CatHouse" value="고양이집"/>
+  <key id="CatHouse_desc" value="고양이를 3마리 키울수 있습니다."/>
+  <key id="Dog" value="사냥개"/>
+  <key id="Dog_desc" value="경험치를 획득할 수 있습니다."/>
+  <key id="Cat" value="얼룩 고양이"/>
+  <key id="Cat_desc" value="경험치를 획득할 수 있습니다."/>
+  <key id="TicketPopouTitle" value="교환권"/>
+  <key id="TicketPopouInfo" value="보물함을 열거나 특정 주문을 완성하면 교환권을 획득할 수 있습니다. 교환권으로 특수 아이템을 교환할 수 있습니다."/>
+  <key id="ticketNotEnough" value="교환권이 부족합니다."/>
+  <key id="SwanHouse_desc" value="백조 4마리를 키울 수 있습니다."/>
+  <key id="Swan_desc" value="백조 깃털/7시간"/>
+  <key id="Well" value="우물"/>
+  <key id="SaikaBank" value="땔감 더미"/>
+  <key id="SmallChair" value="벤치"/>
+  <key id="Bonfire" value="모닥불"/>
+  <key id="TelegraphPole" value="전봇대"/>
+  <key id="RedBrick" value="벽돌 벽"/>
+  <key id="RoundBed" value="원형 꽃밭"/>
+  <key id="HopGarden" value="맥주통 꽃밭"/>
+  <key id="WisteriaRoseFrame" value="자등덩굴"/>
+  <key id="CarrotJuice" value="당근 쥬스"/>
+  <key id="AppleJuice" value="애플쥬스"/>
+  <key id="CherryJuice" value="앵두 쥬스"/>
+  <key id="TomatoJuice" value="토마토 쥬스"/>
+  <key id="BerryJuice" value="베리쥬스"/>
+  <key id="GrapeJuice" value="와인"/>
+  <key id="GrapeLemonJuice" value="포도향수"/>
+  <key id="Grape" value="포도"/>
+  <key id="GrapeTree" value="포도덩굴"/>
+  <key id="FruitJuice" value="쥬스기계"/>
+  <key id="FruitJuice_desc" value="쥬스 만들기"/>
+  <key id="LoginAlready" value="계정이 다른 단말기에서 로그인되어 접속이 종료됩니다. 다시 접속하시겠어요?"/>
+  <key id="notFriendOfHe" value="당신은 아직 상대방의 친구가 아닙니다."/>
+  <key id="energNotEnough" value="에너지가 부족하여 원숭이를 쫓아낼 수 없습니다."/>
+  <key id="stealInfo" value="게임에 접속하지 않은 동안에 원숭이가 {0}을(를) 하나 훔쳐갔습니다."/>
+  <key id="Banana" value="바나나"/>
+  <key id="CageMaker_desc" value="우리 만들기"/>
+  <key id="Cage" value="우리"/>
+  <key id="CageMaker" value="제작실"/>
+  <key id="monkeyAimedTip" value="원숭이가 여기에서 놀고 있을 땐 작업을 진행할 수 없습니다."/>
+  <key id="monkeyLeftTime" value="도망가는데 남은 시간:"/>
+  <key id="stealInfoOnline" value="원숭이가 {0}을(를) 하나  훔치고 도망갔습니다."/>
+  <key id="Leaving" value="원숭이가 아이템을 훔치려 합니다. 게임에 접속하여 원숭이를 잡으세요!"/>
+  <key id="Coming" value="장난끼 많은 원숭이가 곧 농장에 찾아옵니다."/>
+  <key id="Mint" value="민트"/>
+  <key id="Mintgrass" value="민트 잎"/>
+  <key id="MintCream" value="민트 젤리"/>
+  <key id="MintCandy" value="민트 사탕"/>
+  <key id="Cocktail" value="칵데일"/>
+  <key id="Paycash" value="{0} {points}를 지불하시겠어요？"/>
+  <key id="TryIt" value="따라해보세요"/>
+  <key id="AddProducts" value="아이템 출시"/>
+  <key id="refresh_data" value="데이터 오류 발생! 시스템 자동 복구중입니다."/>
+  <key id="original" value="원래 가격"/>
+  <key id="current" value="현재 가격"/>
+  <key id="SpecialOffer" value="특별 할인"/>
+  <key id="discount" value="지금 구입하면 특별 할인을 받을 수 있습니다~"/>
+  <key id="BuyNow" value="바로 구입"/>
+  <key id="facebook-DISCONNECT" value="페이스북 로그아웃"/>
+  <key id="Potato" value="포테이토"/>
+  <key id="Coco" value="코코아"/>
+  <key id="CocoTree" value="코코아나무"/>
+  <key id="Chocolate" value="쵸콜렛"/>
+  <key id="ChocCream" value="쵸콜렛 아이스크림"/>
+  <key id="CheesePotato" value="치즈감자샐러드"/>
+  <key id="PotatoPie" value="포테이토파이"/>
+  <key id="DuoShi" value="토스트"/>
+  <key id="HelpDisc" value="도움 요청중인 친구를 확인할 수 있습니다."/>
+  <key id="enlargelayer_title" value="농장을 확장하세요"/>
+  <key id="enlargelayer_msg" value="아래 아이템을 모집하면 농장을 확장할 수 있습니다."/>
+  <key id="enlargelayer_confirm" value="확인"/>
+  <key id="enlargelayer_errormsg" value="아직 확장할수 없는 땅입니다. 기다려 주세요~"/>
+  <key id="BeenSold" value="이미 판매된 아이템입니다."/>
+  <key id="IDCopy" value="ID 복사 성공"/>
+  <key id="MailSend" value="메일 발송 성공! 응원해 주셔서 감사합니다."/>
+  <key id="seedStorageLevelup" value="양식창고 업그레이드 성공!"/>
+  <key id="materialStorageLevelup" value="창고 업그레이드 성공!"/>
+  <key id="followInfo" value="파트너가 되었습니다. 친구가 되려면 반드시 ID로 신청하여야 됩니다~"/>
+  <key id="surequitGame" value="데이터 저장중입니다. 나가시겠습니까?"/>
+  <key id="LevelLow" value="레벨 조건: 23레벨"/>
+  <key id="NotYet" value="확장할 수 없는 땅입니다."/>
+  <key id="ConnectText" value="연결"/>
+  <key id="ConnectedToFB" value="페이스북에 연결되었습니다."/>
+  <key id="ResourceDisc" value="재료 부족"/>
+  <key id="WantNow" value="지금 바로"/>
+  <key id="Tip" value="알림:"/>
+  <key id="LoadingMsg1" value="고양이는 우유를 마십니다~"/>
+  <key id="LoadingMsg2" value="닭의 생산속도는 아주 빨라요~ 많은 닭사료를 준비하세요!"/>
+  <key id="LoadingMsg3" value="다람쥐의 먹이는 딸기입니다."/>
+  <key id="LoadingMsg4" value="강아지는 베이컨을 즐겨 먹습니다."/>
+  <key id="LoadingMsg5" value="원숭이를 쫓아내는데 체력이 2포인트 소요됩니다."/>
+  <key id="LoadingMsg6" value="원숭이를 잡으면 바나나를 획득할 수 있어요~"/>
+  <key id="LoadingMsg7" value="바나나로 특수 주문을 완성할 수 있습니다."/>
+  <key id="LoadingMsg8" value="닭우리마다 6마리의 닭을 키울 수 있습니다."/>
+  <key id="LoadingMsg9" value="보리은 1분후에 성숙되니 잊지말고 수확하세요~"/>
+  <key id="LoadingMsg10" value="폭탄과 삽으로 공석을 채굴할 수 있습니다."/>
+  <key id="LoadingMsg11" value="매일 접속하여 선물을 뽑으세요~"/>
+  <key id="LoadingMsg12" value="상점에 sale표지는 물건을 세일하고 있다는 것입니다!어서 보러 오세요~"/>
+  <key id="LoadingMsg13" value="세계를 휩쓸고간 신수알파카가 왔습니다!"/>
+  <key id="LoadingMsg14" value="Facebook에 친구 추가를 하시면 해피팜에서도 친구를 추가할수 있습니다!"/>
+  <key id="LoadingMsg15" value="돌아다니는 동물의 머리에 분홍색 하트형기포가 생기면 짝짓기를 할수 있습니다."/>
+  <key id="LoadingMsg16" value="밖에 기르는 두마리 노란돼지에서 검은 아기돼지가 태어날수 있습니다"/>
+  <key id="LoadingMsg17" value="120분마다 체력치가 1씩 회복됩니다."/>
+  <key id="LoadingMsg18" value="동물을 돌볼때마다 체력치가 2씩 소모됩니다."/>
+  <key id="LoadingMsg19" value="당신의 풀어기르는 동물과 친구의 풀어기르는 동물과 짝짓기시킬수 있습니다~"/>
+  <key id="LoadingMsg20" value="Facebook계정과 연동시키시면 게임진행진도를 유실하는것을 무서워하지 않아도 됩니다!"/>
+  <key id="LoadingMsg21" value="최신최고의 장식품으로 당신의 농장을 꾸미세요!"/>
+  <key id="LoadingMsg22" value="한개의 어린돼지우리에서는 최대로 6마리의 풀어기르는 동물을 키울수 있습니다."/>
+  <key id="LoadingMsg23" value="상점의 하트형라벨을 클릭하시면 풀어기르는 동물을 구매하실수 있습니다."/>
+  <key id="LoadingMsg24" value="풀어기르는 동물의 친밀도가 가득차면 짝짓기시킬수 있습니다"/>
+  <key id="LoadingMsg25" value="같은종류의 풀어기르는 동물을 짝짓기시키시면 새로운 동물이 태어납니다~"/>
+  <key id="LoadingMsg26" value="울타리로 풀어기리는 동물을 가두어 동물을 도망못가게 하세요～"/>
+  <key id="LoadingMsg27" value="체력치가 2남았을때 체력치를 구매하실수 있습니다"/>
+  <key id="LoadingMsg28" value="우리 귀여운 Kat가 게엠에 위대한 공헌을 했습니다,그래서 이제 고양이의 이름을 MS.Kat로 명명하겠습니다!"/>
+  <key id="network_error" value="통신이불 가능합니다. 네트워크 상태를 확인하세요."/>
+  <key id="compensate_msg" value="사랑하는 유저여러분께:더욱 훌륭한 게임을 만들기 위해 이번 업데이트에서 토지 사이즈가 변경 됩니다. 원래 보유하시던 토지는 상점에서 구매하여 다시 배치하여 주십시오.(보유중 농작물은 새로 토지를 놓은후 계속 자라게 됩니다). 유저님들께 불편을 끼친점 진심으로 사과드리고 보상하고자 다이아몬드 20개를 드리오니 확인해주시기 바랍니다.항상 해피팜을 사랑해주셔서 감사합니다!"/>
+  <key id="enlargelayer_next" value="준비중입니다."/>
+  <key id="compensate_title" value="보상공지"/>
+  <key id="NumbGuide3" value="저랑 제 친구는 자주 당신의 농장에 물건 사러 와요. 잘 부탁드려요~"/>
+  <key id="NumbGuide4" value="길옆의 시장에서 생산해낸 농산물들을 팔수 있습니다. 아주 잘 팔릴거예요~~"/>
+  <key id="NumbGuide5" value="신문을 통해 이웃들의 농장에 다녀오거나 그들의 시장에 들릴수도 있습니다. 이웃들의 농장이 마음에 드신다면 친구로 추가하는것을 잊지 마세요~"/>
+  <key id="Plumtree" value="매화 나무"/>
+  <key id="Walnuttree" value="호두 나무"/>
+  <key id="Datepalm" value="대추 야자"/>
+  <key id="Plum" value="자두"/>
+  <key id="Dates" value="날짜"/>
+  <key id="Walnuts" value="호두"/>
+  <key id="Datesplumtarts" value="날짜 자두 타르트"/>
+  <key id="Walnutcake" value="호두 날짜 케이크"/>
+  <key id="Nucleolusbread" value="핵소체 빵"/>
+  <key id="Plumtree_desc" value="세 번에게 전문을 수집 할 수 있습니다"/>
+  <key id="Walnuttree_desc" value="세 번에게 전문을 수집 할 수 있습니다"/>
+  <key id="Datepalm_desc" value="세 번에게 전문을 수집 할 수 있습니다"/>
+  <key id="peddlersBusyText" value="톰이 항목을 찾을 수 있도록하는 것입니다, 그를 다시 와서 기다리고 양해 해 주시기 바랍니다."/>
+  <key id="exit_game" value="게임에서 나가기"/>
+  <key id="needNewVersions" value="현재 버전이 너무 낮습니다, 게임을 업데이트하십시오"/>
+  <key id="TreeGuaid" value="이것은 당신의 고유의 과일 농장입니다, 고유 오의 열매입니다!"/>
+  <key id="Whitealpaca" value="수리 알파카"/>
+  <key id="Blackalpaca" value="화키야 알피카"/>
+  <key id="Brownalpaca" value="남미 알파카"/>
+  <key id="freeRanAnifeed" value="만능동물사료"/>
+  <key id="Alpacafeed" value="알파카 공급"/>
+  <key id="Pigpen" value="발견 그릇"/>
+  <key id="Alpacapen" value="알파카 구유"/>
+  <key id="Porksan" value="돼지 고기 샌드위치"/>
+  <key id="Roastedham" value="구운 햄 요리"/>
+  <key id="Porkpie" value="돼지 고기 파이"/>
+  <key id="Alpacashawl" value="알파카 숄"/>
+  <key id="Snowboots" value="스노우 부츠"/>
+  <key id="Handkerchief" value="알파카 스카프"/>
+  <key id="Marbledmeat" value="돼지 고기"/>
+  <key id="Ham" value="햄"/>
+  <key id="Tenderloin" value="안심"/>
+  <key id="Whitealpacafibre" value="양자리 낙타"/>
+  <key id="newanimal_sell" value="{0} 금 판매 {1} 그것의 인식?"/>
+  <key id="mate" value="짝짓기"/>
+  <key id="newanimal_buyerror1" value=" {0} 수량 제한에 도달하면 살 수 없다."/>
+  <key id="newanimal_buyerror2" value=" {0} 수량 제한, 아기 동물 친구들을 살 수있는 곳이 도달하지 않습니다."/>
+  <key id="newanimal_breedMessage" value=" 배우자와 {1} {2}의 성공 {0}는 {3}를 얻었다."/>
+  <key id="achievement19" value="햄 지점"/>
+  <key id="achievement20" value="뚱뚱해..."/>
+  <key id="achievement21" value="면도는 노노"/>
+  <key id="NewsTimeInfo" value="신문 아래 : {0}"/>
+  <key id="RefreshNews" value="새로운 신문 구입:"/>
+  <key id="FortumoPay" value="핸드폰으로 구매"/>
+  <key id="FortumoPayCoinDesc" value="골드 구매"/>
+  <key id="FortumoPaySuccess" value="구입 성공!"/>
+  <key id="FortumoPayFail" value="구매실패, 핸드폰잔액이 충분한지 확인하세요"/>
+  <key id="fruitBeThief" value="이미 수확이 완료된 과일나무입니다"/>
+  <key id="tutorial_15" value="당신은 특수한 과일나무를 소유하게 될것입니다,그것으로 대응하는 특수한 주문서를 완성할수 있습니다.만약 다른 특수종류의 과일나무를 소유하시고 싶으시면 상점에서 구매하거나 친구의 농장에 방문하여 획득하실수 있습니다"/>
+  <key id="nameOrPosswrodWrong" value="아이디 혹은 비밀번호를 잘못 입력하였습니다"/>
+  <key id="alreadyRegister" value="이미 등록된 아이디입니다"/>
+  <key id="posswrodCheck" value="비밀번호는 4글자 이상이어야 됩니다"/>
+  <key id="UIDLoginMessage" value="Tip: UID가{0}인 계정으로 로그인됩니다!"/>
+  <key id="NowUIDMessage" value="현재 계정의 UID는 :{0}입니다"/>
+  <key id="AccountAssociation" value="계정관련"/>
+  <key id="RegistrationNotes" value="다른 장치에서 당신의 게임 계정을 연결하시려면 지금 현재 계정에 사용자 이름과 비밀번호를 등록하셔야 됩니다."/>
+  <key id="LoginEmail" value="메일"/>
+  <key id="LoginPossword" value="비번"/>
+  <key id="CreateAccount" value="계정 등록"/>
+  <key id="LoginAccount" value="계정 로그인"/>
+  <key id="OtherMethods" value="아래 방법에 따라 계정을 연동하실수 있습니다:"/>
+  <key id="CreateSucces" value="계정 등록을 완료하셨습니다, 이제 이 계정으로 다른 기계에서 로그인하실수있습니다."/>
+  <key id="OldDevice" value="이것은 구 기계입니다."/>
+  <key id="NewDevice" value="이것은 새로운 장치입니다"/>
+  <key id="loginRegistrationNotesLabel" value="옛 기계에서 등록하신 계정을 입력하세요"/>
+  <key id="outLogin" value="나가기"/>
+  <key id="SharpPickaxes" value="곡괭이"/>
+  <key id="Certificate" value="지역확장 증명서"/>
+  <key id="seal" value="허가인장"/>
+  <key id="rate" value="저희의 게임이 맘에 드신다면 Google Play 화면에서 저희에게 5점을 주세요,평가해주시면 감사하겠습니다!"/>
+  <key id="codeErrorTip" value="잘못된 코드입니다"/>
+  <key id="loginGoogleLabel" value="로그인Google+"/>
+  <key id="chooseTipsLabel" value="두 장치에서 하시거나 자신의 계정을다른 장치에 옮기시려면 이쪽에서 조작하세요"/>
+  <key id="clickOneLabel" value="당신이 시작하면 하나를 클릭 :"/>
+  <key id="choosedeveicelabel" value="당신이 유형을 연결하려는 장치를 선택합니다 :"/>
+  <key id="androidDevicebtn" value="안드로이드와 관련된 장치"/>
+  <key id="otherDevicebtn" value="기타기계와 관련된 장치"/>
+  <key id="googleLabel" value="Google 계정과 동기화"/>
+  <key id="googleTips" value="안드로이드 장치에서 하시려면 게임설정에서 자신의 구글계정으로 로그인 하세요. 그러시면 다른장치에서 구글로 로그인하시면 같은 진도로 진행할수 있습니다"/>
+  <key id="notTurnOffLabel" value="현재 해당 화면을 꺼주시고,다른 장치에서 관련 화면으로 넘어가“새로운 장치”를 클릭하세요"/>
+  <key id="newDeviceEnterLabel" value="당신의 새 장치에 이러한 코드를 입력:"/>
+  <key id="timeTitleLabel" value="유효 코드:"/>
+  <key id="warningLabel" value="경고 : 구입하는 모든 사람에게 공개하지 마십시오!이 코드는 개인적인 사용을위한 것입니다.이 링크가 영구적으로 연결되어 있습니다."/>
+  <key id="entercodeLabel" value="링크 코드를 여기에 입력 :"/>
+  <key id="entercodeTips" value="(당신은 관련된 코드를 얻을 경우 이전 장치에 연결된 화면으로 이동 버튼 “이것은 오래된 장치”를 클릭)이"/>
+  <key id="linkFailureLabel" value="코드 연결 실패"/>
+  <key id="linkFailureTipsLabel" value="코드 연결을 이미 실패하였습니다. 코드는 무조껀 5분내에 새로운 장치에 입력하여야 됩니다. 새로운 장치에서 코드연결 창으로 들어가시면 새로운 코드를 획득하시는데 편리합니다."/>
+  <key id="noLogingoogleLabel" value="미 로그인 Google+"/>
+  <key id="noLogingoogleTipsLabel" value="더보기 관련이 장치를 수행하려면 로그인하세요.이 작업을 수행하려면, 디바이스 화면 더보기 로그인 컨트롤을 클릭합니다.그런 다음 다시 시도하십시오!"/>
+  <key id="timeLable" value="{0}분 {1}초"/>
+  <key id="newanimal_nobreedMessage" value="짝짓기할수 있는 동물이 없습니다"/>
+  <key id="newanimal_waitBreedMessage" value="동물이 짝짓기중 입니다. 잠시만 기다려주세요"/>
+  <key id="achievement22" value="저의 설탕과 식초는요?"/>
+  <key id="achievement23" value="봄이 온다"/>
+  <key id="achievement24" value="헉.. 주인 저를 버리지 마세요..."/>
+  <key id="doSale_action" value="동물{1}마리 판매"/>
+  <key id="doMate_action" value="{1}번 동물이 짝짓기에 성공하였습니다"/>
+  <key id="alpacafibre" value="알파카의 털"/>
+  <key id="newanimal_chooseTitle" value="동물선택"/>
+  <key id="SpecialPigHouse_desc" value="어린 돼지를 키울수 있습니다"/>
+  <key id="SpecialPigHouse" value="미니 돼지우리"/>
+  <key id="AlpacaHouse_desc" value="알파카를 키울수 있습니다"/>
+  <key id="AlpacaHouse" value="알카파의 집"/>
+  <key id="YellowPig_desc" value="햄/1.5시간"/>
+  <key id="BlackPig_desc" value="햄/1.5시간"/>
+  <key id="MixPig_desc" value="등심/2시간"/>
+  <key id="Whitealpaca_desc" value="알파카의 털/2시간"/>
+  <key id="Brownalpaca_desc" value="갈색알파카털/2.5시간"/>
+  <key id="Blackalpaca_desc" value="검은알파카털/3시간"/>
+  <key id="newanimal_inCaressCD" value="당신의 동물들은 휴식이 필요합니다"/>
+  <key id="firstRechargeInfo" value="지금부터 2013년 12월 31일까지 처음으로 충전하신 유저께는 50보석을 별도로 드립니다!"/>
+  <key id="firstRechargeBtn" value="바로충전"/>
+  <key id="firstRechargeTitle" value="충전보너스!"/>
+  <key id="loginAppleLabel" value="Gamecenter에"/>
+  <key id="appleDevicebtn" value="IOS관련 장치"/>
+  <key id="appleLabel" value="GameCenter계정과 동기화"/>
+  <key id="appleTips" value="다른 IOS기계에서 이 게임을 하시려면,게임설정에 들어가셔서 Gamecenter계정으로 로그인하시고 다른 기계장치에서 Gamecenter계정으로 로그인하시면 자동으로 당신의 원래 장치와 동기화 됩니다."/>
+  <key id="noLoginappleLabel" value="Gamecenter에 로그인 되어있지 않음"/>
+  <key id="noLoginappleTipsLabel" value="Gamecenter에 로그인하셔서 본 장치와 연결하세요. Gamecenter에 로그인 하신뒤 화면상에 로그인을 클릭하신후 다시 시도하세요!"/>
+  <key id="friend_mating_msg" value="{0}체력치와 동물의 호감도를 소모합니다,계속하시겠습니까?"/>
+  <key id="newanimal_chooseMsg" value="짝짓기할 동물을 선택하세요"/>
+  <key id="achievement25" value="우~~"/>
+  <key id="achievement26" value="저기 난동부리는 원숭이를 잡으세요"/>
+  <key id="achievement27" value="아이언맨의 갑옷에 쓰입니까?"/>
+  <key id="achievement28" value="부담스러워하시지 마세요"/>
+  <key id="achievement29" value="그것을 키워도 됩니까?"/>
+  <key id="achievement30" value="신대륙"/>
+  <key id="loadAll_action" value="{0}번 기차주문을 완벽히 완료하였습니다"/>
+  <key id="catchMonkey_action" value="농장에서 난동을 부리는 {0}마리 원숭이를 잡으세요"/>
+  <key id="oreOrder_action" value="{0}번 광석주문서를 완료하였습니다."/>
+  <key id="stealFruit_action" value="친구에게 과실을 도난당한 횟수 {0}번"/>
+  <key id="expand_action" value="{0}개 신토지를 오픈"/>
+  <key id="newanimal_CareValueFull" value="친밀도가 가득 찼습니다"/>
+  <key id="notBelongHere" value="{0}을 {1}로 옮길수 없습니다"/>
+  <key id="buildingMaxNum" value="{0}은 이미 최대용량에 도달하였습니다"/>
+  <key id="localVersion" value="현재 버전"/>
+  <key id="newVersion" value="최신 버전"/>
+  <key id="shop_nohouse" value="{0}이 건설되지 않아 구매할수 없습니다"/>
+  <key id="newGuest" value="아이구...농장에 새로운 손님이 온거같군요......"/>
+  <key id="petInfo1" value="상점에서 펫을 구매하실수 있습니다, 펫이 성장을 다한후 짝짓기를 할수 있는데 그전에 친밀도는 매우 중요합니다!"/>
+  <key id="petInfo2" value="친구에 농장에서 짝짓기를 할수 있는데,짝짓기를 하면 새로운 펫을 획득하실수 있는데요,다른 색갈의 펫일수록 다른 색의 펫을 얻는 확률이 높습니다!"/>
+  <key id="petInfo3" value="친구의 농장에 가서 펫의 반려자를 찾을수 있는데요 원래는 체력치를 소모하지만 이번만은 무료입니다."/>
+  <key id="petInfo4" value="펫들은 주문서로 교역할때 쓰이는 특수물품을 생산할수 있습니다. 펫들을 굶주리게 하지 마세요!"/>
+  <key id="Pig" value="집돼지"/>
+  <key id="YellowPig" value="요크셔돼지"/>
+  <key id="BlackPig" value="두록돼지"/>
+  <key id="MixPig" value="햄프셔돼지"/>
+  <key id="SpecialPigHouse" value="어린 돼지의 집"/>
+  <key id="newspaper_levelOpen" value="신문은 Lv5부터 발송이 시작됩니다."/>
+  <key id="ach_mar_tra_levelOpen" value="{0}은 Lv{1}이 될때 열립니다."/>
+  <key id="garbage_levelOpen" value="Lv5가 되면 토지 개간이 가능합니다."/>
+  <key id="order_levelOpen" value="주문게시판은 Lv4부터 사용가능합니다."/>
+  <key id="mine_levelOpen" value="Lv24부터 귀금속과 다이아몬드를 채광할수 있습니다."/>
+  <key id="farm_expand_levelOpen" value="농장은 Lv18부터 확장이 가능합니다."/>
+  <key id="newspaperBox" value="신문함"/>
+  <key id="roadsideShop" value="길 옆의 작은 시장"/>
+  <key id="trianOrder" value="열차와 열차적립 랭킹방"/>
+  <key id="achievementsPop" value="주문시스템"/>
+  <key id="loginFail" value="로그인 실패,다시 시도하세요"/>
+  <key id="SheepDog" value="고대 양몰이개"/>
+  <key id="ThanksgivingTable" value="파티 모임"/>
+  <key id="StopServer" value="서버를 업데이트하고 있습니다. 잠시만 기다려주세요......"/>
+  <key id="EnvelopeTitle" value="죄송합니다"/>
+  <key id="EnvelopeContent" value="Hey,친애하는{0} 게임상의 더욱 풍부한 내 용을 위해 서버를 업데이트 하고 있습니다. 업데이트 중에는 농장을 경영할수 없습니다.  이점에 대해 매우 죄송합니다. 그래서 이 다이아몬드를 드리는 바입니다. 이것으로 조금 이나마 유저분의 기분이 풀렸으면 합니다."/>
+  <key id="EnvelopeRegard" value="경의를 다하는 바입니다"/>
+  <key id="GetReward" value="보너스 수령"/>
+  <key id="SheepDog_desc" value="경험치를 획득할 수 있습니다."/>
+  <key id="animalMsg_hunger" value="꼬르륵...당신의 펫이 굶주려 있습니다. 어서 배를채워주세요!"/>
+  <key id="animalMsg_careless" value="깜빡하지 않으셨나요...당신의 애완동물이 사랑이 필요하네요!"/>
+  <key id="animalMsg_energy" value="체력이 이미 회복되었습니다, 당신의 농장에 에너지를 쏫아 부으세요"/>
+  <key id="notice_settingTitle" value="알림설정"/>
+  <key id="farmland_notice" value="농작물통지"/>
+  <key id="animal_notice" value="동물통지"/>
+  <key id="market_notice" value="노상통지"/>
+  <key id="building_notice" value="건축물통지"/>
+  <key id="truckOrder_notice" value="트럭주문서통지"/>
+  <key id="peddler_notice" value="톰에게서 온 통지"/>
+  <key id="active_notice" value="활동설정"/>
+  <key id="trainOrder_notice" value="열차주문서통지"/>
+  <key id="other_notice" value="기타통지"/>
+  <key id="noticeSettingInfo" value="통지를 받으셨으면,설정/통지센터에 가셔서 해피팜(Happy Farm)을 실행하세요."/>
+  <key id="enlarge_success" value="토지확장에 성공하였습니다!"/>
+  <key id="google-DISCONNECT" value="Google+로그아웃"/>
+  <key id="google-CONNECT" value="Google+연결"/>
+  <key id="energyAdd_title" value="체력보충"/>
+  <key id="energyAdd_info" value="체력이부족하나요? 어서 체력을 보충하세요!"/>
+  <key id="countDown" value="{0}h{1}s"/>
+  <key id="TireSwing" value="어린시절 그네"/>
+  <key id="AutumnSwing" value="가을날 그네"/>
+  <key id="BonFire" value="모닥불"/>
+  <key id="Mole" value="두더지발굴공"/>
+  <key id="Frog" value="아기 개구리"/>
+  <key id="WindBell" value="풍경"/>
+  <key id="FlowWater" value="흐르는물"/>
+  <key id="GreenStack" value="푸른관목벽"/>
+  <key id="BrownRailings" value="갈색 울타리"/>
+  <key id="WhiteRailings" value="하얀 울타리"/>
+  <key id="PigBall" value="어린돼지 풍선"/>
+  <key id="SheepBall" value="어린양 풍선"/>
+  <key id="CowBall" value="송아지 풍선"/>
+  <key id="ChickBall" value="병아리 풍선"/>
+  <key id="treeFeedTitle" value="과일나무 부활"/>
+  <key id="treeFeedBody" value="저를 도와 과일나무에 물을 주세요!"/>
+  <key id="achievementUnlock" value="주문달성"/>
+  <key id="thanksletter" value="감사편지"/>
+  <key id="thanksletter_msg" value="당신의 친구{0}에게로 감사편지를 발송하였습니다"/>
+  <key id="thanksletter_littlebox" value="소형의 신비한  선물함"/>
+  <key id="thanksletter_mediumbox" value="중형의 신비한 선물함"/>
+  <key id="thanksletter_bigbox" value="대형의 신비한 선물함"/>
+  <key id="thanksletter_hugebox" value="초대형의 신비한 선물함"/>
+  <key id="thanksletter_exchagetip" value="{0}을 소비하여 {1}을{2}로 교환하시겠습니까?"/>
+  <key id="thanksletter_contain" value="포함:"/>
+  <key id="thanksletter_or" value="혹은"/>
+  <key id="thanksletter_content1" value="저를 도와주셔서 감사합니다,저의 농장에 생기가 가득합니다."/>
+  <key id="thanksletter_content2" value="당신의 도움에 감사드립니다,좋은하루 보내세요!"/>
+  <key id="thanksletter_content3" value="당신은 참 좋은사람이세요,언제든 저의 농장에 놀러오세요"/>
+  <key id="thanksletter_content4" value="여기는 행복이 가득한 Happy Farm입니다."/>
+  <key id="thanksletter_content5" value="다음에 저의 농장에 오실때 특수생산과일을 맛보세요"/>
+  <key id="thanksletter_content6" value="당신의 후한 정성에 매일이 아름답습니다."/>
+  <key id="thanksletter_collect" value="모두수확"/>
+  <key id="notice_intro" value="현재게임진도를 저장하시려면 {0}로 로그인하세요. 다른 장치에서 게임을 즐기시려면 Facebook으로 연결하세요."/>
+  <key id="gameCenter-CONNECT" value="GameCenter연결"/>
+  <key id="luckyTurnplate" value="행운회전판"/>
+  <key id="tomUnlockLv" value="레벨이 14에 도달하면 Tom이 서비스를 제공합니다."/>
+  <key id="petFeedTitle" value="귀여워"/>
+  <key id="petFeedBody" value="매우 희귀하고 귀여운 애완동물을 획득하였습니다!  만져보세요"/>
+  <key id="IDFeedTitle" value="이웃이 필요해!"/>
+  <key id="IDFeedBody" value="저의 해피팜 UID는{0}입니다,어서 저희의친구가 되주세요!"/>
+  <key id="shareButton" value="공유"/>
+  <key id="connectionHelp" value="관련도움"/>
+  <key id="connectionReward" value="지금 계정관련을 진행하시면 보너스로 5개 다이아몬드를 획득하실수 있습니다."/>
+  <key id="JewelryFang" value="장식품공방"/>
+  <key id="JewelryFang_desc" value="악세사리가공"/>
+  <key id="ButterflyBrooch" value="나비브로치"/>
+  <key id="RoseEarings" value="장미귀걸이"/>
+  <key id="DiamondNecklace" value="다이아몬드목걸이"/>
+  <key id="CloverBracelet" value="네잎클로버팔찌"/>
+  <key id="BlackCat" value="MS.Kat"/>
+  <key id="BlackCat_desc" value="경험치를 획득할 수 있습니다."/>
+  <key id="Pigballoon" value="미니돼지풍선"/>
+  <key id="Sheepballoon" value="미니양풍선"/>
+  <key id="Cowballoon" value="미니소풍선"/>
+  <key id="Cockballoon" value="미니닭풍선"/>
+  <key id="freegift_selectFriend" value="친구 선택"/>
+  <key id="freegift_canSelect" value="선택가능:"/>
+  <key id="freegift_alreadySelect" value="이미선택:"/>
+  <key id="freegift_inputName" value="친구이름"/>
+  <key id="freegift_selectAll" value="모두 선택"/>
+  <key id="freegift_askGift" value="요구"/>
+  <key id="freegift_sendGift" value="증정"/>
+  <key id="freegift_sendSuccess" value="메세지 전송성공!"/>
+  <key id="freegift_sendFailed" value="메세지 전송 실패"/>
+  <key id="freegift_giftMsg" value="보내려거나 받으시려는 선물 선택"/>
+  <key id="freegift_sendDate" value="{0}일전에 발송"/>
+  <key id="freegift_giftArrive" value="선물 도착 시간:"/>
+  <key id="freegift_giftTip" value="선물함에는 최대 50개의 선물을 최대 5일동안 보관할수 있습니다."/>
+  <key id="freegift_askTip" value="매 친구는  선물을 매일 하나씩 요구할수 있습니다."/>
+  <key id="freegift_charm" value="매력치"/>
+  <key id="freegift_comfirmCellMsg" value="친구, 난 {0}이 필요해"/>
+  <key id="freegift_askFriend" value="친구초대"/>
+  <key id="freegift_comfirmTip" value="친구초대 메세지는 보관함에 3일동안만 저장됩니다."/>
+  <key id="freegift_send" value="발신"/>
+  <key id="freegift_getreward" value="수령"/>
+  <key id="freegift_box" value="선물함"/>
+  <key id="freegift_sendTip" value="꽁짜 선물을 많이 보내도 많은 선물을 획득할수 있습니다."/>
+  <key id="freegift_sendTitle " value="선물 보내기"/>
+  <key id="freegift_sendError" value="오늘 모든 친구에게 선물을 발송하였습니다,내일 다시 하세요."/>
+  <key id="freegift_sendCellMsg" value="안녕, 친구!당신에게 {0} 보내기!"/>
+  <key id="ExportTitle" value="높은가격 보답"/>
+  <key id="ExportLogin" value="누적 로그인 날짜수가 다음 조건에 도달하면 보상을 수령하실수 있습니다!"/>
+  <key id="ExportLevel" value="다음 레벨에 도달하면 보상을 수령하실수 있습니다!"/>
+  <key id="Exporttime" value="지금으로부터 2013년12월31일까지"/>
+  <key id="bindingSuccess" value="연동성"/>
+  <key id="getUpdate" value="획득업데이트"/>
+  <key id="trianFeedTitle" value="기차가 곧 옵니다!"/>
+  <key id="trianFeedBody" value="기차 주문 납품을 도와주수는 없으실가요?"/>
+  <key id="freegift_giftRequestMsg" value="당신한테 드릴 {0}입니다."/>
+  <key id="freegift_giftRequestCoinMsg" value="당신한테 드릴 100코인입니다."/>
+  <key id="speTreeIntroTitle" value="스페셜 과수나무 심기"/>
+  <key id="specialTree" value="신기한과일나무"/>
+  <key id="freegift_selectAllandSend" value="전부 선택하여 보내기"/>
+  <key id="freegift_selectAllandAsk" value="전부 선택하여 요구하기"/>
+  <key id="introTip_bgIntro" value="안녕 난 안니야,해피팜에 온걸 환영해!내가 안내해줄게."/>
+  <key id="npcTip_harvestIntro" value="지금은 수확의 계절이야.보리를 눌러 거두어 보자"/>
+  <key id="npcTip_plantIntro" value="지금 비어있는 곳에 보리를 심어보자"/>
+  <key id="npcTip_feedChick" value="닭들아 수고했다!지금 먹이를 줄 시간이야"/>
+  <key id="npcTip_harvestChick" value="계란을 수확할 수 있어~"/>
+  <key id="introTip_truckSoonBack" value="트럭이 너의 첫 수입을 가지고 농장으로 돌아올 거야"/>
+  <key id="tutorial_displayTip1" value="1.한개를 심고"/>
+  <key id="tutorial_displayTip2" value="2.거두면"/>
+  <key id="tutorial_displayTip3" value="3.두개를 수확할 수 있어"/>
+  <key id="tomReady" value="톰은 이미 찾을준비를 끝냈습니다!"/>
+  <key id="getGifts" value="새로운 선물이 보관함에 있습니다!"/>
+  <key id="machineIsReady" value="{0}건설완료하였습니다"/>
+<key id="" value="{기계이름}의제작물이 완성되었습니다!"/>
+  <key id="trainIsGoing" value="열차가3시간뒤에 출발합니다"/>
+  <key id="friendHelped" value="당신의 친구가 당신이 그/그녀를도와 과일나무 부활 열차주문서 완성 을 해주길 바랍니다"/>
+  <key id="tradeReadyToCollect" value="대박장사!당신의 골드를 수확하러 가세요!"/>
+  <key id="feedLevel" value="{0}레벨에 도달하여야 사육할 수 있습니다."/>
+  <key id="newUserPush1" value="레벨이 높을 수록 더 다양한 농장 생활을 체험할 수 있고 더 많은 친구를 사귈 수 있습니다."/>
+  <key id="newUserPush2" value="새로 온 농장주인이네요~ 농장 관리가 필요합니다. 어서 돌아오세요~"/>
+  <key id="oldUserPush" value="주인님~ 어서 농장으로 돌아와 펫들을 살펴보세요~"/>
+  <key id="activityPush" value="참여하는 것을 잊지 마세요 기다리는 많은 흥미로운 활동이있다!"/>
+  <key id="SpecialTitle" value="매일특매"/>
+  <key id="SpecialLbA" value="매인당 한번씩만 구입가능!"/>
+  <key id="SpecialLbB" value="특매에 5번 참가하면 별도 보상을 무료로 수령하실수 있습니다."/>
+  <key id="SpecialLbC" value="특매에 10번 참가하면 별도 보상을 무료로 수령하실수 있습니다."/>
+  <key id="thanksletter_exist" value="배달중인 주문이 있습니다. 하여 지금 교환할 수 없습니다."/>
+  <key id="Event_Title" value="이벤트 리스트"/>
+  <key id="EventNo_Title" value="이벤트 없음"/>
+  <key id="EventNo_Text" value="진행중인 이벤트가 없습니다. 새로운 이벤트가 곧 시작될테니 기대해 주세요~"/>
+  <key id="EventNpc_Title" value="접속 선물"/>
+  <key id="EventNpc_Text" value="귀여운 소녀 도와주기! 이벤트 기간, 소녀는 2배의 골드로 농장의 상품을 구매하고 있습니다. 이벤트 기간 놓치지 말고 어서 참여하세요!"/>
+  <key id="EventNpc_Award" value="보너스!"/>
+  <key id="SpecialLbTime" value="남은 시간:"/>
+  <key id="EventFriend_Title" value="친구 초대"/>
+  <key id="EventFriend_Text" value="친구와 함께 즐겨봐요~ 이벤트 기간, 페이스북 친구를 성공적으로 추가하면 특별 보상을 받을 수 있습니다!"/>
+  <key id="EventFriend_Request" value="저와 친구되지 않으실래요? 친구의 도움이 필요합니다!"/>
+  <key id="EventFriend_Button" value="참여하기"/>
+  <key id="EventFriend_Number" value="친구 {0}명"/>
+  <key id="EventGlobal_Title" value="개인 이벤트 목표"/>
+  <key id="EventOver_Title" value="지난 전세계 이벤트"/>
+  <key id="EventOver_Top" value="최고 공헌자"/>
+  <key id="AnimalHandbook" value="동물 도감"/>
+  <key id="collect1" value="1 단계 수집"/>
+  <key id="collect2" value="2 단계 수집"/>
+  <key id="RewardHandbook" value="보상"/>
+  <key id="PigHandbook" value="꼬마 돼지"/>
+  <key id="AlpacaHandbook" value="알파카"/>
+  <key id="SilveryPig" value="은색 조각(꼬마 돼지)"/>
+  <key id="PigStatue" value="명예 조각(꼬마 돼지)"/>
+  <key id="SilveryPig_desc" value="당신의 농장을 꾸밉니다."/>
+  <key id="PigStatue_desc" value="당신의 농장을 꾸밉니다."/>
+  <key id="GentlemanPig" value="개인소유 돼지"/>
+  <key id="ModernPig" value="랜드레이스돼지"/>
+  <key id="achievement31" value="매력 달인"/>
+  <key id="charmExp_action" value="카리스마까지{0}"/>
+  <key id="CrystalBall" value="진저 브레드 집 수정 구슬"/>
+  <key id="CrystalBall_desc" value="당신의 농장을 꾸밉니다."/>
+  <key id="ChrismasTree" value="크리스마스 트리"/>
+  <key id="ChrismasTree_desc" value="당신의 농장을 꾸밉니다."/>
+  <key id="ChristmasFlower" value="포인세티아"/>
+  <key id="ChristmasFlower_desc" value="당신의 농장을 꾸밉니다."/>
+  <key id="Snowdrift" value="작은 눈"/>
+  <key id="Snowdrift_desc" value="당신의 농장을 꾸밉니다."/>
+  <key id="SnowMan" value="눈사람"/>
+  <key id="SnowMan_desc" value="당신의 농장을 꾸밉니다."/>
+  <key id="Sleigh" value="크리스마스 썰매"/>
+  <key id="Sleigh_desc" value="당신의 농장을 꾸밉니다."/>
+  <key id="RedGiftBox" value="빨간색 선물 상자"/>
+  <key id="RedGiftBox_desc" value="당신의 농장을 꾸밉니다."/>
+  <key id="ColorGiftBox" value="선물 힙"/>
+  <key id="ColorGiftBox_desc" value="당신의 농장을 꾸밉니다."/>
+  <key id="IcePond" value="얼어 붙은 연못"/>
+  <key id="IcePond_desc" value="당신의 농장을 꾸밉니다."/>
+  <key id="ChristmasRailings" value="크리스마스 울타리"/>
+  <key id="ChristmasRailings_desc" value="당신의 농장을 꾸밉니다."/>
+  <key id="ModernPig_desc" value="햄 / 1시간"/>
+  <key id="Store_levelOpen" value="매력에 필요{0}"/>
+  <key id="SilveryAlpaca" value="실버 동상 (알파카)"/>
+  <key id="SilveryAlpaca_desc" value="당신의 농장을 꾸밉니다."/>
+  <key id="AlpacaStatue" value="명예 동상 (알파카)"/>
+  <key id="AlpacaStatue_desc" value="당신의 농장을 꾸밉니다."/>
+  <key id="fbNeedFriend" value="잠금해제 하려면 {0}명의 새 친구가 필요합니다."/>
+  <key id="frequentuse" value="이 기계를 많이 사용하면 별과 보상을 획득할수 있습니다."/>
+  <key id="upgradenow" value="곧 별 한개를 얻을수 있습니다."/>
+  <key id="allmaster" value="완전 정통"/>
+  <key id="upgradeconfirm" value="바로 다음 정통의 별을 구매하시 겠습니까?"/>
+  <key id="level1" value="모든 {0}이 생산한 물품은 작은 트럭을 통해 운반되어 10%의 골드를 더 획득합니다."/>
+  <key id="level2" value="모든 {0}이 생산한 물품은 작은 트럭을 통해 운반되어 10%의 경험치를 더 획득합니다."/>
+  <key id="level3" value="모든 {0}이 생산한 물품의 생산 시간이 {1}% 감소합니다."/>
+  <key id="presentNoteTitle" value="돌아오신 것을 환영합니다"/>
+  <key id="presentNoteBody" value="농장에 돌아오셔서 감사합니다!"/>
+  <key id="WindMill" value="풍차"/>
+  <key id="Winnower" value="풍차"/>
+  <key id="ShoeFlowerPot" value="구두화분"/>
+  <key id="SnowTree" value="눈이 쌓인 나무"/>
+  <key id="WishingPond" value="소원 분수"/>
+  <key id="_forgetinfoLb" value="매일 당신의 농장에 로그인하여 선물상자의 최종 보상을 받아보세요."/>
+  <key id="January" value="1월"/>
+  <key id="February" value="2월"/>
+  <key id="March" value="3월"/>
+  <key id="April" value="4월"/>
+  <key id="May" value="5월"/>
+  <key id="June" value="6월"/>
+  <key id="July" value="7월"/>
+  <key id="August" value="8월"/>
+  <key id="September" value="9월"/>
+  <key id="October" value="10월"/>
+  <key id="November" value="11월"/>
+  <key id="December" value="12월"/>
+  <key id="remedyLb" value="이 날을 잠금해제 할까요?"/>
+  <key id="fbShareTitle" value="글로벌 공유 이벤트"/>
+  <key id="fbShareDetail" value="존경하는 유저님, 지금 좋아요!해주시고 공유 하신다면 다이아몬드 보상을 획득하실수 있습니다!전체 유저님들의 총 공유 횟수가 150000번에 도달하면 다이아몬드 선물 패키지도 나오게 됩니다!"/>
+  <key id="G__TrainTitle" value="긴급 주문서!"/>
+  <key id="G__Text" value="기념일이 다가오면서 농산물이 급하게 필요합니다!이번 전세계적 이벤트 : 기간 안에 기차 주문을 가능한 많이 완성하세요.이번에 완성한 주문서는 전세계 농장주인들의 주문서 갯수에 기록됩니다.전세계의 농장주인들과 함께 이번 이벤트를 완성해 풍부한 보상을 획득하세요!"/>
+  <key id="G_Title" value="전세계 이벤트 목표"/>
+  <key id="G_Top" value="최고 공헌자"/>
+  <key id="G_NoTitle" value="참가"/>
+  <key id="G__NoText" value="글로벌 이벤트에 참가하기 위해서 개인 이벤트를 먼저 완성하세요!"/>
+  <key id="G_TopTitle" value="지난 전세계 이벤트"/>
+  <key id="G_AwardText" value="우리가 해냈어요!"/>
+  <key id="G_AwardTitle" value="상인들이 우리의 물품공급 속도에 놀라움을 표했습니다!"/>
+  <key id="G_AwardGem" value="전원 획득"/>
+  <key id="PineappleTree" value="파인애플나무숲"/>
+  <key id="Pineapple" value="파인애플"/>
+  <key id="Pitaya" value="용과"/>
+  <key id="PitayaTree" value="용과숲"/>
+  <key id="CoffeeTree" value="커피나무"/>
+  <key id="CoffeeBeans" value="커피 원두"/>
+  <key id="PineappleSugar" value="파인애플 사탕"/>
+  <key id="PitayaWine" value="용과 과주"/>
+  <key id="CoffeeIcecream" value="커피 아이스크림"/>
+  <key id="specialForest" value="신비의 숲"/>
+  <key id="SpecialForestPlant" value="신비의 숲 심기"/>
+  <key id="Modernalpaca" value="호주 알파카"/>
+  <key id="Mickeyalpaca" value="미키 알파카"/>
+  <key id="Gentlemanalpaca" value="무지개알파카"/>
+  <key id="Modernalpaca_desc" value="알파카의 털/2시간"/>
+  <key id="Gentlemanalpaca_desc" value="알파카의 털/2시간"/>
+  <key id="charmIntroTf" value="매력포인트 획득 방법: 친구의 과일나무를 부활하기, 친구의 펫과 짝짓기하기, 무료선물 받기, 친구의 기차 주문을 완성하면 모두 받을 수 있습니다."/>
+  <key id="trainOrderFinished" value="이미 완서된 주문입니다."/>
+  <key id="putInRightPlace" value="정확한 위치에 놓아주시기 바랍니다."/>
+  <key id="CanNotClickNow" value="아직 클릭할 수 없습니다."/>
+  <key id="CanNotMoveNow" value="아직 이동할 수 없습니다."/>
+  <key id="firstRechargeInfo2" value="첫 충전은 50 무료 다이아몬드를 얻을 수 있습니다"/>
+  <key id="worshipTitleLb" value="농장 보너스"/>
+  <key id="worshipInfoLb" value="농장에 다이아몬드를 공헌하면 더 많은다이아몬드를 획득할 수 있어요!"/>
+  <key id="worshipNeedLb" value="이번 공헌에 필요한 것은"/>
+  <key id="worshipGetLb" value="획득 아이템"/>
+  <key id="worshipbtnLb" value="공헌"/>
+  <key id="orderLb" value="남은 횟수:"/>
+  <key id="warnLb" value="오늘의 보너스는 모두 지급되었습니다. 내일에 다시 오세요!"/>
+  <key id="warnLb2" value="부자시네요! 농장 보너스는 도움이 필요한 유저에게 남겨주시죠~ (다이아몬드가 200미만인 유저)"/>
+  <key id="TipsBuy" value="상점에서 구매하여 얻기"/>
+  <key id="TipsPair" value="짝짓기하여 얻기"/>
+  <key id="trainGuideFix" value="이제 기차를 복구할 수 있습니다. 복구된 기차는 푸짐한 주문을 가져다 줄 수 있습니다!"/>
+  <key id="trainGuideOrder" value="축하해요! 기차가 이미 복구되었습니다. 어서 기차주문을 받아 완성하세요!"/>
+  <key id="trainGuideScore" value="이것은 기차포인트 랭킹입니다. 클릭하여 자신과 친구의 상황을 조회할 수 있습니다."/>
+  <key id="train" value="기차"/>
+  <key id="teaLeaf" value="찻잎"/>
+  <key id="RelaxRoom" value="휴식의 집"/>
+  <key id="RelaxRoom_desc" value="음료수를 만듭니다"/>
+  <key id="RoseMilk" value="장미우유차"/>
+  <key id="IcecreamMilk" value="아이스크림우유차"/>
+  <key id="Mocha" value="모카"/>
+  <key id="CaramelMacchiato" value="카라멜 마끼아또"/>
+  <key id="TeaTree" value="차나무"/>
+  <key id="taskTitleLb" value="퀘스트 조건:"/>
+  <key id="taskLb2" value="트럭주문서 {0}번 완성"/>
+  <key id="taskLb3" value="{0}그루 {1}나무 수확 "/>
+  <key id="taskLb4" value="NPC {0}번 돕기"/>
+  <key id="taskLb5" value="기차주문서 {0}번 완성"/>
+  <key id="taskLb6" value="{0}그루 나무 벌목"/>
+  <key id="taskLb7" value="{1}을 {0}번 재배"/>
+  <key id="taskLb8" value="{1}을 {0}번 제작"/>
+  <key id="taskLb9" value="친구 {0}명 방문"/>
+  <key id="taskLb10" value="시장에서 {0}개의 물건 판매"/>
+  <key id="taskRewardsLb" value="퀘스트 보상:"/>
+  <key id="nextTaskLb" value="다음 퀘스트:"/>
+  <key id="orderCoinLb" value="주문 골드*2"/>
+  <key id="experienceLb" value="주문 경험치*2"/>
+  <key id="machiningLb" value="가공기 생산 시간-15%"/>
+  <key id="tiemsMaxLb" value="오늘의 퀘스트 횟수는 다 썼습니다,내일 새로고침 되는걸 기대하세요."/>
+  <key id="cdKeyInput" value="활성화코드를 입력해 선물을 받으세요!"/>
+  <key id="gemRewardLimited" value="한정 선물을 이미 다 수령하셨습니다.내일 수령하세요!"/>
+  <key id="ge_everyone_got" value="{0}님! 이벤트에 참여해 주셔서 너무 감사합니다! 우리가 함께 성공을 이루었습니다! 어서보상을 수령하세요!"/>
+  <key id="ge_ranklist_award" value="{0}님, 이벤트에 참여하셔서 너무 감사합니다! 지난 전세계 이벤트에서 {1}위를 차지하였어요! 축하드립니다! 어서 보상을 수령하세요!"/>
+  <key id="ge_contribute_activity" value="애플파이는 기념일에서 빠질수 없는 필수품입니다.파이기계로 애플파이를 주어진 시간안에 최대한 만들어내세요!개인목표을 달성하면 풍성한 보상이 주어집니다!"/>
+  <key id="ge_contribute_btn" value="공헌"/>
+  <key id="newAniHouseTitle" value="동물의 오두막"/>
+  <key id="newAniHouseLevelup" value="동물 오두막 업그레이드는 성공적으로 완료"/>
+  <key id="Mushroom" value="야생 버섯"/>
+  <key id="MushroomMeat" value="그릴 버섯"/>
+  <key id="PizzaTrue" value="피자"/>
+  <key id="Rabbithair" value="토끼"/>
+  <key id="Rabbitshawl" value="토끼 모피 숄"/>
+  <key id="HuaPig" value="아기 돼지"/>
+  <key id="HuaPig_desc" value="햄/1 시간"/>
+  <key id="WanDouPig" value="완두콩 돼지"/>
+  <key id="WanDouPig_desc" value="햄/1 시간"/>
+  <key id="AnglePig" value="천사 돼지"/>
+  <key id="AnglePig_desc" value="햄/1 시간"/>
+  <key id="WhiteRabbit" value="중화큰토끼"/>
+  <key id="WhiteRabbit_desc" value="토끼 / 2시간"/>
+  <key id="GrayRabbit" value="신데렐라토끼"/>
+  <key id="GrayRabbit_desc" value="토끼 / 2시간"/>
+  <key id="AngoraRabbit" value="앙골라토끼"/>
+  <key id="AngoraRabbit_desc" value="토끼 / 2시간"/>
+  <key id="BlackRabbit" value="흑진주토끼"/>
+  <key id="BlackRabbit_desc" value="토끼 / 2시간"/>
+  <key id="PandaRabbit" value="희말라야토끼"/>
+  <key id="PandaRabbit_desc" value="토끼 / 2시간"/>
+  <key id="ChuiErRabbit" value="아메리칸 퍼지롭"/>
+  <key id="YellowRabbit_desc" value="토끼 / 2시간"/>
+  <key id="BaGeRabbit" value="벅스 버니"/>
+  <key id="BaGeRabbit_desc" value="토끼 / 2시간"/>
+  <key id="MiniRabbit" value="본때를 보여 주 토끼"/>
+  <key id="MiniRabbit_desc" value="토끼 / 2시간"/>
+  <key id="secondDayPush" value="팜이 치료를 필요로 그것을보고 돌아갑니다."/>
+  <key id="waitTimevalue" value="서커스 또한 마을에 와서 {0} 시간 {1} 분을 필요로한다."/>
+  <key id="showAniChestTip" value="이것은 물론, 당신은 지불 할 필요가 발생할 수 있습니다 어떤 동물, 마법의 동물 가슴입니다."/>
+  <key id="timeShopping" value="기간 한정 특별 구매"/>
+  <key id="CircusArriving0" value="서커스 등장!"/>
+  <key id="CircusArriving" value="서커스 짜짠~!"/>
+  <key id="cdKeyRewardFail" value="미안합니다! 수신 실패!"/>
+  <key id="gemRewardDetail" value="축하합니다! 오늘의 {0} 보석 선물 원"/>
+  <key id="firstBuyPackage" value="밸류 팩"/>
+  <key id="renwumingcheng1" value="우선 담당"/>
+  <key id="renwumingcheng2" value="더 많은 친구"/>
+  <key id="renwumingcheng3" value="연속 방문"/>
+  <key id="renwumingcheng4" value="10에 도달"/>
+  <key id="renwumingcheng5" value="선물을 보내 충전"/>
+  <key id="renwumingcheng6" value="금을 보내 충전"/>
+  <key id="renwumingcheng7" value="매일 충전"/>
+  <key id="renwumingcheng8" value="친구 선물"/>
+  <key id="tiaozhuan" value="도약"/>
+  <key id="clickHere" value="나는 당신에게 작은 선물을 많이 줄 준비가 아 리드가 ~ 올"/>
+  <key id="addConcernTrade" value="해피 팜의 페이스 북 팬 페이지"/>
+  <key id="clickPic" value="우려 해피 농장의 팬 페이지에 좋아요 클릭"/>
+  <key id="addConInfo" value="코드를 획득할 수 있습니다!"/>
+  <key id="careInfo" value="여기 클릭"/>
+  <key id="concerntrate" value="좋아요"/>
+  <key id="recommend" value="추천"/>
+  <key id="addRecommendFriend" value="추가"/>
+  <key id="addRecommendAll" value="모두 추가"/>
+  <key id="OtherFriendListFullTip" value="서로의 친구 목록이 가득 찼습니다"/>
+  <key id="tutorial_GuideFinTip" value="당분간 여기까지만 가르쳐 주마, 이 곳에서 즐겁게 지내길 바래. 또 보자!"/>
+  <key id="circusOpenTip" value="레벨이 {0} 이/가 되면 서커스단이 당신의 타운을 방문할 것입니다."/>
+  <key id="circusNpcMessage" value="저기요, 제 서커스단에서 여러 귀여운 동물들이 있습니다, 구경하고 가세요."/>
+  <key id="ShepherdDogTitle" value="핸드폰을 흔드로보세요,목양견포비가 당신에게 충선을 다할꺼에요!"/>
+  <key id="ShepherdDogInfo1" value="제가 당신의 모든 동물들을 찾아 드릴수있어요"/>
+  <key id="ShepherdDogInfo2" value="또 당신의숨겨진농장의 보석도 찾을수 있어요"/>
+  <key id="animalNature_1" value="활발한"/>
+  <key id="animalNature_2" value="용감한"/>
+  <key id="animalNature_3" value="게으른"/>
+  <key id="animalNature_4" value="어리버리한"/>
+  <key id="animalNature_5" value="겁많은"/>
+  <key id="ShepherdDogMsg1" value="이것을찾았어!"/>
+  <key id="ShepherdDogMsg2" value="흥,잠겨있네..."/>
+  <key id="animalNatureDisc" value="{0}{1}"/>
+  <key id="ShepherdDogInfo3" value="주인님,잘못했어요,아무것도 못찾았어요..."/>
+  <key id="LoadingMsg29" value="귀여운 작은 토끼가 농장에 왔네요, 얼른 데리고 돌아가세요!"/>
+  <key id="LoadingMsg30" value="체력치는 삼십분마다 조금씩 회복됩니다~"/>
+  <key id="LoadingMsg31" value="저희의 Facebook 홈페이지를 찾아주세요, 최신 이벤트 소식을 들으실 수 있습니다!"/>
+  <key id="LoadingMsg32" value="동물의 집을 더블클릭 하시면 모든 동물을 귀가시킬 수 있습니다! "/>
+  <key id="LoadingMsg33" value="서커스단에서 희귀한 동물을 구매할 수 있습니다!"/>
+  <key id="LoadingMsg34" value="친구를 돕는 것은 빨리 매력치를 올릴 수 있는 좋은 방법이랍니다!"/>
+  <key id="LoadingMsg35" value="수확을 할때에 작은 동물들이 출현하기도 합니다, 쫓아낸다면 뜻밖의 수확이 있답니다~"/>
+  <key id="LoadingMsg36" value="처음으로Facebook과 연동하시면 5개의 다이아몬드를 보상으로 드립니다!"/>
+  <key id="LoadingMsg37" value="매일 출석체크를 한달동안 하시면 많은 다이아몬드를 받을 수 있습니다!"/>
+  <key id="LoadingMsg38" value="모든 분산동물이 동물의집에 모였습니다~"/>
+  <key id="LoadingMsg39" value="서커스단은 6시간마다 한번 출현한답니다!"/>
+  <key id="LoadingMsg40" value="친구에게 부탁해 버섯을 제거해달라고 하세요, 두 분 모두에게 보상을 드립니다!"/>
+  <key id="LoadingMsg41" value="저택은 당신의 레벨이 오를수록 변함답니다!"/>
+  <key id="LoadingMsg42" value="매일 출석체크를 하면 작은 선물을 받을 수 있습니다!"/>
+  <key id="LoadingMsg43" value="항상 이벤트공지를 유의하세요,서프라이즈가 있습니다!"/>
+  <key id="LoadingMsg44" value="동물의 집을 통해 분산동물을 판매할 수 도 있습니다!"/>
+  <key id="HeartBalloon" value="하트 풍선"/>
+  <key id="SweetLamp" value="알콩달콩 하트불"/>
+  <key id="LovePool" value="열애 분수"/>
+  <key id="FBbindtitle0" value="계정동기화"/>
+  <key id="FBbindinfo0" value="사랑하는유저친구분,더욱 좋은 게임플레이를 위해서 자신의 계정을 동기화시키세요~~"/>
+  <key id="FBbindtitle1" value="같이플레이"/>
+  <key id="FBbindinfo1" value="똑똑똑,누가문을두두려요! Facebook으로로그인하셔서 친구들과 같이 놀아요~그리구 보석도 같이 가져가세요!~"/>
+  <key id="FBbindtitle2" value="무료보석수령"/>
+  <key id="FBbindinfo2" value="보석이부족하세요?그럼 Facebook으로 로그인하시면 보석을 무료고 얻으실수있고 친구들과 같이 플레이할수 있습니다~~"/>
+  <key id="FBbindtitle3" value="친구들을 부름"/>
+  <key id="FBbindinfo3" value="친구의 많은,보다 원활하게 게임! 친구가되어 게임과 함께 서로 도움 운명 네 이웃을 추가!"/>
+  <key id="FBbindforbid" value="다시열지 않음"/>
+  <key id="7DayDetail" value="일주일로그인하면,저를집으로대려가실수있으세요!"/>
+  <key id="7DayTitle" value="축하드려요!"/>
+  <key id="npcTip_buyChickHouse" value="공간을 엽니 다 드래그 둥지"/>
+  <key id="npcTip_buyChick" value="둥지에서 세 병아리를 드래그"/>
+  <key id="facebookLogin" value="게임을 기록 할 수 있도록 페이스 북 계정을 사용"/>
+  <key id="cdkey_error" value="입력 보너스 코드가 올바르지 않습니다, ​​다시 입력 해 주시기 바랍니다.~"/>
+  <key id="freeGifttext01" value="자원부족으로 임무를완료할수없습니까?친구가 당신을 도와줄것이에요!다이아몬드를사용하면 바로 완료할수 있습니다~~"/>
+  <key id="freeGifttext02" value="친구에게 구원요청"/>
+  <key id="circusText1" value="어? 밖에 무엇이지?"/>
+  <key id="circusText2" value="내 귀를 잡아 당기지~~~"/>
+  <key id="circusText3" value="내가 누군지 맞춰봐?"/>
+  <key id="circusText4" value="Bush아저씨의 배는 배게같아~~~"/>
+  <key id="circusText5" value="안이 너무깜깜해,무서워......."/>
+  <key id="circusText6" value="나의 공연은 당신을 만족시킬거에요~~~"/>
+  <key id="circusText7" value="매일 너무 많이 걷는거 같아요,너무힘들어요..."/>
+  <key id="circusText8" value="옆집의 천사돼지가 너무 예뻐요~~~"/>
+  <key id="circusTitleLb" value="이곳에는 아마도 당신이 대려가고 싶은 귀여운 동물이 있을거에요"/>
+  <key id="circusOneLb" value="1.상자위의 표시를 잘 살펴보세요,매 동물에 대응하는 상자가 있습니다"/>
+  <key id="circusTwoLb" value="2.새로고침 버튼을 통해,원하시는 상자를 찾으실수 있으세요(매30분마다 자동으로 새로고침 됩니다)"/>
+  <key id="circusThreeLb" value="3.상자 5개를 구매하시면,무료 기회 한번을 획득하실수 있습니다"/>
+  <key id="seedTip" value="{0}내에 수확"/>
+  <key id="foodTip" value="{0}에서 수집"/>
+  <key id="fruitTip" value="{0}에서 채집"/>
+  <key id="workShopTip" value="{0}에서 생산"/>
+  <key id="seedUpgradeTip" value="양식창고를 업그레이드 하는데 사용됩니다"/>
+  <key id="mateUpgradeTip" value="화물창고를 업그레이드 하는데 사용됩니다"/>
+  <key id="expendFarmTip" value="농장을 넓히는데 사용됩니다"/>
+  <key id="100012_tip" value="작은 돌을 터트리는데 사용됩니다"/>
+  <key id="100013_tip" value="큰 돌을 폭파하는데 사용됩니다"/>
+  <key id="100016_tip" value="늪을 메우는데 사용됩니다"/>
+  <key id="100010_tip" value="작은 나무를 베는데 사용됩니다"/>
+  <key id="100011_tip" value="큰 나무를 베는데 사용됩니다 "/>
+  <key id="circusGuide1" value="나의 서커스단이 왔어,여기에 각종 귀여운 동물이 있지,당연히,꽁짜는 아니야."/>
+  <key id="circusGuide2" value="하지만 운이 좋쿤,이번은 무료로 시도할수 있어."/>
+  <key id="circusGuideButton1" value="즉시 전진"/>
+  <key id="circusGuideButton2" value="잠시 후 다시감 "/>
+  <key id="forFree" value="무료"/>
+  <key id="tutorial_donkeyGuideTip" value="이 귀여운 낙타를 보셨나요?그는 농장의 좋은 도우미에요.당나귀를 통해 제일 좋은 가격으로 당신이 원하는 모든것을 구매하실수있으세요"/>
+  <key id="circusNpcTip" value="안녕!친구!나와 나의 서커스단이 폐를 쫌 끼칠깨,감사하는 뜻으로 작은 선물을 주기로 결정했어."/>
+  <key id="mysteriousBoxInfo" value="오,불상한 친구,여기에 적응할 시간이 필요한거 같아,정성껏 그를 보살펴줄수 있어?"/>
+  <key id="mysteriousGift" value="신비한 빅 보너스"/>
+  <key id="pigTitle" value="집으로데려가기"/>
+  <key id="pigOne" value="충전하면 무료로 귀여운 돼지를 농장으로! 아래 절차에 따라 하시면 저를 대려갈수 있어요^-^"/>
+  <key id="pigtwo" value="1.첫보석충전"/>
+  <key id="pigthree" value="2. [집으로데려가기]버튼 클릭"/>
+  <key id="pigInfo" value="시간 제한이 있어요,주인님 저를 집으로 대려가세요^-^"/>
+  <key id="piggoHome" value="집으로 데려가기"/>
+  <key id="acceptAll" value="모두 수락"/>
+  <key id="giftMsg" value="선물정보"/>
+  <key id="giftSendMsg" value="증정정보"/>
+  <key id="giftRequestMsg" value="요구정보"/>
+  <key id="ignore" value="생략"/>
+  <key id="receiveAll" value="모두 획득"/>
+  <key id="toExchange" value="교환하로 가기"/>
+  <key id="interactionMsg" value="상호정보"/>
+  <key id="msg_visit" value="{0}가 농장을 방문했어요,한 바퀴 돌고 떠나네요."/>
+  <key id="msg_findChest" value="{0}가 농장에서 보석상자를 발견했어요!"/>
+  <key id="msg_mate" value="{0}가 그의 동물들을 위해 짝짓기대상을 찾아왔어요^-^"/>
+  <key id="msg_thief" value="{0}가 당신의 농장에서 {1}을 가져갔어요"/>
+  <key id="visitBack" value="방문하기"/>
+  <key id="reveiveAndSignAll" value="모두 서명"/>
+  <key id="versionUpdateInfo" value="새로운 버젼으로 업데이트 해야됩니다,지금 다운로드 하시겠습니까?"/>
+  <key id="BloodBMW" value="한혈마"/>
+  <key id="BloodBMW_desc" value="말총/3시간"/>
+  <key id="HipHopHorse" value="희합마"/>
+  <key id="HipHopHorse_desc" value="말총/3시간"/>
+  <key id="GypsysHorse" value="지프마"/>
+  <key id="GypsysHorse_desc" value="말총/2.5시간"/>
+  <key id="Hanoverian" value="하노버시마"/>
+  <key id="Hanoverian_desc" value="말총/2.5시간"/>
+  <key id="SnowHorse" value="설화마"/>
+  <key id="SnowHorse_desc" value="말총/2시간"/>
+  <key id="Shadowfax" value="새도우팩스"/>
+  <key id="SnowHorse_desc" value="말총/3시간"/>
+  <key id="Stallion" value="아랍순혈마"/>
+  <key id="SnowHorse_desc" value="말총/3시간"/>
+  <key id="HorseHair" value="말총"/>
+  <key id="HorseHair_desc" value="말총/2시간"/>
+  <key id="HorseBag" value="말 모피 가방"/>
+  <key id="HorseBag_desc" value="말 모피 가방/2시간"/>
+  <key id="DailyBuyInfo" value="매일 한번 이곳에서 특별세일 물품을 구매할수 있습니다"/>
+  <key id="giftTicket" value=" 추첨권"/>
+  <key id="lottery_start" value="추첨 시작"/>
+  <key id="lottery_record" value="농장주인 “{0}”이 추첨에서 {1}을 획득하였습니다."/>
+  <key id="lottery_this_version" value="이번 기간 대박 보너스"/>
+  <key id="lottery_this_time" value="이번 대박 보너스"/>
+  <key id="congratulations" value="축하합니다"/>
+  <key id="GoldRabbit" value="명예 조각(금토끼)"/>
+  <key id="SilverRabbit" value="명예 조각(은토끼)"/>
+  <key id="SilverHorse" value="명예 조각(은말)"/>
+  <key id="GoldHorse" value="명예 조각(금말)"/>
+  <key id="RainbowHorse" value="판타지 레인보우 말"/>
+  <key id="RainbowHorse_desc" value="금과 경험 / 8시간"/>
+  <key id="rainbowHorseAct0" value="레인보우는 당신 때문에 빛난다"/>
+  <key id="rainbowHorseAct1" value="세 친구를 초대, 무지개 말 영광을 재현하자!"/>
+  <key id="rainbowHorseAct2" value="간주 새로운 친구 게임 ID는 ~ 성공을 입력 초대"/>
+  <key id="rainbowHorseAct3" value="당신의 남자 게임 UID를 초대 입력 해주세요 인증이 성공적으로 다음과 같은 선물 후의 (10시 이전)를 한 번 입력을 제한합니다."/>
+  <key id="rainbowHorseAct4" value="다음 시간까지"/>
+  <key id="rainbowHorseAct6" value="치유를위한"/>
+  <key id="rainbowHorseAct7" value="내 치유 주셔서 감사합니다!보상으로, 당신이 농장을 구축 할 수 있도록 유지하기로 결정, 나는 금과 경험 오 ~를 생성 할 수 있습니다"/>
+  <key id="rainbowHorseAct8" value="사용자가 존재하지 않습니다"/>
+  <key id="rainbowHorseAct9" value="나 농장, 말을 도울 수있는 친구가 무지개 당신을 볼 얻을 수 있습니다!"/>
+  <key id="discountIntroInfo" value="매일 나 한테 프리미엄 아이템을 구입할 수있는 기회가"/>
+  <key id="discountIntroInfo2" value="각각의 점유율은 시간이 걸릴 {0} 특별한 선물에 참여해야 할 것입니다"/>
+  <key id="discountNumInfo" value="참가자 수:"/>
+  <key id="nextDiscountLb" value="다음 특별한 구매"/>
+  <key id="disCountboxTip" value="{1} 다이아몬드 - 가슴 무작위 {0} 열 수 있습니다"/>
+  <key id="circusText9" value="나는 천 마일을 날짜 수 있습니다!"/>
+  <key id="circusText10" value="난 ~ 오빠가 진흙 말입니다이 들었다"/>
+  <key id="circusText11" value="엄마 ~ 내가 드래곤이되어 있었다라고 나에게 이야기"/>
+  <key id="circusText12" value="우리는 새로운 밴드를 설정!"/>
+  <key id="ge_contribute_activity_two" value="{0}는 축제의 필수품입니다.마감 {0} 제출하기 전에 가능한 한 많은에!개인의 목표를 달성하기 위해, 보상을 얻을!"/>
+  <key id="EventNpc_Text2" value="당신은 인기있는 생산!이벤트 기간 동안, 각 트럭 주문을 두 번 경험과 동전을 얻을 것이다 완료!"/>
+  <key id="ChildSwing" value="아동 스윙"/>
+  <key id="Seesaw" value="시소"/>
+  <key id="Slides" value="운동장"/>
+  <key id="exchangeSuccessful" value="교환성공,우편배달부 아저씨가 곧 당신에게 전해줄꺼에요"/>
+  <key id="EventNpc_Text3" value="팁 : 잘못된 함께 이벤트 기간 동안 부시 책꽂이."/>
+  <key id="EventNpc_Text4" value="주문을 두 번 활동이 진행되고, 부시 기능 요를 구입 일시적으로 중지!"/>
+  <key id="advertise_page1" value="오늘 특별 세일 특매 :"/>
+  <key id="advertise_page2" value="이번 행운회전판의 빅 보상은 :"/>
+  <key id="rainbowHorseAct10" value="저를 살려주세요! 시간이 지나면 전 사라져요,당신을 이제 볼수 없을지도 몰라요"/>
+  <key id="lottery_tip1" value="1.이번 기간 대박 보너스:매번 회전판을 새로고침 하는것에 따라 최대 보상이 나올수 있습니다"/>
+  <key id="lottery_tip2" value="2.이번 대박 보너스:이번 회전판에 최고의보상"/>
+  <key id="lottery_tip3" value="3.저희는 매일 한번 무료 추첨을 드립니다,잊지마세요!추첨권이 부족하면 다이아몬드 2개를 소모하여 추첨을 할수 있습니다"/>
+  <key id="lottery_tip4" value="4.마우스로 회전판을 드래그 하시면 추첨이 시작됩니다"/>
+  <key id="openbox" value="보물상자를 열면 아래 3종류중의 1종류를 획득하실수 있습니다"/>
+  <key id="free" value="무료"/>
+  <key id="orderCarfirstOpen" value="왼쪽에서 주문서를 선택하세요."/>
+  <key id="attentionText" value="당신은 확실히 당신이 관심을 취소하려면?"/>
+  <key id="title_farmHarv" value="수확하기"/>
+  <key id="title_farmPla" value="씨앗뿌리기"/>
+  <key id="title_farmSche" value="수확 완성하기"/>
+  <key id="npcTip_caress" value="아기돼지를 클릭해 하트를 아기돼지에게 끌어오면 아기돼지를 예뻐해줄수 있어요."/>
+  <key id="introTip_mating" value="아기돼지는 많은 관심이 필요하답니다.예쁨을 많이 받으면 짝짓기를 할 수 있게되어 새끼돼지를 낳을수 있어요."/>
+  <key id="npcTip_mating" value="아기돼지를 다시 클릭해 하트표시를 눌러 짝짓기를 할 아기돼지를 선택하세요."/>
+  <key id="introTip_nextFarmland" value="새로운 아기돼지가 태어났어요.먹을 것들을 좀 준비해 보아요."/>
+  <key id="introTip_nextAnimal" value="농작물이 자라는 시간이 필요하니까 먼저 동물에 대해 알아보자"/>
+  <key id="title_buyChickHouse" value="닭우리 만들기"/>
+  <key id="title_buyChick" value="닭 구매하기"/>
+  <key id="npcTip_buyChick2" value="1마리의 닭을 더 구매하세요."/>
+  <key id="npcTip_buyChick3" value="지금 3마리의 닭을 구매하세요."/>
+  <key id="title_feedChick" value="먹이를 주다"/>
+  <key id="npcTip_speedChick1" value="한마리 닭을 클릭해 빨리 생산해 보세요."/>
+  <key id="npcTip_speedChick2" value="훌륭해요,두번째 암닭도 당장 알을 낳게 하세요."/>
+  <key id="npcTip_speedChick3" value="세번째 어미닭도 즉시 산란하게 하세요."/>
+  <key id="title_harvestChick" value="달걀 줍기"/>
+  <key id="introTip_buyBakery" value="좋아요!새로운 빵가계를 건설해 보리들을 향기로운 빵으로 만들어 보세요!"/>
+  <key id="npcTip_buyBakery" value="왼쪽 아래의 상점을 클릭해 빵기계를 구입하세요"/>
+  <key id="npcTip_speedBakery" value="완성될때까지 기다리시거나 다이아몬드를 사용해 즉시 업그레이드를 완성하세요"/>
+  <key id="npcTip_toastBread" value="가공기를 클릭하고 빵을 제조란에 끌어넣으세요"/>
+  <key id="npcTip_speedBread" value="빵 아래에 스피드업 버튼을 눌러 순식간에 가공을 완성하세요"/>
+  <key id="introTip_buyFeedMill" value="좋아요!당신의 동물들이 굶지않도록 사료공장을 건설하세요!"/>
+  <key id="npcTip_buyFeedMill" value="상점을 클릭해 사료기계를 구매하세요!"/>
+  <key id="npcTip_waitLevel4" value="레벨이 높아지면 더 많은 농산물을 구매할수 있습니다.이어서 얼른 더 많은 곡식,계란,빵을 수확해보세요!"/>
+  <key id="introTip_truckCome" value="배달 트럭이 도착했네요~주문서를 완성해 골드와 경험치를 획득하세요!꽉 찬 주문서들을 맞이할 준비를 하세요!"/>
+  <key id="npcTip_firstOrder" value="주문란이나 트럭을 클릭해 첫번째 주문을 완성하세요!"/>
+  <key id="ORDER" value="주문서"/>
+  <key id="introTip_secondOrder" value="농장의 신선한 농산물이 모자라요!주문을 더 완성해요!"/>
+  <key id="introTip_continue" value="농장이 점차 좋아지고 있어요! 농사와 주문을 계속 완성하세요~"/>
+  <key id="npcTip_whoIsHim" value="아저씨는 누구죠?"/>
+  <key id="npcTip_neighber" value="안녕! Bush라고 해요.도구나 농산물이 필요하면 이웃인 저에게 도움을 청하는 걸 잊지마세요!"/>
+  <key id="introTip_goFriendHome" value="우린 그에게 가서 필요한 자원을 얻을수있어,Bush의 농장에 가보자!"/>
+  <key id="npcTip_clickFriBtn" value="오른쪽 아래의 친구 버튼을 클릭하세요"/>
+  <key id="introTip_welcome" value="저의 농장에 오신 것을 환영합니다!저의 노점에 들러서 판매활동을 놓치지 마세요!"/>
+  <key id="npcTip_clickTradeShop" value="Bush의 노점을 클릭해 그가 뭘 팔고 있는지 봐볼까!"/>
+  <key id="introTip_welcomeComeAgain" value="환영합니다!언제든지 당신이나 저의 친구들을 방문할 수 있다는 걸 기억하세요!"/>
+  <key id="introTip_invistFriend" value="와!Bush가 확실히 큰일을 도왔네요!당신의 친구는 친구목록에 표시됩니다.게임센터를 통해 더 많은 친구들을 초대해 당신의 이웃이 되게 하세요."/>
+  <key id="orderCarfirstOpen" value="왼쪽에서 주문서를 선택하세요."/>
+  <key id="title_care" value="귀여워 돼지"/>
+  <key id="npcTip_goHome" value="농장으로 돌아가려면 왼쪽 하단을 클릭"/>
+  <key id="notifytip01" value="사랑스러운 농장 친구들,농장 동물들이 당신을 그리워하고 있어요!"/>
+  <key id="notifytip02" value="체력이 모두 회복되었습니다,농장에 활력을 쏟아 부으세요!"/>
+  <key id="notifytip03" value="서커스단이 이미 당신의 농장에 도착했습니다."/>
+  <key id="notifytip04" value="서커스단이 떠나려고해요, 시간이 얼마 없어요 어서 동물들을 구매하세요!"/>
+  <key id="notifytip05" value="기차가 떠나려고해요,주문서를 어서 완성하세요!"/>
+  <key id="notifytip06" value="모든 농장물을 수확하실수 수확하실수있습니다!"/>
+  <key id="notifytip07" value="기계로 만드는 제품들이 전부 생산완료 되였습니다. 농장으로 어서 가보시죠."/>
+  <key id="notifytip08" value="{0}를 수확할수 있어요!"/>
+  <key id="notifytip09" value="특수한 보상을 받을수 있는 단기 이벤트가 시작되었어요!"/>
+  <key id="notifytip10" value="당신의 마켓에 물건들이 다 팔렸어요,어서 보충하세요!"/>
+  <key id="notifytip11" value="{0}를 건설 완료하였습니다,어서 손수 제작하는 즐거움을 체험해보세요!"/>
+  <key id="notifytip12" value="톰은 이미 찾을준비를 끝냈습니다!"/>
+  <key id="notifytip13" value="친구분이 당신의 농장으로 놀러왔네요, 뭘 하러 왔는지 가보시죠~"/>
+  <key id="notifytip14" value="{0} 당신이 기차 주문을 완료하는 데 도움이!"/>
+  <key id="limitTitle" value="전세계한정판매"/>
+  <key id="limitInfo" value="우리가문에서도 초인이 나타났어요!그러나 전세계에 {0}명밖에 되지 않아요,누가 운이 좋아 저희를 데려가는지 지켜보겠어요!"/>
+  <key id="limitSold" value="이미판매:"/>
+  <key id="limitSurplus" value="남은량:"/>
+  <key id="limitPanicBuy" value="급매"/>
+  <key id="limitSoldOut" value="이미판매완료"/>
+  <key id="WishingTitle1" value="수리 소원지"/>
+  <key id="WishingDesc1" value="선량한 유니콘이 소원지를 가지고 농장으로 왔습니다,유니콘은 당신의 모든 소원을 들어줘요~그러나 소원지가 조금 파괴되어 아래 재료를 모아서 소원지를 복구해주세요!"/>
+  <key id="WishingBtn1" value="빠른 수리"/>
+  <key id="WishingTitle2" value="소원빌기"/>
+  <key id="WishingTips1" value="소원물품"/>
+  <key id="WishingBtn2" value="소원"/>
+  <key id="WishingDesc2" value="소원시간:{0}시간"/>
+  <key id="WishingDesc3" value="원하시는 소원의 물품을 거품으로 드래그하세요"/>
+  <key id="WishingTips2" value="골드소비:"/>
+  <key id="WishingDesc4" value="소원지기능소개:"/>
+  <key id="WishingDesc5" value="1.당신의 원하시는 소원의 물품을 거품으로 드래그하세요"/>
+  <key id="WishingDesc6" value="2.일정한 수량의 골드를 소비해서 소원을 비세요,일정한 시간이 지나면 소원이 이루어 집니다"/>
+  <key id="WishingDesc8" value="3.소원지는 레벨업이 가능합니다,1레벨씩 오를때마다 일정한 소원시간이 줄어듭니다"/>
+  <key id="ChocolateFountain" value="초콜릿분수기"/>
+  <key id="RaspberryPerfume" value="복분자향수"/>
+  <key id="GrapeSugar" value="포도젤리"/>
+  <key id="ChocolatePopcorn" value="초콜릿팝콘"/>
+  <key id="ChocolateApple" value="초콜렛사과"/>
+  <key id="ChocolateStrawBreey" value="초콜릿딸기"/>
+  <key id="WishingDesc9" value="소원이 많을수록,성급이 더욱 높아져요,레벨이 1씩 오를때마다 소원시간 4시간이 줄어들어요"/>
+  <key id="WishingDesc10" value="소원실현시간:{0}시간"/>
+  <key id="levelInfo_trainRank" value="주문서랭킹이 높을수록,보상도 더욱 풍부해집니다!"/>
+  <key id="title_aniSche" value="아기돼지 생성 표시"/>
+  <key id="title_proBread" value="빵 생산"/>
+  <key id="levelInfo_orderCar" value="트럭주문서!"/>
+  <key id="levelInfo_achieve" value="주요건물"/>
+  <key id="cdkeydlg0" value="획득을 축하드립니다"/>
+  <key id="cdkeydlg1" value="획득 동시에 공유"/>
+  <key id="cdkeydlg2" value="해피팜에서 무료로 신비한 선물세트를 열었어요,어서 와서 같이 무료로 선물세트를 열어보아요"/>
+  <key id="levelInfo_soltMachine" value="돌려돌려돌려!하루에 한번은 공짜!이곳엔 없는 아가들이 없다구,너가 가져가기만을 기다리고 있어!"/>
+  <key id="levelInfo_garbage" value="농장이 계속 번창하니 농장의 규모를 넓히기 위해 더 많은 땅이 필요하겠어!"/>
+  <key id="levelInfo_market" value="와우!돈을 벌었다!이곳에서 친구들과 함께 거래를 해 골드를 벌어보자구!"/>
+  <key id="levelInfo_news" value="이곳에 내가 필요로 하는 농산물이 많은데~아주 안성맞춤이야!"/>
+  <key id="levelInfo_circus" value="서커스단은 즐거움을 가져다 줄거에요,귀여운 동물들을 안아보고 싶지 않나요~"/>
+  <key id="levelInfo_train" value="기차엔 많은 물품들을 필요로 한답니다~주문을 완성해 많은 골드와 서프라이즈를 만끽하세요!"/>
+  <key id="levelInfo_enlargeHome" value="농장이 계속 거대해지고 있으니 농장의 규모를 넓히기 위해 더 많은 땅이 필요하겠어!"/>
+  <key id="levelInfo_mine" value="저게 채광장이에요!철,은 심지어 금도 채굴할 수 있답니다!"/>
+  <key id="levelInfo_peddler" value="오~~~저의 주인님이시여!저가 당신이 필요한 물건을 찾아올 수 있습니다!"/>
+  <key id="level_open" value="{0}레벨 해제"/>
+  <key id="WishWell" value="소원지"/>
+  <key id="SuperPig" value="슈퍼돼지"/>
+  <key id="Recovery" value="체력이 넘쳐나요!어서 채소를 훔치고 동물들을 보살펴주세요~"/>
+  <key id="Login" value="장사가 잘 되고 싶으세요? 더욱 많은 농장주들을 찾아 그들을 친구로 초대해 그들과 장사를 같이 하세요!"/>
+  <key id="Recovery1" value="회복"/>
+  <key id="Recovery2" value="{0}후 {1}포인트 체력회복"/>
+  <key id="Attention" value="바로 소식받기"/>
+  <key id="Exchange_code" value="교환권코드를 입력하세요"/>
+  <key id="Upgrade" value="업그레이드"/>
+  <key id="Diamonds_Upper_limit" value="최대치{50}"/>
+  <key id="Attention1" value="Facebook팬 페이지 이벤트에 참여하여,CD key를 수령하세요!"/>
+  <key id="exchangeSuccessful" value="교환성공,우편배달부 아저씨가 곧 당신에게 전해줄꺼에요"/>
+  <key id="ChocolateFountain_desc" value="맛있는 음식 초콜릿 만들기"/>
+  <key id="animalBookInfo" value="슈퍼맨 돼지의 판매를 제한!"/>
+  <key id="Trampoline" value="트램 폴린"/>
+  <key id="animal_rides_desc" value="동물들의 놀이시설(동물의 낙원에서 설치 가능)"/>
+  <key id="advertise_page3" value="매우 드문!"/>
+  <key id="Fund_propaganda" value="레벨이 20에 도달하기 전에 신인 재태크 계획을 구매하실 수 있습니다. 구매 후  일정한 레벨이 되면 다이아몬드를 받으실 수 있습니다. 레벨이 20이 이하의 게이머에게만 판매하고 수익률이 600%가 됩니다. 기다리지 말고  얼른 구매하세요."/>
+  <key id="Fund_propaganda2" value="재태크계획을 구매하셨으니 일정한 레벨에 도달하면 보상을 받으실 수 있습니다."/>
+  <key id="Fund_title" value="신인 성장기금"/>
+  <key id="Fund_lingqu" value="수집"/>
+  <key id="Fund_buy" value="$9.99로 구매하기"/>
+  <key id="Wishcoin" value="{0}/{1}골드"/>
+  <key id="peddlerIntro_npc" value="이 귀여운 당나귀는 농장의 훌륭한 도우미입니다. 가장 짧은 시간 내에 당신이 원하는 모든 것을 찾아 줍니다!"/>
+  <key id="peddlerIntro_donkey" value="저는 톰입니다. 당신이 원하는 모든 물건을 찾아 드릴 수 있습니다. 길가에서 귀하의 지시를 기다리겠습니다."/>
+  <key id="peddlerIntro_title" value="저는 이렇게 합니다."/>
+  <key id="npcTip_truckBackGetReward" value="트럭이 돌아온 후 트럭을 클릭하면 보상을 받으실 수 있습니다."/>
+  <key id="title_buyChickHouse" value="닭우리 구매"/>
+  <key id="farm_info" value="농장 정보"/>
+  <key id="farm_name" value="농장 이름"/>
+  <key id="choose_portrait" value="선택"/>
+  <key id="rename" value="변경하기"/>
+  <key id="change_portraitAndName" value="프로필 사진과 아이디 변경"/>
+  <key id="WishWellOpen" value="좀 더 많은 거품을 만들어요,동시에 소원을 빌수 있어요^_^"/>
+  <key id="facebook_login" value="로그인"/>
+  <key id="shop_houseFirst" value="먼저 {0} 구매하셔야 {1}  구매하실 수 있습니다."/>
+  <key id="advertise_page4" value="품절된 한정판 슈퍼돼지 대판매!"/>
+  <key id="HeartTree" value="마음형 장식나무"/>
+  <key id="Mischief" value="장난선물세트"/>
+  <key id="mating_tip1" value="동물이 꿀을 운반하고 있기 때문에 일단 팔지 마세요."/>
+  <key id="mating_tip2" value="동물이 놀고 있기 때문에 일단 팔지 마세요."/>
+  <key id="capacityPercentLb" value="창고용량:"/>
+  <key id="tasktip1" value="매일 3개 임무를  완료하시면 보상을 획득하실수 있습니다,임무를 많이 완료하실수록 보상도 더욱 좋아집니다"/>
+  <key id="tasktip2" value="햇빛은 2배의 주문서로 교환할수 있고,특수한 장식으로 교환할수 있습니다"/>
+  <key id="tasktip3" value="임무에서 햇빛을 얻으실수 있고, 또한 다이아몬드,골드,체력등 아이템을 획득하실수 있습니다"/>
+  <key id="tasktip4" value="싫어하는 임무는 삭제할수 있습니다,일정한 시간이 지나면 새로운 임무가 생깁니다"/>
+  <key id="task_complete" value="임무완료"/>
+  <key id="task_point" value="점"/>
+  <key id="task_exp" value="경험치"/>
+  <key id="advertise_frontPage" value="서커스단 보물상자 열기를 업데이트 하였습니다！"/>
+  <key id="activityLink" value="Facebook팬 페이지에서 퍼즐맞추기에 참여해서,당신의 농장 그림을 맞추세요,친구들을 모아 좋아요를 누르시면 큰 보너스를 얻으실수 있고,자신을 모두에게 알릴수 있어요!"/>
+  <key id="mushroomFeedTitle" value="농장대청소"/>
+  <key id="mushroomFeedBody" value="친구들 부탁해요, 어서 저의 농장의 잡초와 버섯들을 깨끗하게 청소해주세요!"/>
+  <key id="taskLb11" value="친구집에 가서 {0}아이템 가져오기"/>
+  <key id="taskLb12" value="회전판 돌리기 {0}번 "/>
+  <key id="taskLb13" value="보물상자 열기 {0}번"/>
+  <key id="taskLb14" value="서커스단 구매 {0}번"/>
+  <key id="spePrice" value="Sale"/>
+  <key id="exchangeGift_sucTip" value="교환 성공,곧 캥거루 아저씨가 물건을 전해줄꺼에요!"/>
+  <key id="taskLb15" value="벌목{0}번"/>
+  <key id="taskLb16" value="자기의 동물을 대리고 친구의 농장에가서 교배 {0}번"/>
+  <key id="taskLb17" value="친구의 과일나무 부활 {0}번"/>
+  <key id="unLockcountatlevel" value="{0}급 잠금해제 {1}번째"/>
+  <key id="HeartBrooch" value="하트형 브로치"/>
+  <key id="AngelNecklace" value="천사 목걸이"/>
+  <key id="Diamondring" value="다이어몬드 반지"/>
+  <key id="setting_voice" value="소리"/>
+  <key id="setting_music" value="배경음"/>
+  <key id="setting_lang" value="언어"/>
+  <key id="setting_help" value="도움말"/>
+  <key id="changeOkTip" value="수정 성공!"/>
+  <key id="vipCard" value="카드"/>
+  <key id="vipCard1" value="골드회원"/>
+  <key id="vipCard2" value="다이아회원"/>
+  <key id="vipCard3" value="플레티넘회원"/>
+  <key id="vipCard4" value="첼린져회원"/>
+  <key id="vipCard5" value="회원체험"/>
+  <key id="vipCard6" value="vip회원상품"/>
+  <key id="vipMyCard" value="나의 회원카드"/>
+  <key id="vipCardOpen" value="열기"/>
+  <key id="vipCardReward" value="수령 상품"/>
+  <key id="vipCardUp" value="회원 레벨업"/>
+  <key id="vipCardTask1" value="매일 가공기계 생산가속을 무료{0}번 할수 있습니다"/>
+  <key id="vipCardTask8" value="매일 소원지 가속을 무료로 {0}번 할수 있습니다"/>
+  <key id="vipCardTask6" value="매 기차주문서의 요구 도움횟수 +1"/>
+  <key id="vipCardTask5" value="트럭 주문서 쇄신 시간 -10분"/>
+  <key id="vipCardTask3" value="매일 클럽보험상자는 {0}번 열수 있습니다"/>
+  <key id="vipCardTask10" value="매일 서커스단 무료 리셋은 {0}번 할수 있습니다"/>
+  <key id="vipCardTask2" value="매일 다이아몬드 {0}개를 획득할수 있습니다"/>
+  <key id="vipCardTask9" value="톰을 고용하는 가격이 최대-50%내려갑니다"/>
+  <key id="vipCardTaskmore" value="더욱 많은 특권이 있으니,기대하세요"/>
+  <key id="eastereggs_t1" value="유쾌한 부활절"/>
+  <key id="eastereggs_t2" value="이벤트기간에 달걀을 획득하실때 낮은 확률로 채색달걀을 획득할수 있습니다,5종류의 채색달걀을 다 모으시면 유일무이한 호피무늬 토끼로  교환하실수 있습니다! 더욱 많은 채색달걀을 다른 아이템으로 교환이 가능합니다!"/>
+  <key id="eastereggs_t3" value="수령{0}"/>
+  <key id="eastereggs_t4" value="팁:이벤트가 끝났습니다,채색달걀이 사라집니다~"/>
+  <key id="TigerRabbit" value="호피무늬 토끼"/>
+  <key id="vipCardTip" value="당신은 이미 {0}이 되었습니다. 구입할 필요가 없습니다."/>
+  <key id="fbinfo" value="페이스북 연결"/>
+  <key id="diadetail" value="상세한 내용"/>
+  <key id="gift" value="증정"/>
+  <key id="giftagain" value="추가선물\n{0}"/>
+  <key id="invitebtn" value="페이스북 친구 초청"/>
+  <key id="invitedinfo" value="초청한 친구:"/>
+  <key id="windupgrade" value="풍차업그레이드"/>
+  <key id="comingsoon" value="곧 시작됩니다!"/>
+  <key id="upinfo" value="오늘 제한을 초과하였습니다. 풍차를 업그레이드시킨 후 다시 시도해 주세요."/>
+  <key id="Received" value="수령완료"/>
+  <key id="OutTime" value="기간이 지났습니다."/>
+  <key id="ArenaTime1" value="수령 시간:{0}"/>
+  <key id="mywind" value="마이 풍차"/>
+  <key id="giftdetail2" value="선물내역"/>
+  <key id="guideend" value="Take a walk and check new buildings!"/>
+  <key id="repaircont" value="Oh, No!Windmill damaged!"/>
+  <key id="repairtitle" value="Repairing windmills"/>
+  <key id="newAniCnt" value="동물수"/>
+  <key id="canMateAniCnt" value="교배 가능한 동물수"/>
+  <key id="newItem" value="New"/>
+  <key id="UnLock" value="잠금해제"/>
+  <key id="pia" value="찰싹"/>
+  <key id="AnnouncementTitle" value="알림"/>
+  <key id="AnnouncementDesc1" value="친애하는 농장주님:\n\n"/>
+  <key id="AnnouncementDesc2" value="친구추가를 통한 다이어몬트 보상은 풍차 기능으로 조정되었습니다. 친구 서로간에도 다이어몬트를 선물할 수 있습니다! 얼른 해 보세요~\n\n"/>
+  <key id="AnnouncementDesc3" value="또한 , 저희는 이미 당신의 다이어몬트를 정리해 놓았습니다. 얼른 받아 가세요~ "/>
+  <key id="FreeGet" value="무료받기"/>
+  <key id="PutNow" value="즉시 설치"/>
+  <key id="InviteFr" value="친구 초대"/>
+  <key id="InviGift" value="초청보상"/>
+  <key id="InviInfo" value="친구를 초청하거나 친구 초청을 받는 모든 플레이어가 초청패키지 선물을 받을 수 있습니다! \n초청인의 아이디를 입력하시면 풍부한 보상을 받을 수 있습니다.(레벨 10 도달하기 전에 한함)"/>
+  <key id="GetInfo" value="단 한 번만 받을 수 있습니다!"/>
+  <key id="GetNow2" value="즉시 받기"/>
+  <key id="SelectPush" value="초청을 보낼 친구를 선택하세요:"/>
+  <key id="All" value="전체 선택하기"/>
+  <key id="PushNote" value="알림: 한 번에 최대한 친구 50명에게 초청 메시지를 보낼 수 있습니다. "/>
+  <key id="HeadBand" value="토끼털 머리띠"/>
+  <key id="Blanket" value="토끼털 담요"/>
+  <key id="Bows" value="금궁"/>
+  <key id="Brush" value="브러시"/>
+  <key id="FurMachine" value="피모가공기"/>
+  <key id="GemGet" value="하이! {0} 선물한 다이어몬드를 잘 받았고 답례로 다이어몬드를 선물했습니다. 감사합니다.   "/>
+  <key id="TimeLimit" value="다이아몬드 증여시점：{0}"/>
+  <key id="RepairWind" value="풍차를 고친 후 facebook 친구와 매일 무료 선물을 주고 받을 수 있습니다. 그리고 풍차를 업그레이드하면 매일 수령 가능한 선물 수량이 늘어날 것입니다. 하지만 풍차를 업그레이드시키려면 막강한 의지력을 필요합니다."/>
+  <key id="mailbox_empty" value="소식이 없습니다,어서 친구집을 구경하세요,의외의 소득이 있을수 있어요!"/>
+  <key id="rewardlost" value="The Gem you sent {0} days ago will expire, please collect it within 24 hours."/>
+  <key id="winnowerInfo4" value="This area displays your Facebook friends, invite your friends to see them here."/>
+  <key id="mailbox_thief" value="강탈당함"/>
+  <key id="mailbox_sendGift" value="지원성공"/>
+  <key id="mailbox_thanksLetter" value="감사편지"/>
+  <key id="mailbox_askForGift" value="지원요청"/>
+  <key id="mailbox_breed" value="교배성공"/>
+  <key id="mailbox_GoToFriendHome" value="방문"/>
+  <key id="friendcare" value="{0}당신의 팬이 될~"/>
+  <key id="send_time" value="{0}일{1}시간전"/>
+  <key id="rechargeDis_confirTitle" value="시간 제한 할인 이벤트!"/>
+  <key id="rechargeDis_chanceLb" value="단 한번만의 할인 이벤트입니다!"/>
+  <key id="rechargeDis_disTip" value="40%할인"/>
+  <key id="rechargeDis_chanceLb2" value="이 번 기회를 놓치면 더 이상 기회는 안 옵니다."/>
+  <key id="rechargeDis_showLb" value="해당 활인 이벤트에 대해 다시 확인합니까?"/>
+  <key id="rechargeDis_btnCan" value="놓침."/>
+  <key id="rechargeDis_btnOk" value="할인 내역 보기"/>
+  <key id="carnation_t1" value="사랑 소생"/>
+  <key id="carnation_t2" value="이번트기간에 수확하는 작물중 적은 확률로 카네이션을 획득할수 있습니다,5종류의 카네이션을 모두 모으시면 카네이션꽃다발로 교환하실수 있습니다, 카네이션 꽃다발을 5개 획득하시면 발레돼지 한마리를 무료로 획득하실수 있어요~"/>
+  <key id="carnation_t3" value="Tip:이벤트 기간이 끝나면,카네이션도 사라집니다,어서 교환해주세요!"/>
+  <key id="carnation_t4" value="저는 귀여운 발레돼지에요,당신에게 춤 한사위를 보여주게 해주세요!"/>
+  <key id="Carnation" value="카네이션 꽃다발"/>
+  <key id="BalletPig" value="발레돼지"/>
+  <key id="wfriendSelectUITitle" value="추천인"/>
+  <key id="wfriendSelectUIinfo1" value="당신의 추천인을 선택하세요,얻게될 보너스:"/>
+  <key id="wfriendSelectUIinfo2" value="추천인의 Game ID를 입력하세요"/>
+  <key id="upgradeMaterialTip" value="보물상자를 열거나,보상을 업그레이드하거나,생산물을 수확하는 가운데서 획득하실수 있습니다."/>
+  <key id="energy" value="체력"/>
+  <key id="vipCardTitle1" value="구입"/>
+  <key id="vipCardTitle2" value="권한"/>
+  <key id="vipCardTitle3" value="나의 VIP"/>
+  <key id="vipCardTitle4" value="{0}일"/>
+  <key id="vipCardTitle5" value="제한량"/>
+  <key id="vipCard8" value="{0}장"/>
+  <key id="vipCardTask7" value="매일 무료 추첨  3회 가능"/>
+  <key id="vipCardTask30" value="매일 소원지에서 {0}번 소원이 바로 이루워집니다 "/>
+  <key id="vipCardTitle6" value="소원이 이루어졌습니다."/>
+  <key id="vipCardTitle7" value="시간이{0}분 단축되었습니다."/>
+  <key id="vipCardTitle8" value="보석{0}개를 {1}일간의 VIP 권한 교환을 확실하세요?"/>
+  <key id="vipCardTitle10" value="vip회원이 된신 것을 축하드립니다.{0}일간 vip권한을 획득하셨습니다!"/>
+  <key id="levelInfo_wishWell" value="트레비 욕망 만족 ~"/>
+  <key id="levelInfo_vip" value="더 독점적인 VIP 특전을 즐기세요! ~"/>
+  <key id="smallAniMateTip" value="제가 나이 밑 오 ~"/>
+  <key id="careAnotherTip" value="다른 성인 {0} 애 무를 해야 ~"/>
+  <key id="carComeFrom" value="에서"/>
+  <key id="carNeighbor" value="이웃"/>
+  <key id="carBank" value="은행"/>
+  <key id="carCircus" value="서커스단"/>
+  <key id="carSchool" value="학교"/>
+  <key id="mateActivityIntro" value="동물 번식의계절 이벤트가 진행중입니다, 동물을 돌보는 체력이 절반으로 줄어들어요"/>
+  <key id="mateRandInfo" value="전세계 동물 번식 랭킹"/>
+  <key id="mateIntroInfo" value="동물 번식의 계절이 또 왔네요,이기간에 동물들을 돌보시면 체력이 절반밖에 소모되지 않아요! 그리고 이번에 전세계 동물 번식 대회도 개최했으니 꼭 참여하세요!"/>
+  <key id="mateBoardTitle" value="동물 번식 계절"/>
+  <key id="matePage" value="당신의 동물의 반려자를 위해 더욱 많은 동물을 생산하세요!"/>
+  <key id="mateRewardInfo" value="이벤트가 끝나고 48시간 이내에 보상을 수령하세요!"/>
+  <key id="mateRewardInfo1" value="다시 로그인하셔야 랭킹방이 리셋됩니다!"/>
+  <key id="carSchool" value="학교"/>
+  <key id="allFriends" value="모든 친구"/>
+  <key id="mutualConcern" value="상호 관심사"/>
+  <key id="myAttention" value="팬"/>
+  <key id="givemsg" value="메시지를 남겨주세요"/>
+  <key id="comingsoon" value="이 기능은 설정되지 않은, 그래서 계속 지켜봐 주시기 바랍니다!"/>
+  <key id="mailbox_GoToFriendHome" value="방문"/>
+  <key id="mailboxMsg_thief" value="당신은 그것을 훔친 {0} 농장!"/>
+  <key id="mailboxMsg_sendGift" value="{0} 선택할 수 있도록 도와!"/>
+  <key id="mailboxMsg_thanksLetter" value="{0}는 당신에 게 감사 메모를 보냈습니다 ~"/>
+  <key id="mailboxMsg_breed" value="{0} 짝짓기 동물 농장 친구 ~"/>
+  <key id="friendcare" value="{0}당신의 팬이 될~"/>
+  <key id="headImgSrc" value="아바타 업로드"/>
+  <key id="takePhotoTip" value="사진"/>
+  <key id="choosePhotoTip" value="모바일 앨범"/>
+  <key id="delete" value="삭제"/>
+  <key id="setAsHeadImg" value="설정 사진"/>
+  <key id="Hive" value="벌통"/>
+  <key id="Hive_desc" value="꿀 제조"/>
+  <key id="StapleMaker" value="주식 가공기"/>
+  <key id="StapleMaker_desc" value="주식 제작"/>
+  <key id="SweetMaker" value="후식 가공기"/>
+  <key id="SweetMaker_desc" value="후식 제작"/>
+  <key id="Honey_Lavender" value="라벤더 꿀"/>
+  <key id="Honey_Rose" value="장미 꿀"/>
+  <key id="Honey_Mix" value="라벤더장미 혼합 꿀"/>
+  <key id="Paste" value="반죽"/>
+  <key id="Fiber_Bread" value="섬유 토스트"/>
+  <key id="Scones_Apple" value="사과 스콘"/>
+  <key id="Pie_Mix" value="장미꿀 호박파이"/>
+  <key id="Cake_Lowfat" value="저지방 과일빵"/>
+  <key id="Biscuit_RoseMilk" value="장미우유 비스킷"/>
+  <key id="Biscuit_Chocolate" value="초콜릿 비스킷"/>
+  <key id="IceCream_Honey" value="라벤더 꿀 아이스크림"/>
+  <key id="Jelly_Raspberry" value="복분자 젤리 "/>
+  <key id="Cupcakes_Fruitmilk" value="과일 밀크 케이크"/>
+  <key id="Yogurt_Raspberry" value="복분자 요구르트"/>
+  <key id="Sugar_Switzerland" value="스위스 파인애플 우유 사탕"/>
+  <key id="Cake_Rainbow" value="레인보우 케이크"/>
+  <key id="Quiche_Carrot" value="맛있는 당근키슈"/>
+  <key id="Tart_Grapes" value="에그타르트"/>
+  <key id="friendcare" value="{0}당신의 팬이 되었습니다"/>
+  <key id="nearby" value="근처"/>
+  <key id="comingsoon" value="이 기능은 아직 개방되지 않았습니다,기대해주세요!"/>
+  <key id="headImgSrc" value="프로필사진 올리기"/>
+  <key id="takePhotoTip" value="사진찍기"/>
+  <key id="choosePhotoTip" value="앨범"/>
+  <key id="delete" value="삭제"/>
+  <key id="setAsHeadImg" value="프로필 사진으로 설정"/>
+  <key id="infoTitle" value="개인정보"/>
+  <key id="cancelfollow" value="관심 취소"/>
+  <key id="pintutitle1" value="숙련도"/>
+  <key id="pintutitle2" value="동물정보"/>
+  <key id="pintutitle3" value="이름"/>
+  <key id="pintutitle4" value="희소도"/>
+  <key id="pintutitle5" value="별급"/>
+  <key id="pintubook1" value="{0}다이아몬드를 소비하여 이 부분을 여시겠습니까?"/>
+  <key id="pintubook2" value="{0}다이아몬드를 소비하여 동물:{1}을 획득하시겠습니까?"/>
+  <key id="pintubook3" value="클릭,소비 골드 이동"/>
+  <key id="pintuinfo1" value="클릭,소비 다이아몬드 열람"/>
+  <key id="allFriends" value="모든친구"/>
+  <key id="mutualConcern" value="서로관심"/>
+  <key id="myAttention" value="팬"/>
+  <key id="farm_info" value="개요"/>
+  <key id="allFriends" value="모든친구"/>
+  <key id="mutualConcern" value="서로관심"/>
+  <key id="GemsConfirm1" value="{0}다이아몬드를 소비하시겠습니까?"/>
+  <key id="GemsConfirm2" value="힌트"/>
+  <key id="Animal_house_tip" value="헤이~ 사랑하는 친구들아,어서봐!여기에 더 재미있는게 있어"/>
+  <key id="Animal_house_tip1" value="1.그 두꺼운 책은 동물도감이에요;"/>
+  <key id="Animal_house_tip2" value="2.새로운 동물을 획득하시면 자동으로 상응하는 트로피를 획득합니다,소유하는 종류가 많을수록 트로피도 더욱 예뻐집니다;"/>
+  <key id="Animal_house_tip3" value="3.교배하는 동물이 더 좋을수록 태어나는 아기동물도 더욱 우수해집니다;"/>
+  <key id="Animal_house_tip4" value="4.동물이 더러워 질수 있습니다,동물을 싯기는것을 잊지마세요,그 큰 욕조를 클릭하면 동물이 깨끗해집니다;주의:더러운 동물은 교배를 할수 없습니다; "/>
+  <key id="Animal_house_tip5" value="5.동물을 한마리 선택하여 사랑의화원에 놓으면 당신의 친구가 사용할수 있고 경험치와 매력을 획득하실수 있습니다;어떤 동물들은 스스로 사랑의화원에 들어가기도 합니다!화원에서 5번 사용된 동물들은 더러워집니다,그 동물을 바꾸고 깨끗이 씻기는것을 잊지마세요;"/>
+  <key id="Animal_house_tip6" value="6.그 예쁜 큰문을 클릭하시면 스위치상태로 전환됩니다,문을 열으실때 동물들이 자동으로 밖으로 나가서 놀수 있습니다;"/>
+  <key id="Animal_house_tip7" value="7.동물의낙원 문 입구 앞에 &quot;집합종&quot;이 있습니다,클릭하시면 진동합니다,동물들이 그 종소리를 들으면 주인이 돌아오라는줄 알고 집으로 돌아옵니다;"/>
+  <key id="Animal_house_tip8" value="8.동물의낙원안의 건물들은 이동이 불가합니다,양해부탁드립니다;"/>
+  <key id="Animal_mating_confirm1" value="상대방의 동물이 더러워졌습니다,5다이아몬드를 사용하여 그의 동물을 씻기시고 교배를 하시겠습니까?"/>
+  <key id="Animal_mating_confirm2" value="당신의 동물이 더러워졌습니다,먼저 동물을 씻기시고 교배를 진행하세요."/>
+  <key id="Animal_mating_button1" value="그의집 방문"/>
+  <key id="Animal_mating_name" value="나의 농장의"/>
+  <key id="Animal_mating_tip1" value="1.자신의 동물이 교배를한후,애정도가 사라집니다."/>
+  <key id="Animal_mating_tip2" value="2.친구의 동물이 더러워지면,다이아몬드를 사용해서 동물을 씻기실수 있습니다,혹은 친구를 불러서 무료로 목욕을 시키세요."/>
+  <key id="Animal_mating_tip3" value="3.자신의 동물이 더러워지면,먼저 목욕을 시키시고,교배를 진행하세요."/>
+  <key id="Animal_mating_tip4" value="4.친구 집에 가서 동물을 교배시킬때,자기집에 동물이 친구집에서 놀수 있습니다. "/>
+  <key id="Animal_house_buy" value="{0}다이아몬드를 소비하시면 아름다운 장식물을 소유하실수 있습니다"/>
+  <key id="Animal_house_animal_tip" value="저는{0}집의 {1}입니다, 저를 더블클릭하시면 저의 농장으로 가실수 있습니다!"/>
+  <key id="Animal_house_swiming" value="죄송합니다, 최대로 10마리 밖에 함께 목욕시킬수 있습니다"/>
+  <key id="mating_error_tip" value="목욕이나 트램을 복용 성장하지 않은 전류 짝짓기 동물이나 동물이 없습니다."/>
+  <key id="noOneLeaveMsgTip" value="아직 댓글을 남긴 분이 없습니다~"/>
+  <key id="delConfirmTip" value="이 댓글을 삭제하시겠습니까?"/>
+  <key id="privateSend" value="사적인 발송"/>
+  <key id="whisper" value="귓속말"/>
+  <key id="pintu001" value="완성도"/>
+  <key id="Animal_sell_error" value="Animals can not now sell (bathing, mating, playing trampoline)"/>
+  <key id="resourceNotEnoughIN" value="{0}골드가 부족해서 퀘스트를 완료할수 없습니다!다이아몬드를 사용하면 바로 자원을 구매할수 있습니다"/>
+  <key id="OpenPosition" value="위치 켜기"/>
+  <key id="ClosePosition" value="위치 닫기"/>
+  <key id="Seek" value="현재 검색중입니다..."/>
+  <key id="mailbox_ignore" value="생략"/>
+  <key id="shareSend" value="공유성공"/>
+  <key id="pintutext004" value="매번 이동할때 마다 {0}골드가 필요합니다"/>
+  <key id="cashconfirm3" value="확인 버튼을 한 번 더 누르세요."/>
+  <key id="cashconfirm2" value="확인 버튼을 두 번 더 누르세요."/>
+  <key id="cashconfirm1" value="다이어몬드를 사용해서 확인하세요."/>
+  <key id="FootballStatue" value="축구동상"/>
+  <key id="FootballPigs" value="축구돼지"/>
+  <key id="FootballField" value="축구장"/>
+  <key id="World_Cup_Guide_1" value="월드컵마다 친구들에게 무시당하는 느낌이 있으시다고요? "/>
+  <key id="World_Cup_Guide_2" value="현재 당신은 심판이 변신돼 모든 선수들을 퇴장시켜 친구들이 경기를 못 보게 할 수 있습니다. "/>
+  <key id="World_Cup_Guide_3" value="축구로 인한 살인 사건이 시작됩니다.."/>
+  <key id="Red_Carded_Title" value="래드카드를 받아 퇴장당했다"/>
+  <key id="Red_carded_Text" value="주변 친구들이 축구경기에만 전념하고 자기를 무시한다고요? 모든 축구선수들을 퇴장시키면 되죠?헤헤!"/>
+  <key id="Tick_Out" value="퇴장시켰습니다"/>
+  <key id="World_Cup_Activity_Help_Text1" value="레드카드: 선수를 퇴장시키는데 사용합니다. 농작물 수확시 일정 비율 획득 가능 "/>
+  <key id="World_Cup_Activity_Help_Text2" value="선수: 레드카드를 선수에 붙이고 퇴장시킵니다. 8명을 퇴장시키면 보상 1개를 받으실 수 있습니다."/>
+  <key id="World_Cup_Activity_Help_Text3" value="보상: 4가지 보상을 선택하실 수 있습니다."/>
+  <key id="Fuleco" value="플레코"/>
+  <key id="Week_CharmRank_Title" value="이번주 매력순위"/>
+  <key id="CharmRank_Title" value="전체 매력순위"/>
+  <key id="Week_Charm" value="이번주 매력"/>
+  <key id="Last_WeekChampion_Reward_Text" value="지난주 순위 1위{0}가  {1}를  획득하셨습니다."/>
+  <key id="Balance_Time" value="{0}일 후 결제합니다."/>
+  <key id="World_Cup" value="2014FIFA WORLD CUP"/>
+  <key id="con_gift0" value="선물 증정"/>
+  <key id="con_gift1" value="선물 선택"/>
+  <key id="con_gift2" value="정제품"/>
+  <key id="con_gift3" value="해당 선물을 증정하면 {0} 받으실 수 있습니다."/>
+  <key id="con_gift4" value="{0} 선물드립니다. 마음에 드시길 바랍니다^^"/>
+  <key id="con_gift5" value="선물증정이 성공하였습니다."/>
+  <key id="con_gift6" value="선물은 이미 친구 이메일함에 보냈습니다."/>
+  <key id="con_gift7" value="{0} 선물을 보내주었습니다."/>
+  <key id="SpeBirdNest" value="행복새둥지"/>
+  <key id="SpeBirdNest_desc" value="새집"/>
+  <key id="SpeFireWorks" value="로맨틱한 불꽃"/>
+  <key id="SpeFireWorks_desc" value="하늘장식"/>
+  <key id="infotip1" value="현재매력치{0}"/>
+  <key id="infotip2" value="친구를 돕거나 동물을 교배시키면 매력치를 획득하실수 있습니다"/>
+  <key id="infotip3" value="경험레벨{0}급"/>
+  <key id="infotip4" value="다음레벨로 올라가려면 {0}이 필요합니다."/>
+  <key id="infotip5" value="건물을 짓거나 주문서를 완성하면 경험치를 획득하실수 있습니다"/>
+  <key id="reward_hint" value="전세계 주말 랭킹 100위안에 진입할시 획득보상:"/>
+  <key id="reward_rank" value="{0}위"/>
+  <key id="unNeartip" value="아직 주위의 사람을 찾지 못했습니다."/>
+  <key id="unlikeTip" value="상대방을 즐겨찾기에 등록하지 않았습니다."/>
+  <key id="cannotSendNullContext" value="발송내용이 비여있을수 없습니다"/>
+  <key id="genderchoose" value="성별 선택"/>
+  <key id="wsNotConstructed" value="{0}아직 완공되지 않았습니다"/>
+  <key id="wsNeedConstruct" value="먼저 {0}을 건설해주세요"/>
+  <key id="wsNotUnlocked" value="{0}는 아직 잠금상태입니다"/>
+  <key id="exceedTip" value="입력하는 글자가 {0}을 초과할수 없습니다"/>
+  <key id="get_pre_reward" value="보상 획득이 필요합니다."/>
+  <key id="YellowPig_info" value="동글한 노란 몸에, 분홍색의 작은 얼굴"/>
+  <key id="BlackPig_info" value="까무잡잡한 피주,짙은 눈섭,귀에 걸려져있는 정교한 귀걸이,한눈에 봐도 개성이 있는 녀석이야."/>
+  <key id="MixPig_info" value="작은 송곳이는 그의 무기입니다,왕관이 그의 신분을 나타냅니다,그는 자주 장난으로 왕관을 던져버리기도 합니다."/>
+  <key id="ModernPig_info" value="꼬불꼬불한 털은 그의 특색입니다,어!길다란 털이 그의 눈을 다 가렸네요."/>
+  <key id="GentlemanPig_info" value="저는 병사에요~머리에 군모를 쓰고,탁약을 막는,하지만 본신의 귀여움은 숨길수가 없네요."/>
+  <key id="HuaPig_info" value="정말 귀엽고 아름다운 아기네요,어서 그의 귀여운 얼굴을 보세요,독특한 꽃무늬는 그의 가장 좋은 장식입니다."/>
+  <key id="WanDouPig_info" value="정말 재미있네요,머리에 안전모를 쓰고,초록색 몸에,멍한 표정까지,진짜 완두콩과 비슷하게 생긴거 같아요!"/>
+  <key id="AnglePig_info" value="희고 부드러운 외모,여자아이인걸 한눈에 알아 볼수 있어요,등에는 작은 한쌍의 날개가 있고,그녀는 날수 있어요!"/>
+  <key id="SuperPig_info" value="그는 슈퍼맨의 작은 망토를 입고 어느곳이나 날아다니며 세계의 평화를 유지하는 정의의 화신이에요,"/>
+  <key id="BalletPig_info" value="그가 발레를 할수있다는게 믿을수 없네요,레이스 치마가 매우 아름다워요 ,그의 머리에 씌워진 장식은 어린 공주를 떠올리게 하네요."/>
+  <key id="FootballPigs_info" value="꼬불꼬불한 머리와 운동복을 입고있는 정말 기술이 좋은 축구선수에요,한번에 아주 많은 트래핑을 할수 있어요!"/>
+  <key id="WhiteRabbit_info" value="하얗고 귀가 쫑긋한 어린 흰토끼;그의 빨간이 매우 이뻐요!"/>
+  <key id="GrayRabbit_info" value="도대체 누가 신데렐라가 안이쁘다고 합니까?,우리의 신데렐라 토끼가 얼마나 이쁜지 보세요!"/>
+  <key id="AngoraRabbit_info" value="긴머리카락이 눈을 가렸어요,정말 개성이 있어요."/>
+  <key id="BlackRabbit_info" value="몸이 마치 진귀한 진주와 같아요,세련되고 귀여워요."/>
+  <key id="PandaRabbit_info" value="아마도 어린 펜더의 털색은 매우 특색있게 분포된거 같아요 ,더불어 눈이 매우 아름다워요."/>
+  <key id="ChuiErRabbit_info" value="축 내려앉은 커다란 귀,짙은 회색의 동그란 꼬리,귀여움을 말할 필요도 없겠죠!"/>
+  <key id="BaGeRabbit_info" value="버그스 버니와 무슨 관계가 있는거 같아요,아니면 어떻게 이렇게 닮을수 있겠어요!"/>
+  <key id="MiniRabbit_info" value="장난꾸러기 녀석,몸에 입은 작은 옷이 매우 특별해요,그의 귀에 의외로 매듭을 지었네요!"/>
+  <key id="TigerRabbit_info" value="호랑인가요?토끼인가요?아 호피를 입고 있었네요,정말 귀여워요"/>
+  <key id="BloodBMW_info" value="이마에 하얀 털이 있는 활기찬 말이네요,그는 무조껀 매우 빠를 것이에요."/>
+  <key id="HipHopHorse_info" value="락과힙합을 좋아하세요? 이어폰을 끼고 즈크화를 신은 이 말은 매우좋아해요,이것이 그의 간판이라 할수 잇죠."/>
+  <key id="GypsysHorse_info" value="분행색 몸과 길다란 갈기,우와하고 아름다워요"/>
+  <key id="Hanoverian_info" value="짙은 갈색의 건장한 몸."/>
+  <key id="SnowHorse_info" value="마치 그의 몸에 눈이 내려앉은 것처럼 회백의 그의 꽃무늬가 매우 아름다워요."/>
+  <key id="Shadowfax_info" value="흑백무늬,이것 분명 얼룩말이 분명해요!"/>
+  <key id="Stallion_info" value="전신이 눈처럼 하얗네요,말로만 듣던 &quot;백마탄 왕자&quot;의 백마가 그일지도 모르겟어요."/>
+  <key id="RainbowHorse_info" value="하늘색의 몸체는 사람들에게 몽환적인 느낌을 줍니다,무지개빛의 갈기와 꼬리가 매우 아름답네요."/>
+  <key id="Whitealpaca_info" value="설백의 몸,축처진 귀,멍한 표정,그는 자주 풀을 뜯는걸 좋아해요."/>
+  <key id="Brownalpaca_info" value="커다란 눈,빨간 계란형 얼굴,꼬리는 마치 사탕과 같고,코위에는 당근을 올렸네요."/>
+  <key id="Blackalpaca_info" value="로맨틱 스타일은 그가 가장 좋아하는 것이에요,영준한 앞머리,입에는 장미꽃을 물고잇어요."/>
+  <key id="Modernalpaca_info" value="점차 바뀌는 몸이 아주 특색이있어요,작은 모자를 쓰고 입에는 작은 담배대를 물고있어요.정말 특별한 녀석이에요."/>
+  <key id="Gentlemanalpaca_info" value="무지개 목도리를 본적이 있어요?바로 이 스파카가 가지고 있어요,게다가 그의 양말과 꼬리도 무지개색이에요."/>
+  <key id="Colorfulalpaca_info" value="솜사탕의 색깔은 매우 매력적이요,등에 한쌍의 작은 날게가 있고 머리에는 환영의 천사고리가 있어요."/>
+  <key id="Mickeyalpaca_info" value="디지니를 좋아하면 반드시 좋아할거에요,커다란 미키의 귀와 동글한 코,개구쟁이의 모습이죠."/>
+  <key id="Barbiealpaca_info" value="머리에는 왕관이 있고 반짝거리는 큰 눈을 가진 귀여운 바비공주,가장 예쁜것은 그녀의 꽃형 꼬리에요. "/>
+  <key id="Clownalpaca_info" value="재미있는 광대모자,빨간 코,귀여운 옷,그는 마치 광대와 같이 당신을 즐겁게 할거에요."/>
+  <key id="Beach_chair" value="백사장 접의식의자"/>
+  <key id="The_water_slides" value="수상 미끄럼틀"/>
+  <key id="Building_the_manor" value="재건된장원"/>
+  <key id="Building_the_manor_tip" value="{0}다이아몬드를 소비해 이 장식물들을 수리하시겠습니까?"/>
+  <key id="The_statue_info1" value="4종류를 획득하시면,조각상의 락을 풀수 있습니다."/>
+  <key id="The_statue_info2" value="8종류를 획득하시면,조각상의 락을 풀수 있습니다."/>
+  <key id="Barbiealpaca" value="바비 알파카"/>
+  <key id="Rockalpaca" value="엘비스 프레슬리 알파카"/>
+  <key id="Clownalpaca" value="소축 알파카"/>
+  <key id="helpTip" value="위치서비스기능을 켜지 않았습니다. 휴대폰 [설정]-&gt;[개인정보보호]-&gt;[우치서비스]에서 해당 기증을 켜신 후 &quot;Happy Farm&quot;이 해당 서비스를 이용할 수 있도록 승인하세요."/>
+  <key id="MagicScarecrowW" value="마법 허수아비(남)"/>
+  <key id="MagicScarecrowM" value="마법 허수아비(여)"/>
+  <key id="DealsSend" value="바겐세일"/>
+  <key id="DealsSendTest" value="할인선물세트를 구입해서 몽환 알파카를 받아가세요."/>
+  <key id="DealsSendTips" value="구입이 성공하면 몽환 알파카를 꼭 받아가세요."/>
+  <key id="had_send_msg" value="상대방 방명록에 보냈습니다."/>
+  <key id="last_week" value="저번주"/>
+  <key id="current_week" value="이번주"/>
+  <key id="newAddFriendSuccessMsg" value="당신과 팬은 이미 친구입니다"/>
+  <key id="newAddCareSuccessMsg" value="당신은 이미 Ta의 팬입니다"/>
+  <key id="newFullFriendListMsg" value="당신의 친구목록이 꽉찼습니다(최대50명)"/>
+  <key id="boy" value="남성"/>
+  <key id="girl" value="여성"/>
+  <key id="allPeople" value="전체의"/>
+  <key id="football_popcorn" value="축구팝콘"/>
+  <key id="brazil_beer" value="브라질맥주"/>
+  <key id="football_fan_head" value="축구모자"/>
+  <key id="football_jersey" value="축구 유니폼"/>
+  <key id="brazil_barbecue" value="브라질 불고기"/>
+  <key id="rio_fort_glory" value="리우데자네이루햄버거"/>
+  <key id="hot_brazil_drink" value="에너지삼바아이스음료"/>
+  <key id="worldCup_cake" value="월드컵케익"/>
+  <key id="football_ball" value="축구풍선"/>
+  <key id="football_rail" value="축구길"/>
+  <key id="color_football_lamp" value="무지개축구스텐드"/>
+  <key id="hot_brazil_flag" value="브라질월드컵 기념깃발"/>
+  <key id="football_flower" value="축구꽃"/>
+  <key id="from_worldCup" value="월드컵에서 온"/>
+  <key id="fooball_baby_tip" value="월드컵을 보는건 중요하지 않아요,놀고 마시는게 더 중요하죠!"/>
+  <key id="football_transfer" value="축구공을 돌리다"/>
+  <key id="worldCup_2_hint" value="이벤트기간에 월드컵 주문서를 완성하면 미니축구를 획득할수 있습니다,축구로 당신이 좋아하는 아이템을 교환하세요~"/>
+  <key id="go_to_order" value="주문서확인"/>
+  <key id="server_error2" value="서버연결 시간초과,다시 시도해주세요~"/>
+  <key id="server_error3" value="저희가 노력을 하고있는데,아마도 인터넷이 힘을 안주네요~"/>
+  <key id="workshopStar_0" value="매일 {0}친구에게 기어를 요구할수 있어요"/>
+  <key id="workshopStar_1" value="매일 {0}친구에게 기어를 선물할수 있어요"/>
+  <key id="workshopStar_2" value="출력에게 워크 배로 5 %의 확률로"/>
+  <key id="workshopStar_3" value="축하합니다, 기계의 성공을 업그레이드!"/>
+  <key id="workshopStar_4" value="{0} 시간에게 매일 요구를 최대 전송"/>
+  <key id="gear" value="기어"/>
+  <key id="pintu004" value="다시 놀기"/>
+  <key id="pintu005" value="기대하세요"/>
+  <key id="pintu006" value="퍼즐맞추기에 성공하여 {0}을 획득합니다, {1}다이아몬드를 소비하여 다시 시작하겠습니까 ?"/>
+  <key id="Flag_br" value="브라질 국기"/>
+  <key id="Flag_mx" value="멕시코 국기"/>
+  <key id="Flag_cl" value="칠레 국기"/>
+  <key id="Flag_nl" value="네덜란드 국기"/>
+  <key id="Flag_co" value="콜롬비아 국기"/>
+  <key id="Flag_gr" value="그리스 국기"/>
+  <key id="Flag_uy" value="우루과이 국기"/>
+  <key id="Flag_cr" value="코스타리카 국기"/>
+  <key id="Flag_fr" value="프랑스 국기"/>
+  <key id="Flag_ch" value="스위스 국기"/>
+  <key id="Flag_ng" value="나이지리아 국기"/>
+  <key id="Flag_ar" value="아르헨티나 국기"/>
+  <key id="Flag_de" value="독일 국기"/>
+  <key id="Flag_dz" value="알제리 국기"/>
+  <key id="Flag_be" value="벨기에 국기"/>
+  <key id="Flag_en" value="미국 국기"/>
+  <key id="news_flag" value="당신이 좋아하는 축구팀을 응원합니다!"/>
+  <key id="workshopGearInfo" value="안녕하세요! 저희가 가공기의 별 레벨업 방식을 업데이트 하였습니다,일정한 수량의 기어를 소비하시면 별단계가 올라갑니다,어서 친구에게 기어를 부탁하세요;친구에게 기어를 보내는 것은 무료입니다."/>
+  <key id="Rockalpaca_info" value="고양이 왕은 그의 우상입니다,락은 그의 영혼이며 음악에 맞춰 춤추는 것은 그의 제일 큰 기쁨입니다!"/>
+  <key id="Farmeralpaca_info" value="작은 밀짚모자를 쓰고 팔(八)자모양의 수염을 기르고 있는 그는 알파가 가족에서 가장 부지런합니다!"/>
+  <key id="limittip" value="매일 각 {0}마리 한정판매,{1}일 남음,먼저 오는 사람이 먼저 가져가는 거예요!"/>
+  <key id="limittip1" value="농부가 당연히 세계에서 가장 아름다운 사람이죠!"/>
+  <key id="limittip2" value="우리 모두 음악과 함께 락엔롤 베이비!"/>
+  <key id="limitSoldOutIn" value="오늘 다 판매 됨"/>
+  <key id="diaoyuinfo1" value="Fishing will be available very soon, stay tuned!"/>
+  <key id="Decoration_Interaction_tip" value="팁:이것은 아기동물과 상호작용할수 있는 설비입니다."/>
+  <key id="Corsair" value="해적선"/>
+  <key id="Sandpile" value="모래성"/>
+  <key id="Shakes" value="셰이커"/>
+  <key id="Farmeralpaca" value="농부 알파카"/>
+  <key id="Colorfulalpaca" value="몽환 알파카"/>
+  <key id="sunLimitTip" value="The sun value limit is 100."/>
+  <key id="diaoyu1" value="너무 멋져요,{0}을 낚으셧어요!"/>
+  <key id="diaoyu2" value="운이 좋아요,진귀한 {0}을 보셧네요, 한번 구매기회를 획득하신걸 축하드립니다!"/>
+  <key id="diaoyu3" value="낚시&#10;"/>
+  <key id="diaoyu4" value="축하합니다"/>
+  <key id="diaoyu5" value="낚시대"/>
+  <key id="diaoyu_fish1" value="도미"/>
+  <key id="diaoyu_fish2" value="복어"/>
+  <key id="diaoyu_fish3" value="병어"/>
+  <key id="diaoyu_fish4" value="북사어"/>
+  <key id="diaoyu_fish5" value="화미어"/>
+  <key id="diaoyu_fish6" value="어슬"/>
+  <key id="diaoyuinfo1" value="이곳에서 곧 낚시를 할수 있습니다, 기대해 주세요."/>
+  <key id="Fish_library" value="물고기창고"/>
+  <key id="Red_lure" value="빨간물고기미끼"/>
+  <key id="Green_lure" value="초록물고기미끼"/>
+  <key id="Blue_lure" value="파란물고기미끼"/>
+  <key id="Yellow_lure" value="노란물고기미끼"/>
+  <key id="Purple_lure" value="보라물고기미끼"/>
+  <key id="Bait_machine" value="물고기미끼가공기"/>
+  <key id="Pearl" value="진주"/>
+  <key id="BarbedWire" value="철망"/>
+  <key id="Float" value="낚시찌"/>
+  <key id="Rope" value="밧줄"/>
+  <key id="Fisheries1" value="수심이 낮은 낚시터"/>
+  <key id="Fisheries2" value="갈대 낚시터"/>
+  <key id="Fisheries3" value="수심이 깊은 낚시터"/>
+  <key id="Fisheries4" value="연꽃 낚시터"/>
+  <key id="Fisheriesinfo1" value="낚시터 잠금해재"/>
+  <key id="Fisheriesinfo2" value="사람을 흥분시키는 새로운 어종,현재 이 어장이 당신을 기다리고 있습니다."/>
+  <key id="diaoyunpcinfo1" value="낚시방법"/>
+  <key id="diaoyu6" value="주문서 {0}필요,소량의 다이아몬드면 구매하실수 있습니다"/>
+  <key id="diaoyuinfo3" value="물고기미끼가공기 건설이 성공 완료했습니다.빨간물고기미끼한개 제작"/>
+  <key id="diaoyuinfo4" value="짱이에요,도미을 낚았습니다,트럭주문서를 완성하실수 있습니다!"/>
+  <key id="diaoyuinfo5" value="낚시를 하려면 미끼가 필요합니다,바로물고기미끼가공기 건축"/>
+  <key id="diaoyuinfo2" value="도미획득을 축하드립니다,또다른 새로운 주문서에 채색어 가 필요합니다,어서 다시 물고기 한마리를 낚으세요!"/>
+  <key id="rechagrgeNewInfo" value="이벤트 기간에 $4.99를 충전하시면 즉시 110보석을 지급받을수있습니다!"/>
+  <key id="rechargeNewTitle" value="충전특혜"/>
+  <key id="diaoyuifish_tip" value="낚시터에서 낚시"/>
+  <key id="diaoyuifish_tip1" value="당신의 {0}을 업그레이드 하는데 사용됩니다"/>
+  <key id="Pearl_tip" value="{0}을 제작하는데 사용됩니다"/>
+  <key id="levelInfo_fishpond" value="이곳에 희귀하고 진귀한 물고기가 있습니다,물고기를 낚아서 주문서를 완성하시면 진주를 획득하실수 있습니다"/>
+  <key id="levelInfo_fishpond1" value="물고기는 꼭 물고기창고에 넣어야 합니다"/>
+  <key id="levelInfo_fishpond2" value="도감에 있는 풍부한 물고기들이 당신의 수집을 기다리고 있습니다"/>
+  <key id="levelInfo_fishpond280001" value="이곳에서 미끼를 교환하실수 있습니다"/>
+  <key id="diaoyu_fish3" value="자수정어&#10;"/>
+  <key id="diaoyu_fish5" value="채색어&#10;"/>
+  <key id="diaoyu_fish6" value="푸른대형어"/>
+  <key id="windguideinfo" value=" 다이아몬드 기능 장애주는, 그러나 당신이 선물처럼 서로를 줄 수있는 후 {0} 일!"/>
+  <key id="winnowertips" value="친구의 게임버젼이 낮아 선물을 보내드릴수 없습니다,친구에게 새버젼으로 업데이트하라고 알려주세요~~"/>
+  <key id="windguide" value="축하합니다, 당신은 새로운 건물을 얻을 - 풍차!매일 무료 선물 풍차 요드립니다!지금 농장을 장식하는 데 사용하는 빠른!"/>
+  <key id="repaircont2" value="풍차가 제대로 작동하지 않을 수 있습니다, 풍차를 복구 할 수 있도록 페이스 북 계정을 연결하십시오!당신은 또한 매일 무료 선물을받을 풍차 업그레이드 할 수 있습니다!"/>
+  <key id="diano" value="청구되지 않는 선물 오늘 :"/>
+  <key id="giftedinfo" value="오늘은 선물을받은 : {0} "/>
+  <key id="giftdetail" value="당신의 친구에게 오늘, 선물 :"/>
+  <key id="inviteinfo" value="이봐!나는 재미 농장을 재생, 최고!나와 함께 무료 선물을 교환을 플레이 가자!"/>
+  <key id="UpInfo" value="오늘, 풍차 약간 수신 {1} {0} 레벨 캡에 도달했습니다!"/>
+  <key id="UpInfo2" value="풍차를 업그레이드하려고하면 오 매일 {0} 선물을받을 수 있습니다!"/>
+  <key id="FreeInfo" value="팁 : Huzeng 다이아몬드 기능이 만료,하지만 당신은 친구와 기어 사이에 서로를 줄 수 있습니다!\n미래는 더 좋은 선물 선택을해야합니다!"/>
+  <key id="winnowerInfo2" value="{0}일전 보내준 선물의 유통기한이 지났습니다"/>
+  <key id="winnowerInfo3" value="당신에게 선물 하나를 보내드렸습니다,받으시고 답례하는걸 잊지마세요"/>
+  <key id="levelInfo_winnower" value="대풍차에서 친구에게 선물을 보내드릴수 있어요~"/>
+  <key id="Guard_Content" value="저에게 음식을 주세요,농장의 물건이 털리지 않게 농장을 지켜드릴깨요! "/>
+  <key id="Guard_Hint" value="장치를 흔들어보세요,자동으로 보물상자를 찾을수 있게 도와드릴깨요~"/>
+  <key id="No_Steal_Hint" value="멍~주인의 없을때 물건을 훔쳐가는것은 매너있는 행동이 아니에요!"/>
+  <key id="News_Guard_Hint" value="아키타가 당신이게 놀랄만한 새로운 기능을 가져다 드려요!"/>
+  <key id="Guarding_State" value="도난방지 시간이 아직 끝나지 않았어요,저는 조금만 더 유지하고 다시 쉴깨요!"/>
+  <key id="mateHouse_Name" value="사랑의나무"/>
+  <key id="mateHouse_Choose" value="동물선택"/>
+  <key id="mateHouse_dragAnimal" value="사랑의나무로 한쌍의 교배하는 아기동물을 드래그하세요"/>
+  <key id="mateHouse_Gain" value="수령"/>
+  <key id="mateHouse_domate" value="교배"/>
+  <key id="mateHouse_dospeedup" value="곧 공표"/>
+  <key id="mateHouse_speeduptip" value="당신의 {0}들이 어떤 {0}애기를 생산할까요"/>
+  <key id="mateHouse_nothanks" value="포기"/>
+  <key id="mateHouse_productCount" value="동물생산"/>
+  <key id="mateHouse_one" value="한마리"/>
+  <key id="mateHouse_two" value="쌍둥이"/>
+  <key id="mateHouse_petratehigh" value="확률 높음"/>
+  <key id="mateHouse_petratemiddle" value="확률 중간"/>
+  <key id="mateHouse_petratelow" value="확률 낮음"/>
+  <key id="mateHouse_petaddrate" value="확률 증가"/>
+  <key id="animaltype_pig" value="돼지"/>
+  <key id="animaltype_rabbit" value="토끼"/>
+  <key id="animaltype_horse" value="말"/>
+  <key id="animaltype_alpaca" value="알파카"/>
+  <key id="animaltype_chick" value="닭"/>
+  <key id="holystone" value="Cupid's heart"/>
+  <key id="holystone_tip" value="The treasure box can get"/>
+  <key id="petAddTopError" value="The probability is very high."/>
+  <key id="Data_Loading_Desc" value="Data synchronization, Please Wait ..."/>
+  <key id="pintuinfo2" value="완성도가 50%가 되어 동물의 이름을 볼수 있습니다"/>
+  <key id="pintuinfo3" value="이동을 클릭하세요,매 45분마다 한 발자국 회복합니다."/>
+  <key id="pintutips1" value="정말로 {0}다이아몬드를 소비하여 한걸음 이동 하시겠습니까?"/>
+  <key id="pintubtn" value="직접획득"/>
+  <key id="pintuname" value="이름:?50%보임"/>
+  <key id="pintuinfo4" value="숙련도가 100%에 도달 하였습니다,무료로 회색땅을 개방할수 있습니다"/>
+  <key id="pintuwalk" value="이동할수 있는 걸음수:"/>
+  <key id="gemsmachine" value="은행에서 다이아몬드로 생산물들을 매입할수 있습니다"/>
+  <key id="buyPet_action" value="교환권으로 {0}마리 고양이나 개를 교환하세요"/>
+  <key id="pintu002" value="아기바보돼지를 구출"/>
+  <key id="pintutips3" value="길을 잃은 아기바보돼지를 구출하시면 최신 아기동물을 드립니다!"/>
+  <key id="newbox_9" value="환상의상자"/>
+  <key id="newbox_10" value="개구쟁이 원숭이를 이겼습니다,슈퍼 보물을 획득합니다, 매우 운이 좋아요!"/>
+  <key id="marketAdd" value="광고 내보내기"/>
+  <key id="newCircusBox" value="동물보물상자"/>
+  <key id="gotoLb" value="검색"/>
+  <key id="Exchange1" value="메달 환전"/>
+  <key id="newbox_0" value="매 상자에 무엇이 들어있는지 맞춰보세요?우리 내기해요!마지막 상자에는 아주 큰 기쁨이 들어있어요!저를 이기신다면 당신꺼에요!어서 도전해보세요~"/>
+  <key id="newbox_1" value="간이 크네요,게임 규칙을 잘들어주세요!1.만약 좋은 물건을 발견하면 ,계속하시면 보물은 당신의 것이 됩니다.2.그러나,만약 우리의 원숭이구성원을 발견하셧다면,당신의 모든 물건은 저희것이 됩니다!"/>
+  <key id="newbox_2" value="이번에는 당신의 운이 별루 안좋네요,그전에 획득하신 보물은 저희가 다 가져갑니다~눈물 콧물 흘리시면 안되요,하하! "/>
+  <key id="newbox_3" value="정말대단해요! 아래 아이템을 획득하였습니다: "/>
+  <key id="newbox_4" value="바로개방"/>
+  <key id="newbox_5" value="전부개방"/>
+  <key id="newbox_6" value="현재있는 보상 가져가기"/>
+  <key id="newbox_8" value="랜덤 상품을 보류"/>
+  <key id="babyAni" value="애기"/>
+  <key id="baby_intro" value="보살핌과 모이를 주셔야 됩니다."/>
+  <key id="canmate_title" value="그가 자랐어요!"/>
+  <key id="canmate_intro_" value="현재 교배를 통하여 새로운 아기 동물을 늘릴수 있어요!"/>
+  <key id="adultAni" value="성년"/>
+  <key id="adult_intro" value="교배가능"/>
+  <key id="seniorAni" value="고급"/>
+  <key id="senior_intro" value="환전가능"/>
+  <key id="canExchange_title" value="당신의 정성어린 보살핌이 그를 고급동물로 변하게 하였어요!"/>
+  <key id="canExchange_intro" value="듣기로는 서커스단의 친구들이 몇마리 고급동물들로 희귀동물을 교환하려고 해요,어서 한번 가보세요!"/>
+  <key id="seniorAniTip" value="고급의{0}"/>
+  <key id="toSeniorTip" value="모이 {0}번 주기 업그레이드"/>
+  <key id="noSeniorTip" value="아직까지는 고급동물이 없어요~"/>
+  <key id="aniHouseFullTip" value="동물의 집이 이미 꽉찼어요,업그레이드후 다시 동물을 내보네세요!"/>
+  <key id="seniorHouseFullTip" value="창고가 이미 최대치에 도달하였습니다,업그레이드후 동물을 보관하세요!"/>
+  <key id="seniorHouse" value="창고"/>
+  <key id="deposit" value="보관"/>
+  <key id="myEx" value="나의 환전"/>
+  <key id="getExCoin" value="환전동전을 획득"/>
+  <key id="mySeniorAni" value="나의 고급동물"/>
+  <key id="mySeniorAni_des" value="고급동물을 파시면 환전동전을 획득하실수 있습니다"/>
+  <key id="exNewAni" value="교환"/>
+  <key id="exNewAni_des" value="환전동전으로 이상하고 특별한 희귀동물을 교환할수 있습니다!"/>
+  <key id="noThisSeniorAni" value="당신은 해당 고급동물이 없습니다!"/>
+  <key id="getInstant" value="즉시획득"/>
+  <key id="exAniConfirmTip" value="해당 동물로 교환하려면 환전동전이 필요합니다,교환하시겠습니까?"/>
+  <key id="aniSellConfirmTip" value="이 아기동물은 비교적 희귀합니다,판매를 진행하시겠습니까? "/>
+  <key id="cannotBuyTip" value="동물들은 직접 구입 할 수 없습니다!"/>
+  <key id="ScoutPig" value="어린군인돼지"/>
+  <key id="ScoutPig_info" value="야외 모험과 수상운동을 즐기는 건강한 아기 돼지"/>
+  <key id="NativePig_info" value="고도의 민감한 시각과 후각을 지닌 신비한 아기 돼지"/>
+  <key id="LionsPig" value="사자 돼지"/>
+  <key id="LionsPig_info" value="생과 죽음,사랑,책임등을 전승하고 경험하는 용자의 왕   "/>
+  <key id="PunkPig" value="펑크 돼지"/>
+  <key id="PunkPig_info" value="반역에 구속받지 않은 외모 아래 순수한 마음이 있습니다"/>
+  <key id="RaccoonsPig" value="라쿤 돼지"/>
+  <key id="RaccoonsPig_info" value="아름다운 털가죽을 가지고 있으며,청결을 아주 좋아하는 아기 돼지"/>
+  <key id="ZombiePig" value="좀비 돼지"/>
+  <key id="ZombiePig_info" value="중국에서 온 오래되고 신비한 아기돼지"/>
+  <key id="CowsPig" value="젖소 돼지"/>
+  <key id="CowsPig_info" value="우유를 생산하지는 않지만,젖소보다 사람들로 하여금 달콤하게 합니다."/>
+  <key id="HalloweenPig" value="할로윈 돼지"/>
+  <key id="HalloweenPig_info" value="할로윈을 좋아 하기때문에 ,계속 꾸미기로 결정한 고집스러운 아기 돼지"/>
+  <key id="ExNewAniNew" value="교환 기능을 전면적으로 새롭개 개방,새로운 서커스단이 당신을 기다리고 있습니다!"/>
+  <key id="openfishtitle" value="낚시터 개장"/>
+  <key id="openfishinfo1" value="아래 물건을 모아,어장건물을 수리하세요,낚시의 여행을 시작해요!"/>
+  <key id="getfish" value="너무 멋져요,{0}파운드 {1}을 낚았어요!"/>
+  <key id="fishing" value="계속 낚시"/>
+  <key id="errorfish" value="아쉽네요,{0}파운드의 {1}가 도망갔어요!,다시 시도해보세요,{2}%의 확률이 올라갑니다!"/>
+  <key id="againfish" value="다시 시도해주세요"/>
+  <key id="errorfish2" value="너무 아쉬워요, 그 물고기가 너무 교활해서 ,이미 도망가 버렸어요~"/>
+  <key id="fishorder" value="생선장수로 부터"/>
+  <key id="FishingZone" value="낚시구역:{0}"/>
+  <key id="fishRewarded" value="보상획득:{0}"/>
+  <key id="HighestRecord" value="최고기록:{0}파운드"/>
+  <key id="WeightChart" value="무게 랭킹방"/>
+  <key id="diaoyuinfo11" value="저희에게 먼저 준비작업을 하게 해주세요!"/>
+  <key id="openfishfinish" value="어장이 건설완료됬습니다,어서 낚시하로가요!"/>
+  <key id="diaoyuinfo7" value="낚시터를 클릭하여 낚시 시작"/>
+  <key id="Boss_lure" value="물고기왕 미끼"/>
+  <key id="Boss_fish1" value="얕은물 물고기왕"/>
+  <key id="Boss_fish2" value="갈대 물고기왕"/>
+  <key id="Boss_fish3" value="깊은물 물고기왕"/>
+  <key id="Boss_fish4" value="연꽃 물고기왕"/>
+  <key id="lbsfish" value="{0}파운드"/>
+  <key id="achievement32" value="낚시고수"/>
+  <key id="fish_action" value="미끼로 모두 {0}마리 낚았습니다"/>
+  <key id="achievement33" value="대어종결자"/>
+  <key id="updateFishWeight_action" value="미끼로 낚은 {0}파운드의 물고기"/>
+  <key id="achievement34" value="어부선창"/>
+  <key id="expfish_action" value="낚시구역을 {0}번 확대"/>
+  <key id="achievement35" value="최상의 물고기친구"/>
+  <key id="updateFishDay_action" value="누적 낚시 {0}일"/>
+  <key id="achievement36" value="Boss종결자"/>
+  <key id="updateBossFish_action" value="미끼로 모두 {0}마리 Boss물고기를 잡았습니다"/>
+  <key id="sorry" value="불행하게도!"/>
+  <key id="opennewfish" value="최신 낚시 구역이 조용히 개방을 기다리고 있습니다"/>
+  <key id="oldmantips1" value="낚시찌가 큰 폭으로 흔들릴때가 바로 낚시대를 걷을 때입니다! "/>
+  <key id="oldmantips2" value="낚시대를 늦게 걷을수록 물고기의 무게가 증가 합니다!"/>
+  <key id="oldmantips3" value="낚시 횟수는 제한이 있어요,자주 와서 확인하는것을 잊지마세요~"/>
+  <key id="oldmantips4" value="물고기왕을 몇마리 낚았어요?"/>
+  <key id="oldmantips5" value="듣기로 어느분께서 50파운드 대어를 낚았데요!"/>
+  <key id="diaoyu_fishing3" value="어창이 가득 찼습니다,어서 어창을 업그레이드 하세요!"/>
+  <key id="aniExTip" value="고급동물\n모이주기{0}번,동물이 고급동물로 승격됩니다.\n창고\n클릭&quot;보관&quot;버튼,고급동물을 창고로 받아드릴수 있습니다.\n고급동물을 창고로 넣는것은 동물의 집제한을 차지하지 않습니다."/>
+  <key id="NativePig" value="붉은돼지"/>
+  <key id="alreadySatisfied" value="현재 조건 만족 했다"/>
+  <key id="NoChart" value="아직 게시하지 않았습니다"/>
+  <key id="fishMachine" value="어육가공기"/>
+  <key id="makeNumKey" value="{0}개 제작"/>
+  <key id="make" value="제작"/>
+  <key id="CannedFish" value="물고기 통조림"/>
+  <key id="Sashimi" value="물고기 "/>
+  <key id="fishMachineNum" value="어육가공기 이미 최대 생산량에 도달하였습니다"/>
+  <key id="fishMachineLess" value="가공할수 있는 물고기가 없습니다,먼저 낚시하로 가세요!"/>
+  <key id="BarbecueFish" value="물고기 구이"/>
+  <key id="FriedFish" value="생선 스테이크"/>
+  <key id="FishboneFishbone" value="물고기뼈 목걸이"/>
+  <key id="FishSoup" value="생선국"/>
+  <key id="FishPlatter" value="어육 모듬 요리"/>
+  <key id="FishboneBracelet" value="물고기뼈 팔찌"/>
+  <key id="ChangeFishRodTips5" value="저를 누르시면 낚시대를 변경 하실수 있어요!"/>
+  <key id="ChangeFishRodTips6" value="{0} 아직 한번더 사용할수 있어요~"/>
+  <key id="ChangeFishRodTitle" value="낚시대 변경"/>
+  <key id="FishingLine" value="낚시줄"/>
+  <key id="Reel" value="실감개"/>
+  <key id="fish_line_Tips" value="물고기를 잡는 성공률 향상:"/>
+  <key id="fish_rod_Tips" value="잡은 물고기 무게 향상:"/>
+  <key id="fish_reel_Tips" value="물고기 잡는 시간을 향상:"/>
+  <key id="ChangeFishRodTips4" value="사용할수 있는 횟수:"/>
+  <key id="FishingLine1" value="면줄"/>
+  <key id="FishingLine2" value="탄소줄"/>
+  <key id="FishingLine3" value="합성줄"/>
+  <key id="FishingLine4" value="나일론줄"/>
+  <key id="FishingLine5" value="철사줄"/>
+  <key id="FishingLine6" value="도자기줄"/>
+  <key id="Reel1" value="보통 실감개"/>
+  <key id="Reel2" value="EVA 환경보호 실감개"/>
+  <key id="Reel3" value="석 실감개"/>
+  <key id="Reel4" value="강철 드럼 휠"/>
+  <key id="Reel5" value="전 금속 드럼 휠"/>
+  <key id="Reel6" value="합금 드럼 휠"/>
+  <key id="FishingRod1" value="대나무 낚싯대"/>
+  <key id="FishingRod2" value="유리 낚싯대"/>
+  <key id="FishingRod3" value="탄소 낚싯대"/>
+  <key id="FishingRod4" value="섬유 낚싯대"/>
+  <key id="FishingRod5" value="나도 낚싯대"/>
+  <key id="FishingRod6" value="티타늄 합금 낚싯대"/>
+  <key id="SaleInfo" value="초 특가 혜택,오직 한번뿐인 구매 기회입니다.!"/>
+  <key id="TotalConsumerTitle" value="농장 지출 시즌"/>
+  <key id="TotalConsumerTime" value="카운트 다운 :"/>
+  <key id="TotalConsumerDesc1" value="행복한 소비자에서 동안, 오 얻을 수있는 무료 선물이 있습니다!"/>
+  <key id="TotalConsumerDesc2" value="소비자 {0} 다이아몬드 상"/>
+  <key id="setting_push" value="푸시음"/>
+  <key id="setting_more" value="더욱 많은"/>
+  <key id="setting_Advanced" value="고급설정"/>
+  <key id="setting_push1" value="농장 알림:"/>
+  <key id="setting_push1_1" value="농작물 알림"/>
+  <key id="setting_push1_2" value="동물 알림"/>
+  <key id="setting_push1_3" value="길거리 노상 알림"/>
+  <key id="setting_push1_4" value="가공기 알림"/>
+  <key id="setting_push1_5" value="기차 주문 알림"/>
+  <key id="setting_push1_6" value="이벤트 알림"/>
+  <key id="setting_push1_7" value="TOM의 알림"/>
+  <key id="setting_push1_8" value="친구 알림"/>
+  <key id="setting_push1_9" value="서커스단 알림"/>
+  <key id="setting_push1_10" value="기타 알림"/>
+  <key id="setting_push2" value="생선잡이 알림"/>
+  <key id="setting_push2_1" value="낚시 알림"/>
+  <key id="setting_pushdesc2_1" value="당신의 양어장에서 낚시를 하실수 있습니다"/>
+  <key id="setting_pushdesc2_2" value="당신의 기록이 깨졌습니다! 누가 당신을 넘어섰는지 보러가요!"/>
+  <key id="Cactus" value="선인장"/>
+  <key id="Hammocks" value="해먹"/>
+  <key id="Stove" value="화로"/>
+  <key id="Clothesline" value="빨랫줄"/>
+  <key id="StoneRoad" value="석판길"/>
+  <key id="CactusJelly" value="선인장젤리"/>
+  <key id="CactusWine" value="선인장술"/>
+  <key id="CactusJuice" value="선인장즙"/>
+  <key id="ChocolateCactus" value="초콜릿선인장"/>
+  <key id="Rice" value="벼&#10;"/>
+  <key id="ProcessorMaker" value="털가죽 가공기"/>
+  <key id="TrainInfo" value="여러분의 복지를 위해,조만간 저희가 기차랭킹방 보상을 획득하는 규칙을 업데이트 하겠습니다. 아직 보상을 획득하시지 못한 유저분께서는 어서 현재의 보상을 획득하세요"/>
+  <key id="TrainInfo_1" value="1.전세계 랭킹방 보상이 1000등 까지 늘어납니다."/>
+  <key id="TrainInfo_2" value="2.전세계 랭킹방 보상 참여 취소"/>
+  <key id="TrainInfo_3" value="3. 구체적 보상은 아래와 같습니다:"/>
+  <key id="TrainInfo_4" value="{0}등:{1}다이아몬드"/>
+  <key id="setting_tipsIOS" value="알림을 받으시려면 설정에 들어가셔서 안내중심에서 Happy Farm으루실행하세요"/>
+  <key id="setting_tipsAndroid" value="Android2.5.9버젼부터 안내를 받으시려면 이 기능을 실행하셔야 됩니다:설정->응용어플리케이션->Happy Farm->안내 표시"/>
+  <key id="Sunflower" value="해바라기"/>
+  <key id="SunflowerBiscuits" value="해바라기 과자"/>
+  <key id="SunflowerPerfume" value="해바라기 향수"/>
+  <key id="SunflowerOil" value="해바라기유"/>
+  <key id="_forgetinfoLb_Text" value="축하드립니다. 연속 출석체크 최고 보상을 획득하셨습니다!"/>
+  <key id="Fans_title" value="팬 수용소"/>
+  <key id="Fans_desc" value="최신 이벤트 공지:"/>
+  <key id="Newcomers_title" value="성장에 도움을 드립니다."/>
+  <key id="Newcomers_desc" value="이벤트 기간에 {0}레벨,{1}레벨,{2}레벨에 도달하시면 상응하는 선물을 획득하실수 있습니다!"/>
+  <key id="Newcomers_packs" value="{0}레벨 선물세트"/>
+  <key id="Treasure_title" value="친구와 함께 보물찾기"/>
+  <key id="Treasure_info1" value="{0}가 당신을 초대하여 같이 보물을 찾으려 합니다!"/>
+  <key id="Treasure_btn2" value="찬성"/>
+  <key id="Treasure_info2" value="{0}가 당신을 초대하여 같이 보물을 찾으려 합니다!그와 함께하시겠습니까?&#10;"/>
+  <key id="Treasure_desc2" value="주문서를 완성하고 보물지도를 획득하세요!"/>
+  <key id="Treasure_btn3" value="보물찾기 시작"/>
+  <key id="Treasure_reconfirmed2" value="자원이 부족하여 완성할수 없나요?다이아몬드를 사용하시면 바로 완성하실수 있습니다!"/>
+  <key id="Treasure_reconfirmed3" value="친구를 변경하시면 주문서 수량이 다시 계산됩니다,친구를 변경 하시겠습니까 ?"/>
+  <key id="Treasure_tips1" value="{0}필요합니다"/>
+  <key id="Treasure_details1" value="주문서를 완성하면 조각난 보물지도를 획득하실수 있습니다"/>
+  <key id="Treasure_details2" value="완전한 보물지도를 획득하시면 보물상자 보상을 수령하실수 있습니다"/>
+  <key id="Treasure_details3" value="친구를 초대하여 함께 보물을 찾으실수 있습니다"/>
+  <key id="Treasure_details4" value="친구 초대에 성공하였습니다,별도의 보상을 획득하실수 있습니다&#10;"/>
+  <key id="Treasure_haveFriends" value="해당 친구는 이미 같이 보물을 찾을 친구가 있습니다! 다른사람을 찾으세요~"/>
+  <key id="Treasure_NoFriends" value="만약 적합한 친구가 없으시면 먼저 혼자 보물을 찾으로 떠나세요, 어쩌면 길에서 친구를 만날수도 있어요!"/>
+  <key id="WeekPaiHang" value="1는 글로벌 순위 주 기차 순위를 증가했다.\n2는 주에 의해, 기차 주문 총 1000 대 순위의 통합 글로벌 순위는 보상을받을 수 있습니다.\n3는 주 목록 중에, 단순히 주간 차트 참가 상을 다섯 드릴을받을 수 있습니다, 두 번째 열차 주문을 완료합니다.\n4, 주이 주 목록을 종료하고, 비워 보상 포인트를 발급 시작합니다.\n5, 수상하지 일주의 시간이 그 주, 지난 주 보상, 그래서주기를 발표했다.\n6은 최고 천 상을 다음과 같이했다 :\n 첫 번째 : 100 다이아몬드\n개의 제 2 장 : 80 다이아몬드\n섹션 3 : 60 다이아몬드\n장 4-6 : 50 다이아몬드\n7-18 10 : 40 다이아몬드\n제 11-50 : 30 다이아몬드\n제 51-100 : 20 다이아몬드\n절 101-1000 이름 : 10 다이아몬드를"/>
+  <key id="had_invite_friend" value="보물찾기 이벤트가 이미 시작되었습니다,다시 해당 친구의 초대를 받으실수 없습니다!"/>
+  <key id="Fans_desc2" value="획득한 무료 보상 코드:"/>
+  <key id="Scallop" value="가리비"/>
+  <key id="Clams" value="대합"/>
+  <key id="Bangzhu" value="민물 조개 진주"/>
+  <key id="Tortoise" value="거북이"/>
+  <key id="Crayfish" value="바닷가재"/>
+  <key id="Crab" value="게"/>
+  <key id="SpicyLobster" value="매콤한 바닷가재"/>
+  <key id="SteamedCrabs" value="꽃게찜"/>
+  <key id="SteamingClams" value="대합계란찜"/>
+  <key id="SteamedScallops" value="가리비 찜"/>
+  <key id="TurtleSoup" value="거북이탕"/>
+  <key id="PearlNecklace" value="진주목걸이"/>
+  <key id="LittleNets" value="작은 어망"/>
+  <key id="OrdinaryNets" value="보통 어망"/>
+  <key id="LuxuryNets" value="고급 어망"/>
+  <key id="NetProcessingMachine" value="어망 가공기"/>
+  <key id="SeafoodProcessingMachines" value="해산물 가공기"/>
+  <key id="CatchOn" value="너무 멋져요, 낚으셨습니다:"/>
+  <key id="WaitTime" value="대기 시간:"/>
+  <key id="HoneyFish" value="꿀 물고기"/>
+  <key id="FriedFishRow" value="생선스테이크"/>
+  <key id="SeafoodNoodles" value="해물비빔면"/>
+  <key id="FishSoup" value="어묵탕"/>
+  <key id="FishTacos" value="물고기튀김 옥수수떡"/>
+  <key id="FishBurger" value="물고기햄버거"/>
+  <key id="SteamedFish" value="생선찜"/>
+  <key id="CannedFish" value="물고기통조림"/>
+  <key id="Sushi" value="초밥"/>
+  <key id="Ceviche" value="상큼한 오렌지즙 생선절임"/>
+  <key id="FishScaleCollagenCapsules" value="고기비늘단백캡슐"/>
+  <key id="RetroScaleBracelet" value="복고비늘팔찌"/>
+  <key id="NobleScaleShoes" value="고급비늘구두"/>
+  <key id="ToothBoneNecklace" value="이빨뼈 목걸이"/>
+  <key id="WSJ_Rules" value="1.이벤트 기간에 작물을 심으시면 할로윈 사탕을 획득하실수도 있습니다.\n2,할로윈 사탕과 호박으로 퇴마약물을  교환하실수 있습니다.\n3,퇴마약물을 사용하여 좀비를 없앱니다.좀비의 레벨에 비례하여 소모하는 퇴마약물의 수량이 달라집니다.\n4,좀비를 없애면 보상 혹은 마수정을 획득합니다.\n5,마수정을 장식품으로 교환하실수 있습니다.\n6,앞의 3개 장식품을 획득하시면 무료로 4번째 장식품을 획득하실수 있습니다.\n7,4번째 장식품은 한번 밖에 획득하실수 없으며 앞의 3개의 장식품의 교환 횟수는 제한이 없습니다.\n8,할로윈사탕,퇴마약물,마수정은 모두 교환할수 없습니다."/>
+  <key id="WSJ_Candy" value="할로윈 사탕"/>
+  <key id="WSJ_Potion" value="퇴마약물"/>
+  <key id="WSJ_Spar" value="마수정"/>
+  <key id="WSJ_CZombie" value="하급좀비"/>
+  <key id="WSJ_ZZombie" value="중급좀비&#10;"/>
+  <key id="WSJ_GZombie" value="고급좀비"/>
+  <key id="WSJ_Story" value="여러분 할로윈의 저녁에 귀신들이 현세했어요. 좀비들이 이미  대군으로 연합하여 농장으로 달려오고 있어요!"/>
+  <key id="WSJ_Theme" value="좀비 없애기"/>
+  <key id="WSJ_Pumpkins1" value="호박등불"/>
+  <key id="WSJ_Pumpkins2" value="괴이한 호박등불 하기"/>
+  <key id="WSJ_Ghost" value="유령나무"/>
+  <key id="WSJ_Witch" value="사악한 마녀"/>
+  <key id="levelInfo_fishpond280002" value="이곳에서 해산물을 가공할수 있습니다."/>
+  <key id="levelInfo_fishpond280003" value="이곳에서 어망을 제조할수 있습니다."/>
+  <key id="OpenMachine" value="{0}열기"/>
+  <key id="BuildingMachineCoin" value="{0}골드로 해당 가공기를 개설하시겠습니까?"/>
+  <key id="WSJ_Buy" value="퇴마약물 구매 성공!"/>
+  <key id="WSJ_DuiHuan" value="교환 성공!"/>
+  <key id="WSJ_NoBuy" value="당신은 약을 엑소시즘하지 않습니다!"/>
+  <key id="CaptureNumber" value="포획횟수:{0}마리"/>
+  <key id="NumberRankings" value="수량랭킹방"/>
+  <key id="Number" value="{0}마리"/>
+  <key id="Ghost" value="유령풍선"/>
+  <key id="Monster" value="괴상한 관목"/>
+  <key id="DYFishing" value="와! 여러분!  물고기를 저장해야될 시기에요,지금 어서 낚시를 하세요,잡으신 물고기의 무게가 무거울수록 좋아요!겨울이 오면 물고기의 가격이 폭등 할것이에요! 개인 임무를 완료하셔서 보상을 받으시고 세계 각지의 농장주들과 함께 전세계 이벤트 목표를 완성하세요! 반짝반짝이는 다이아몬드를 드리겠습니다!"/>
+  <key id="Sandcastle" value="모래언덕"/>
+  
+  <key id="ChristmasRepairTitle" value="눈썰매차 수리"/>
+  <key id="ChristmasRepairDesc1" value="저의 눈썰매차가 고장났어요,제발 수리 해주세요! 보답으로 크리스마스 선물을 드릴깨요~"/>
+  <key id="ChristmasRepairBtn1" value="수리하기"/>
+  <key id="ChristmasRepairDesc3" value="과일 나무를 밸때 획득합니다;"/>
+  <key id="ChristmasRepairDesc4" value="농작물을 수확할때 획득하실수도 있습니다;"/>
+  <key id="ChristmasRepairDesc5" value="가축산물을 수확할때 획득하실수도 있습니다;"/>
+  <key id="ChristmasRepairDesc6" value="재료로 눈썰매차를 수리하시면 획득하실수 있습니다;"/>
+  <key id="ChristmasRepairDesc7" value="앞의 3개 보상을 수령하신 다음 무료로 1개 획득하실수 있습니다."/>
+  
+  <key id="ChristmasPig" value="크리스마스 아기돼지"/>
+  <key id="ElkAlpaca" value="사불상알파카"/>
+  <key id="ChristmasColorfulTree" value="빛나는 크리스마스 트리"/>
+  <key id="ChristmasSnowMan" value="신사 눈사람"/>
+  <key id="ChristmasSnowWoman" value="숙녀 눈사람"/>
+  <key id="Snowmobile" value="크리스마스 눈썰매차"/>
+  <key id="ChristmasSantaClaus" value="산타할아버지"/>
+  <key id="IcePool" value="얼음호수"/>
+  <key id="ChristmasFence" value="크리스마스 울타리"/>
+  <key id="SnowBall" value="눈덩어리"/>
+  <key id="MistletoeTree" value="겨우살이 나무"/>
+  <key id="LittleCandyTree" value="사탕나무"/>
+  <key id="BigCandyTree" value="매력사탕나무"/>
+  <key id="ChristmasStockingSpree" value="성탄양말 패키지"/>
+  
+  <key id="ChristmasGiftExchange" value="크리스마스 선물로 교환"/>
+  <key id="ChristmasRepairDesc2" value="가공기 산물을 획득할때 확률 획득"/>
+  <key id="ChristmasRepairTips" value="재료부족 ,수리를 진행할수 없습니다"/>
+  <key id="ChristmasBells" value="성탄방울"/>
+  
+  <key id="ElkAlpaca_info" value="2014년 크리스마스 희귀동물에게 속하는 전속 아이템, 보유할 가치가 있어요!"/>
+  <key id="Pay_Xmasalpaca_1" value="충전선물"/>
+  <key id="Pay_Xmasalpaca_4" value="한번 충전하시는 금액이 9.99달러에 도달하면 무료획득!"/>
+  <key id="Pay_Xmasalpaca_5" value="충전하신 다음에 저를 집으로 대려가는걸 잊지마세요!"/>
+  <key id="2ChristmasCard1" value="크리스마스 시즌에 이쁜 {매력사탕나무}를 드려요,메리 크리스마스!"/>
+  <key id="2ChristmasCard2" value="Happy Farm 컴퍼니가 삼가 올립니다"/>
+  <key id="2ChristmasSnowflake" value="이번 획득:"/>
+  <key id="2ChristmasTitle" value="크리스마스 트리 장식하기"/>
+  <key id="2ChristmasSnowmanTip1" value="산타 할아버지의 퀘스트를 받으면 크리스마스 양말을 획득합니다,크리스마스 트리를 장식하고 보상을 수령하세요~"/>
+  <key id="2ChristmasSnowmanTip2" value="저의 퀘스트를 받으세요,크리스마스 양말을 획득합니다."/>
+  <key id="2ChristmasBtn1" value="퀘스트 하로 가기"/>
+  <key id="2ChristmasTitle2" value="이벤트 소개"/>
+  <key id="2ChristmasDesc1" value="크리스마스 양말:산타할아버지의 퀘스트를 완료하면 획득할수 있습니다"/>
+  <key id="2ChristmasDesc2" value="크리스마스 트리 장식 재료:많은 크리스마스 양말을 획득하신후 크리스마스 트리를 장식하는데 사용됩니다"/>
+  <key id="2ChristmasDesc3" value="크리스마스 선물세트:크리스마스 트리를 장식하신후 선물세트를 획득하게 됩니다."/>
+  <key id="2ChristmasDesc4" value="크리스마스 트리:모두 장식하신 후 아름다운 크리스마스 트리를 획득하실수 있습니다"/>
+  <key id="2ChristmasTree" value="장식하신 크리스마스 트리 수령:"/>
+  
+  <key id="ChristmasHorse" value="크리스마스 망아지"/>
+  <key id="ChristmasHorse_info" value="빨간 망토를 두르고 빨간 양말을 신고 새하얀 눈속을 걸으니 너무 아름다워요!"/>
+  <key id="ChristmasColorfulTree1" value="크리스마스 트리"/>
+  <key id="ChristmasColorfulTree2" value="감사 크리스마스 트리"/>
+  
+  <key id="2ChristmasOrder1" value="듣기로는 당신의 농장에 아이템이 풍부한데 저를 도와 선물을 준비해줄수 있나요?"/>
+  <key id="2ChristmasOrder2" value="필요시간:{0}시간"/>
+  <key id="2ChristmasOrder3" value="산타할아버지가 선물을 나눠주는 중입니다"/>
+  <key id="2ChristmasOrder4" value="산타 할아버지가 휴식중입니다&#10;"/>
+  <key id="2ChristmasOrder5" value="산타할아버지가 돌아오는 시간:{0}시간{1}분 남음"/>
+  <key id="2ChristmasOrder6" value="산타할아버지가 곧 옵니다"/>
+  
+  <key id="2ChristmasOrder8" value="선물을 준비해야되요"/>
+  <key id="2ChristmasOrder9" value="전 세계 랭킹 탑 5000명 획득: "/>
+  
+  <key id="TwoYearTitle1" value="두살이에요!"/>
+  <key id="TwoYearDesc1" value="저희와 2년간 함께해주셔서 감사합니다,앞으로도 좋은 만남을 기원하며 이제 저희 Happy Farm 2주년 기념일을 성대히 개막합니다!"/>
+  <key id="TwoYearBtn1" value="연말 선물을 받으세요"/>
+  <key id="TwoYearBtn2" value="신비한 보물상자 열기"/>
+  <key id="TwoYearBtn3" value="기념품 50% 세일"/>
+  <key id="TwoYearDesc2_1" value="2주년 기념으로 저희 Happy Farm에서 신비한 동물을 드리겠습니다,지금 기차를 타고 오고있으니 편지를 써서 빨리오라하세요!"/>
+  <key id="TwoYearDesc2_2" value="팁:편지봉투는 제작실에서 획득하실수 있습니다."/>
+  <key id="TwoYearDesc3" value="{0}일{1}시간"/>
+  <key id="TwoYearDesc4" value="편지봉투를 사용 하실때마다 제가 {0}시간 가속할수 있어요~"/>
+  <key id="TwoYearBtn4" value="재촉하다"/>
+  <key id="TwoYearDesc5" value="더욱 많은 신비한 보물상자를 드리지만 여시려면 열쇠가 필요해요~열쇠는 과일나무나 버섯 아래 숨겨져 있으니,그들을 배어 획득하세요!친구를 도와서도 획득하실수 있어요~"/>
+  <key id="TwoYearDesc6" value="도움말:매 신비한 보물상자를 여시고 {0}시간뒤에 다시 열수 있습니다"/>
+  <key id="TwoYearDesc7" value="완성도"/>
+  
+  <key id="Envelope" value="편지봉투"/>
+  <key id="Feather_Turkey" value="깃털"/>
+  <key id="Mask" value="깃털가면"/>
+  <key id="Fan" value="깃털부채"/>
+  <key id="Shakes_Dolphin" value="돌고래 목마"/>
+  <key id="Shakes_Aircraft" value="비행기 목마"/>
+  <key id="Turkey_White" value="청동 칠면조"/>
+  <key id="Turkey_Gray" value="니콜라이 칠면조"/>
+  <key id="Turkey_Black" value="배티나 칠면조"/>
+  <key id="Turkey_Red" value="부르봉 칠면조"/>
+  <key id="Turkey_Color" value="나라겐사이 칠면조"/>
+  <key id="SilveryTurkey" value="실버 조각상(칠면조)"/>
+  <key id="TurkeyStatue" value="명예 조각상(칠면조)"/>
+  <key id="SilveryTurkey_desc" value="당신의 농장을 꾸밉니다"/>
+  <key id="TurkeyStatue_desc" value="당신의 농장을 꾸밉니다"/>
+  <key id="Turkey_White_info" value="멀리서 보면 그 청동색의 몸이 마치 조각상 같아요!"/>
+  <key id="Turkey_Gray_info" value="새하얀 기털과 커다란 꼬리 마치 부채 같아요~"/>
+  <key id="Turkey_Black_info" value="신께서 그에게 검은 몸과 검은 영혼을 주셨지만 그는 그것으로 광명을 찾으려하죠..."/>
+  <key id="Turkey_Red_info" value="온몸이 축제의 색이에요,그를 보면 마치 설날을 보내는거 같아요!"/>
+  <key id="Turkey_Color_info" value="무지개색?무지개색으로는 그를 형용할수 없을껄? 너무 이쁘다!"/>
+  
+  <key id="diaoyuinfo6" value="두살이에요!"/>
+</module>
+</root>

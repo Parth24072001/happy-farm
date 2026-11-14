@@ -1,0 +1,2530 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root locale="text_nl" revision="1">
+<module name="All">
+  <key id="gameName" value="Happy Farm"/>
+  <key id="workshopIsFull" value="Productierij is vol"/>
+  <key id="workshopRipeFull" value="De producten hebben limiet bereikt. Oogst eerst."/>
+  <key id="energyTooltip" value="{0}/{1}"/>
+  <key id="levelTooltip" value="{0}/{1}"/>
+  <key id="coinTooltip" value="Goudstukken: {0}"/>
+  <key id="essenceTooltip" value="Voedsel: {0}"/>
+  <key id="zoomInTooltip" value="Inzoomen"/>
+  <key id="zoomOutTooltip" value="Uitzoomen"/>
+  <key id="fullscreenTooltip" value="Volledig Scherm"/>
+  <key id="settingsTooltip" value="Instellingen"/>
+  <key id="musicTooltip" value="Muziek"/>
+  <key id="soundTooltip" value="Geluidseffecten"/>
+  <key id="populationText" value="{0}/{1}"/>
+  <key id="points" value="Diamanten"/>
+  <key id="coin" value="Goudstuk"/>
+  <key id="Farm" value="Akker"/>
+  <key id="CowHouse" value="Veestal"/>
+  <key id="ChickHouse" value="Kippenhok"/>
+  <key id="PigHouse" value="Varkenshok"/>
+  <key id="SheepHouse" value="Schapenhok"/>
+  <key id="GoatHouse" value="Geitenhok"/>
+  <key id="SwanHouse" value="Zwanenmeer"/>
+  <key id="FeedMill" value="Voeder Machine"/>
+  <key id="Bakery" value="Broodrooster"/>
+  <key id="Dairy" value="Zuivelatelier"/>
+  <key id="SugarMill" value="Suiker Machine"/>
+  <key id="PopcornPot" value="Popcorn Machine"/>
+  <key id="BBQGrill" value="Barbecue"/>
+  <key id="PieOven" value="Taart Machine"/>
+  <key id="Loom" value="Weef Machine"/>
+  <key id="Ore" value="Mijn"/>
+  <key id="CakeOven" value="Cake Machine"/>
+  <key id="PerfumeMaker" value="Parfum Machine"/>
+  <key id="Smelter" value="Erts Machine"/>
+  <key id="BeerMaker" value="Brouw Machine"/>
+  <key id="CandyMaker" value="Snoep Machine"/>
+  <key id="GreenHaystack" value="Groen Hooi"/>
+  <key id="Box" value="Kist"/>
+  <key id="YellowHaystack" value="Geel Hooi"/>
+  <key id="Garden" value="Bloemperk"/>
+  <key id="Scarecrow" value="Vogelverschrikker"/>
+  <key id="Bucket" value="Emmer"/>
+  <key id="StoreRoad" value="Grindpad"/>
+  <key id="Wheelbarrow" value="Kruiwagen"/>
+  <key id="Cactus" value="Cactus"/>
+  <key id="StoreWall" value="Stenen Muur"/>
+  <key id="StoreWallRight" value="Stenen Muur"/>
+  <key id="StreetLamp" value="Straatlamp"/>
+  <key id="FountainPool" value="Fontein"/>
+  <key id="FlowerPot" value="Bloempot"/>
+  <key id="BambooFence" value="Hek"/>
+  <key id="BambooFenceRight" value="Hek"/>
+  <key id="FreshHay" value="Vers Hooi"/>
+  <key id="Pavilion" value="Paviljoen"/>
+  <key id="Bench" value="Bank"/>
+  <key id="Sunflower" value="Zonnebloem"/>
+  <key id="Streetlight" value="Antieke Kroonluchter"/>
+  <key id="BirdNest" value="Vogelnest"/>
+  <key id="WheelbarrowFlower" value="Praalwagen"/>
+  <key id="Cow" value="Melkkoe"/>
+  <key id="Chick" value="Kip"/>
+  <key id="Pig" value="Varken"/>
+  <key id="Sheep" value="Schaap"/>
+  <key id="Goat" value="Geit"/>
+  <key id="Swan" value="Zwaan"/>
+  <key id="cowfood" value="Koevoeder"/>
+  <key id="chickfood" value="Kippenvoeder"/>
+  <key id="pigfood" value="Varkenvoeder"/>
+  <key id="sheepfood" value="Schapenvoeder"/>
+  <key id="goatfood" value="Geitenvoeder"/>
+  <key id="swanfood" value="Zwanenvoeder"/>
+  <key id="egg" value="Ei"/>
+  <key id="milk" value="Melk"/>
+  <key id="GoatMilk" value="Geitenmelk"/>
+  <key id="feather" value="Zwanenveer"/>
+  <key id="bacon" value="Spek"/>
+  <key id="wool" value="Wol"/>
+  <key id="Bread" value="Brood"/>
+  <key id="Cream" value="Room"/>
+  <key id="Tortillas" value="Maïsbrood"/>
+  <key id="Cookies" value="Koekjes"/>
+  <key id="BrownSugar" value="Bruine Suiker"/>
+  <key id="WhiteSugar" value="Witte Suiker"/>
+  <key id="Syrup" value="Siroop"/>
+  <key id="CarrotPie" value="Worteltaart"/>
+  <key id="PumpkinPie" value="Pompoentaart"/>
+  <key id="BaconPie" value="Spektaart"/>
+  <key id="ApplePie" value="Appeltaart"/>
+  <key id="GoatPie" value="Geitenkaastaart"/>
+  <key id="Hamburger" value="Hamburger"/>
+  <key id="Pizza" value="Pannenkoek"/>
+  <key id="BaconEgg" value="Spek en Ei"/>
+  <key id="Popcorn" value="Popcorn"/>
+  <key id="ButterPopcorn" value="Boter Popcorn"/>
+  <key id="Butter" value="Boter"/>
+  <key id="Cheese" value="Kaas"/>
+  <key id="GoatCheese" value="Geitenkaas"/>
+  <key id="Sweater" value="Witte Trui"/>
+  <key id="BlueWoollyHat" value="Blauwe Fluwelen Hoed"/>
+  <key id="BlueSweater" value="Blauwe Trui"/>
+  <key id="Gloves" value="Handschoenen"/>
+  <key id="Scarf" value="Sjaal"/>
+  <key id="CarrotCake" value="Wortelcake"/>
+  <key id="CreamCake" value="Roomcake"/>
+  <key id="CherryCake" value="Kersencake"/>
+  <key id="CheeseCake" value="Kaascake"/>
+  <key id="RosePerfume" value="Rozenparfum"/>
+  <key id="SilverBar" value="Zilverstaaf"/>
+  <key id="GoldBar" value="Goudstaaf"/>
+  <key id="PlatinumBar" value="Platinumstaaf"/>
+  <key id="SilverOre" value="Zilvererts"/>
+  <key id="GoldOre" value="Gouderts"/>
+  <key id="PlatinumOre" value="Platinumerts"/>
+  <key id="Beer" value="Bier"/>
+  <key id="BakedTomato" value="Gebakken Tomaat"/>
+  <key id="ChilliPopcorn" value="Chili Popcorn"/>
+  <key id="Caramel" value="Melksnoepje"/>
+  <key id="Sugus" value="Zwitsers Snoep"/>
+  <key id="RainbowCandy" value="Regenboog Snoep"/>
+  <key id="Wheat" value="Tarwe"/>
+  <key id="Corn" value="Maïs"/>
+  <key id="Carrot" value="Wortel"/>
+  <key id="Soybean" value="Groene Sojaboon"/>
+  <key id="Cane" value="Suikerriet"/>
+  <key id="Lavender" value="Lavendel"/>
+  <key id="Pumpkin" value="Pompoen"/>
+  <key id="Rose" value="Roos"/>
+  <key id="Lupulus" value="Hop"/>
+  <key id="Capsicum" value="Chilipeper"/>
+  <key id="Tomato" value="Tomaat"/>
+  <key id="Apple" value="Appel"/>
+  <key id="Raspberry" value="Framboos"/>
+  <key id="Cherry" value="Kersenboom"/>
+  <key id="Blackberry" value="Braam"/>
+  <key id="AppleTree" value="Appelboom"/>
+  <key id="RaspberryTree" value="Frambozenstruik"/>
+  <key id="CherryTree" value="Kersenboom"/>
+  <key id="BlackberryTree" value="Braamstruik"/>
+  <key id="CocoaTree" value="Cacaoboom"/>
+  <key id="Farm_desc" value="Plant gewassen"/>
+  <key id="CowHouse_desc" value="Kan 5 Melkkoeien houden"/>
+  <key id="ChickHouse_desc" value="Kan 6 Kippen houden"/>
+  <key id="PigHouse_desc" value="Kan 5 Varkens houden"/>
+  <key id="SheepHouse_desc" value="Kan 5 Schapen houden"/>
+  <key id="GoatHouse_desc" value="Kan 4 Geiten houden"/>
+  <key id="cowfood_desc" value="Voeder voor Melkkoeien"/>
+  <key id="chickfood_desc" value="Voeder voor Kippen"/>
+  <key id="FeedMill_desc" value="Maakt dierenvoeder"/>
+  <key id="Bakery_desc" value="Bakt dingen"/>
+  <key id="Dairy_desc" value="Maakt melkproducten"/>
+  <key id="SugarMill_desc" value="Maakt suiker"/>
+  <key id="PopcornPot_desc" value="Maakt popcorn"/>
+  <key id="BBQGrill_desc" value="Roostert voedsel"/>
+  <key id="PieOven_desc" value="Bakt taarten"/>
+  <key id="Loom_desc" value="Breid kledij"/>
+  <key id="CakeOven_desc" value="Bakt cakes"/>
+  <key id="PerfumeMaker_desc" value="Maakt parfum"/>
+  <key id="Smelter_desc" value="Maakt erts"/>
+  <key id="BeerMaker_desc" value="Maakt bier"/>
+  <key id="CandyMaker_desc" value="Maakt snoep"/>
+  <key id="Bench_desc" value="Versiert je boerderij"/>
+  <key id="Cow_desc" value="Melk / 1 uur"/>
+  <key id="Chick_desc" value="Ei / 20 min"/>
+  <key id="Pig_desc" value="Spek / 4 uur"/>
+  <key id="Sheep_desc" value="Wol / 6 uur"/>
+  <key id="Goat_desc" value="Geitenmelk / 8 uur"/>
+  <key id="Bread_desc" value="Verkoopbaar"/>
+  <key id="Cream_desc" value="Verkoopbaar"/>
+  <key id="AppleTree_desc" value="Kan 3 keer verzamelen"/>
+  <key id="GrapeTree_desc" value="Kan 3 keer verzamelen"/>
+  <key id="RaspberryTree_desc" value="Kan 3 keer verzamelen"/>
+  <key id="CherryTree_desc" value="Kan 3 keer verzamelen"/>
+  <key id="BlackberryTree_desc" value="Kan 3 keer verzamelen"/>
+  <key id="CocoaTree_desc" value="Kan 3 keer verzamelen"/>
+  <key id="nail" value="Punaise"/>
+  <key id="screw" value="Kleine Schroef"/>
+  <key id="plank" value="Houten Plank"/>
+  <key id="wood" value="Hout"/>
+  <key id="bolt" value="Grote Schroef"/>
+  <key id="tape" value="Tape"/>
+  <key id="axe" value="Bijl"/>
+  <key id="saw" value="Zaag"/>
+  <key id="explosive" value="Explosief"/>
+  <key id="bomb" value="Bom"/>
+  <key id="shovel" value="Schop"/>
+  <key id="SeedStorage" value="Schuur"/>
+  <key id="MaterialStorage" value="Loods"/>
+  <key id="crop" value="Gewas"/>
+  <key id="facebook-CONNECT" value="Verbinden Facebook"/>
+  <key id="CHANGE FARM NAME" value="Wijzig boerderijnaam"/>
+  <key id="HELP AND FEEDBACK" value="Hulp en Feedback"/>
+  <key id="setting" value="Instellingen"/>
+  <key id="About" value="Over ons"/>
+  <key id="Language" value="Kies een Taal"/>
+  <key id="AboutContent" value="ELEX alle rechten voorbehouden\n Ontwikkeld door Higame team"/>
+  <key id="friends" value="Vriend"/>
+  <key id="follows" value="Partner"/>
+  <key id="Follow Count" value="Aantal partners"/>
+  <key id="Here you will find people following you!" value="Vind je volgers hier!"/>
+  <key id="marketPopupCreateTip" value="Nieuwe goederen toevoegen"/>
+  <key id="marketPopupPriceTip" value="Prijs"/>
+  <key id="marketPopupNewsButton" value="Toevoegen"/>
+  <key id="marketPopupAd" value="Adverteren: 3 uren"/>
+  <key id="marketPopupAdCool" value="De advertentie zal openen:"/>
+  <key id="marketPopupNewsTip" value="Publiceer advertenties in de krant"/>
+  <key id="marketTradeInfoTitle" value="Bewerken"/>
+  <key id="Sold" value="Verkocht"/>
+  <key id="levelNotEnough" value="Lv.{0} is vereist"/>
+  <key id="openLevel" value="Lv.{0} is vereist om de functie te activeren"/>
+  <key id="exp" value="Ervaring"/>
+  <key id="levelUp" value="Upgraden"/>
+  <key id="levelUpInfo" value="Gefeliciteerd, je hebt Lv.{0} bereikt"/>
+  <key id="levelUpUnlock" value="Volgende Beloningen Ontvangen"/>
+  <key id="comingSoon" value="Binnenkort"/>
+  <key id="energyall" value="Energie Vullen"/>
+  <key id="achievement1" value="Ik hou van Eieren"/>
+  <key id="achievement2" value="Ik hou van Melk"/>
+  <key id="achievement3" value="Besteltalent"/>
+  <key id="achievement4" value="Ik hou van Kuikens"/>
+  <key id="achievement5" value="Ik hou van Koeien"/>
+  <key id="achievement6" value="Super Tarweman"/>
+  <key id="achievement7" value="Maïsbom"/>
+  <key id="achievement8" value="Ik heb een Wortelhoofd"/>
+  <key id="achievement9" value="Er Zal Brood Zijn"/>
+  <key id="achievement10" value="Heerlijke Room"/>
+  <key id="achievement11" value="De Hele Boerderij"/>
+  <key id="achievement12" value="Vriendelijke Boer"/>
+  <key id="achievement13" value="Zakenman"/>
+  <key id="achievement14" value="Vriendelijke Boerenvrienden"/>
+  <key id="achievement15" value="Heel Veel Eieren"/>
+  <key id="achievement16" value="Heel Veel Melk"/>
+  <key id="achievement17" value="Heel Veel Spek"/>
+  <key id="achievement18" value="Heel Veel Gewassen"/>
+  <key id="collect_action" value="Verzamel {1} {0}"/>
+  <key id="make_action" value="Maak {1} {0}"/>
+  <key id="steal_action" value="Neem [1} {0}"/>
+  <key id="order_action" value="Voltooi {0} Bestellingen"/>
+  <key id="buyMachine_action" value="Bouw {0} Machines"/>
+  <key id="deal_action" value="Voltooi {0} transacties met de bezoekende NPC"/>
+  <key id="earn_action" value="Verdien {0} Goudstukken in het marktkraam"/>
+  <key id="own_action" value="Bezit {1} {0}"/>
+  <key id="completed" value="Voltooid: "/>
+  <key id="farm_score" value="Score: "/>
+  <key id="get_reward" value="Ontvang beloningen"/>
+  <key id="canReward" value="Gefeliciteerd, je kunt prestatiebeloningen ontvangen"/>
+  <key id="building_click_collect" value="Verzamel"/>
+  <key id="building_click_finish" value="Nu Voltooien"/>
+  <key id="building_click_move" value="Verplaatsen"/>
+  <key id="building_click_upgrade" value="Upgraden"/>
+  <key id="skillBuySkillButton" value="Kopen"/>
+  <key id="levelUpButton" value="Capaciteit uitbreiden"/>
+  <key id="guiBuildButton" value="Kopen/Bouwen"/>
+  <key id="guiInviteFriendButton" value="Vriend Uitnodigen"/>
+  <key id="guiReturnhomeButton" value="Naar Huis"/>
+  <key id="guiBagButton" value="Inventaris"/>
+  <key id="guiHandleButton" value="Uitvoeren"/>
+  <key id="guiCancelButton" value="Annuleren"/>
+  <key id="stopWorkButton" value="Stoppen"/>
+  <key id="askForhelpButton" value="Vraag om Hulp"/>
+  <key id="finishButton" value="Nodig {0}"/>
+  <key id="govermentUseMoneyButton" value="Gebruik {0}"/>
+  <key id="govermentShareReminderButton" value="Herinner je vriend"/>
+  <key id="dontStopWorkButton" value="Niet Stoppen"/>
+  <key id="StopBuildingWorkButton" value="Stop Productie"/>
+  <key id="finishConstructButton" value="Nu voltooien"/>
+  <key id="visitFriendButton" value="Bezoeken"/>
+  <key id="collectButton" value="Verzamel"/>
+  <key id="need_resource" value="Meer Bronnen Nodig"/>
+  <key id="need_resource_explain" value="Vraag aan Vriend of Koop Nu"/>
+  <key id="need_resource_dynic" value="Vertel aan Vriend"/>
+  <key id="need_resource_buy" value="Kost {0}"/>
+  <key id="total" value="Totaal"/>
+  <key id="buyEnergyBtn" value="Koop {Energy}"/>
+  <key id="pillageBuff" value="Verhoog productie door gebouw met {0}%"/>
+  <key id="chooseCardWin" value="Je hebt 1 kans om te trekken"/>
+  <key id="chooseCardLose" value="Je hebt 0 kansen om te trekken"/>
+  <key id="clickToCollectTip" value="Klik om te oogsten {0}{1}"/>
+  <key id="clickToMoveTip" value="Klik om te verplaatsen"/>
+  <key id="clickToDestroyTip" value="Klik om te vernietigen"/>
+  <key id="clickToPlantTip" value="Klik om te planten"/>
+  <key id="clickToEsTip" value="Klik om {essence} te produceren"/>
+  <key id="clickToWoodTip" value="Klik om te zagen"/>
+  <key id="clickToGemTip" value="Klik om ertsen te produceren"/>
+  <key id="clickToRepairTip" value="Klik om te herstellen"/>
+  <key id="clickToSpeedupTip" value="Klik om te versnellen"/>
+  <key id="clickToCleanupTip" value="Klik om verdorde gewassen te verwijderen"/>
+  <key id="clickToSellTip" value="Klik om items te verkopen"/>
+  <key id="clickToCleanTip" value="Klik om schoon te maken"/>
+  <key id="clickToStartProtectTip" value="Klik om beschermingstijd te starten of verlengen"/>
+  <key id="moveOnfriendinvadeiconTip" value="Hulp Nodig"/>
+  <key id="gohomeTip" value="Naar Huis"/>
+  <key id="buildingNotReadyToClick" value="Onder Constructie"/>
+  <key id="industryBuildingTips" value="Klik om meer te weten"/>
+  <key id="clickToHelpbuildTip" value="Klik om te helpen met bouwen"/>
+  <key id="clickToHelpSpeedupTip" value="Klik om versnelling uit te leggen"/>
+  <key id="clickToHelpCollectTip" value="Klik om te helpen bij de oogst"/>
+  <key id="clickToHelpReviveTip" value="Klik om te helpen opwekken"/>
+  <key id="clickToHelpCleanTip" value="Klik om te helpen met schoonmaken"/>
+  <key id="marketPopupForSale" value="Verkopen"/>
+  <key id="marketPopupForBuy" value="Winkelwagen"/>
+  <key id="marketPopupRemove" value="Verwijderen"/>
+  <key id="marketPopupQuantity" value="Aantal"/>
+  <key id="marketPopupAddAll" value="Alles toevoegen"/>
+  <key id="marketPopupConfirm" value="Bevestigen"/>
+  <key id="marketPopupTotalCost" value="Totale Prijs"/>
+  <key id="marketPopupMyItems" value="Mijn Items"/>
+  <key id="marketPopupSelectItem" value="Kies een item"/>
+  <key id="mymarket" value="Mijn"/>
+  <key id="friendmarket" value="van een Vriend"/>
+  <key id="marketPopupTitle" value=" Marktkraam"/>
+  <key id="newShopPopupTitle" value="Winkel"/>
+  <key id="marketPopupSelectedButton" value="Selecteer"/>
+  <key id="govermentPopupUnfinishTitle" value="Werknemers aannemen voor het gebouw"/>
+  <key id="expasionPopupBond" value="Level {0} nodig"/>
+  <key id="PvePopupProgress" value="{0}/{1}"/>
+  <key id="buyAllUseMoney" value="Koop Alles {0}"/>
+  <key id="close" value="Sluiten"/>
+  <key id="finished" value="Klaar"/>
+  <key id="accept" value="Accepteren"/>
+  <key id="islandDetail" value="Details"/>
+  <key id="continue" value="Doorgaan"/>
+  <key id="move" value="Verplaatsen"/>
+  <key id="clear" value="Verwijderen"/>
+  <key id="cancel" value="Annuleren"/>
+  <key id="ok" value="OK"/>
+  <key id="and" value="En"/>
+  <key id="requireExitGame" value="Spel verlaten?"/>
+  <key id="next" value="Volgende"/>
+  <key id="select" value="Selecteer"/>
+  <key id="invite" value="Uitnodigen"/>
+  <key id="inviteTooltip" value="Vriend Uitnodigen"/>
+  <key id="friend" value="Vriend"/>
+  <key id="back" value="Terug"/>
+  <key id="ask_help" value="Hulp van Vrienden"/>
+  <key id="buy" value="Winkel"/>
+  <key id="packTitle" value="Inventaris"/>
+  <key id="not_placeable" value="Kan niet geplaatst worden"/>
+  <key id="loading" value="Laden, geduld aub"/>
+  <key id="access_waring" value="Gebruikers zijn vol!!!!"/>
+  <key id="defensingHours" value="+6 uur"/>
+  <key id="canNotHelpToday" value="Kan niet meer helpen vandaag"/>
+  <key id="buildingStatusGetting" value="Vastleggen"/>
+  <key id="buildingStatusHarvesting" value="Oogsten"/>
+  <key id="buildingStatusClearing" value="Werken"/>
+  <key id="buildingStatusPouring" value="Bouwen"/>
+  <key id="buildingStatusFinishing" value="Constructie bijna voltooid"/>
+  <key id="buildingStatusProducting" value="Klaar"/>
+  <key id="helpStatusbuild" value="Bouwen"/>
+  <key id="helpStatusspeedup" value="Versnellen"/>
+  <key id="helpStatusharvest" value="Oogsten"/>
+  <key id="helpStatusrevive" value="Wateren"/>
+  <key id="helpStatusclean" value="Schoonmaken"/>
+  <key id="friendPanelVisitText" value="Klik om te bezoeken"/>
+  <key id="produce" value="Produceren"/>
+  <key id="produceing" value="Produceren"/>
+  <key id="producePannelProduceTime" value="Productietijd"/>
+  <key id="petProducePannelResource" value="Brongebruik"/>
+  <key id="industryProducePannelResource" value="Input"/>
+  <key id="industryProducePannelProduce" value="Inkomsten"/>
+  <key id="timeSencond" value="Seconde"/>
+  <key id="timeMinute" value="Minuut"/>
+  <key id="timeHour" value="Uur"/>
+  <key id="timeDay" value="Dag"/>
+  <key id="default" value="Standaard"/>
+  <key id="reward" value="Beloningen"/>
+  <key id="server_error" value="Sorry, internetfout. Laad het spel opnieuw."/>
+  <key id="needNewVersions" value="Je versie heeft een update nodig"/>
+  <key id="refresh_game" value="Vernieuw het spel"/>
+  <key id="getfromfriend" value="Vraag Vriend om Hulp"/>
+  <key id="buyformoney" value="Kost"/>
+  <key id="extendButton" value="Verlengen"/>
+  <key id="buyforresource" value="Kopen"/>
+  <key id="unLockformoney" value="Kost voor Openen"/>
+  <key id="requires" value="Nodig"/>
+  <key id="population" value="Bevolking"/>
+  <key id="requiresLevel" value="Vereist Level"/>
+  <key id="ownCount" value="Heeft:"/>
+  <key id="discardConfirm" value="{0} opgeven? Er is geen terugbetaling als je het opgeeft."/>
+  <key id="discard" value="Opgeven"/>
+  <key id="buyMineConfirm" value="Bij de Mijn kun je met Explosieven, Bommen en Schoppen Erts verkrijgen! Open de Mijn voor 26 000 Goudstukken!"/>
+  <key id="unlockTrainConfirm" value="De kleine trein is zeer handig. Herstel het! Er zijn 16 000 Goudstukken nodig."/>
+  <key id="giveUpTrainOrder" value="Treinbestelling sluiten?"/>
+  <key id="needToRepairTrain" value="Je moet de trein herstellen alvorens het platform te gebruiken!"/>
+  <key id="nextTrainOrder" value="Volgende treinbestelling"/>
+  <key id="TrainLeave" value="Trein vertrokken"/>
+  <key id="TrainRepair" value="Herstellen"/>
+  <key id="AskForHelp" value="Vraag om Hulp"/>
+  <key id="GetNow" value="Haal nu"/>
+  <key id="LoadCargo" value="Goederen laden"/>
+  <key id="CompleteOrder" value="Voltooi Beloningen"/>
+  <key id="startGrub" value="Activeer de mijn"/>
+  <key id="requiresBuildingLevel" value="{0} Level {1} nodig"/>
+  <key id="maxLevelError" value="Hoogste Level Bereikt"/>
+  <key id="hasBeenBuilded" value="Al gebouwd"/>
+  <key id="requiresOwn" value="Je hebt nodig"/>
+  <key id="place" value="Plaatsen"/>
+  <key id="allalreayplaced" value="Alles al geplaatst"/>
+  <key id="mei" value="Elke"/>
+  <key id="needmore" value="Meer $$ nodig"/>
+  <key id="require_explain" value="Je hebt meer $$ nodig. Vraag aan vrienden of koop er met {points}."/>
+  <key id="askforfriend" value="Vraag Vriend om Hulp"/>
+  <key id="requesttofriend" value="Help van Vrienden"/>
+  <key id="buyForSomeMoney" value="{0}"/>
+  <key id="buySomeResource" value="Koop {1} {0}"/>
+  <key id="moneyNotEnoughTips" value="Onvoldoende {points}. Klik om {points} te kopen."/>
+  <key id="finishedQuest" value="Doel voltooid!"/>
+  <key id="addPet" value="Nieuw Toevoegen"/>
+  <key id="max_energy_tips" value="{energy} Limiet Overschreden"/>
+  <key id="build" value="Winkel"/>
+  <key id="orderBuild" value="Bestel"/>
+  <key id="achievements" value="Prestatie"/>
+  <key id="friendReq" value="Vriend verzoek"/>
+  <key id="myGameUid" value="Je Game ID: {0}"/>
+  <key id="friendUid" value="Game ID van Vriend"/>
+  <key id="friAlready" value="Je hebt hem/haar al als vriend"/>
+  <key id="agree" value="Accepteren"/>
+  <key id="refuse" value="Afwijzen"/>
+  <key id="addFriendSuccess" value="Vriendverzoek verzonden"/>
+  <key id="addFriendfail" value="Deze ID bestaat niet"/>
+  <key id="addFriend" value="Voeg vrienden toe"/>
+  <key id="MyFarm" value="Mijn Boerderij"/>
+  <key id="noAdvertisement" value="Geen update,controleer later"/>
+  <key id="buildSheetText_0" value="Boerderij / Dierenstal"/>
+  <key id="buildSheetText_1" value="Zaad / Kleine Dieren"/>
+  <key id="buildSheetText_2" value="Loods / Machine"/>
+  <key id="buildSheetText_3" value="Fruitboom"/>
+  <key id="buildSheetText_4" value="Decoratie"/>
+  <key id="bagsheet_1" value="Gebouw"/>
+  <key id="bagsheet_2" value="Decoratie"/>
+  <key id="bagsheet_6" value="Erts"/>
+  <key id="bagsheet_7" value="Materiaal"/>
+  <key id="bagsheet_8" value="Inventaris"/>
+  <key id="bonusCoinText" value="Beloning: + {0} {coin}!"/>
+  <key id="cleanupText" value="{0} opscheppen levert {1} {coin} op"/>
+  <key id="buycash" value="Sorry, je hebt niet genoeg {points}. Wil je er extra kopen?"/>
+  <key id="friendGiftTitle" value="Cadeau"/>
+  <key id="friendGiftInfo" value="Je hebt de volgende cadeaus ontvangen"/>
+  <key id="quest_remind" value="Oh, Fantastische Vooruitgang"/>
+  <key id="quest_get" value="Nieuwe Missies Beschikbaar"/>
+  <key id="expansion_info" value="Klik om uit te breiden"/>
+  <key id="battleMapInition" value="Voorbereiden"/>
+  <key id="gohome" value="Naar Huis"/>
+  <key id="Paycash" value="Betaal {0} {points}"/>
+  <key id="Paycash1" value="Aanvulkosten {0}"/>
+  <key id="ArenaTime" value="Ontvangsttijd"/>
+  <key id="TheArenaRewards" value="Rang Beloningen"/>
+  <key id="CurrentRank" value="Huidige Rang"/>
+  <key id="ArenaTop" value="Ranglijst"/>
+  <key id="Level" value="Level"/>
+  <key id="ArenaStart" value="Uitdaging"/>
+  <key id="UnitConfiguration_1" value="Instellingen Bewaren"/>
+  <key id="ArenaStart2" value="Meer Kansen"/>
+  <key id="ArenaStart3" value="Verkort de Tijd"/>
+  <key id="Name" value="Spelernaam"/>
+  <key id="Receive" value="Verkrijgen"/>
+  <key id="Received" value="Ontvangen"/>
+  <key id="Page up" value="Vorige Pagina"/>
+  <key id="Next page" value="Volgende Pagina"/>
+  <key id="exchange" value="Ruilen"/>
+  <key id="TOPlevel" value="Top 20"/>
+  <key id="logindays" value="Dag {0}"/>
+  <key id="upgradeToLevel" value="Bereik Lv{0}"/>
+  <key id="ReceiveSuc" value="Succesvol verzameld"/>
+  <key id="ActivityPay3" value="{0} {points}"/>
+  <key id="errorCode1201" value="Je level is onvoldoende"/>
+  <key id="errorCode1202" value="Onvoldoende {coin}"/>
+  <key id="errorCode1203" value="Onvoldoende {points}"/>
+  <key id="errorCode1204" value="Onvoldoende {energy}"/>
+  <key id="errorCode1205" value="Onvoldoende {essence}"/>
+  <key id="errorCode1210" value="Vandaag Al Verzameld"/>
+  <key id="errorCode1301" value="Nog Niet Ontgrendeld"/>
+  <key id="errorCode1302" value="Maximum Aantal Huizen Bereikt"/>
+  <key id="errorCode1303" value="Gebouw Bestaat Niet!"/>
+  <key id="errorCode1304" value="Gebouw Bestaat Niet!"/>
+  <key id="errorCode1308" value="Kan Nog Niet Geoogst Worden"/>
+  <key id="errorCode1309" value="Al in Productie"/>
+  <key id="errorCode1311" value="Product Bestaat Niet"/>
+  <key id="sell" value="Verkocht"/>
+  <key id="sell_confirm" value="Bevestiging van Verkoop"/>
+  <key id="sell_coin" value="Verkrijgen"/>
+  <key id="recharge" value="Kopen"/>
+  <key id="jinxu" value="Enkel"/>
+  <key id="xinshoutitle" value="Beginner Geschenkpakket"/>
+  <key id="shouchongtitle" value="Eerst Aankoop Geschenkpakket"/>
+  <key id="seedStorageFullInfo" value="Schuur is vol. Upgrade voor meer ruimte."/>
+  <key id="materialStorageFullInfo" value="Loods is vol. Upgrade voor meer ruimte."/>
+  <key id="seedStorageMaxInfo" value="Schuur is vol. Maak ruimte voor je oogst."/>
+  <key id="materialStorageMaxInfo" value="Loods is vol. Maak ruimte voor je oogst."/>
+  <key id="seedStorageFullToClick" value="Schuur is vol"/>
+  <key id="materialStorageFullToClick" value="Loods is vol"/>
+  <key id="FoodNotEnoughTip" value="Onvoldoende voeder"/>
+  <key id="hungry" value="Hongerig"/>
+  <key id="ready to collect" value="Klaar om te verzamelen"/>
+  <key id="need expanded" value="Uitbreiding is nodig"/>
+  <key id="clickToPlantTip" value="Sleep om te planten"/>
+  <key id="empty" value="Inactief"/>
+  <key id="waiting" value="Wachten...."/>
+  <key id="speedtext" value="Versnellen"/>
+  <key id="cowfood" value="Koevoeder"/>
+  <key id="days" value="Dag"/>
+  <key id="hours" value="Uur"/>
+  <key id="minutes" value="Minuut"/>
+  <key id="secondes" value="Seconde"/>
+  <key id="coinNotEnough" value="Onvoldoende Goudstukken"/>
+  <key id="moneyNotEnough" value="Onvoldoende Diamanten"/>
+  <key id="resourceNotEnough" value="Onvoldoende materiaal. Koop materiaal om te voltooien."/>
+  <key id="resourceIsLast" value="Enkel 1 gewas over. Produceren?"/>
+  <key id="startAction" value="Uitvoeren"/>
+  <key id="warn" value="Waarschuwing"/>
+  <key id="resource not enough" value="Onvoldoende {0}"/>
+  <key id="not enough storage" value="Onvoldoende ruimte"/>
+  <key id="storageCapacity" value="Loods Capaciteit: {0}/{1}"/>
+  <key id="increase_storage_to" value="Breid uit tot {0}"/>
+  <key id="cashChestAction" value="Kist openen"/>
+  <key id="locked" value="Vergrendeld!"/>
+  <key id="lockedAction" value="De geheime kist is vergrendeld. Gebruik Diamanten om ze te openen."/>
+  <key id="onStartPay" value="Betalen..."/>
+  <key id="onCheckingPay" value="Betaling verificatie..."/>
+  <key id="recharge_title_coin" value="Goudstukken Ruilen"/>
+  <key id="recharge_coin0" value="Een stapel Goudstukken"/>
+  <key id="recharge_coin1" value="Een pak Goudstukken"/>
+  <key id="recharge_coin2" value="Een zak Goudstukken"/>
+  <key id="recharge_coin3" value="Een doos Goudstukken"/>
+  <key id="recharge_coin4" value="Een kabinet Goudstukken"/>
+  <key id="recharge_coin5" value="Een kist Goudstukken"/>
+  <key id="recharge_title_cash" value="Diamanten kopen"/>
+  <key id="recharge_cash0" value="Een stapel Diamanten"/>
+  <key id="recharge_cash1" value="Een pak Diamanten"/>
+  <key id="recharge_cash2" value="Een zak Diamanten"/>
+  <key id="recharge_cash3" value="Een doos Diamanten"/>
+  <key id="recharge_cash4" value="Een kabinet Diamanten"/>
+  <key id="recharge_cash5" value="Een kist Diamanten"/>
+  <key id="order_waitTime" value="Wachten aub..."/>
+  <key id="order_waitInfo" value="Deze bestelling is momenteel niet beschikbaar. Wacht of versnel het!"/>
+  <key id="g_order_title" value="Ik wil wat materialen kopen"/>
+  <key id="g_order_info" value="Je hebt:"/>
+  <key id="g_order_yes" value="Ok, hier is het."/>
+  <key id="g_order_no" value="Sorry"/>
+  <key id="g_order_wait" value="Wacht even"/>
+  <key id="peddlersBeginInfoText" value="Howdy, ik ben Tom. Ik kan het snelst alles voor je vinden en aan de beste prijs. Wil je het eens proberen?"/>
+  <key id="peddlersBeginBtnText" value="OK, Ik zal proberen."/>
+  <key id="peddlersBackInfoText" value="Kijk eens wat ik vond. Welke wil je kopen?"/>
+  <key id="peddlersBackCntText" value="Resterende tijd voor gebruik: {0}"/>
+  <key id="peddlersBackBtntext" value="Kies niet"/>
+  <key id="peddlersBuyTimesInfoText" value="Wil je me opnieuw aannemen?"/>
+  <key id="peddlersBuyTimesbuyCellText" value="{0} dagen"/>
+  <key id="peddlersBuyTimesThankCellText" value="Nee, bedankt"/>
+  <key id="peddlersChooseTitleText" value="Wat moet ik voor je zoeken?"/>
+  <key id="peddlersChooseBtnText" value="Begin met zoeken"/>
+  <key id="peddlersRestInfoText" value="Zzz... ik moet echt even uitrusten"/>
+  <key id="peddlersRestTimeText" value="Tijd van hergebruik: {0}"/>
+  <key id="notFriend" value="Je bent nog geen vrienden, stuur nu een vriendverzoek!"/>
+  <key id="energyNotEnough" value="Onvoldoende LP!"/>
+  <key id="cantThief" value="Ik heb er niet veel meer. Geef me wat!"/>
+  <key id="stateNot" value="Ik ben vaak bestolen. Ik kan er niet meer tegen!"/>
+  <key id="thiefLevel" value="Je kunt enkel dingen verkrijgen als je Lv.{0} bereikt, dus upgrade snel!"/>
+  <key id="thiefTitle" value="Speler Bericht"/>
+  <key id="thiefItemTitle" value="Boerderij van {0}"/>
+  <key id="thiefItemBtnTF" value="Ga naar boerderij van vriend"/>
+  <key id="thiefItemTimeTF" value="Neem Tijd: {0}"/>
+  <key id="farmBeThief" value="Deze akker is geoogst"/>
+  <key id="patureBeThief" value="De dieren zijn geoogst"/>
+  <key id="subtext01" value="Vraag stellen"/>
+  <key id="subtext02" value="Tips: Omschrijf kort je probleem in het spel zodat we het kunnen controleren en herstellen. Bedankt!"/>
+  <key id="subtext03" value="Probleemtype"/>
+  <key id="subtext04" value="Omschrijving van het probleem"/>
+  <key id="subtext05" value="Inbox"/>
+  <key id="subtext06" value="Verzenden"/>
+  <key id="subtext07" value="Voer je omschrijving van het probleem hier in"/>
+  <key id="subtext09" value="E-mailformaat is niet correct"/>
+  <key id="subtext10" value="Omschrijving probleem kan niet leeg zijn"/>
+  <key id="inviteFriendTitle" value="Vriend Uitnodigen"/>
+  <key id="inviteFriendinfo1" value="Nodig snel je vrienden uit om mee te doen! Hoe meer er meedoen, hoe meer beloningen voor jou!"/>
+  <key id="inviteFriendinfo2" value="Je uitnodigingscode:"/>
+  <key id="inviteFriendinfo4" value="Zo kun je vrienden uitnodigen"/>
+  <key id="friendRewardinfo1" value="Voorwaarden"/>
+  <key id="friendRewardinfo2" value="Uitnodiger"/>
+  <key id="friendRewardinfo3" value="Uitgenodigde"/>
+  <key id="friendRewardinfo4" value="Nodig {0} vrienden uit"/>
+  <key id="friendRewardinfo5" value="Heb {0} vrienden"/>
+  <key id="deleteFriendConfirm" value="Vriend verwijderen?"/>
+  <key id="cocAdInfo" value="Het populaire Dragon Empire komt er vandaag! Het worden van een Keizer ligt binnen je bereik. Geniet van de glorie! Speel nu en ontvang 10 Diamanten!"/>
+  <key id="rewardgain" value="Gefeliciteerd! Je hebt de beloningen ontvangen!"/>
+  <key id="StartRoll" value="Start"/>
+  <key id="LotteryDrawAgain" value="Trek opnieuw"/>
+  <key id="maintenance" value="Systeem wordt bijgewerkt, even wachten..."/>
+  <key id="noChanceToGain" value="Je hebt alle kansen gebruikt vandaag. Probeer morgen opnieuw."/>
+  <key id="evaluateInfo" value="Welkom bij Happy Farm! Geef ons een beoordeling en je steun zal ons motiveren! Bedankt!"/>
+  <key id="renameYourFarm" value="Geef je boerderij een naam"/>
+  <key id="unLockatlevel" value="Ontgrendeling bij Lv.{0}"/>
+  <key id="codeActTitle" value="Ontvang beloningen"/>
+  <key id="codeActinfo0" value="Voer uitnodigingscode gedeeld door vrienden in en ontvang:"/>
+  <key id="codeActinfo1" value="Voer Uitnodigingscode in:"/>
+  <key id="getReward" value="Verkrijgen"/>
+  <key id="textError" value="Verkeerd tekstformaat"/>
+  <key id="twiceToQuit" value="Klik opnieuw op de Terug-knop om te sluiten"/>
+  <key id="Ale" value="Ale"/>
+  <key id="Strawberry" value="Aardbeien"/>
+  <key id="CitruslimonTree" value="Citroenboom"/>
+  <key id="CitruslimonTree_desc" value="Verzamel 3 keer"/>
+  <key id="IceCreamMaker" value="IJsjesmachine"/>
+  <key id="IceCreamMaker_desc" value="Maakt IJsjes"/>
+  <key id="Citruslimon" value="Citroen"/>
+  <key id="VanillaIceCream" value="Vanille-ijsje"/>
+  <key id="LemonPopsicle" value="Citroenijsje"/>
+  <key id="StrawberryIceCream" value="Aardbei-ijsje"/>
+  <key id="LavenderPerfume" value="Lavendel Parfum"/>
+  <key id="StrawberryCake" value="Aardbeiencake"/>
+  <key id="RaspberryBread" value="Framboosbrood"/>
+  <key id="BlackberryBread" value="Braambrood"/>
+  <key id="feedshop1" value="Vertel je vrienden dat je producten verkoopt!"/>
+  <key id="feedshop2" value="Ik verkoop "/>
+  <key id="feedshop3" value=" in de marktkraampjes. Kom en koop!"/>
+  <key id="invistFriendTitle" value="Vriend Uitnodigen"/>
+  <key id="invistFriend" value="Uitnodigen"/>
+  <key id="InviteFriendTip" value="Elke keer je een vriend toevoegt, krijg je een Diamant. Hoe meer vrienden je toevoegt, hoe meer Diamanten je krijgt!Krijg tot 50 diamanten!"/>
+  <key id="FriendGameIDTip" value="Vriend Game ID"/>
+  <key id="MyGameIDTip" value="Mijn Game ID"/>
+  <key id="addFriendBtnText" value="Voeg vrienden toe"/>
+  <key id="copyGameIDBtnText" value="Kopieer ID"/>
+  <key id="getRewardBtnText" value="Verkrijgen"/>
+  <key id="InviteMethodTip" value="Zo kun je vrienden toevoegen"/>
+  <key id="copyGameID" value="Ik ben Happy Farm aan het spelen. Laten we elkaar helpen en samen spelen! Mijn Game ID: {0}. Ik hoop dat we vrienden kunnen zijn!"/>
+  <key id="agreeAddFriendTip" value="Beloning bij het toevoegen van vrienden: Diamant x {0}"/>
+  <key id="inputFriendUidTip" value="Voer het juiste ID van je vriend in"/>
+  <key id="giveRewardTip" value="Gefeliciteerd! Je kunt een Diamant meer ontvangen."/>
+  <key id="FriendListFullTip" value="Je vriendenlijst is vol"/>
+  <key id="OldFriendTip" value="Deze speler is reeds je vriend en kan je niet opnieuw een Diamant schenken."/>
+  <key id="BlackberryCake" value="Braamcake"/>
+  <key id="visitingChest" value="Bij het bezoeken van vrienden kun je ook schatkisten openen"/>
+  <key id="DailyDeal" value="Koopjes"/>
+  <key id="Offers" value="-0.2"/>
+  <key id="BuyAtimes" value="Staat enkel 1 aankoop toe"/>
+  <key id="Timeleft" value="Koopjes eindigen binnen"/>
+  <key id="msg0" value="Wij zijn jullie zeer dankbaar voor alle suggesties en opmerkingen voor Happy Farm. We zullen er zeker rekening mee houden!"/>
+  <key id="msg1" value="Contactinfo van Happy Farm:"/>
+  <key id="msg2" value="Fanpagina op Facebook: https://www.facebook.com/pocketfarm.hd"/>
+  <key id="msg3" value="Ondersteuning E-mail: cs4happyfarm@gmail.com"/>
+  <key id="msg4" value="Rekruteer Moderators :  http://tiny.cc/aa5y4w"/>
+  <key id="type" value="Type selecteren"/>
+  <key id="payment" value="Betalingsproblemen"/>
+  <key id="report" value="BUG melden"/>
+  <key id="comment" value="Meningen en Suggesties"/>
+  <key id="issues" value="Andere Problemen"/>
+  <key id="GotoVisitFri" value="Je vriend heeft je boerderij bezocht. Kijk of hij iets stout heeft gedaan!"/>
+  <key id="AllCropRipe" value="Alle gewassen zijn rijp. Je kunt nu oogsten."/>
+  <key id="AllMachineProReady" value="Alle machines zijn klaar met produceren. Controleer je boerderij."/>
+  <key id="AllGoogsSelled" value="Alles in de kraampjes is verkocht. Haal de Goudstukken op je boerderij op."/>
+  <key id="ThreeDaysNoLogin" value="Je boerderij staat op stelten. Zet alles snel weer in orde."/>
+  <key id="AnimalProAllReady" value="{0} zijn allemaal gemaakt. Je kunt nu oogsten."/>
+  <key id="callus" value="Vragen verzenden"/>
+  <key id="contact" value="Contacteer Ons"/>
+  <key id="TrainScoreTitle" value="Score Ranglijst"/>
+  <key id="TrainScoreFriR" value="Vrienden Ranglijst"/>
+  <key id="TrainScoreSevR" value="Totale Ranglijst"/>
+  <key id="TrainScoreInfo" value="Beloningen kunnen Zondag worden opgehaald"/>
+  <key id="TrainScoreInfo2" value="Hoe beter de rang, hoe beter de beloning"/>
+  <key id="DogHouse" value="Hondenhok"/>
+  <key id="DogHouse_desc" value="Kan 3 Honden houden"/>
+  <key id="CatHouse" value="Kattenhok"/>
+  <key id="CatHouse_desc" value="Kan 3 Kat houden"/>
+  <key id="Dog" value="Jachthond"/>
+  <key id="Dog_desc" value="Kan Ervaring oogsten"/>
+  <key id="Cat" value="Tijgerkat"/>
+  <key id="Cat_desc" value="Kan Ervaring oogsten"/>
+  <key id="TicketPopouTitle" value="Coupon"/>
+  <key id="TicketPopouInfo" value="Door het openen van kisten en voltooien van speciale bestellingen kun je coupons ontvangen. Deze kun je inruilen voor speciale items."/>
+  <key id="ticketNotEnough" value="Onvoldoende Coupons"/>
+  <key id="SwanHouse_desc" value="Kan 4 Zwanen houden"/>
+  <key id="Swan_desc" value="Fluweel / 7 uur"/>
+  <key id="Well" value="Waterput"/>
+  <key id="SaikaBank" value="Brandhout"/>
+  <key id="SmallChair" value="Bermstoel"/>
+  <key id="Bonfire" value="Kampvuur"/>
+  <key id="TelegraphPole" value="Telegraafpaal"/>
+  <key id="RedBrick" value="Rode Bakstenen Muur"/>
+  <key id="RoundBed" value="Rond Bloemenperk"/>
+  <key id="HopGarden" value="Biervat Bloemenperk"/>
+  <key id="WisteriaRoseFrame" value="Blauweregen Plank"/>
+  <key id="CarrotJuice" value="Wortelsap"/>
+  <key id="AppleJuice" value="Appelsap"/>
+  <key id="CherryJuice" value="Kersensap"/>
+  <key id="TomatoJuice" value="Tomatensap"/>
+  <key id="BerryJuice" value="Bessensap"/>
+  <key id="GrapeJuice" value="Wijn"/>
+  <key id="GrapeLemonJuice" value="Druiven-Citroen Parfum"/>
+  <key id="Grape" value="Druif"/>
+  <key id="GrapeTree" value="Wijngaard"/>
+  <key id="FruitJuice" value="Sap Machine"/>
+  <key id="FruitJuice_desc" value="Maakt sap"/>
+  <key id="LoginAlready" value="Je account is ingelogd via een ander apparaat. De verbinding is verbroken. Opnieuw verbinden?"/>
+  <key id="notFriendOfHe" value="Jullie zijn geen vrienden!"/>
+  <key id="energNotEnough" value="Onvoldoende energie. Kan aapje niet berijden."/>
+  <key id="stealInfo" value="Wanneer je offline was, heeft het aapje {0} gestolen."/>
+  <key id="Banana" value="Banaan"/>
+  <key id="CageMaker_desc" value="Maakt kooien"/>
+  <key id="Cage" value="Kooi"/>
+  <key id="CageMaker" value="Productie Kamer"/>
+  <key id="monkeyAimedTip" value="Je kunt niets doen wanneer het aapje hier aan het spelen is"/>
+  <key id="monkeyLeftTime" value="Resterende tijd voor ontsnappen"/>
+  <key id="stealInfoOnline" value="Het kleine aapje rent weg na het stelen van 1 {0}"/>
+  <key id="Leaving" value="Het kleine aapje gaat je spullen stelen! Stop het!"/>
+  <key id="Coming" value="Het ondeugende aapje gaat naar je boerderij!"/>
+  <key id="Mint" value="Munt"/>
+  <key id="Mintgrass" value="Muntblad"/>
+  <key id="MintCream" value="Munt Jelly"/>
+  <key id="MintCandy" value="Pepermuntje"/>
+  <key id="Cocktail" value="Cocktail"/>
+  <key id="Paycash" value="Weet je zeker dat je {0} {points} wilt uitgeven?"/>
+  <key id="TryIt" value="Probeer eens"/>
+  <key id="AddProducts" value="Goederen op Plank"/>
+  <key id="refresh_data" value="Gegevensfout, systeem begint met automatisch herstellen."/>
+  <key id="original" value="Originele Prijs"/>
+  <key id="current" value="Huidige Prijs"/>
+  <key id="SpecialOffer" value="Speciale Aanbieding"/>
+  <key id="discount" value="Koop nu met geweldige kortingen!"/>
+  <key id="BuyNow" value="Nu kopen"/>
+  <key id="facebook-DISCONNECT" value="Afmelden bij Facebook"/>
+  <key id="Potato" value="Aardappel"/>
+  <key id="Coco" value="Cacao"/>
+  <key id="CocoTree" value="Cacaoboom"/>
+  <key id="Chocolate" value="Chocolade"/>
+  <key id="ChocCream" value="Chocolade IJsje"/>
+  <key id="CheesePotato" value="Gegratineerde Puree"/>
+  <key id="PotatoPie" value="Aardappelpastei"/>
+  <key id="DuoShi" value="Toast"/>
+  <key id="HelpDisc" value="Hier kunt u vrienden die hulp verzoeken bekijken."/>
+  <key id="enlargelayer_title" value="Breid de boerderij uit"/>
+  <key id="enlargelayer_msg" value="Verzamel de volgende producten om uit te breiden"/>
+  <key id="enlargelayer_confirm" value="Bevestigen"/>
+  <key id="enlargelayer_errormsg" value="Dit stuk grond kan nog niet worden uitgebreid. Binnenkort!"/>
+  <key id="BeenSold" value="Dit item is uitverkocht."/>
+  <key id="IDCopy" value="ID gekopieerd"/>
+  <key id="MailSend" value="E-mail verstuurd. Bedankt voor uw steun!"/>
+  <key id="seedStorageLevelup" value="Schuur upgrade succesvol!"/>
+  <key id="materialStorageLevelup" value="Loods upgrade succesvol!"/>
+  <key id="followInfo" value="U bent zijn partner geworden en jullie kunnen pas vrienden worden door aanvraag met ID!"/>
+  <key id="surequitGame" value="Voortgang aan het opslaan. Toch afmelden?"/>
+  <key id="LevelLow" value="Vereist Level 23"/>
+  <key id="NotYet" value="Dit stuk grond kan nog niet worden geopend."/>
+  <key id="ConnectText" value="Verbinden"/>
+  <key id="ConnectedToFB" value="Verbonden met facebook"/>
+  <key id="ResourceDisc" value="Onvoldoende bronnen"/>
+  <key id="WantNow" value="Ik wil het nu"/>
+  <key id="Tip" value="Hint:"/>
+  <key id="LoadingMsg1" value="Katten moeten Melk drinken."/>
+  <key id="LoadingMsg2" value="Kippen produceren snel. Bereid veel Kippenvoeder voor."/>
+  <key id="LoadingMsg3" value="Het voer voor de Eekhoorn is de Aardbei."/>
+  <key id="LoadingMsg4" value="Honden eten graag Spek."/>
+  <key id="LoadingMsg5" value="Het verjagen van de Aap kost 2 Staminapunten."/>
+  <key id="LoadingMsg6" value="Vang Apen en maak kans op Bananen!"/>
+  <key id="LoadingMsg7" value="Met Bananen kun je speciale bestellingen voltooien."/>
+  <key id="LoadingMsg8" value="Elk Kippenhok kan 6 Kippen houden."/>
+  <key id="LoadingMsg9" value="Tarwe is al rijp na 1 minuut. Vergeet niet te oogsten."/>
+  <key id="LoadingMsg10" value="Bommen en Schoppen kunnen worden gebruikt om het Erts te delven."/>
+  <key id="LoadingMsg11" value="Vergeet de dagelijkse aanmeldloterij niet."/>
+  <key id="LoadingMsg12" value="Items gemarkeerd met Sale krijgen korting! Vergeet het niet na te kijken!"/>
+  <key id="LoadingMsg13" value="Het wereldberoemde Mythisch Wezen, Alpaca, is aangekomen!"/>
+  <key id="LoadingMsg14" value="Wanneer je vrienden toevoegt op Facebook, kun je ze ook toevoegen aan je vriendenlijst in Happy Farm!"/>
+  <key id="LoadingMsg15" value="Scharreldieren zijn klaar om te koppelen wanneer een roos hart boven hun hoofd verschijnt."/>
+  <key id="LoadingMsg16" value="Twee Gele Scharrelvarkens kunnen Zwarte Scharrelbiggen baren!"/>
+  <key id="LoadingMsg17" value="Stamina zal elke 2 uur herstellen met 1 punt"/>
+  <key id="LoadingMsg18" value="Het kost 2 Stamina om 1 keer een dier te strelen"/>
+  <key id="LoadingMsg19" value="Je scharreldieren kunnen worden gekoppeld met scharreldieren van je vrienden."/>
+  <key id="LoadingMsg20" value="Koppel je Facebook-account en maak je geen zorgen over het verliezen van spelgegevens!"/>
+  <key id="LoadingMsg21" value="Gebruik de nieuwste en coolste decoraties om je boerderij te versieren!"/>
+  <key id="LoadingMsg22" value="Een Biggenstal kan maximum 6 scharreldieren houden."/>
+  <key id="LoadingMsg23" value="Klik op de hartvormige tag in de winkel om scharreldieren te kopen."/>
+  <key id="LoadingMsg24" value="Enkel wanneer de Zorgwaarde vol is kunnen scharreldieren gekoppeld worden."/>
+  <key id="LoadingMsg25" value="Scharreldieren van dezelfde soort kunnen met elkaar gekoppeld worden om baby's te krijgen."/>
+  <key id="LoadingMsg26" value="Je kunt hekken gebruiken om scharreldieren binnen te houden en te voorkomen dat ze rondlopen."/>
+  <key id="LoadingMsg27" value="Je kunt Stamina kopen wanneer je Stamina gedaald is tot 2 punten."/>
+  <key id="LoadingMsg28" value="Bedankt Kat om ons te helpen met het verbeteren van ons spel. Daarom noemen we de nieuwe kat Ms. Kat!"/>
+  <key id="network_error" value="Internetprobleem. Kijk even de verbinding na!"/>
+  <key id="compensate_msg" value="Beste spelers, om uw speelervaring te verbeteren werd in deze update de grondoppervlakte aangepast. De oorspronkelijke grond werd door het systeem weggenomen. U moet naar de markt gaan en ze weer op hun plek plaatsen (Oorspronkelijke gewassen zullen daar weer verder groeien). Als compensatie geven we de spelers 20 Diamanten. Bedankt voor uw steun en begrip!"/>
+  <key id="enlargelayer_next" value="Nog niet beschikbaar. Nog even geduld."/>
+  <key id="compensate_title" value="Compensatie Mededeling"/>
+  <key id="NumbGuide3" value="Mijn vrienden en ik komen vaak naar je boerderij zaken kopen. Wees niet te gierig!"/>
+  <key id="NumbGuide4" value="Je kunt proberen je eigen boerenproducten op de markt te verkopen. Zeer populair!"/>
+  <key id="NumbGuide5" value="Je kunt ook buren bezoeken via de krant. Kijk even in hun marktkraam en als je hun boerderij leuk vindt, kun je ze toevoegen als vriend."/>
+  <key id="Plumtree" value="Pruim Boom"/>
+  <key id="Walnuttree" value="Walnoot Boom"/>
+  <key id="Datepalm" value="Dadel Palm Boom"/>
+  <key id="Plum" value="Pruim"/>
+  <key id="Dates" value="Dadel Palm"/>
+  <key id="Walnuts" value="Walnoot"/>
+  <key id="Datesplumtarts" value="Dadel Pruim Taart"/>
+  <key id="Walnutcake" value="Walnoot Dadel Cake"/>
+  <key id="Nucleolusbread" value="Walnoot Brood"/>
+  <key id="Plumtree_desc" value="Specialiteiten kunnen 3 keer worden verzameld."/>
+  <key id="Walnuttree_desc" value="Specialiteiten kunnen 3 keer worden verzameld."/>
+  <key id="Datepalm_desc" value="Specialiteiten kunnen 3 keer worden verzameld."/>
+  <key id="peddlersBusyText" value="Tom zoekt het item voor je. Wacht even."/>
+  <key id="exit_game" value="Sluiten"/>
+  <key id="needNewVersions" value="De huidige versie is verouderd. Update het spel."/>
+  <key id="TreeGuaid" value="Deze boom verschijnt enkel op jouw boerderij en de vruchten ervan zijn exclusief!"/>
+  <key id="YellowPig" value="Yorkshire Varken"/>
+  <key id="BlackPig" value="Duroc Varken"/>
+  <key id="MixPig" value="Hampshire Varken"/>
+  <key id="Whitealpaca" value="Suri Alpaca"/>
+  <key id="Blackalpaca" value="Huacaya Alpaca"/>
+  <key id="Brownalpaca" value="Zuid-Amerikaanse Alpaca"/>
+  <key id="freeRanAnifeed" value="Universeel dierenvoer"/>
+  <key id="Alpacafeed" value="Alpaca-feed"/>
+  <key id="Pigpen" value="Spotted kom"/>
+  <key id="Alpacapen" value="Alpaca manger"/>
+  <key id="Porksan" value="Varkensvleessandwich"/>
+  <key id="Roastedham" value="Plak gebakken ham"/>
+  <key id="Porkpie" value="Varkensvleespastei"/>
+  <key id="Alpacashawl" value="Alpaca shawl"/>
+  <key id="Snowboots" value="Snowboots"/>
+  <key id="Handkerchief" value="Alpaca sjaal"/>
+  <key id="Marbledmeat" value="Varkensvlees"/>
+  <key id="Ham" value="gerookte ham"/>
+  <key id="Tenderloin" value="Rosse buurt"/>
+  <key id="Whitealpacafibre" value="Ram kameel"/>
+  <key id="newanimal_sell" value="Erkenning van {0} goud verkoop {1} het?"/>
+  <key id="mate" value="Mating"/>
+  <key id="newanimal_buyerror1" value=" {0} hoeveelheid limiet is bereikt, kun je niet kopen."/>
+  <key id="newanimal_buyerror2" value=" {0} hoeveelheid limiet is bereikt, geen plaats om baby dier vrienden wonen."/>
+  <key id="newanimal_breedMessage" value=" {0} van {1} {2} succes met je partner, kreeg een {3}."/>
+  <key id="achievement19" value="Tot het punt van ham"/>
+  <key id="achievement20" value="Eet niet vet ... Ik hoorde loin"/>
+  <key id="achievement21" value="Ik weet dat je niet graag om het te scheren."/>
+  <key id="NewsTimeInfo" value="Onder een krant: {0}"/>
+  <key id="RefreshNews" value="Koop nu een nieuwe krant:"/>
+  <key id="FortumoPay" value="Mobiele Aankoop"/>
+  <key id="FortumoPayCoinDesc" value="U koopt Goudstukken."/>
+  <key id="FortumoPaySuccess" value="Succesvol gekocht!"/>
+  <key id="FortumoPayFail" value="Aankoop mislukt. Zorg ervoor dat uw saldo toereikend is."/>
+  <key id="fruitBeThief" value="Fruit werd verzameld."/>
+  <key id="tutorial_15" value="Je zal een exclusieve fruitboom hebben waarmee je karakteristieke bestellingen kunt voltooien. Als je ander karakteristiek fruit wilt hebben kun je ze halen bij het marktkraam of bij vrienden."/>
+  <key id="nameOrPosswrodWrong" value="Gebruikersnaam of wachtwoord fout."/>
+  <key id="alreadyRegister" value="Deze gebruikersnaam is al in gebruik."/>
+  <key id="posswrodCheck" value="Wachtwoord kan niet minder dan 4 karakters bevatten."/>
+  <key id="UIDLoginMessage" value="Opmerking: Het UID waarmee je je aanmeldt is {0}!"/>
+  <key id="NowUIDMessage" value="UID van huidig account: {0}"/>
+  <key id="AccountAssociation" value="Accountkoppeling"/>
+  <key id="RegistrationNotes" value="Als u zich met uw spelaccount op andere apparaten wilt aanmelden, moet u een gebruikersnaam en wachtwoord voor uw huidige account creëren."/>
+  <key id="LoginEmail" value="Inbox"/>
+  <key id="LoginPossword" value="Wachtwoord"/>
+  <key id="CreateAccount" value="Account instellen"/>
+  <key id="LoginAccount" value="Account aanmelden"/>
+  <key id="OtherMethods" value="U kunt het account ook binden via volgende methoden:"/>
+  <key id="CreateSucces" value="Account ingesteld. U kunt u zich nu ook met dit account aanmelden op andere apparaten."/>
+  <key id="OldDevice" value="Dit is het oude apparaat"/>
+  <key id="NewDevice" value="Dit is het nieuwe apparaat"/>
+  <key id="loginRegistrationNotesLabel" value="Voer het account in die je hebt ingesteld op het oude apparaat."/>
+  <key id="outLogin" value="Verlaten"/>
+  <key id="SharpPickaxes" value="Houweel"/>
+  <key id="Certificate" value="Uitbreidingscertificaat"/>
+  <key id="seal" value="Licentiezegel"/>
+  <key id="rate" value="Als je ons spel leuk vindt, geef ons dan een 5-sterren beoordeling op Google Play. Je steun wordt zeer gewaardeerd!"/>
+  <key id="codeErrorTip" value="Ongeldige code"/>
+  <key id="loginGoogleLabel" value="Aanmelden bij Google+"/>
+  <key id="chooseTipsLabel" value="Als je het spel op 2 apparaten wilt spelen of je spelgegevens naar een ander apparaat wilt overzetten, kun je dit hier instellen."/>
+  <key id="clickOneLabel" value="Als je begint, klikt u op een:"/>
+  <key id="choosedeveicelabel" value="Selecteer de apparaten die u wilt het type associëren:"/>
+  <key id="androidDevicebtn" value="Koppel Android-apparaat"/>
+  <key id="otherDevicebtn" value="Koppel ander apparaat"/>
+  <key id="googleLabel" value="Synchroniseren met Google-account"/>
+  <key id="googleTips" value="Om dit spel te spelen op meerdere Android-apparaten moet je ervoor zorgen dat je je al hebt aangemeld met je Google-account op dit apparaat. Vervolgens kun je je aanmelden met dit account op andere apparaten en je spelgegevens zullen automatisch worden gesynchroniseerd."/>
+  <key id="notTurnOffLabel" value="Sluit deze pagina niet. Ga naar een ander apparaat en open de koppelpagina. Klik op de knop “Dit is een nieuw apparaat”."/>
+  <key id="newDeviceEnterLabel" value="Voer deze code in op het nieuwe apparaat:"/>
+  <key id="timeTitleLabel" value="Geldige code:"/>
+  <key id="warningLabel" value="Waarschuwing: Niet openbaar te maken om te kopen!Deze code is alleen voor persoonlijk gebruik.Let op: deze link is een permanente link."/>
+  <key id="entercodeLabel" value="Vul hier de link code:"/>
+  <key id="entercodeTips" value="(Als u de bijbehorende code te krijgen: Op oudere apparaten, gaat u naar het bijbehorende scherm, klik op “Dit is het apparaat oude” knop)"/>
+  <key id="linkFailureLabel" value="Koppelcode verlopen"/>
+  <key id="linkFailureTipsLabel" value="Koppelcode is verlopen. Het moet worden gebruikt op een nieuw apparaat binnen 5 minuten. Je kunt eenvoudig een nieuwe code verkrijgen op de pagina van de Koppelcode op het nieuwe apparaat."/>
+  <key id="noLogingoogleLabel" value="Niet aangemeld bij Google+"/>
+  <key id="noLogingoogleTipsLabel" value="Log in om dit apparaat gekoppeld Google+ voeren.Om dit te doen, klikt u op het apparaat scherm Google+ ingelogd controle.Probeer vervolgens opnieuw!"/>
+  <key id="timeLable" value="{0} Min {1} Sec"/>
+  <key id="newanimal_nobreedMessage" value="Geen dier beschikbaar voor koppeling"/>
+  <key id="newanimal_waitBreedMessage" value="Sommige dieren worden gekoppeld. Wacht even."/>
+  <key id="achievement22" value="Waar is mijn suiker en azijn?"/>
+  <key id="achievement23" value="Lente komt eraan"/>
+  <key id="achievement24" value="Mijn Heer, laat me niet achter!"/>
+  <key id="doSale_action" value="Verkoop dier x{1}"/>
+  <key id="doMate_action" value="Koppel succesvol dieren {1} keer"/>
+  <key id="alpacafibre" value="Alpaca haar"/>
+  <key id="newanimal_chooseTitle" value="Kies een dier"/>
+  <key id="SpecialPigHouse_desc" value="Een plek om zwijntjes te houden"/>
+  <key id="SpecialPigHouse" value="Mini Varkensstal"/>
+  <key id="AlpacaHouse_desc" value="Een plek om alpacas te houden"/>
+  <key id="AlpacaHouse" value="Alpaca Huis"/>
+  <key id="YellowPig_desc" value="Ham/1.5 uur"/>
+  <key id="BlackPig_desc" value="Ham/1.5 uur"/>
+  <key id="MixPig_desc" value="Varkensfilets/2 uur"/>
+  <key id="Whitealpaca_desc" value="Alpacahaar/2 uren"/>
+  <key id="Brownalpaca_desc" value="Bruine Alpacawol/2.5 uur"/>
+  <key id="Blackalpaca_desc" value="Zwarte Alpacawol/3 uur"/>
+  <key id="newanimal_inCaressCD" value="Je dieren moeten rusten"/>
+  <key id="firstRechargeInfo" value="Spelers die een eerste aankoop maken vanaf vandaag tot 31 December 2013 krijgen 50 Diamanten als beloning!"/>
+  <key id="firstRechargeBtn" value="Nu Herladen"/>
+  <key id="firstRechargeTitle" value="Herlaad Beloningen!"/>
+  <key id="loginAppleLabel" value="Aanmelden bij Game Center"/>
+  <key id="appleDevicebtn" value="Koppel een iOS apparaat"/>
+  <key id="appleLabel" value="Synchroniseren met Game Center-account"/>
+  <key id="appleTips" value="Om dit spel te spelen op meerdere iOS-apparaten moet je ervoor zorgen dat je je al hebt aangemeld met je Game Center-account op dit apparaat. Dan kun je je aanmelden met dit account op andere apparaten en je spelgegevens zullen automatisch worden gesynchroniseerd."/>
+  <key id="noLoginappleLabel" value="Niet aangemeld bij Game Center"/>
+  <key id="noLoginappleTipsLabel" value="Meld je aan bij Game Center om dit apparaat te koppelen. Je kunt je aanmelden bij Game Center door te tikken op de knop &quot;Aanmelden&quot; op het scherm en probeer dan opnieuw te koppelen!"/>
+  <key id="friend_mating_msg" value="Het kost je {0} Stamina en de hele zorgwaarde van je dier. Toch doorgaan?"/>
+  <key id="newanimal_chooseMsg" value="Kies een dier om te koppelen"/>
+  <key id="achievement25" value="Tsjoeke Tjoek~~"/>
+  <key id="achievement26" value="Vang de vervelende aap"/>
+  <key id="achievement27" value="Het harnas van Iron Man?"/>
+  <key id="achievement28" value="Tuurlijk, help jezelf"/>
+  <key id="achievement29" value="Mag ik het hebben?"/>
+  <key id="achievement30" value="Nieuwe grond"/>
+  <key id="loadAll_action" value="Voltooi grondig {0} Treinbestellingen"/>
+  <key id="catchMonkey_action" value="Vang {0} ondeugende apen op de boerderij"/>
+  <key id="oreOrder_action" value="Voltooi {0} Ertsbestellingen"/>
+  <key id="stealFruit_action" value="Je fruit werd {0} keer gestolen"/>
+  <key id="expand_action" value="Open {0} stukken nieuwe grond"/>
+  <key id="newanimal_CareValueFull" value="Zorgwaarde is vol"/>
+  <key id="notBelongHere" value="Je kunt {0} niet in {1} plaatsen"/>
+  <key id="buildingMaxNum" value="{0} heeft max capaciteit bereikt"/>
+  <key id="localVersion" value="Huidige versie"/>
+  <key id="newVersion" value="Laatste versie"/>
+  <key id="shop_nohouse" value="Kan niet kopen. Bouw eerst een {0}."/>
+  <key id="newGuest" value="Jeetje, het lijkt er op dat er weer een gast op de boerderij is..."/>
+  <key id="petInfo1" value="Dieren kunnen ook gekocht worden in de winkel. Ze zullen klaar zijn voor het koppelen wanneer ze opgroeien, maar daarvoor moet je ze voldoende verzorgen!"/>
+  <key id="petInfo2" value="Je kunt ook je dier en dat van je vriend koppelen om een ​​nieuw dier te krijgen. Het nieuwe dier zal een grotere kans hebben om een andere kleur te hebben wanneer de ouders ook verschillende kleuren hebben."/>
+  <key id="petInfo3" value="Je kunt ook een koppelpartner voor je dier vinden op de boerderij van je vriend. Normaal kost het wat Stamina, maar deze keer is het gratis!"/>
+  <key id="petInfo4" value="Je dier kan speciale producten maken om bestellingen te voltooien. Vergeet niet om hen te voeden de volgende keer!"/>
+  <key id="Pig" value="Huishoudelijk Varken"/>
+  <key id="SpecialPigHouse" value="Biggenstal"/>
+  <key id="newspaper_levelOpen" value="Krant begint levering bij Lv 5."/>
+  <key id="ach_mar_tra_levelOpen" value="{0} zal bij Lv {1} worden ontgrendeld."/>
+  <key id="garbage_levelOpen" value="Bij Lv 5 kun je grond cultiveren."/>
+  <key id="order_levelOpen" value="Bestelbord wordt ontgrendeld bij Lv 4."/>
+  <key id="mine_levelOpen" value="Bij Lv 24 kunnen edele metalen en diamanten worden ontgonnen."/>
+  <key id="farm_expand_levelOpen" value="Bij Lv 18 kan de boerderij worden uitgebreid."/>
+  <key id="newspaperBox" value="Postbus"/>
+  <key id="roadsideShop" value="Markt aan de kant van de weg"/>
+  <key id="trianOrder" value="Trein en Rangschikking van Trein Credits"/>
+  <key id="achievementsPop" value="Prestatie Systeem"/>
+  <key id="loginFail" value="Aanmelden mislukt. Probeer later opnieuw"/>
+  <key id="SheepDog" value="Oude Herdershond"/>
+  <key id="ThanksgivingTable" value="Feestmaal"/>
+  <key id="StopServer" value="Server aan het upgraden voor meer  inhoud, even geduld aub..."/>
+  <key id="EnvelopeTitle" value="Sorry"/>
+  <key id="EnvelopeContent" value="Hallo, lieve {0},Om je een  betere ervaring te schenken, was er een upgrade van de server om  meer spelinhoud toe te voegen waardoor je niet op je boerderij  kon. Onze excuses voor dit ongemak! Aanvaard deze prachtige  diamanten en we hopen op je begrip. We wensen je een prettige  dag!"/>
+  <key id="EnvelopeRegard" value="Hoogachtend"/>
+  <key id="GetReward" value="Ontvang beloningen"/>
+  <key id="SheepDog_desc" value="Kan Ervaring oogsten"/>
+  <key id="animalMsg_hunger" value="Je dier heeft honger. Ga het voeden!"/>
+  <key id="animalMsg_careless" value="Vergeet je niet iets? Je dieren wachten op je zorgen!"/>
+  <key id="animalMsg_energy" value="Je Stamina is hersteld. Kom naar de boerderij met hernieuwde energie."/>
+  <key id="notice_settingTitle" value="Melding Instellingen"/>
+  <key id="farmland_notice" value="Gewas Meldingen"/>
+  <key id="animal_notice" value="Dier Meldingen"/>
+  <key id="market_notice" value="Marktkraam Meldingen"/>
+  <key id="building_notice" value="Gebouw Meldingen"/>
+  <key id="truckOrder_notice" value="Vrachtwagen Bestelling Meldingen"/>
+  <key id="peddler_notice" value="Meldingen van Tom"/>
+  <key id="active_notice" value="Activiteit Instellingen"/>
+  <key id="trainOrder_notice" value="Trein Bestelling Meldingen"/>
+  <key id="other_notice" value="Andere Meldingen"/>
+  <key id="noticeSettingInfo" value="Als je meldingen wilt ontvangen, ga dan naar het meldcentrum in de instellingen en activeer Happy Farm."/>
+  <key id="enlarge_success" value="Gefeliciteerd! Grond succesvol uitgebreid!"/>
+  <key id="google-DISCONNECT" value="Afmelden bij Google+"/>
+  <key id="google-CONNECT" value="Verbinden met Google+"/>
+  <key id="energyAdd_title" value="Stamina toevoegen"/>
+  <key id="energyAdd_info" value="Onvoldoende stamina? Voeg snel wat toe!"/>
+  <key id="countDown" value="{0}h {1}min"/>
+  <key id="TireSwing" value="Kinderschommel"/>
+  <key id="AutumnSwing" value="Herfstschommel"/>
+  <key id="SheepBall" value="Kampvuur"/>
+  <key id="Mole" value="Molgraver"/>
+  <key id="Frog" value="Kikkertje"/>
+  <key id="WindBell" value="Klokje"/>
+  <key id="FlowWater" value="Waterstroom"/>
+  <key id="GreenStack" value="Groene Struikmuur"/>
+  <key id="BrownRailings" value="Bruin Hek"/>
+  <key id="WhiteRailings" value="Wit Hek"/>
+  <key id="PigBall" value="Big Ballon"/>
+  <key id="SheepBall" value="Lam Ballon"/>
+  <key id="CowBall" value="Kalf Ballon"/>
+  <key id="ChickBall" value="Kuiken Ballon"/>
+  <key id="treeFeedTitle" value="Mijn fruitboom opfleuren"/>
+  <key id="treeFeedBody" value="Geef mijn fruitboom wat water!"/>
+  <key id="achievementUnlock" value="Nieuwe Prestatie"/>
+  <key id="thanksletter" value="Bedankbriefje"/>
+  <key id="thanksletter_msg" value="Je hebt een bedankbriefje verzonden naar je vriend {0}"/>
+  <key id="thanksletter_littlebox" value="Kleine Mysterieuze Geschenkdoos"/>
+  <key id="thanksletter_mediumbox" value="Medium Mysterieuze Geschenkdoos"/>
+  <key id="thanksletter_bigbox" value="Grote Mysterieuze Geschenkdoos"/>
+  <key id="thanksletter_hugebox" value="Enorme Mysterieuze Geschenkdoos"/>
+  <key id="thanksletter_exchagetip" value="Wil je {0} {1} spenderen om te ruilen voor {2}?"/>
+  <key id="thanksletter_contain" value="Mogelijke inhoud:"/>
+  <key id="thanksletter_or" value="Of"/>
+  <key id="thanksletter_content1" value="Hartelijk bedankt. Je hebt mijn wereld gevuld met zonneschijn!"/>
+  <key id="thanksletter_content2" value="Bedankt voor je hulp. Geniet van je dag!"/>
+  <key id="thanksletter_content3" value="Je bent een fantastisch iemand. Je bent steeds welkom op mijn boerderij."/>
+  <key id="thanksletter_content4" value="Dit is Happy Farm, wees happy."/>
+  <key id="thanksletter_content5" value="Gebruik mijn karakteristiek fruit maar volgende keer je langskomt."/>
+  <key id="thanksletter_content6" value="Je vrijgevigheid maakt elke dag zo geweldig."/>
+  <key id="thanksletter_collect" value="Oogst Alles"/>
+  <key id="notice_intro" value="Meld je aan bij {0} om de voortgang van het spel op te slaan. Om het spel op verschillende apparaten te spelen, kun je verbinding maken met Facebook."/>
+  <key id="gameCenter-CONNECT" value="Verbind met Game Center"/>
+  <key id="luckyTurnplate" value="Gelukstrekking"/>
+  <key id="tomUnlockLv" value="Tom zal je bedienen wanneer je Lv 14 behaalt."/>
+  <key id="petFeedTitle" value="Zo schattig"/>
+  <key id="petFeedBody" value="Ik heb een zeer zeldzaam en schattig dier! Kom het aaien!"/>
+  <key id="IDFeedTitle" value="Ik wil buren hebben!"/>
+  <key id="IDFeedBody" value="Mijn UID in Happy Farm is {0}. Laten we elkaar als vrienden toevoegen!"/>
+  <key id="shareButton" value="Delen"/>
+  <key id="connectionHelp" value="Koppel Ondersteuning"/>
+  <key id="connectionReward" value="Koppel je account nu en ontvang 5 Edelstenen als beloning!"/>
+  <key id="JewelryFang" value="Sieraden Werkplaats"/>
+  <key id="JewelryFang_desc" value="Maak Sieraden"/>
+  <key id="ButterflyBrooch" value="Vlinderbroche"/>
+  <key id="RoseEarings" value="Rozen Oorbellen"/>
+  <key id="DiamondNecklace" value="Diamanten Ketting"/>
+  <key id="CloverBracelet" value="Klavertjevier Ketting"/>
+  <key id="BlackCat" value="Ms. Kat"/>
+  <key id="BlackCat_desc" value="Kan Ervaring oogsten"/>
+  <key id="Pigballoon" value="Mini Varken Ballon"/>
+  <key id="Sheepballoon" value="Mini Lam Ballon"/>
+  <key id="Cowballoon" value="Mini Koe Ballon"/>
+  <key id="Cockballoon" value="Mini Kip Ballon"/>
+  <key id="freegift_selectFriend" value="Selecteer een vriend"/>
+  <key id="freegift_canSelect" value="Beschikbaar:"/>
+  <key id="freegift_alreadySelect" value="Geselecteerd:"/>
+  <key id="freegift_inputName" value="Naam van Vriend"/>
+  <key id="freegift_selectAll" value="Selecteer Alles"/>
+  <key id="freegift_askGift" value="Ophalen"/>
+  <key id="freegift_sendGift" value="Versturen als cadeau"/>
+  <key id="freegift_sendSuccess" value="Bericht verzonden!"/>
+  <key id="freegift_sendFailed" value="Bericht verzenden mislukt."/>
+  <key id="freegift_giftMsg" value="Kies geschenken die je wilt ontvangen of verzenden"/>
+  <key id="freegift_sendDate" value="{0} dagen geleden"/>
+  <key id="freegift_giftArrive" value="Geschenk komt aan in:"/>
+  <key id="freegift_giftTip" value="Je kunt maximum 50 geschenkdozen hebben. Ze worden 5 dagen bijgehouden."/>
+  <key id="freegift_askTip" value="Elke vriend kan dagelijks 1 geschenk ophalen."/>
+  <key id="freegift_charm" value="Charme"/>
+  <key id="freegift_comfirmCellMsg" value="Hallo, mijn vriend. Ik heb een {0} nodig."/>
+  <key id="freegift_askFriend" value="Verzoeken van Vrienden"/>
+  <key id="freegift_comfirmTip" value="Geschenkverzoeken van vrienden worden enkel 3 dagen bijgehouden."/>
+  <key id="freegift_send" value="Verzenden"/>
+  <key id="freegift_getreward" value="Verkrijgen"/>
+  <key id="freegift_box" value="Geschenkdoos"/>
+  <key id="freegift_sendTip" value="Hoe meer gratis geschenken je verzendt, hoe meer geschenken je kunt ontvangen."/>
+  <key id="freegift_sendTitle " value="Verstuur een geschenk"/>
+  <key id="freegift_sendError" value="Je hebt geschenken naar al je vrienden verzonden vandaag. Kom morgen opnieuw terug."/>
+  <key id="freegift_sendCellMsg" value="Hallo, vrienden!Stuur je een {0}!"/>
+  <key id="ExportTitle" value="Preferentiële Giveback"/>
+  <key id="ExportLogin" value="Accumulatief aanmelden voor bepaalde dagen kan geschenken opleveren!"/>
+  <key id="ExportLevel" value="Upgraden tot bepaalde levels kan geschenken opleveren!"/>
+  <key id="Exporttime" value="Vanaf vandaag tot 31/12/2013"/>
+  <key id="bindingSuccess" value="Koppeling gelukt"/>
+  <key id="getUpdate" value="Controleer voor updates"/>
+  <key id="trianFeedTitle" value="De trein komt aan!"/>
+  <key id="trianFeedBody" value="Kom en help me om de Treinbestelling te voltooien!"/>
+  <key id="freegift_giftRequestMsg" value="Hier is een {0} voor jou."/>
+  <key id="freegift_giftRequestCoinMsg" value="Hier zijn 100 munten voor jou."/>
+  <key id="speTreeIntroTitle" value="Speciale Fruitboom planten"/>
+  <key id="specialTree" value="Magische Fruitboom"/>
+  <key id="freegift_selectAllandSend" value="Selecteer Alles en Verzend"/>
+  <key id="freegift_selectAllandAsk" value="Selecteer Alles en Haal Op"/>
+  <key id="introTip_bgIntro" value="Hallo ik ben Annie. Welkom bij Happy Farm. Laat mij u een rondleiding geven."/>
+  <key id="npcTip_harvestIntro" value="Het is tijd om te oogsten. Klik op het tarwe om oogsten."/>
+  <key id="npcTip_plantIntro" value="Plant nu wat  tarwe in het lege veld."/>
+  <key id="npcTip_feedChick" value="Alle kuikentjes  zijn moe. Het is tijd om ze te voeren."/>
+  <key id="npcTip_harvestChick" value="U kunt de eieren nu oogsten."/>
+  <key id="introTip_truckSoonBack" value="Het vrachtwagentje zal uw eerste opbrengst snel naar de boerderij terugbrengen."/>
+  <key id="tutorial_displayTip1" value="1 Plant een gewas"/>
+  <key id="tutorial_displayTip2" value="2 Oogsten"/>
+  <key id="tutorial_displayTip3" value="3 Oogst twee gewassen"/>
+  <key id="tomReady" value="Tom is klaar om te zoeken!"/>
+  <key id="getGifts" value="Je hebt een nieuw geschenk!"/>
+  <key id="machineIsReady" value="{0} is voltooid"/>
+<key id="" value="De producten van {Naam van Machine} zijn allemaal klaar!"/>
+  <key id="trainIsGoing" value="De trein vertrekt in 3 uren"/>
+  <key id="friendHelped" value="Je vriend hoopt dat je kunt helpen om de fruitboom te doen herleven om de treinbestelling te voltooien"/>
+  <key id="tradeReadyToCollect" value="De handel loopt als een trein! Ga en verzamel je gouden munten!"/>
+  <key id="feedLevel" value="Level lager dan Lv {0}. Kan niet worden verzorgd."/>
+  <key id="newUserPush1" value="Behaal een hoger level en geniet van een mooier plattelandsleven en maak meer vrienden. Waar wacht je nog op?!"/>
+  <key id="newUserPush2" value="Beste Boer, de boerderij heeft je nodig! Kom snel terug!"/>
+  <key id="oldUserPush" value="Baas, kom snel naar de boerderij om je dieren te verzorgen."/>
+  <key id="activityPush" value="Binnenkort meer fantastische acties!"/>
+  <key id="SpecialTitle" value="Dagelijkse Speciale Deal"/>
+  <key id="SpecialLbA" value="Elke persoon kan het enkel 1 keer aankopen!"/>
+  <key id="SpecialLbB" value="Doe mee met 5 speciale deals en je kunt extra beloningen ontvangen!"/>
+  <key id="SpecialLbC" value="Doe mee met 10 speciale deals en je kunt extra beloningen ontvangen!"/>
+  <key id="thanksletter_exist" value="Je hebt al een postorder. Kan nu niet ruilen."/>
+  <key id="Event_Title" value="Event Bord"/>
+  <key id="EventNo_Title" value="Geen Event"/>
+  <key id="EventNo_Text" value="Er zijn momenteel geen events beschikbaar. Blijf komen kijken voor  nieuwe events die binnenkort beschikbaar zijn!"/>
+  <key id="EventNpc_Title" value="Bezoeker Bonus"/>
+  <key id="EventNpc_Text" value="Help het schattige meisje! Tijdens het event zal ze het dubbel aantal gouden munten uitgeven om je boerenproducten te kopen! Aan het werk!"/>
+  <key id="EventNpc_Award" value="Bonus!"/>
+  <key id="SpecialLbTime" value="resterende tijd:"/>
+  <key id="EventFriend_Title" value="Vriend Uitnodigen"/>
+  <key id="EventFriend_Text" value="Deel het plezier met vrienden! Nodig tijdens het event je vrienden op Facebook uit om buren te worden en ontvang leuke beloningen!"/>
+  <key id="EventFriend_Request" value="Voeg me toe! En word mijn buur! Mijn vrienden, ik heb jullie hulp nodig!"/>
+  <key id="EventFriend_Button" value="Nu Deelnemen"/>
+  <key id="EventFriend_Number" value="{0} Vrienden"/>
+  <key id="EventGlobal_Title" value="Persoonlijke Event Doelen"/>
+  <key id="EventOver_Title" value="Vorig Globale Event"/>
+  <key id="EventOver_Top" value="Top Bijdragers"/>
+  <key id="AnimalHandbook" value="Dierenafbeeldingen"/>
+  <key id="collect1" value="Eerste Verzameling"/>
+  <key id="collect2" value="Tweede Verzameling"/>
+  <key id="RewardHandbook" value="Beloningen"/>
+  <key id="PigHandbook" value="Big Afbeelding"/>
+  <key id="AlpacaHandbook" value="Alpaca Afbeelding"/>
+  <key id="SilveryPig" value="Zilveren Beeld (Big)"/>
+  <key id="PigStatue" value="Eer Beeld (Big)"/>
+  <key id="SilveryPig_desc" value="Versiert je boerderij"/>
+  <key id="PigStatue_desc" value="Versiert je boerderij"/>
+  <key id="GentlemanPig" value="Privaat Varkentje"/>
+  <key id="ModernPig" value="Modern Varken"/>
+  <key id="achievement31" value="Charme Expert"/>
+  <key id="charmExp_action" value="charisma bereik{0}"/>
+  <key id="CrystalBall" value="Peperkoek huis kristallen bol"/>
+  <key id="CrystalBall_desc" value="Versiert je boerderij"/>
+  <key id="ChrismasTree" value="Kerstboom"/>
+  <key id="ChrismasTree_desc" value="Versiert je boerderij"/>
+  <key id="ChristmasFlower" value="Poinsettia"/>
+  <key id="ChristmasFlower_desc" value="Versiert je boerderij"/>
+  <key id="Snowdrift" value="Weinig sneeuw"/>
+  <key id="Snowdrift_desc" value="Versiert je boerderij"/>
+  <key id="SnowMan" value="Sneeuwpop"/>
+  <key id="SnowMan_desc" value="Versiert je boerderij"/>
+  <key id="Sleigh" value="Kerstmis slee"/>
+  <key id="Sleigh_desc" value="Versiert je boerderij"/>
+  <key id="RedGiftBox" value="Rode Gift Box"/>
+  <key id="RedGiftBox_desc" value="Versiert je boerderij"/>
+  <key id="ColorGiftBox" value="Gift heap"/>
+  <key id="ColorGiftBox_desc" value="Versiert je boerderij"/>
+  <key id="IcePond" value="Bevroren vijver"/>
+  <key id="IcePond_desc" value="Versiert je boerderij"/>
+  <key id="ChristmasRailings" value="Kerstmis hek"/>
+  <key id="ChristmasRailings_desc" value="Versiert je boerderij"/>
+  <key id="ModernPig_desc" value="Ham / 1 uur"/>
+  <key id="Store_levelOpen" value="moeten charme{0}"/>
+  <key id="SilveryAlpaca" value="Zilveren beeldje (alpaca)"/>
+  <key id="SilveryAlpaca_desc" value="Versiert je boerderij"/>
+  <key id="AlpacaStatue" value="Honor standbeeld (alpaca)"/>
+  <key id="AlpacaStatue_desc" value="Versiert je boerderij"/>
+  <key id="fbNeedFriend" value="{0} nieuwe vrienden nodig om te ontgrendelen!"/>
+  <key id="frequentuse" value="Door deze machine veel te gebruiken kun je sterren en beloningen ontvangen."/>
+  <key id="upgradenow" value="Ontvang direct nog een ster"/>
+  <key id="allmaster" value="Volledige Meester"/>
+  <key id="upgradeconfirm" value="Wil je direct de volgende Meesterster kopen?"/>
+  <key id="level1" value="Alle {0} gemaakte producten kunnen door het vervoer met vrachtwagentjes +10% Goudstukken opleveren."/>
+  <key id="level2" value="Alle {0} gemaakte producten kunnen door het vervoer met vrachtwagentjes +10% Ervaring opleveren."/>
+  <key id="level3" value="De productietijd van alle {0} gemaakte producten vermindert met {1}%"/>
+  <key id="presentNoteTitle" value="Welkom Terug Cadeau"/>
+  <key id="presentNoteBody" value="Een bedankje voor je terugkomst naar de Boerderij!"/>
+  <key id="WindMill" value="Windmolen"/>
+  <key id="Winnower" value="Windmolen"/>
+  <key id="ShoeFlowerPot" value="Schoenpotten"/>
+  <key id="SnowTree" value="Besneeuwde Boom"/>
+  <key id="WishingPond" value="Wensfontein"/>
+  <key id="_forgetinfoLb" value="Meld je elke dag aan om de eindbeloning in je cadeaudoos te ontvangen!"/>
+  <key id="January" value="Januari"/>
+  <key id="February" value="Februari"/>
+  <key id="March" value="Maart"/>
+  <key id="April" value="April"/>
+  <key id="May" value="Mei"/>
+  <key id="June" value="Juni"/>
+  <key id="July" value="Juli"/>
+  <key id="August" value="Augustus"/>
+  <key id="September" value="September"/>
+  <key id="October" value="Oktober"/>
+  <key id="November" value="November"/>
+  <key id="December" value="December"/>
+  <key id="remedyLb" value="Wil je deze dag ontgrendelen?"/>
+  <key id="fbShareTitle" value="Globaal Deel event"/>
+  <key id="fbShareDetail" value="Beste Boeren, geef nu een goede beoordeling en deel het spel om Diamanten als beloning te ontvangen.Als alle boeren samen 150 000 keer gedeeld hebben, is er nog een Diamant Geschenkpakket te verkrijgen."/>
+  <key id="G__TrainTitle" value="Dringende bestelling!"/>
+  <key id="G__Text" value="Met de feestdagen moeten de producten snel geleverd worden! Dit Globale Event: Voltooi zoveel mogelijk treinbestellingen voor de deadline. Het aantal voltooide bestellingen wordt opgenomen bij het totaal van de bestellingen van de globale boeren. Voltooi samen met alle boeren wereldwijd het doel van het event! Je zult grote beloningen ontvangen!"/>
+  <key id="G_Title" value="Globaal Event Doelen"/>
+  <key id="G_Top" value="Top Bijdragers"/>
+  <key id="G_NoTitle" value="DEELNEMEN"/>
+  <key id="G__NoText" value="VOLTOOI MEER PERSOONLIJKE EVENTDOELEN OM DEEL TE NEMEN AAN DIT GLOBALE EVENT."/>
+  <key id="G_TopTitle" value="Vorig Globale Event"/>
+  <key id="G_AwardText" value="Het is ons gelukt!"/>
+  <key id="G_AwardTitle" value="De winkel is zeer tevreden over onze leversnelheid!"/>
+  <key id="G_AwardGem" value="IEDEREEN ONTVING"/>
+  <key id="PineappleTree" value="Ananasstruik"/>
+  <key id="Pineapple" value="Ananas"/>
+  <key id="Pitaya" value="Pitaja"/>
+  <key id="PitayaTree" value="Pitajastruik"/>
+  <key id="CoffeeTree" value="Koffieboom"/>
+  <key id="CoffeeBeans" value="Koffieboon"/>
+  <key id="PineappleSugar" value="Ananassuiker"/>
+  <key id="PitayaWine" value="Pitajawijn"/>
+  <key id="CoffeeIcecream" value="Koffie-IJsje"/>
+  <key id="specialForest" value="Magische Struik"/>
+  <key id="SpecialForestPlant" value="Speciaal Struikgewas"/>
+  <key id="Modernalpaca" value="Australische Alpaca"/>
+  <key id="Mickeyalpaca" value="Mickey Alpaca"/>
+  <key id="Gentlemanalpaca" value="Regenboog Alpaca"/>
+  <key id="Modernalpaca_desc" value="Alpacahaar/2 uren"/>
+  <key id="Gentlemanalpaca_desc" value="Alpacahaar/2 uren"/>
+  <key id="charmIntroTf" value="Ontvang Charme door het opfleuren van Fruitbomen van vrienden, het koppelen met dieren van vrienden, het ontvangen van gratis geschenken en het voltooien van treinbestellingen met vrienden!"/>
+  <key id="trainOrderFinished" value="Deze bestelling is voltooid."/>
+  <key id="putInRightPlace" value="Plaats op de juiste plek."/>
+  <key id="CanNotClickNow" value="Momenteel nog niet aanklikbaar."/>
+  <key id="CanNotMoveNow" value="Momenteel onverplaatsbaar."/>
+  <key id="firstRechargeInfo2" value="Eerst opladen kan 50 gratis diamanten krijgen"/>
+  <key id="worshipTitleLb" value="Bonus van de Boerderij"/>
+  <key id="worshipInfoLb" value="Wijd je diamanten aan de boerderij en je zult meer diamanten ontvangen!"/>
+  <key id="worshipNeedLb" value="Je moet wijden"/>
+  <key id="worshipGetLb" value="Je ontvangt"/>
+  <key id="worshipbtnLb" value="Wijden"/>
+  <key id="orderLb" value="Resterende kansen:"/>
+  <key id="warnLb" value="De bonus van vandaag is uitgedeeld. Kom morgen terug."/>
+  <key id="warnLb2" value="Je bent een rijke kerel! De boerderij wil spelers in nood helpen! (Spelers met minder dan 200 diamanten)"/>
+  <key id="TipsBuy" value="Gekocht in het winkelcentrum"/>
+  <key id="TipsPair" value="Verkregen via koppelen"/>
+  <key id="trainGuideFix" value="Nu kunt u de trein repareren. Nadat u de trein hebt gerepareerd zal het u veel bestellingen leveren."/>
+  <key id="trainGuideOrder" value="Gefeliciteerd! De treinen zijn gerepareerd. Nu kunt u de treinbestelling voltooien."/>
+  <key id="trainGuideScore" value="Dit zijn de rangmarkeringen van de trein. Klik erop om de prestaties van u en die van uw vrienden te bekijken."/>
+  <key id="RelaxRoom" value="Rusthut"/>
+  <key id="RelaxRoom_desc" value="Maken frisdranken"/>
+  <key id="RoseMilk" value="Rosé melkthee"/>
+  <key id="IcecreamMilk" value="Ijsmelkthee"/>
+  <key id="Mocha" value="Mocha"/>
+  <key id="CaramelMacchiato" value="Caramel Macchiato"/>
+  <key id="TeaTree" value="Theeplant"/>
+  <key id="train" value="trein"/>
+  <key id="teaLeaf" value="theebladeren"/>
+  <key id="taskTitleLb" value="Missievoorwaarde:"/>
+  <key id="taskLb2" value="Voltooi {0} keer de  vrachtwagenbestelling"/>
+  <key id="taskLb3" value="Plant {0} drie {1}"/>
+  <key id="taskLb4" value="Help {0} keer NPC"/>
+  <key id="taskLb5" value="Voltooi {0} treinbestelling"/>
+  <key id="taskLb6" value="Hak {0} bomen om"/>
+  <key id="taskLb7" value="Plant {1} {0} keer"/>
+  <key id="taskLb8" value="Maak {1} {0} keer"/>
+  <key id="taskLb9" value="Bezoek {0} vrienden"/>
+  <key id="taskLb10" value="Kleine markt verkoopt {0} goederen"/>
+  <key id="taskRewardsLb" value="Missiebeloning:"/>
+  <key id="nextTaskLb" value="Volgende missie:"/>
+  <key id="orderCoinLb" value="Bestel goudstuk *2"/>
+  <key id="experienceLb" value="Bestelervaring *2"/>
+  <key id="machiningLb" value="Productietijd verwerkingsmachine -15%"/>
+  <key id="tiemsMaxLb" value="De missietijden van vandaag zijn verlopen. Vernieuw morgen weer."/>
+  <key id="cdKeyInput" value="Vul de activeringscode in om het cadeau te
+ontvangen."/>
+  <key id="gemRewardLimited" value="Het beperkte cadeau is genomen. Wacht tot morgen."/>
+  <key id="ge_everyone_got" value="Hallo {0}! Bedankt iedereen om deel te nemen aan het Globale Event! Het is ons samen gelukt! Ontvang deze beloning en bedankt voor de bijdrage!"/>
+  <key id="ge_ranklist_award" value="Gefeliciteerd {0}! Je behaalde rang {1} in het Globale Event en ontvangt deze beloning. Bedankt voor je bijdrage!"/>
+  <key id="ge_contribute_activity" value="Appeltaart is onmisbaar tijdens de feestdagen. Gebruik de Taart Machine om zoveel mogelijk Appeltaarten te maken en bij te dragen voor de deadline! Bereik individuele doelen en ontvang vele beloningen!"/>
+  <key id="ge_contribute_btn" value="Bijdragen"/>
+  <key id="newAniHouseTitle" value="Dierlijke lodge"/>
+  <key id="newAniHouseLevelup" value="Dierlijke cabine upgrade was succesvol"/>
+  <key id="Mushroom" value="Wilde paddestoelen"/>
+  <key id="MushroomMeat" value="Mushroom BBQ"/>
+  <key id="PizzaTrue" value="Pizza"/>
+  <key id="Rabbithair" value="Konijn haar"/>
+  <key id="Rabbitshawl" value="Konijn bont sjaal"/>
+  <key id="HuaPig" value="Spotted pig"/>
+  <key id="HuaPig_desc" value="Ham/1 uur"/>
+  <key id="WanDouPig" value="Pea Pig"/>
+  <key id="WanDouPig_desc" value="Ham/1 uur"/>
+  <key id="AnglePig" value="Varken van de Engel"/>
+  <key id="AnglePig_desc" value="Ham/1 uur"/>
+  <key id="WhiteRabbit" value="Chinees Wit Konijn"/>
+  <key id="WhiteRabbit_desc" value="Konijn haar voor 2 uur"/>
+  <key id="GrayRabbit" value="Assepoester Konijn"/>
+  <key id="GrayRabbit_desc" value="Konijn haar voor 2 uur"/>
+  <key id="AngoraRabbit" value="Angora Konijn"/>
+  <key id="AngoraRabbit_desc" value="Konijn haar voor 2 uur"/>
+  <key id="BlackRabbit" value="Zwarte Parel Konijn"/>
+  <key id="BlackRabbit_desc" value="Konijn haar voor 2 uur"/>
+  <key id="PandaRabbit" value="Himalaya Konijn"/>
+  <key id="PandaRabbit_desc" value="Konijn haar voor 2 uur"/>
+  <key id="ChuiErRabbit" value="Amerikaans Fuzzy Lop Konijn"/>
+  <key id="YellowRabbit_desc" value="Konijn haar voor 2 uur"/>
+  <key id="BaGeRabbit" value="Bugs Bunny"/>
+  <key id="BaGeRabbit_desc" value="Konijn haar voor 2 uur"/>
+  <key id="MiniRabbit" value="Jailbreak konijn"/>
+  <key id="MiniRabbit_desc" value="Konijn haar voor 2 uur"/>
+  <key id="secondDayPush" value="Uw bedrijf moet u verzorgen, ga check it out."/>
+  <key id="waitTimevalue" value="Circus {0} uur {1} minuten om te komen tot uw stad."/>
+  <key id="showAniChestTip" value="Dit is een verbazingwekkende dierlijke schatkist, wat voor soort dier zich kunnen voordoen, natuurlijk, u zult moeten betalen voor het."/>
+  <key id="timeShopping" value="Beperkte tijd speciale aankoop"/>
+  <key id="CircusArriving0" value="Het circus waren gekomen om uw farm"/>
+  <key id="CircusArriving" value="Het circus opnieuw naar uw boerderij, gaan zien wat ze bracht met hen een geheel nieuwe spannend!"/>
+  <key id="cdKeyRewardFail" value="Sorry, niet ontvangen"/>
+  <key id="gemRewardDetail" value="Gefeliciteerd, krijg je een gem gift vandaag {0}"/>
+  <key id="firstBuyPackage" value="Value packs"/>
+  <key id="renwumingcheng1" value="Eerst opladen"/>
+  <key id="renwumingcheng2" value="Meer Vrienden"/>
+  <key id="renwumingcheng3" value="Continu landing"/>
+  <key id="renwumingcheng4" value="Bereikt 10"/>
+  <key id="renwumingcheng5" value="Laad sturen Gifts"/>
+  <key id="renwumingcheng6" value="Laad sturen goud"/>
+  <key id="renwumingcheng7" value="Dagelijks opladen"/>
+  <key id="renwumingcheng8" value="Vrienden geschenken"/>
+  <key id="tiaozhuan" value="Verspring"/>
+  <key id="clickHere" value="Ik ben bereid om u een heleboel kleine geschenken te geven Kom leiden het ~"/>
+  <key id="addConcernTrade" value="1 Direct inloggen Happy Farm nu fan toegevoegd aandacht"/>
+  <key id="clickPic" value="2 klik hieronder Like Concerned Happy Farm Fan Page"/>
+  <key id="addConInfo" value="Na het toevoegen van de aandacht die je kunt krijgen gratis regelmatige betaling van de prijs inwisselcode fan page!Kom bezorgd over het!"/>
+  <key id="careInfo" value="Klik hier om de verlossing code in te voeren, oh aandacht voor de zaak"/>
+  <key id="concerntrate" value="Like"/>
+  <key id="recommend" value="Aanbevolen"/>
+  <key id="addRecommendFriend" value="Toevoegen"/>
+  <key id="addRecommendAll" value="Alles toevoegen"/>
+  <key id="OtherFriendListFullTip" value="Each other's friends list is full"/>
+  <key id="tutorial_GuideFinTip" value="Voorlopig geef ik je deze tips. Geniet van je leuke leven hier. Tot ziens!"/>
+  <key id="circusOpenTip" value="Het circus komt naar je dorp als je Lv.{0} behaalt."/>
+  <key id="circusNpcMessage" value="Hey, mijn circus heeft verschillende schattige dieren meegebracht. Kom dat zien!"/>
+  <key id="ShepherdDogTitle" value="Schud met je telefoon en Herdershond Bobby zal je helpen!"/>
+  <key id="ShepherdDogInfo1" value="Ik kan alle diertjes voor je vinden."/>
+  <key id="ShepherdDogInfo2" value="En ik kan je helpen de verborgen schatten op de boerderij te vinden."/>
+  <key id="animalNature_1" value="Levendig"/>
+  <key id="animalNature_2" value="Moedig"/>
+  <key id="animalNature_3" value="Lui"/>
+  <key id="animalNature_4" value="Dwaas"/>
+  <key id="animalNature_5" value="Timide"/>
+  <key id="ShepherdDogMsg1" value="Ik vond deze!"/>
+  <key id="ShepherdDogMsg2" value="Hmm, het is vergrendeld..."/>
+  <key id="animalNatureDisc" value="{0} {1}"/>
+  <key id="ShepherdDogInfo3" value="Helaas, er is niet gevonden…"/>
+  <key id="LoadingMsg29" value="Het schattig konijntje komt aan op je boerderij! Breng het snel terug thuis!"/>
+  <key id="LoadingMsg30" value="Elke 30 minuten wordt 1 LP hersteld."/>
+  <key id="LoadingMsg31" value="Volg onze Facebook-pagina waar je de nieuwste eventinformatie kunt terugvinden!"/>
+  <key id="LoadingMsg32" value="Dubbelklik op de Dierenhut om alle dieren terug naar huis te roepen!"/>
+  <key id="LoadingMsg33" value="Bij het circus kun je speciale en zeldzame dieren kopen!"/>
+  <key id="LoadingMsg34" value="Vrienden helpen is een snelle manier om je Charme te verhogen!"/>
+  <key id="LoadingMsg35" value="Tijdens het oogsten kun je diertjes vinden. Jaag ze  weg en misschien vind je een leuke verrassing!"/>
+  <key id="LoadingMsg36" value="De eerste keer dat je je Facebook-account bindt, ontvang je 5 Diamanten als beloning!"/>
+  <key id="LoadingMsg37" value="Meld je continu aan gedurende 1 maand om veel Diamanten te ontvangen!"/>
+  <key id="LoadingMsg38" value="Alle scharreldieren wonen al in de Dierenhut."/>
+  <key id="LoadingMsg39" value="Om de 6 uur verschijnt het circus!"/>
+  <key id="LoadingMsg40" value="Vraag je vrienden om te helpen bij het verwijderen van paddestoelen! Iedereen krijgt een beloning!"/>
+  <key id="LoadingMsg41" value="Het herenhuis verandert afhankelijk van je niveau!"/>
+  <key id="LoadingMsg42" value="Meld je elke dag aan om een cadeautje te ontvangen!"/>
+  <key id="LoadingMsg43" value="Lees de aankondigingen van events en kijk uit naar leuke verrassingen!"/>
+  <key id="LoadingMsg44" value="Gebruik de Dierenhut om scharreldieren te verkopen!"/>
+  <key id="HeartBalloon" value="Hartballonnen"/>
+  <key id="SweetLamp" value="Lieve Lamp"/>
+  <key id="LovePool" value="Liefdesfontein"/>
+  <key id="FBbindtitle0" value="Account Binden"/>
+  <key id="FBbindinfo0" value="Beste speler, bind je account voor een betere speelervaring.~"/>
+  <key id="FBbindtitle1" value="Samen Spelen"/>
+  <key id="FBbindinfo1" value="Oh! Wie is er daar? Meld je aan bij het spel via Facebook en speel samen met je vrienden! Je kunt ook Diamanten ontvangen!~"/>
+  <key id="FBbindtitle2" value="Gratis Diamanten"/>
+  <key id="FBbindinfo2" value="Niet genoeg Diamanten? Meld je aan bij het spel via Facebook, ontvang gratis Diamanten en speel samen met je vrienden!~"/>
+  <key id="FBbindtitle3" value="Vrienden Uitnodigen"/>
+  <key id="FBbindinfo3" value="Veel vrienden, het spel soepeler! Je buurman voorbestemd om vrienden te worden en elkaar helpen, samen met het spel toe te voegen!"/>
+  <key id="FBbindforbid" value="Niet meer weergeven"/>
+  <key id="7DayDetail" value="Meld je 7 dagen op rij aan en neem mij mee naar huis!"/>
+  <key id="7DayTitle" value="Verrassing"/>
+  <key id="npcTip_buyChickHouse" value="Sleep coop naar een open ruimte"/>
+  <key id="npcTip_buyChick" value="Sleep drie kuikens in het kippenhok"/>
+  <key id="facebookLogin" value="Gebruik Facebook-account om spellen te loggen"/>
+  <key id="cdkey_error" value="Verlossing code ingevoerd is niet correct, gelieve opnieuw in te voeren.~"/>
+  <key id="freeGifttext01" value="Onvoldoende bronnen om te voltooien? Laat je vrienden helpen of gebruik Diamanten om te voltooien!~"/>
+  <key id="freeGifttext02" value="Verzoek Hulp"/>
+  <key id="circusText1" value="Eh? Wat is er buiten?"/>
+  <key id="circusText2" value="Stop aan m'n oren te trekken~~~"/>
+  <key id="circusText3" value="Raad wie ik ben?"/>
+  <key id="circusText4" value="We kunnen Nonkel Bush z'n buik als kussen gebruiken~~~"/>
+  <key id="circusText5" value="Het is zo donker daarbinnen. Ik ben bang..."/>
+  <key id="circusText6" value="Je zal mijn voorstelling leuk vinden~~~"/>
+  <key id="circusText7" value="Ik moet elke dag veel wandelen. Zo vermoeiend."/>
+  <key id="circusText8" value="Het Engelvarken van de buur is zo mooi~~~"/>
+  <key id="circusTitleLb" value="Er zijn schattige dieren die je misschien mee naar huis wilt nemen."/>
+  <key id="circusOneLb" value="1.Kijk zorgvuldig naar het symbool op de doos. Elk dier heeft hun eigen doos."/>
+  <key id="circusTwoLb" value="2.Klik op de vernieuwknop om de doos die je wilt te vinden (Elke 30 minuten automatische vernieuwing )"/>
+  <key id="circusThreeLb" value="3.Koop 5 dozen en je krijgt gratis de kans om een Schatkist te openen."/>
+  <key id="seedTip" value="Rijp na {0}"/>
+  <key id="foodTip" value="Verzameld van {0}"/>
+  <key id="fruitTip" value="Verzameld van {0} "/>
+  <key id="workShopTip" value="Geproduceerd in {0}"/>
+  <key id="seedUpgradeTip" value="Gebruik om je Schuur te upgraden"/>
+  <key id="mateUpgradeTip" value="Gebruik om je Loods te upgraden"/>
+  <key id="expendFarmTip" value="Gebruik om je Boerderij uit te breiden"/>
+  <key id="100012_tip" value="Gebruik om kleine stenen op te blazen"/>
+  <key id="100013_tip" value="Gebruik om grote stenen op te blazen"/>
+  <key id="100016_tip" value="Gebruik om een moeras te vullen"/>
+  <key id="100010_tip" value="Gebruik om een kleine boom om te hakken"/>
+  <key id="100011_tip" value="Gebruik om een grote boom om te hakken"/>
+  <key id="circusGuide1" value="Mijn circus is er. Hier zijn verschillende schattige dieren. Natuurlijk is het niet gratis."/>
+  <key id="circusGuide2" value="Maar je bent een geluksvogel. Deze keer kun je gratis je geluk beproeven."/>
+  <key id="circusGuideButton1" value="Nu"/>
+  <key id="circusGuideButton2" value="Later"/>
+  <key id="forFree" value="Gratis"/>
+  <key id="tutorial_donkeyGuideTip" value="Wat een schattige ezel! Hij is een goede helper op de boerderij! Met z'n hulp kun je alles wat je wilt, kopen aan de beste prijs!"/>
+  <key id="tutorial_donkeyfreeTip" value="Nu heb je 24 uur de kans om gratis de ezel te gebruiken. Geniet van het winkelfestijn!"/>
+  <key id="circusNpcTip" value="Hallo, mijn vriend! Mijn circus en ik zullen een tijdje bij je vertoeven. Om mijn dankbaarheid te tonen, geef ik je een cadeautje."/>
+  <key id="mysteriousBoxInfo" value="Oh, stakkerd. Ik denk dat het tijd nodig heeft om zich aan te passen. Draag er goed zorg voor, OK?"/>
+  <key id="mysteriousGift" value="Een mysterieus geschenk"/>
+  <key id="pigTitle" value="Neem me mee"/>
+  <key id="pigOne" value="Varkens brengen leven op de boerderij. Maak een Oplaad en ontvang ze gratis! Voltooi de volgende stappen om me mee naar huis te nemen!"/>
+  <key id="pigtwo" value="1. Koop 1 keer Diamanten"/>
+  <key id="pigthree" value="2. Klik op de 【Neem me mee】-knop"/>
+  <key id="pigInfo" value="De tijd is bijna om. Neem me mee naar huis, mijn heer!"/>
+  <key id="piggoHome" value="Neem me mee"/>
+  <key id="acceptAll" value="Alles Accepteren"/>
+  <key id="giftMsg" value="Cadeaus"/>
+  <key id="giftSendMsg" value="Vriend Cadeaus"/>
+  <key id="giftRequestMsg" value="Vriend Verzoeken"/>
+  <key id="ignore" value="Negeren"/>
+  <key id="receiveAll" value="Alles Ophalen"/>
+  <key id="toExchange" value="Ruilen"/>
+  <key id="interactionMsg" value="Interacties"/>
+  <key id="msg_visit" value="{0} kwam de boerderij bezoeken, wandelde wat rond en vertrok weer."/>
+  <key id="msg_findChest" value="{0} vond een schatkist op de Boerderij!"/>
+  <key id="msg_mate" value="{0} vond een koppelpartner voor zijn dieren!"/>
+  <key id="msg_thief" value="{0} nam wat {1} van je boerderij"/>
+  <key id="visitBack" value="Ga op bezoek"/>
+  <key id="reveiveAndSignAll" value="Teken voor alles"/>
+  <key id="versionUpdateInfo" value="Er is een nieuwe update van het spel beschikbaar. Nu downloaden?"/>
+  <key id="BloodBMW" value="Ferghana Paard"/>
+  <key id="BloodBMW_desc" value="Paardenhaar/3Uren"/>
+  <key id="HipHopHorse" value="Hiphop Paard"/>
+  <key id="HipHopHorse_desc" value="Paardenhaar/3Uren"/>
+  <key id="GypsysHorse" value="Zigeuner Paard"/>
+  <key id="GypsysHorse_desc" value="Paardenhaar/2.5Uren"/>
+  <key id="Hanoverian" value="Hannoveraans Paard"/>
+  <key id="Hanoverian_desc" value="Paardenhaar/2.5Uren"/>
+  <key id="SnowHorse" value="Sneeuwvlok Paard"/>
+  <key id="SnowHorse_desc" value="Paardenhaar/2Uren"/>
+  <key id="Shadowfax" value="Shadowfax"/>
+  <key id="SnowHorse_desc" value="Paardenhaar/3Uren"/>
+  <key id="Stallion" value="Arabische Hengst"/>
+  <key id="SnowHorse_desc" value="Paardenhaar/3Uren"/>
+  <key id="HorseHair" value="Paardenhaar"/>
+  <key id="HorseHair_desc" value="Paardenhaar/2Uren"/>
+  <key id="HorseBag" value="Paardenhaar Zak"/>
+  <key id="HorseBag_desc" value="Paardenhaar Zak/2Uren"/>
+  <key id="DailyBuyInfo" value="Je hebt dagelijks 1 kans om excellente goederen bij me te kopen."/>
+  <key id="giftTicket" value="Loterijticket"/>
+  <key id="lottery_start" value="Snelle Trekking"/>
+  <key id="lottery_record" value="“{0}” testte zijn geluk bij de loterij en won {1}"/>
+  <key id="lottery_this_version" value="Top Beloningen voor deze ronde"/>
+  <key id="lottery_this_time" value="Top Beloningen voor deze trekking"/>
+  <key id="congratulations" value="Gefeliciteerd"/>
+  <key id="GoldRabbit" value="Eer Beeld (Gouden Konijn)"/>
+  <key id="SilverRabbit" value="Eer Beeld (Zilveren Konijn)"/>
+  <key id="SilverHorse" value="Eer Beeld (Zilveren Paard)"/>
+  <key id="GoldHorse" value="Eer Beeld (Gouden Paard)"/>
+  <key id="RainbowHorse" value="Dromerig Regenboog Paard"/>
+  <key id="RainbowHorse_desc" value="Gouden Munt &amp; Exp/ 8 Uren"/>
+  <key id="rainbowHorseAct0" value="De regenboog schijnt door jou"/>
+  <key id="rainbowHorseAct1" value="Nodig 3 vrienden uit en laat het Regenboog Paard opnieuw schijnen!"/>
+  <key id="rainbowHorseAct2" value="Je vriend moet je Game ID invoeren voor een succesvolle uitnodiging"/>
+  <key id="rainbowHorseAct3" value="Voer het Game UID van je uitnodiger in (enkel 1 keer geldig en moet voor Lv.10 zijn) en ontvang de volgende beloningen na verificatie."/>
+  <key id="rainbowHorseAct4" value="Later"/>
+  <key id="rainbowHorseAct6" value="Helen"/>
+  <key id="rainbowHorseAct7" value="Bedankt voor je zorgen! In ruil besloot ik om te blijven en je te helpen bij het uitbouwen van je boerderij. Ik kan Gouden Munten en Exp. produceren."/>
+  <key id="rainbowHorseAct8" value="De gebruiker bestaat niet"/>
+  <key id="rainbowHorseAct9" value="Mijn vriend, help me met de boerderij. Het ontvangen van een Regenboog Paard hangt van jou af!"/>
+  <key id="discountIntroInfo" value="Elke dag heb je 1 kans om fantastische dingen van me te kopen"/>
+  <key id="discountIntroInfo2" value="Neem deel en ontvang leuke beloningen voor elke {0} speciale deals."/>
+  <key id="discountNumInfo" value="Aantal Deelnemers:"/>
+  <key id="nextDiscountLb" value="Volgende Speciale Deal"/>
+  <key id="disCountboxTip" value="Je kunt willekeurig {0}-{1} Diamanten ontvangen bij het openen van de schatkist."/>
+  <key id="circusText9" value="Ik kan zeer snel reizen!"/>
+  <key id="circusText10" value="Er wordt gezegd dat ik een broer had, een Alpaca"/>
+  <key id="circusText11" value="Moeder vertelde me dat ik uit een draak transformeerde"/>
+  <key id="circusText12" value="We zijn net begonnen met een nieuwe band!"/>
+  <key id="ge_contribute_activity_two" value="{0} is zeer belangrijk voor dit festival. Probeer zoveel mogelijk {0} te verzamelen voor de deadline! Bereik je persoonlijke doel en ontvang leuke beloningen!"/>
+  <key id="EventNpc_Text2" value="Je producten zijn erg populair! Telkens je tijdens het event een vrachtwagenbestelling voltooid, ontvang je dubbele Exp en Gouden Munten!"/>
+  <key id="ChildSwing" value="Kind Schommel"/>
+  <key id="Seesaw" value="Wip"/>
+  <key id="Slides" value="Speeltuin Glijbaan"/>
+  <key id="exchangeSuccessful" value="Gefeliciteerd! Onze postbode zal je snel de beloningen bezorgen!"/>
+  <key id="EventNpc_Text3" value="Tip: Bush dubbele functie tijdens het evenement met ongeldig."/>
+  <key id="EventNpc_Text4" value="Bestellingen Dubbele werkzaamheden zijn aan de gang, tijdelijk niet in staat om Bush functie yo te kopen!"/>
+  <key id="advertise_page1" value="Speciale deal van vandaag:"/>
+  <key id="advertise_page2" value="Topbeloningen voor deze ronde gelukstrekkingen:"/>
+  <key id="rainbowHorseAct10" value="Help me! Als de tijd om is, zal ik voor altijd verdwijnen en zul je me nooit meer zien!"/>
+  <key id="lottery_tip1" value="1. Top Beloningen voor deze ronde: De ultieme topbeloning die op het rad van fortuin kan verschijnen telkens het wordt vernieuwd."/>
+  <key id="lottery_tip2" value="2. Top Beloningen voor deze trekking: De beste beloningen weergegeven op het huidige rad van fortuin."/>
+  <key id="lottery_tip3" value="3. Je kunt dagelijks genieten van een gratis trekking. Vergeet deze niet! Als je onvoldoende Loterijtickets hebt, kun je 2 diamanten uitgeven voor een trekking."/>
+  <key id="lottery_tip4" value="4. Draai aan het rad van fortuin om de trekking te starten."/>
+  <key id="openbox" value="Open de schatkist om 1 van de volgende paarden te ontvangen:"/>
+  <key id="free" value="Gratis"/>
+  <key id="orderCarfirstOpen" value="Kies links een bestelling"/>
+  <key id="attentionText" value="Niet meer volgen?"/>
+  <key id="title_farmHarv" value="Oogsten"/>
+  <key id="title_farmPla" value="Zaaien"/>
+  <key id="title_farmSche" value="Voltooi de oogst"/>
+  <key id="npcTip_caress" value="Tik op een varken en sleep het hart over het varken om het te strelen."/>
+  <key id="introTip_mating" value="Varkens hebben je constante zorgen nodig. Wanneer ze het krijgen, kunnen ze koppelen en nieuwe biggen maken."/>
+  <key id="npcTip_mating" value="Tik opnieuw op het varken en tik dan op het liefdesteken om varkens te selecteren voor koppeling."/>
+  <key id="introTip_nextFarmland" value="Laten we voedsel voor het pasgeboren biggetje voorbereiden."/>
+  <key id="introTip_nextAnimal" value="Het gewas heeft tijd nodig om te groeien. Laten we eerst iets leren over de dieren."/>
+  <key id="title_buyChick" value="Koop een Kip"/>
+  <key id="npcTip_buyChick2" value="Koop nog een Kip"/>
+  <key id="npcTip_buyChick3" value="Wat dacht je van een derde Kip?"/>
+  <key id="title_feedChick" value="Voeren"/>
+  <key id="npcTip_speedChick1" value="Tik op een kip om de productie te versnellen"/>
+  <key id="npcTip_speedChick2" value="Goed gedaan! Laten we een andere kip versnellen."/>
+  <key id="npcTip_speedChick3" value="Versnel nu de derde kip"/>
+  <key id="title_harvestChick" value="Verzamel eieren"/>
+  <key id="introTip_buyBakery" value="Fantastisch! Laten we al deze tarwe omzetten in brood met een nieuwe bakkerij!"/>
+  <key id="npcTip_buyBakery" value="Tik op de winkel links onderaan om een bakkerij te kopen"/>
+  <key id="npcTip_speedBakery" value="Wacht tot het bouwen voltooid is of gebruik diamanten om te versnellen."/>
+  <key id="npcTip_toastBread" value="Tik op de bakkerij en sleep het brood naar de productiebalk"/>
+  <key id="npcTip_speedBread" value="Tik op de versnelknop onder het Brood om het bakken direct te voltooien!"/>
+  <key id="introTip_buyFeedMill" value="Geweldig! Laat je dieren niet verhongeren en bouw een Voedermachine!"/>
+  <key id="npcTip_buyFeedMill" value="Tik op de Winkel en koop een Voedermachine"/>
+  <key id="npcTip_waitLevel4" value="Wanneer je hogere levels bereikt, kun je meer producten kopen en meer Voedsel, Eieren en Brood verzamelen!"/>
+  <key id="introTip_truckCome" value="Het vrachtwagentje is aangekomen. Voltooi bestellingen om Goud en Exp te ontvangen! Bereid je voor op een vloedgolf aan bestellingen!"/>
+  <key id="npcTip_firstOrder" value="Tik op het bestelbord of het wagentje om je eerste bestelling te voltooien!"/>
+  <key id="ORDER" value="Bestel"/>
+  <key id="introTip_secondOrder" value="Onze verse producten voldoen niet aan de vraag! Laten we nog een bestelling voltooien!"/>
+  <key id="introTip_continue" value="Je wordt hier steeds beter in! Ga door met boeren en het nemen van bestellingen!"/>
+  <key id="npcTip_whoIsHim" value="Wie is die kerel?"/>
+  <key id="npcTip_neighber" value="Hey! Ik ben Bush, je buur! Laat me weten als je gereedschap of producten nodig hebt!"/>
+  <key id="introTip_goFriendHome" value="We zouden hem om wat bronnen kunnen vragen. Bezoek de boerderij van Bush!"/>
+  <key id="npcTip_clickFriBtn" value="Tik op de Vriendenknop rechts onderaan"/>
+  <key id="introTip_welcome" value="Welkom op mijn boerderij! Vergeet mijn marktkraam niet te bezoeken. Ik heb goede spullen in de aanbieding!"/>
+  <key id="npcTip_clickTradeShop" value="Tik op het marktkraam van Bush en kijk wat er beschikbaar is!"/>
+  <key id="introTip_welcomeComeAgain" value="Bedankt voor het bezoek! Onthoud dat je steeds mij en je vrienden kunt bezoeken wanneer je wilt!"/>
+  <key id="introTip_invistFriend" value="Wow! Bush is een grote hulp! Je kunt je vrienden vinden in de vriendenbalk. Je kunt ook meer vrienden toevoegen als buur vanuit het Game Center!"/>
+  <key id="orderCarfirstOpen" value="Kies links een bestelling"/>
+  <key id="title_care" value="Kinderboerderij varken"/>
+  <key id="npcTip_goHome" value="Klik op de linker benedenhoek om terug te keren naar de boerderij"/>
+  <key id="notifytip01" value="Beste vriend, de dieren missen je!"/>
+  <key id="notifytip02" value="Stamina is volledig hersteld. Besteed je energie nu aan het landhuis!"/>
+  <key id="notifytip03" value="Het circus is aangekomen op je boerderij"/>
+  <key id="notifytip04" value="Het circus vertrekt. Gebruik de laatste kans om meer dieren te kopen."/>
+  <key id="notifytip05" value="De trein vertrekt. Versnel het bestellingsproces!"/>
+  <key id="notifytip06" value="Alle gewassen kunnen geoogst worden!"/>
+  <key id="notifytip07" value="Alle machines zijn klaar met produceren. Controleer je boerderij."/>
+  <key id="notifytip08" value="{0} kan worden geoogst!"/>
+  <key id="notifytip09" value="Event met tijdslimiet en speciale beloningen is gestart!"/>
+  <key id="notifytip10" value="Je marktkraam is leeg. Vul het aan met goederen!"/>
+  <key id="notifytip11" value="{0} werd voltooid. Geniet van het zelf maken van producten!"/>
+  <key id="notifytip12" value="Tom is klaar om te zoeken!"/>
+  <key id="notifytip13" value="Je vriend heeft je boerderij bezocht. Kijk of hij iets stout heeft gedaan!"/>
+  <key id="notifytip14" value="{0} hielp je met het voltooien van de Treinbestelling!"/>
+  <key id="limitTitle" value="Globale Gelimiteerde Koopjes"/>
+  <key id="limitInfo" value="Er zijn nu ook supermannen in mijn familie! Maar er zijn er enkel {0} wereldwijd! Laten ons eens kijken wie zoveel geluk heeft om ons te bezitten!"/>
+  <key id="limitSold" value="Verkocht:"/>
+  <key id="limitSurplus" value="Resterend:"/>
+  <key id="limitPanicBuy" value="Koopjes"/>
+  <key id="limitSoldOut" value="Uitverkocht"/>
+  <key id="WishingTitle1" value="Herstel Wensfontein"/>
+  <key id="WishingDesc1" value="De lieve Eenhoorn kwam naar de boerderij met een Wensfontein! Het kan al je wensen vervullen, maar het is wat beschadigd. Verzamel het volgende om het te herstellen!"/>
+  <key id="WishingBtn1" value="Snel Herstellen"/>
+  <key id="WishingTitle2" value="Maak een Wens"/>
+  <key id="WishingTips1" value="Wensitems"/>
+  <key id="WishingBtn2" value="Wens"/>
+  <key id="WishingDesc2" value="Wenstijd: {0} uren"/>
+  <key id="WishingDesc3" value="Sleep de wensitems naar de bubbel"/>
+  <key id="WishingTips2" value="Vereiste Gouden Munten:"/>
+  <key id="WishingDesc4" value="Wensfontein Introductie:"/>
+  <key id="WishingDesc5" value="1. Sleep de wensitems naar de bubbel"/>
+  <key id="WishingDesc6" value="2. Spendeer wat Gouden Munten om een wens te maken. Na een tijdje komt ze uit."/>
+  <key id="WishingDesc8" value="3. Wensfontein kan worden uitgebreid. De Wenstijd neemt af bij elke extra levelster."/>
+  <key id="ChocolateFountain" value="Chocoladefontein"/>
+  <key id="RaspberryPerfume" value="Framboos Parfum"/>
+  <key id="GrapeSugar" value="Druivensnoep"/>
+  <key id="ChocolatePopcorn" value="Chocoladepopcorn"/>
+  <key id="ChocolateApple" value="Chocolade-appel"/>
+  <key id="ChocolateStrawBreey" value="Chocolade-aardbei"/>
+  <key id="WishingDesc9" value="Hoe meer wensen je maakt, hoe hoger het sterlevel je zult krijgen. Elke keer je sterlevel stijgt, zal de wenstijd afnemen met 4 uren."/>
+  <key id="WishingDesc10" value="Wens komt uit in: {0} uren"/>
+  <key id="levelInfo_trainRank" value="Hoe hoger de Bestelrang, hoe beter de Beloningen!"/>
+  <key id="title_aniSche" value="Hint voor varkensproductie"/>
+  <key id="title_proBread" value="Produceert Brood"/>
+  <key id="levelInfo_orderCar" value="Vrachtwagenbestelling!"/>
+  <key id="levelInfo_achieve" value="Hoofdgebouw"/>
+  <key id="cdkeydlg0" value="Gefeliciteerd! Je ontvangt"/>
+  <key id="cdkeydlg1" value="Ontvang &amp; deel"/>
+  <key id="cdkeydlg2" value="Ik heb een gratis Mysterieus Cadeaupakket geopend in Happy Farm! Kom en open het ook!"/>
+  <key id="levelInfo_soltMachine" value="Leuke loterij! Elke dag 1 gratis kans! Haal hier goed spul!"/>
+  <key id="levelInfo_garbage" value="De boerderij loopt als een trein! We hebben meer land nodig om onze business uit te breiden!"/>
+  <key id="levelInfo_market" value="Geld! Verdien wat geld! Verhandel met je vrienden en ontvang Gouden Munten!"/>
+  <key id="levelInfo_news" value="Zoveel producten die ik nodig heb! Wat een goede hulp!"/>
+  <key id="levelInfo_circus" value="Het Circus brengt je vele verrassingen. Wil je niet een schattig diertje knuffelen?"/>
+  <key id="levelInfo_train" value="De trein brengt vele bestellingen. Voltooi ze om veel Gouden Munten en leuke verrassingen te ontvangen!"/>
+  <key id="levelInfo_enlargeHome" value="De boerderij loopt als een trein! We hebben meer land nodig om onze business uit te breiden! "/>
+  <key id="levelInfo_mine" value="Dat is onze mijn! Je kunt graven naar ijzer, zilver en zelfs goud!"/>
+  <key id="levelInfo_peddler" value="Waaw! Ik kan je helpen vinden wat je nodig hebt!"/>
+  <key id="level_open" value="Ontgrendel bij Lv.{0}"/>
+  <key id="WishWell" value="Wensfontein"/>
+  <key id="SuperPig" value="Supervarken"/>
+  <key id="ChocolateFountain_desc" value="Maak heerlijke chocoladeproducten"/>
+  <key id="animalBookInfo" value="Supervarken Beperkt!"/>
+  <key id="Trampoline" value="Trampoline"/>
+  <key id="animal_rides_desc" value="Amusementfaciliteit voor de dieren (Kan in het Dierenpark geplaatst worden)"/>
+  <key id="advertise_page3" value="Amusementfaciliteit voor dieren"/>
+  <key id="Recovery" value="Vol met energie! Steel gewassen van vrienden of streel je dieren."/>
+  <key id="Login" value="Wil je veel winst maken? Word vrienden met andere boeren en drijf handel met hen!"/>
+  <key id="Recovery1" value="Herstellen"/>
+  <key id="Recovery2" value="Krijg {1} HP na {0}"/>
+  <key id="Attention" value="Volg nu"/>
+  <key id="Exchange_code" value="Voer ophaalcode in"/>
+  <key id="Upgrade" value="Upgraden"/>
+  <key id="Diamonds_Upper_limit" value="Limiet {50}"/>
+  <key id="Attention1" value="Neem deel aan de actie op de Facebook Fanpagina en ontvang een serienummer!"/>
+  <key id="exchangeSuccessful" value="Gefeliciteerd! Onze postbode zal je snel de beloningen bezorgen!"/>
+  <key id="Fund_propaganda" value="Je kunt het Newbie Financieel Plan enkel kopen als je level niet hoger dan 20 is. Bereik na de aankoop het vereiste level om Diamantbeloningen te ontvangen! Ik kan dit plan enkel aan spelers met Lv.20 of lager verkopen. Je winst zal stijgen met 600%. Waar wacht je nog op?"/>
+  <key id="Fund_propaganda2" value="Je hebt het Newbie Financieel Plan reeds aangekocht. Bereik het vereiste level en ontvang je beloning."/>
+  <key id="Fund_title" value="Newbie Groei Fonds"/>
+  <key id="Fund_lingqu" value="Ontvang"/>
+  <key id="Fund_buy" value="Koop voor $9.99"/>
+  <key id="Wishcoin" value="{0}/{1}Goudstuk"/>
+  <key id="peddlerIntro_npc" value="Deze lieve ezel is je boerderijhelper. Hij vindt alles wat je wilt in een flits!"/>
+  <key id="peddlerIntro_donkey" value="Ik ben Tom! Ik kan alle goederen vinden die je nodig hebt. Ik wacht op je bevel naast de weg."/>
+  <key id="peddlerIntro_title" value="Ik doe het zo"/>
+  <key id="npcTip_truckBackGetReward" value="Wacht op de vrachtwagen en tik erop om je Beloningen te ontvangen"/>
+  <key id="title_buyChickHouse" value="Koop een Kippenhok"/>
+  <key id="farm_info" value="Informatie"/>
+  <key id="farm_name" value="Naam"/>
+  <key id="choose_portrait" value="Selecteer"/>
+  <key id="rename" value="Wijzig"/>
+  <key id="change_portraitAndName" value="Wijzig portret en naam"/>
+  <key id="WishWellOpen" value="U kunt meer zeepbellen openen om meer wensen in één keer te kunnen doen."/>
+  <key id="facebook_login" value="Aanmelden"/>
+  <key id="shop_houseFirst" value="Je moet eerst {0} aankopen om {1} te kunnen aankopen"/>
+  <key id="advertise_page4" value="Uitverkoop zeldzaam Supervarken!"/>
+  <key id="HeartTree" value="Decoratieve Hartenboom"/>
+  <key id="Mischief" value="Fopcadeau"/>
+  <key id="mating_tip1" value="Het diertje is kindjes aan het maken, verkoop het nog niet!"/>
+  <key id="mating_tip2" value="Het diertje is aan het spelen, verkoop het nog niet!"/>
+  <key id="capacityPercentLb" value="Loods Capaciteit:"/>
+  <key id="tasktip1" value="Je zult een beloning ontvangen voor elke 3 voltooide missies. Hoe meer missies je voltooit, hoe beter de beloningen!"/>
+  <key id="tasktip2" value="Zonnepunten kunnen je bestellingen verdubbelen, verwerkers versnellen en ingewisseld worden voor speciale Decoraties"/>
+  <key id="tasktip3" value="Bij missies ontvang je zowel Zonnepunten als Diamanten, Gouden Munten en HP."/>
+  <key id="tasktip4" value="Ongewilde missies kunnen verwijderd worden. Nieuwe zullen na een tijdje verschijnen."/>
+  <key id="task_complete" value="Missie Voltooid"/>
+  <key id="task_point" value="Punten"/>
+  <key id="task_exp" value="EXP"/>
+  <key id="advertise_frontPage" value="Openen Circus Schatkist geoptimaliseerd！"/>
+  <key id="activityLink" value="Doe mee met de puzzelwedstrijd op onze Facebook Fanpagina! Deel de foto van je boerderij en verzamel Likes van je vrienden om een waardevolle beloning te ontvangen! Geef de wereld een kans je te ontmoeten!"/>
+  <key id="mushroomFeedTitle" value="Grote Verwijdering"/>
+  <key id="mushroomFeedBody" value="Mijn vrienden, help me alle onkruid en paddestoelen op mijn boerderij te verwijderen!"/>
+  <key id="taskLb11" value="Bezoek je Vriend en neem {0} items"/>
+  <key id="taskLb12" value="Draai {0} keer aan het Rad van Fortuin"/>
+  <key id="taskLb13" value="Open {0} keer een Schatkist"/>
+  <key id="taskLb14" value="Doe {0} keer een Circus aankoop"/>
+  <key id="spePrice" value="Sale"/>
+  <key id="exchangeGift_sucTip" value="Ruil succesvol! Mr. Kangoeroe, onze postbode, zal je binnenkort een pakket bezorgen!"/>
+  <key id="taskLb15" value="Verwijder bomen of paddestoelen {0} keer"/>
+  <key id="taskLb16" value="Koppel je dier met het dier van je vriend {0} keer"/>
+  <key id="taskLb17" value="Fleur de Fruitboom van een vriend op {0} keer"/>
+  <key id="unLockcountatlevel" value="Nr. {1} zal ontgrendeld worden bij Lv. {0}"/>
+  <key id="HeartBrooch" value="Hartbroche"/>
+  <key id="AngelNecklace" value="Engelketting"/>
+  <key id="Diamondring" value="Diamantring"/>
+  <key id="setting_voice" value="Klinken"/>
+  <key id="setting_music" value="Achtergrondgeluid"/>
+  <key id="setting_lang" value="Taal"/>
+  <key id="setting_help" value="Help"/>
+  <key id="changeOkTip" value="Met succes gewijzigd!"/>
+  <key id="vipCard" value="Card"/>
+  <key id="vipCard1" value="Gold VIP"/>
+  <key id="vipCard2" value="Diamond VIP"/>
+  <key id="vipCard3" value="Platinum VIP"/>
+  <key id="vipCard4" value="Supreme VIP"/>
+  <key id="vipCard5" value="VIP Experience"/>
+  <key id="vipCard6" value="VIP Gifts"/>
+  <key id="vipMyCard" value="Mijn VIP Card"/>
+  <key id="vipCardOpen" value="Openen"/>
+  <key id="vipCardReward" value="Accepteer de beloning"/>
+  <key id="vipCardUp" value="VIP upgraden"/>
+  <key id="vipCardTask1" value="{0} versnellingen van de verwerkingsmachine dagelijks gratis"/>
+  <key id="vipCardTask8" value="{0} versnellingen wensfontein dagelijks gratis"/>
+  <key id="vipCardTask6" value="Treinbestelling hulpverzoeken +1"/>
+  <key id="vipCardTask5" value="Tijd vernieuwen voor Vrachtwagen Bestellingen -10 min."/>
+  <key id="vipCardTask3" value="Open {0} clubkluis dagelijks"/>
+  <key id="vipCardTask10" value="{0} gratis vernieuwen circus dagelijks"/>
+  <key id="vipCardTask2" value="{0} gratis juwelen dagelijks"/>
+  <key id="vipCardTask9" value="Toms prijs maximum -50%"/>
+  <key id="vipCardTaskmore" value="Binnenkort meer privileges!"/>
+  <key id="eastereggs_t1" value="Vrolijk Pasen"/>
+  <key id="eastereggs_t2" value="Het is mogelijk om paaseieren te krijgen als u eieren verzameld tijdens de gebeurtenis. Verzamel vijf paaseieren voor een uniek cypers konijn. Pak meer paaseieren zodat u er meer kunt omwisselen!"/>
+  <key id="eastereggs_t3" value="Ontvang {0}"/>
+  <key id="eastereggs_t4" value="Tip: Na de gebeurtenis zullen de paaseieren zijn verdwenen."/>
+  <key id="TigerRabbit" value="Cypers konijn"/>
+  <key id="vipCardTip" value="U bent reeds {0} en hebt het niet nodig!"/>
+  <key id="fbinfo" value="Verbinden met Facebook"/>
+  <key id="diadetail" value="Details"/>
+  <key id="gift" value="Versturen als cadeau"/>
+  <key id="giftagain" value="Weer Verzend\n{0}"/>
+  <key id="invitebtn" value="Nodig je Facebook-vrienden uit"/>
+  <key id="invitedinfo" value="Uitgenodigde vrienden:"/>
+  <key id="windupgrade" value="Windmolen upgraden"/>
+  <key id="comingsoon" value="Binnenkort verkrijgbaar"/>
+  <key id="upinfo" value="U kunt hoogstens {0} juwelen verzamelen. Upgrade de windmolen voor meer."/>
+  <key id="Received" value="Ontvangen"/>
+  <key id="OutTime" value="Verlopen"/>
+  <key id="ArenaTime1" value="Verzameltijd:{0}"/>
+  <key id="mywind" value="Mijn windmolen"/>
+  <key id="giftdetail2" value="Informatie"/>
+  <key id="guideend" value="Take a walk and check new buildings!"/>
+  <key id="repaircont" value="Oh, No!Windmill damaged!"/>
+  <key id="repairtitle" value="Repairing windmills"/>
+  <key id="newAniCnt" value="Het aantal dieren"/>
+  <key id="canMateAniCnt" value="Het aantal koppelbaar dieren."/>
+  <key id="newItem" value="Nieuw"/>
+  <key id="UnLock" value="Openen"/>
+  <key id="pia" value="Smak"/>
+  <key id="AnnouncementTitle" value="Herinnering"/>
+  <key id="AnnouncementDesc1" value="Beste Boeren:\n\n"/>
+  <key id="AnnouncementDesc2" value="Vrienden toevoegen voor Diamanten is verplaatst naar de Windmolen. Vrienden kunnen elkaar nog steeds Diamanten sturen. Ga snel kijken!\n\n"/>
+  <key id="AnnouncementDesc3" value="En je Diamanten zijn gereed om verzameld te worden. Ga ze snel halen."/>
+  <key id="FreeGet" value="Ontvang het gratis"/>
+  <key id="PutNow" value="Plaats nu"/>
+  <key id="InviteFr" value="Vriend Uitnodigen"/>
+  <key id="InviGift" value="Uitnodiging Beloning"/>
+  <key id="InviInfo" value="Nodig vrienden uit en aanvaard vriendschapsverzoeken om het Uitnodiging Cadeaupakket te ontvangen! \n Voer de Game ID van de uitnodiger in (geldig voor Lv.10) en ontvang grote beloningen!"/>
+  <key id="GetInfo" value="Kan enkel 1 keer ontvangen worden!"/>
+  <key id="GetNow2" value="Onmiddellijk verkrijgen"/>
+  <key id="SelectPush" value="Selecteer de vrienden die je wilt uitnodigen:"/>
+  <key id="All" value="Alle selecteren"/>
+  <key id="PushNote" value="Tips: Je kunt telkens maximum 50 vrienden uitnodigen."/>
+  <key id="HeadBand" value="Konijnhaar Haarband"/>
+  <key id="Blanket" value="Konijnhaar Deken"/>
+  <key id="Bows" value="Strijkstok"/>
+  <key id="Brush" value="Haarborstel"/>
+  <key id="FurMachine" value="Vachtverwerker"/>
+  <key id="GemGet" value="Hallo, ik heb diamanten van {0} ontvangen als cadeau en ik heb er ook al teruggestuurd. Bedankt!"/>
+  <key id="TimeLimit" value="Diamant Zend Tijd: {0}"/>
+  <key id="RepairWind" value="Nu de windmolen hersteld is, kunnen jij en je Facebook-vrienden dagelijks gratis cadeaus naar elkaar sturen! Je kunt meer cadeaus ontvangen door de windmolen te upgraden wat uitdagend is, maar zeker de moeite waard!"/>
+  <key id="mailbox_empty" value="Geen bericht. Bezoek je vrienden en misschien ontvang je iets!"/>
+  <key id="rewardlost" value="The Gem you sent {0} days ago will expire, please collect it within 24 hours."/>
+  <key id="winnowerInfo4" value="This area displays your Facebook friends, invite your friends to see them here."/>
+  <key id="mailbox_thief" value="Gestolen"/>
+  <key id="mailbox_sendGift" value="Verzoek Aanvaard"/>
+  <key id="mailbox_thanksLetter" value="Bedankbriefje"/>
+  <key id="mailbox_askForGift" value="Help Verzoek"/>
+  <key id="mailbox_breed" value="Koppeling Succesvol"/>
+  <key id="mailbox_GoToFriendHome" value="Bezoeken"/>
+  <key id="friendcare" value="{0}Word je fans~"/>
+  <key id="send_time" value="{0} dagen en {1} uren geleden"/>
+  <key id="rechargeDis_confirTitle" value="Superkorting geldig voor een bepaalde tijd!"/>
+  <key id="rechargeDis_chanceLb" value="Dit is slechts een eenmalige korting!"/>
+  <key id="rechargeDis_disTip" value="40% korting"/>
+  <key id="rechargeDis_chanceLb2" value="Mis het niet!"/>
+  <key id="rechargeDis_showLb" value="Wilt u de korting weer aanvinken?"/>
+  <key id="rechargeDis_btnCan" value="Negeren"/>
+  <key id="rechargeDis_btnOk" value="Aanvinken"/>
+  <key id="carnation_t1" value="Liefde Ontwaken"/>
+  <key id="carnation_t2" value="Tijdens het event kun je anjers ontvangen bij het oogsten van gewassen. Verzamel anjers met 5 verschillende kleuren om in te ruilen voor een Anjer Boeket. Verzamel 5 Anjer Boeketten om in te ruilen voor 1 Ballet Varken!"/>
+  <key id="carnation_t3" value="Tip: Anjers zullen verdwijnen als het event voorbij is. Ruil ze tijdig in!"/>
+  <key id="carnation_t4" value="Ik ben een heel schattig Ballet Varken. Laat me voor je dansen!"/>
+  <key id="Carnation" value="Anjer Boeket"/>
+  <key id="BalletPig" value="Ballet Varken"/>
+  <key id="wfriendSelectUITitle" value="Verwijzer"/>
+  <key id="wfriendSelectUIinfo1" value="Kies je verwijzer en ontvang beloningen:"/>
+  <key id="wfriendSelectUIinfo2" value="Voer Game ID van verwijzer in"/>
+  <key id="upgradeMaterialTip" value="Het is te verkrijgen bij kisten, upgraden van beloningen en oogsten."/>
+  <key id="energy" value="HP"/>
+  <key id="vipCardTitle1" value="Kopen"/>
+  <key id="vipCardTitle2" value="privilege"/>
+  <key id="vipCardTitle3" value="Mijn VIP"/>
+  <key id="vipCardTitle4" value="{0} dagen"/>
+  <key id="vipCardTitle5" value="Gelimiteerd"/>
+  <key id="vipCard8" value="{0}"/>
+  <key id="vipCardTask7" value="Dagelijks 3 Gratis Trekkingen"/>
+  <key id="vipCardTask30" value="Realiseer {0} wensen zonder elke dag te wachten"/>
+  <key id="vipCardTitle6" value="Wens Realiseren"/>
+  <key id="vipCardTitle7" value="Verminder tijd met {0} min"/>
+  <key id="vipCardTitle8" value="{0} Edelstenen spenderen voor {1} dagen VIP Privileges?"/>
+  <key id="vipCardTitle10" value="Gefeliciteerd! Je bent nu een VIP voor {0} dagen!"/>
+  <key id="levelInfo_wishWell" value="Trevifontein tevreden met wat je wenst -"/>
+  <key id="levelInfo_vip" value="Meer exclusieve VIP-privileges genoten!~"/>
+  <key id="smallAniMateTip" value="Ik ben te jong oh ~"/>
+  <key id="careAnotherTip" value="U moet strelen andere volwassen {0} ~"/>
+  <key id="carComeFrom" value="Van"/>
+  <key id="carNeighbor" value="Buren"/>
+  <key id="carBank" value="Bank"/>
+  <key id="carCircus" value="Circus"/>
+  <key id="carSchool" value="School"/>
+  <key id="mateActivityIntro" value="Het kweekseizoen voor de diertjes is begonnen. Gebruikte LP om diertjes te strelen wordt gehalveerd."/>
+  <key id="mateRandInfo" value="Globale Kweek Ranglijst"/>
+  <key id="mateIntroInfo" value="Het is weer kweekseizoen voor de diertjes! Gedurende deze periode wordt de gebruikte LP bij het strelen van diertjes gehalveerd! We houden een globale kweekwedstrijd. Doe zeker mee!"/>
+  <key id="mateBoardTitle" value="Diertjes Kweekseizoen"/>
+  <key id="matePage" value="Zoek partners voor je dieren en kweek meer diertjes!"/>
+  <key id="mateRewardInfo" value="Haal je beloningen op binnen 48 uur na het einde van het event!"/>
+  <key id="mateRewardInfo1" value="Meld je opnieuw aan bij het spel om de ranglijst te vernieuwen!"/>
+  <key id="carSchool" value="School"/>
+  <key id="allFriends" value="Alle vrienden"/>
+  <key id="mutualConcern" value="wederzijds belang"/>
+  <key id="myAttention" value="Fans"/>
+  <key id="givemsg" value="Laat een bericht achter"/>
+  <key id="comingsoon" value="Deze functie is niet nog open, dus stay tuned!"/>
+  <key id="mailbox_GoToFriendHome" value="Bezoeken"/>
+  <key id="mailboxMsg_thief" value="Boerderij {0} je stal het!"/>
+  <key id="mailboxMsg_sendGift" value="{0} om te helpen u plukken!"/>
+  <key id="mailboxMsg_thanksLetter" value="{0} stuurde een nota van dank u ~"/>
+  <key id="mailboxMsg_breed" value="{0} kleine paring dieren op je boerderij vrienden ~"/>
+  <key id="friendcare" value="{0}Word je fans~"/>
+  <key id="headImgSrc" value="Avatar uploaden"/>
+  <key id="takePhotoTip" value="Foto 's"/>
+  <key id="choosePhotoTip" value="Mobiele telefoon fotoalbum"/>
+  <key id="delete" value="Verwijder"/>
+  <key id="setAsHeadImg" value="Instellen als avatar"/>
+  <key id="Hive" value="Bijenkorf"/>
+  <key id="Hive_desc" value="Maakt Honing"/>
+  <key id="StapleMaker" value="Basisvoedsel Verwerker"/>
+  <key id="StapleMaker_desc" value="Maakt Basisvoedsel"/>
+  <key id="SweetMaker" value="Dessert Verwerker"/>
+  <key id="SweetMaker_desc" value="Maakt Dessert"/>
+  <key id="Honey_Lavender" value="Lavendel Honing"/>
+  <key id="Honey_Rose" value="Roos Honing"/>
+  <key id="Honey_Mix" value="Lavendel Roos Mix Honing"/>
+  <key id="Paste" value="Pasta"/>
+  <key id="Fiber_Bread" value="Vezelbrood"/>
+  <key id="Scones_Apple" value="Appel Scone"/>
+  <key id="Pie_Mix" value="Roos Honing Pompoen Taart"/>
+  <key id="Cake_Lowfat" value="Vetarme Fruitcake"/>
+  <key id="Biscuit_RoseMilk" value="Roos Melk Koekje"/>
+  <key id="Biscuit_Chocolate" value="Chocolade Koekje"/>
+  <key id="IceCream_Honey" value="Lavendel Honing IJs"/>
+  <key id="Jelly_Raspberry" value="Frambozen Gelei"/>
+  <key id="Cupcakes_Fruitmilk" value="Fruit Melk Cupcake"/>
+  <key id="Yogurt_Raspberry" value="Frambozen Yoghurt"/>
+  <key id="Sugar_Switzerland" value="Zwitserse Ananas Melk Snoep"/>
+  <key id="Cake_Rainbow" value="Regenboog Cake"/>
+  <key id="Quiche_Carrot" value="Heerlijke Wortel Quiche"/>
+  <key id="Tart_Grapes" value="Ei Taart"/>
+  <key id="friendcare" value="{0} werd jouw fan"/>
+  <key id="nearby" value="Nabij"/>
+  <key id="comingsoon" value="Deze functie is niet geactiveerd, even geduld!"/>
+  <key id="headImgSrc" value="Upload Profielfoto's"/>
+  <key id="takePhotoTip" value="Camera"/>
+  <key id="choosePhotoTip" value="Album"/>
+  <key id="delete" value="Verwijderen"/>
+  <key id="setAsHeadImg" value="Als profielfoto instellen"/>
+  <key id="infoTitle" value="Persoonlijke Informatie"/>
+  <key id="cancelfollow" value="Ontvolgen"/>
+  <key id="pintutitle1" value="Vaardigheid"/>
+  <key id="pintutitle2" value="Dier Info"/>
+  <key id="pintutitle3" value="Naam"/>
+  <key id="pintutitle4" value="Zeldzaamheid"/>
+  <key id="pintutitle5" value="Sterbeoordeling"/>
+  <key id="pintubook1" value="Weet je zeker dat je deze sectie wilt activeren voor {0} Diamanten?"/>
+  <key id="pintubook2" value="Weet je zeker dat je {0} Diamanten wilt uitgeven voor dit dier: {1}?"/>
+  <key id="pintubook3" value="Tik, spendeer Gouden Munten om te verplaatsen"/>
+  <key id="pintuinfo1" value="Tik, Diamanten spenderen om te activeren?"/>
+  <key id="allFriends" value="Alle Vrienden"/>
+  <key id="mutualConcern" value="Wederzijds Volgen"/>
+  <key id="myAttention" value="Fans"/>
+  <key id="farm_info" value="Overzicht"/>
+  <key id="allFriends" value="Alle Vrienden"/>
+  <key id="mutualConcern" value="Wederzijds Volgen"/>
+  <key id="GemsConfirm1" value="Weet je zeker dat je {0} Diamanten wilt uitgeven?"/>
+  <key id="GemsConfirm2" value="Tips"/>
+  <key id="Animal_house_tip" value="Hallo, beste vrienden. Kijk! Het is interessanter dan ooit!"/>
+  <key id="Animal_house_tip1" value="1. Dat dik boek bevat de Dierenkaarten;"/>
+  <key id="Animal_house_tip2" value="2. Nieuwe dieren brengen je automatisch de overeenkomstige trofeeën. Hoe meer soorten je hebt, hoe mooier de trofeeën zullen zijn;"/>
+  <key id="Animal_house_tip3" value="3. Hoe beter de gekoppelde dieren zijn, hoe beter hun kindjes zullen zijn;"/>
+  <key id="Animal_house_tip4" value="4. Dieren worden vuil. Vergeet ze dus niet te wassen. Klik op de grote vijver en de dieren zullen zichzelf wassen; Merk op dat dieren niet kunnen gekoppeld worden wanneer ze vuil zijn;"/>
+  <key id="Animal_house_tip5" value="5. Plaats het geselecteerde dier in de Liefdestuin. Het kan gebruikt worden door je vrienden en laat je Ervaring en Charme toenemen. Sommige dieren zullen zelf naar de Liefdestuin gaan! Na 5 keer gebruikt te worden in de tuin worden de dieren vuil. Vergeet niet om ze een goed bad te geven;"/>
+  <key id="Animal_house_tip6" value="6. Klik op het glamoureuze hek om het in en uit te schakelen. Wanneer het hek open is, zullen de dieren naar buiten gaan om te spelen;"/>
+  <key id="Animal_house_tip7" value="7. Net buiten de ingang van het Dierenpark is er een &quot;Samenkomst Bel&quot;. Klik erop om het te luiden en de dieren zullen terugkomen naar hun baasje."/>
+  <key id="Animal_house_tip8" value="8. Gebouwen in het Dierenpark kunnen momenteel niet verplaatst worden. Onze excuses voor het ongemak."/>
+  <key id="Animal_mating_confirm1" value="Hun dier is vuil. Wil je 5 Diamanten uitgeven om het te wassen en dan te koppelen?"/>
+  <key id="Animal_mating_confirm2" value="Je dier is vuil. Was het voor de koppeling."/>
+  <key id="Animal_mating_button1" value="Ga naar zijn huis"/>
+  <key id="Animal_mating_name" value="Mijn boerderij"/>
+  <key id="Animal_mating_tip1" value="1. Na de koppeling van je dier wordt de Zorgwaarde verwijderd."/>
+  <key id="Animal_mating_tip2" value="2. Je kunt Diamanten uitgeven om het dier van je vrienden te wassen als het vuil is of je kunt je vrienden vragen om aan te melden bij het spel voor een gratis wasbeurt."/>
+  <key id="Animal_mating_tip3" value="3. Was je dieren als ze vuil zijn voor de koppeling."/>
+  <key id="Animal_mating_tip4" value="4. Wanneer je dier wordt gekoppeld met het dier van je vriend, zal het even gaan spelen bij je vriend."/>
+  <key id="Animal_house_buy" value="Spendeer {0} Diamanten en ontvang deze mooie decoratie"/>
+  <key id="Animal_house_animal_tip" value="Ik ben {1} van {0}, dubbelklik op mij om naar mijn boerderij te gaan en te spelen!"/>
+  <key id="Animal_house_swiming" value="Sorry, er kunnen enkel 10 dieren tegelijkertijd onder de douche"/>
+  <key id="mating_error_tip" value="Ei ole voimassa paritteluun el?imi? tai el?in, joka ei kasva kylvyn tai trampoliini."/>
+  <key id="noOneLeaveMsgTip" value="Nog geen bericht..."/>
+  <key id="delConfirmTip" value="Weet je zeker dat je dit bericht wilt verwijderen?"/>
+  <key id="privateSend" value="Zend Privébericht"/>
+  <key id="whisper" value="Fluister"/>
+  <key id="pintu001" value="Voltooidheid"/>
+  <key id="Animal_sell_error" value="Animals can not now sell (bathing, mating, playing trampoline)"/>
+  <key id="resourceNotEnoughIN" value="Nog {0} Gouden Munten nodig! Je kunt Diamanten inruilen voor meer bronnen."/>
+  <key id="OpenPosition" value="Open GPS"/>
+  <key id="ClosePosition" value="Sluit GPS"/>
+  <key id="Seek" value="Zoeken..."/>
+  <key id="mailbox_ignore" value="Negeren"/>
+  <key id="shareSend" value="Gedeeld!"/>
+  <key id="pintutext004" value="Elke verplaatsing kost {0} Goudstukken"/>
+  <key id="cashconfirm3" value="Tik opnieuw om te bevestigen"/>
+  <key id="cashconfirm2" value="Dubbeltik om te bevestigen"/>
+  <key id="cashconfirm1" value="Gebruik Diamanten om te bevestigen"/>
+  <key id="FootballStatue" value="Voetbal Standbeeld"/>
+  <key id="FootballPigs" value="Voetbal Varken"/>
+  <key id="FootballField" value="Voetbal Veld"/>
+  <key id="World_Cup_Guide_1" value="Heb je een verwaarloosd gevoel tijdens de Wereldbeker?"/>
+  <key id="World_Cup_Guide_2" value="Jij bent de scheidsrechter nu. Stuur alle spelers weg zodat ze geen Wereldbeker meer hebben om naar te kijken!"/>
+  <key id="World_Cup_Guide_3" value="De voetbalgekte kan beginnen..."/>
+  <key id="Red_Carded_Title" value="Wegsturen"/>
+  <key id="Red_carded_Text" value="Iedereen negeert je tijdens de voetbalwedstrijd? Stuur de spelers dan weg, aha!"/>
+  <key id="Tick_Out" value="Weggestuurd"/>
+  <key id="World_Cup_Activity_Help_Text1" value="Rode Kaart: Gebruikt om spelers weg te sturen. Je hebt een kans om het te verkrijgen bij het oogsten van gewassen."/>
+  <key id="World_Cup_Activity_Help_Text2" value="Speler: Kan rode kaarten ontvangen. Je kunt telkens een beloning ontvangen wanneer je 8 spelers kunt wegsturen."/>
+  <key id="World_Cup_Activity_Help_Text3" value="Beloningen: 4 types van beloningen om uit te kiezen"/>
+  <key id="Fuleco" value="Broeder Fortuin"/>
+  <key id="Week_CharmRank_Title" value="Wekelijkse Charme Ranglijst"/>
+  <key id="CharmRank_Title" value="Totale Charme Ranglijst"/>
+  <key id="Week_Charm" value="Wekelijkse Charme"/>
+  <key id="Last_WeekChampion_Reward_Text" value="Beloningen voor Kampioen van vorige week {0}: {1}!"/>
+  <key id="Balance_Time" value="Accounts worden in evenwicht gebracht binnen {0} dagen"/>
+  <key id="World_Cup" value="2014FIFA WORLD CUP"/>
+  <key id="con_gift0" value="Zend cadeau"/>
+  <key id="con_gift1" value="Kies cadeau"/>
+  <key id="con_gift2" value="Boutique"/>
+  <key id="con_gift3" value="Zend dit cadeau en ontvang {0}"/>
+  <key id="con_gift4" value="Een {0} voor jou. Hopelijk vind je het leuk!"/>
+  <key id="con_gift5" value="Verzonden!"/>
+  <key id="con_gift6" value="Het cadeau werd verzonden naar de mailbox van je vriend."/>
+  <key id="con_gift7" value="{0} zond je een cadeau"/>
+  <key id="SpeBirdNest" value="Happy Nest"/>
+  <key id="SpeBirdNest_desc" value="De Vogelfamilie"/>
+  <key id="SpeFireWorks" value="Romantisch Vuurwerk"/>
+  <key id="SpeFireWorks_desc" value="Decoratieve Lucht"/>
+  <key id="infotip1" value="Huidige Charme {0}"/>
+  <key id="infotip2" value="Help je vrienden en koppel de dieren om de Charme te verhogen"/>
+  <key id="infotip3" value="Ervaring Level: {0}"/>
+  <key id="infotip4" value="{0} nodig om te upgraden naar het volgende level"/>
+  <key id="infotip5" value="Bouw nieuwe gebouwen en voltooi bestellingen om de Ervaring te verhogen"/>
+  <key id="reward_hint" value="TOP100 in de Wekelijkse Globale Ranglijst krijgt:"/>
+  <key id="reward_rank" value="Nr.{0}: "/>
+  <key id="unNeartip" value="Geen spelers nabij"/>
+  <key id="unlikeTip" value="Je volgt hem/haar niet"/>
+  <key id="cannotSendNullContext" value="Bericht kan niet leeg zijn"/>
+  <key id="genderchoose" value="Sex selectie"/>
+  <key id="wsNotConstructed" value="{0} is niet voltooid"/>
+  <key id="wsNeedConstruct" value="Voltooi eerst {0}"/>
+  <key id="wsNotUnlocked" value="{0} is nog steeds vergrendeld"/>
+  <key id="exceedTip" value="Maximum {0} tekens om in te voeren"/>
+  <key id="get_pre_reward" value="Je moet de vorige beloning verkrijgen"/>
+  <key id="HipHopHorse_info" value="Hou je van rock of hip-hop? Dit paard wel! Het gaat nergens heen zonder koptelefoon!"/>
+  <key id="GypsysHorse_info" value="Roze lichaam en lange manen zien er sierlijk en mooi uit."/>
+  <key id="Hanoverian_info" value="Robuust, donkerbruin wezen."/>
+  <key id="SnowHorse_info" value="Een met witte bloemblaadjes versierd lichaam, ze ziet eruit als een fee in de sneeuw."/>
+  <key id="Shadowfax_info" value="Zwarte en witte strepen? Dit moet een zebra zijn!"/>
+  <key id="Stallion_info" value="Deze pure witte kerel moet de Droomprins hemzelf zijn!"/>
+  <key id="RainbowHorse_info" value="Blauw lichaam, zo fantastisch, de manen en de staart zijn zoals de regenboog, zeer mooi."/>
+  <key id="Whitealpaca_info" value="Dit witte lichaam, dwaze uitziende kerel is gek op het kauwen van gras..."/>
+  <key id="Brownalpaca_info" value="Grote ogen, rode wangen, staart als een lolly ... en een wortelneus!"/>
+  <key id="Blackalpaca_info" value="Deze is zo romantisch! Knap kapsel en een roos in zijn mond!"/>
+  <key id="Modernalpaca_info" value="Opvallend gekleurd, speciale kerel met hoed en pijp."/>
+  <key id="Gentlemanalpaca_info" value="Heb je de regenboogsjaal al gezien? Alpaca heeft er een, evenals regenboogsokken en -staart!"/>
+  <key id="Colorfulalpaca_info" value="Een zeer verleidelijke suikerspinkleur, met een paar kleine vleugels op de rug en een engelhalo boven het hoofd."/>
+  <key id="Mickeyalpaca_info" value="Als je van Disney houdt, vind je Mickey Mouse vast ook leuk! Zijn grote oren en ronde neus zien er zo ondeugend uit!"/>
+  <key id="Barbiealpaca_info" value="Schattige Barbie-prinses draagt een kroon. Haar grote glanzende ogen zijn zo mooi als haar bloemrijke staart."/>
+  <key id="Clownalpaca_info" value="Charmante clownhoed, rode neus en leuke kleding zullen jou zeker opvrolijken!"/>
+  <key id="Beach_chair" value="Strandstoel"/>
+  <key id="The_water_slides" value="Waterglijbaan"/>
+  <key id="Building_the_manor" value="Bouw een Villa"/>
+  <key id="Building_the_manor_tip" value="Wil je {0} Diamanten besteden om deze decoratie te bouwen?"/>
+  <key id="The_statue_info1" value="Verkrijg 4 types om Standbeeld te ontgrendelen"/>
+  <key id="The_statue_info2" value="Verkrijg 8 types om Standbeeld te ontgrendelen"/>
+  <key id="YellowPig_info" value="Rond, geel lichaam en roze wangen."/>
+  <key id="BlackPig_info" value="Donkere huid, dikke wenkbrauwen, delicate oorbellen - deze kerel heeft een unieke stijl."/>
+  <key id="MixPig_info" value="Zijn wapen is tanden, de kroon symboliseert zijn status. Vaak gooit hij het ondeugend weg."/>
+  <key id="ModernPig_info" value="Hij is bekend om zijn krullend haar. Kijk maar! Het is zo lang dat het zijn ogen bedekt!"/>
+  <key id="GentlemanPig_info" value="&quot;Ik ben een soldaat!&quot; Maar zelfs een militaire hoed en een kogelvrij vest kan zijn schattigheid niet verbergen. "/>
+  <key id="HuaPig_info" value="Zo'n schattig en mooi gezicht! Deze schat is altijd op zoek naar unieke decoraties."/>
+  <key id="WanDouPig_info" value="Vreemd! Deze groene jongen in een werkershoed heeft zo'n gekke uitdrukking op zijn gezicht!"/>
+  <key id="AnglePig_info" value="Ze is een mooi meisje met kleine vleugels die haar laten vliegen!"/>
+  <key id="SuperPig_info" value="Gekleed in de cape van Superman, hij is de kampioen van rechtvaardigheid en verdediger van de wereldvrede."/>
+  <key id="BalletPig_info" value="Ik kan niet geloven dat ze ballet kan! Haar kanten rok is zo schattig en ze draagt de hoofdtooi van een kleine prinses."/>
+  <key id="FootballPigs_info" value="Deze knappe speler met krullen heeft veel techniek en weet hoe ballen te jongleren!"/>
+  <key id="WhiteRabbit_info" value="Een klein Wit Konijn met pluchen oren. Zijn rode ogen zijn zo lief!"/>
+  <key id="GrayRabbit_info" value="Wie zei dat Assepoester niet mooi was? Kijk naar ons mooi Assepoester konijn!"/>
+  <key id="AngoraRabbit_info" value="De ogen zijn volledig verborgen achter lang haar."/>
+  <key id="BlackRabbit_info" value="Zo'n schattig lichaam, net als een kostbare parel."/>
+  <key id="PandaRabbit_info" value="Ziet eruit als een panda, met zo'n speciale vacht. De ogen zijn zo helder!"/>
+  <key id="ChuiErRabbit_info" value="Grote hangende oren en korte ronde staart zijn onbeschrijfelijk schattig!"/>
+  <key id="BaGeRabbit_info" value="Roger Rabbit en Bugs Bunny moeten familie zijn - ze lijken zo op elkaar!"/>
+  <key id="MiniRabbit_info" value="Deze leuke en ondeugende kerel draagt ongewone kleren! Kijk, zijn oren zijn samengebonden!"/>
+  <key id="TigerRabbit_info" value="Is dat een tijger of een konijn? Deze leuke jongen draagt gewoon een tijgervel."/>
+  <key id="BloodBMW_info" value="Dit krachtige paard met een witte vlek op zijn voorhoofd is een snelle loper."/>
+  <key id="Barbiealpaca" value="Alpaca Barbie"/>
+  <key id="Rockalpaca" value="Alpaca Elvis"/>
+  <key id="Clownalpaca" value="Alpaca Clown"/>
+  <key id="helpTip" value="Je locatiediensten zijn uitgeschakeld: Zorg ervoor dat je de locatiediensten inschakelt op je telefoon bij [Instellingen]-&gt;[Persoonlijk]-&gt;[Locatiediensten] en geef &quot;Happy Farm&quot; toestemming om de locatiediensten te gebruiken."/>
+  <key id="MagicScarecrowW" value="Magische Vogelverschrikker (Man)"/>
+  <key id="MagicScarecrowM" value="Magische Vogelverschrikker (Vrouw)"/>
+  <key id="DealsSend" value="Super Deal"/>
+  <key id="DealsSendTest" value="Koop het super cadeaupakket om Alpaca Droompje te ontvangen"/>
+  <key id="DealsSendTips" value="Vergeet je Alpaca Droompje niet op te halen na de aankoop!"/>
+  <key id="had_send_msg" value="Werd naar zijn prikbord verstuurd"/>
+  <key id="last_week" value="Vorige week"/>
+  <key id="current_week" value="Deze week"/>
+  <key id="newAddFriendSuccessMsg" value="Jij en je fans zijn Vrienden nu."/>
+  <key id="newAddCareSuccessMsg" value="Je bent zijn/haar fan geworden."/>
+  <key id="newFullFriendListMsg" value="Je kunt niet meer vrienden hebben. (maximum limiet is 50)"/>
+  <key id="boy" value="Jongen"/>
+  <key id="girl" value="Meisje"/>
+  <key id="allPeople" value="Alles"/>
+  <key id="football_popcorn" value="Voetbal Popcorn"/>
+  <key id="brazil_beer" value="Braziliaans Bier"/>
+  <key id="football_fan_head" value="Voetbal Hoed"/>
+  <key id="football_jersey" value="Voetbal Pak"/>
+  <key id="brazil_barbecue" value="Churrasco"/>
+  <key id="rio_fort_glory" value="Rio Ereburger"/>
+  <key id="hot_brazil_drink" value="Coole Samba Drank"/>
+  <key id="worldCup_cake" value="Wereldbeker Cake"/>
+  <key id="football_ball" value="Voetbal Ballon"/>
+  <key id="football_rail" value="Voetbal Pad"/>
+  <key id="color_football_lamp" value="Lieve Voetbal Lamp"/>
+  <key id="hot_brazil_flag" value="Wapperende Samba Vlag"/>
+  <key id="football_flower" value="Voetbal Bloem"/>
+  <key id="from_worldCup" value="Van de Wereldbeker"/>
+  <key id="fooball_baby_tip" value="Wat is het belangrijkste? Niet de Wereldbeker, maar eten en plezier maken!"/>
+  <key id="football_transfer" value="Lieve voetbal, draai!"/>
+  <key id="worldCup_2_hint" value="Voltooi de Wereldbeker Bestellingen om schattige voetballen te krijgen die je kunt inruilen voor geweldige items."/>
+  <key id="go_to_order" value="Bekijken"/>
+  <key id="server_error2" value="Verbinding Time-out. Probeer opnieuw."/>
+  <key id="server_error3" value="We proberen, maar het netwerk blijkt niet goed te werken."/>
+  <key id="workshopStar_0" value="Je kunt elke dag {0} vrienden om tandwielen vragen."/>
+  <key id="workshopStar_1" value="Je kunt elke dag tandwielen sturen naar {0} vrienden."/>
+  <key id="workshopStar_2" value="5% kans op een verdubbeling van de output van een werkstuk"/>
+  <key id="workshopStar_3" value="Gefeliciteerd, machine upgraden succes!"/>
+  <key id="workshopStar_4" value="Stuur Up {0} keer per dag verzoeken!"/>
+  <key id="gear" value="tandwiel"/>
+  <key id="pintu004" value="Speel opnieuw"/>
+  <key id="pintu005" value="Binnenkort"/>
+  <key id="pintu006" value="Beloning voor een succesvolle puzzel: {0}; weet je zeker dat je {1} Diamanten wilt uitgeven om opnieuw te starten?"/>
+  <key id="Flag_br" value="Vlag Brazilië"/>
+  <key id="Flag_mx" value="Vlag Mexico"/>
+  <key id="Flag_cl" value="Vlag Chili"/>
+  <key id="Flag_nl" value="Vlag Nederland"/>
+  <key id="Flag_co" value="Vlag Colombia"/>
+  <key id="Flag_gr" value="Vlag Griekenland"/>
+  <key id="Flag_uy" value="Vlag Uruguay"/>
+  <key id="Flag_cr" value="Vlag Costa Rica"/>
+  <key id="Flag_fr" value="Vlag Frankrijk"/>
+  <key id="Flag_ch" value="Vlag Zwitserland"/>
+  <key id="Flag_ng" value="Vlag Nigeria"/>
+  <key id="Flag_ar" value="Vlag Argentinië"/>
+  <key id="Flag_de" value="Vlag Duitsland"/>
+  <key id="Flag_dz" value="Vlag Algerije"/>
+  <key id="Flag_be" value="Vlag België"/>
+  <key id="Flag_en" value="Vlag VSA"/>
+  <key id="news_flag" value="Steun je favoriete team!"/>
+  <key id="workshopGearInfo" value="Hallo, we hebben het sterrensysteem van de machines bijgewerkt. Krijg nu sterren met Tandwielen! Vraag je vrienden om Tandwielen. Tandwielen verzenden is gratis."/>
+  <key id="Rockalpaca_info" value="Met Elvis als idool en rockmuziek als ziel is dansen op het ritme alles waarvoor hij leeft!"/>
+  <key id="Farmeralpaca_info" value="Met een strohoed en snor, is hij niet de meest ijverige van de Alpaca familie?"/>
+  <key id="limittip" value="Dagelijks zijn er enkel {0} van elk dier te koop gedurende {1} dagen. Wees snel!"/>
+  <key id="limittip1" value="Boeren zijn het mooiste ter wereld!"/>
+  <key id="limittip2" value="Laten we rocken met muziek!"/>
+  <key id="limitSoldOutIn" value="Uitverkocht"/>
+  <key id="diaoyuinfo1" value="Fishing will be available very soon, stay tuned!"/>
+  <key id="Decoration_Interaction_tip" value="Tip: Dit is een speeltuig voor dieren"/>
+  <key id="Corsair" value="Statek PiratÃ³w"/>
+  <key id="Sandpile" value="Zamek z Piasku"/>
+  <key id="Shakes" value="bujak"/>
+  <key id="Farmeralpaca" value="Alpaca Boer"/>
+  <key id="Colorfulalpaca" value="Alpaca Droompje"/>
+  <key id="sunLimitTip" value="The sun value limit is 100."/>
+  <key id="diaoyu1" value="Geweldig, je krijgt {0}!"/>
+  <key id="diaoyu2" value="Wat een geluk! Je hebt de kans om zeldzame {0} te kopen, mis het niet!"/>
+  <key id="diaoyu3" value="Vissen"/>
+  <key id="diaoyu4" value="Gefeliciteerd"/>
+  <key id="diaoyu5" value="Vishengel"/>
+  <key id="diaoyu_fish1" value="Snapper"/>
+  <key id="diaoyu_fish2" value="Kogelvis"/>
+  <key id="diaoyu_fish3" value="Zilvervis"/>
+  <key id="diaoyu_fish4" value="Elops"/>
+  <key id="diaoyu_fish5" value="Snapper Cinctus"/>
+  <key id="diaoyu_fish6" value="Meerval"/>
+  <key id="diaoyuinfo1" value="Vissen is binnenkort beschikbaar!"/>
+  <key id="Fish_library" value="Vis Opslag"/>
+  <key id="Red_lure" value="Rood Aas"/>
+  <key id="Green_lure" value="Groen Aas"/>
+  <key id="Blue_lure" value="Blauw Aas"/>
+  <key id="Yellow_lure" value="Geel Aas"/>
+  <key id="Purple_lure" value="Paars Aas"/>
+  <key id="Bait_machine" value="Aas Verwerker"/>
+  <key id="Pearl" value="Parel"/>
+  <key id="BarbedWire" value="Prikkeldraad"/>
+  <key id="Float" value="Dobber"/>
+  <key id="Rope" value="Draad"/>
+  <key id="Fisheries1" value="Ondiep Water"/>
+  <key id="Fisheries2" value="Riet Zone"/>
+  <key id="Fisheries3" value="Diep Water"/>
+  <key id="Fisheries4" value="Lotus Vijver"/>
+  <key id="Fisheriesinfo1" value="Ontgrendel Visvijver"/>
+  <key id="Fisheriesinfo2" value="Nieuwe charmante visjes wachten op je in de vijver."/>
+  <key id="diaoyunpcinfo1" value="Hoe vissen?"/>
+  <key id="diaoyu6" value="{0} is nodig voor deze bestelling. Je kunt het kopen met een paar diamanten"/>
+  <key id="diaoyuinfo3" value="Zbudowano Procesor Przynęty! Teraz zrób Czerwona Przynęta"/>
+  <key id="diaoyuinfo4" value="Super! Otrzymałeś Lucjan i wypełniłeś zlecenie ciężarówką!"/>
+  <key id="diaoyuinfo5" value="Potrzebujesz przynęty, by łowić. Zbuduj teraz Procesor Przynęty"/>
+  <key id="diaoyuinfo2" value="Gratulacje! Otrzymałeś Lucjan, by wypełnić nowe zlecenie potrzeba Kolorowa Ryba, idź prędko na ryby!"/>
+  <key id="rechagrgeNewInfo" value="Herlaad voor $4.99 en krijg 110 Diamanten!"/>
+  <key id="rechargeNewTitle" value="Herlaadkorting"/>
+  <key id="diaoyuifish_tip" value="Vissen in de visserij"/>
+  <key id="diaoyuifish_tip1" value="Gebruik om {0} te upgraden"/>
+  <key id="Pearl_tip" value="Gebruik om {0} te maken"/>
+  <key id="levelInfo_fishpond" value="Er zijn enkele waardevolle vissen. Vang ze en voltooi bestellingen om parels te krijgen"/>
+  <key id="levelInfo_fishpond1" value="Vissen moeten in het vishuis bewaard worden."/>
+  <key id="levelInfo_fishpond2" value="Vele vissen in het Album voor je collectie."/>
+  <key id="levelInfo_fishpond280001" value="Wissel hier voor aas"/>
+  <key id="diaoyu_fish3" value="Saffier Vis"/>
+  <key id="diaoyu_fish5" value="Kleur Vis"/>
+  <key id="diaoyu_fish6" value="Groen Grote Vis"/>
+  <key id="windguideinfo" value="De activiteit om diamanten naar vrienden te sturen zal eindigen na {0} dagen, maar daarna kun je nog cadeaus naar elkaar versturen!"/>
+  <key id="winnowertips" value="Vrienden versie van het spel te laag is, kunt u niet geven hun gaven, snelle vrienden bijgewerkt met de nieuwste versie ~"/>
+  <key id="windguide" value="Gefeliciteerd! Je hebt een nieuw gebouw - Windmolen! Hier kun je dagelijks gratis 3 cadeaus ontvangen! Decoreer je boerderij ermee!"/>
+  <key id="repaircont2" value="Er gaat iets fout met de windmolen. Verbind met Facebook om het te herstellen! Door de windmolen te upgraden, kun je dagelijks meer gratis cadeaus ontvangen!"/>
+  <key id="diano" value="Niet Opgehaalde Cadeaus Vandaag:"/>
+  <key id="giftedinfo" value="Opgehaalde Cadeaus Vandaag: {0}"/>
+  <key id="giftdetail" value="Cadeaus van Vandaag Komen van:"/>
+  <key id="inviteinfo" value="Hey! Ik ben een fantastisch spel aan het spelen - Happy Farm! Kom met me spelen! We kunnen elkaar gratis cadeaus versturen!"/>
+  <key id="UpInfo" value="Lv.{0} Windmolen kan je niet meer dan {1} cadeaus per dag schenken!"/>
+  <key id="UpInfo2" value="Upgrade de windmolen om tot {0} cadeaus per dag te ontvangen!"/>
+  <key id="FreeInfo" value="Opmerking: De activiteit om vrienden diamanten te sturen is afgelopen, maar nu kun je nog Tandwielen naar elkaar sturen! \nMeer prachtige cadeaus zijn onderweg!"/>
+  <key id="winnowerInfo2" value=" {0} dagen geleden voor het verzenden van uw gift is verlopen"/>
+  <key id="winnowerInfo3" value="Om een ​​geschenk dat je herinneren oh korting te sturen."/>
+  <key id="levelInfo_winnower" value="Grote windmolen kan een vriend geven een geschenk dat je ~"/>
+  <key id="Guard_Content" value="Geef me te eten, ik kan je boerderij beschermen en niemand zal van je stelen!"/>
+  <key id="Guard_Hint" value="Schud je apparaat. Ik zal beginnen zoeken naar de Schatkisten."/>
+  <key id="No_Steal_Hint" value="Woef! Het is niet beleefd dingen te nemen wanneer de baas niet thuis is!"/>
+  <key id="News_Guard_Hint" value="Akita presenteert je de verrassende nieuwe functie!"/>
+  <key id="Guarding_State" value="Ik ben nog steeds van dienst als bewaker. Ik zal rusten als de shift over is!"/>
+  <key id="mateHouse_Name" value="Liefdesboom"/>
+  <key id="mateHouse_Choose" value="Kies een dier"/>
+  <key id="mateHouse_dragAnimal" value="Sleep een dier naar de Liefdesboom om te koppelen"/>
+  <key id="mateHouse_Gain" value="Verkrijgen"/>
+  <key id="mateHouse_domate" value="Koppelen"/>
+  <key id="mateHouse_dospeedup" value="Antwoord komt binnenkort"/>
+  <key id="mateHouse_speeduptip" value="Wat soort {0} baby's zal je {0} produceren?"/>
+  <key id="mateHouse_nothanks" value="Verlaten"/>
+  <key id="mateHouse_productCount" value="Output"/>
+  <key id="mateHouse_one" value="Een"/>
+  <key id="mateHouse_two" value="Tweelingen"/>
+  <key id="mateHouse_petratehigh" value="Zeer Waarschijnlijk"/>
+  <key id="mateHouse_petratemiddle" value="Waarschijnlijk"/>
+  <key id="mateHouse_petratelow" value="Niet Waarschijnlijk"/>
+  <key id="mateHouse_petaddrate" value="Verhogen"/>
+  <key id="animaltype_pig" value="Varken"/>
+  <key id="animaltype_rabbit" value="Konijn"/>
+  <key id="animaltype_horse" value="Paard"/>
+  <key id="animaltype_alpaca" value="Alpaca"/>
+  <key id="animaltype_chick" value="kip"/>
+  <key id="holystone" value="Cupid's heart"/>
+  <key id="holystone_tip" value="The treasure box can get"/>
+  <key id="petAddTopError" value="The probability is very high."/>
+  <key id="Data_Loading_Desc" value="Data synchronization, Please Wait ..."/>
+  <key id="pintuinfo2" value="Bij 50% voltooidheid kun je de dierennaam zien."/>
+  <key id="pintuinfo3" value="Klik om te verplaatsen. Herstel 1 stap elke 45 minuten."/>
+  <key id="pintutips1" value="{0} Diamanten uitgeven om 1 stap te verplaatsen?"/>
+  <key id="pintubtn" value="Direct Ontvangen"/>
+  <key id="pintuname" value="Naam: ? Zichtbaar bij 50%"/>
+  <key id="pintuinfo4" value="Wanneer Vaardigheid 100% bereikt, kun je gratis een grijze sectie openen"/>
+  <key id="pintuwalk" value="Aantal verplaatsingen:"/>
+  <key id="gemsmachine" value="Bank zal producten aankopen met diamanten"/>
+  <key id="buyPet_action" value="Wissel Coupon in voor {0} katten of honden"/>
+  <key id="pintu002" value="Red het domme varkentje."/>
+  <key id="pintutips3" value="Red het verloren domme varkentje en ontvang het nieuwste diertje!"/>
+  <key id="newbox_9" value="Magische Doos"/>
+  <key id="newbox_10" value="Versla de ondeugende aap en win supercadeau's! Wees een geluksvogel!"/>
+  <key id="marketAdd" value="Adverteren"/>
+  <key id="newCircusBox" value="Dierenkist"/>
+  <key id="gotoLb" value="Bekijken"/>
+  <key id="Exchange1" value="Medaille I"/>
+  <key id="newbox_0" value="Kun je raden wat er in de dozen zit? Laten we wedden! Je kunt een grote verrassing vinden in de laatste doos! Als je me verslaat, is het van jou! Kom proberen."/>
+  <key id="newbox_1" value="Hmm, dappere collega! Luister nu even naar de regels: 1. Als je iets goed vindt, mag je het houden. 2. Maar als je een van onze apen vindt, dan is alles wat je vond voor mij!"/>
+  <key id="newbox_2" value="Oeps! Wat heb je pech. Nu zijn al je bezittingen van mij! Heb geen medelijden met jezelf! Yoehoe!"/>
+  <key id="newbox_3" value="Geweldig! Je hebt de volgende items:"/>
+  <key id="newbox_4" value="Open Nu"/>
+  <key id="newbox_5" value="Open Alles"/>
+  <key id="newbox_6" value="Neem huidige prijzen"/>
+  <key id="newbox_8" value="Houd 1 willekeurige prijs"/>
+  <key id="babyAni" value="Baby"/>
+  <key id="baby_intro" value="Voedsel en strelen nodig"/>
+  <key id="canmate_title" value="Het is opgegroeid!"/>
+  <key id="canmate_intro_" value="Door te koppelen krijg je nieuwe dieren!"/>
+  <key id="adultAni" value="Volwassen"/>
+  <key id="adult_intro" value="Koppelbaar"/>
+  <key id="seniorAni" value="Geavanceerd"/>
+  <key id="senior_intro" value="Beschikbaar"/>
+  <key id="canExchange_title" value="Je goede zorgen maken het een geavanceerd dier"/>
+  <key id="canExchange_intro" value="Het schijnt dat de oude baas van het Circus geavanceerde dieren wilt inruilen voor zeldzame dieren. Ga snel kijken!"/>
+  <key id="seniorAniTip" value="Geavanceerde {0}"/>
+  <key id="toSeniorTip" value="Voed {0} keer om te upgraden"/>
+  <key id="noSeniorTip" value="Je hebt geen geavanceerd dier"/>
+  <key id="aniHouseFullTip" value="De Dierenhut heeft de maximale capaciteit bereikt. Upgrade het voor het loslaten van de dieren!"/>
+  <key id="seniorHouseFullTip" value="De Loods heeft de maximale capaciteit bereikt. Upgrade het voor er dieren in op te slaan!"/>
+  <key id="seniorHouse" value="Loods"/>
+  <key id="deposit" value="Opslaan"/>
+  <key id="myEx" value="Mijn Ruil"/>
+  <key id="getExCoin" value="Verkrijg Ruilmunt"/>
+  <key id="mySeniorAni" value="Mijn Geavanceerd Dier"/>
+  <key id="mySeniorAni_des" value="Ontvang Ruilmunten door het verkopen van geavanceerde dieren."/>
+  <key id="exNewAni" value="Ruilen"/>
+  <key id="exNewAni_des" value="Ruilmunten kun je ruilen voor zeldzame dieren!"/>
+  <key id="noThisSeniorAni" value="Je hebt het geavanceerde dier niet!"/>
+  <key id="getInstant" value="Nu Verkrijgen"/>
+  <key id="exAniConfirmTip" value="Inwisselen van dit dier kost Ruilmunten. Toch doorgaan?"/>
+  <key id="aniSellConfirmTip" value="Dit is een zeldzaam dier. Weet je zeker dat je het wilt verkopen?"/>
+  <key id="cannotBuyTip" value="Het dier staat geen directe aankopen!"/>
+  <key id="ScoutPig" value="Scouts Varken"/>
+  <key id="ScoutPig_info" value="Gezond biggetje dat van wilde avonturen en watersport houdt."/>
+  <key id="NativePig_info" value="Wonderlijk biggetje met zeer gevoelige zintuigen van Zicht en Geur."/>
+  <key id="LionsPig" value="Simba Varken"/>
+  <key id="LionsPig_info" value="De dappere koning die de uitdagingen van het leven, de dood, liefde en verantwoordelijkheid overwint."/>
+  <key id="PunkPig" value="Punk Varken"/>
+  <key id="PunkPig_info" value="Er schuilt een zuiver hart onder de opstandige onhandelbare verschijning."/>
+  <key id="RaccoonsPig" value="Wasbeer Varken"/>
+  <key id="RaccoonsPig_info" value="Biggetje met een mooie vacht dat houdt van netjes zijn."/>
+  <key id="ZombiePig" value="Zombie Varken"/>
+  <key id="ZombiePig_info" value="Een oud en mysterieus biggetje uit China."/>
+  <key id="CowsPig" value="Zuivel Varken"/>
+  <key id="CowsPig_info" value="Het kan geen melk produceren, maar het geeft een zoeter gevoel dan melk."/>
+  <key id="HalloweenPig" value="Halloween Varken"/>
+  <key id="HalloweenPig_info" value="Aanhoudend biggetje dat ​​altijd een kostuum draagt vanwege de liefde voor Halloween."/>
+  <key id="ExNewAniNew" value="Inwisselfunctie is ontgrendeld. Het nieuwe Circus wacht op jou!"/>
+  <key id="openfishtitle" value="Open Visvijver"/>
+  <key id="openfishinfo1" value="Verzamel de volgende items om de visserij te herstellen! Laten we samen vissen!"/>
+  <key id="getfish" value="Geweldig, je krijgt een {0} pond {1}!"/>
+  <key id="fishing" value="Doorgaan"/>
+  <key id="errorfish" value="Jammer. Een {0} pond {1} is ontsnapt! Probeer opnieuw met {2}% kans!"/>
+  <key id="againfish" value="Probeer Opnieuw"/>
+  <key id="errorfish2" value="Jammer! De sluwe vis is ontsnapt."/>
+  <key id="fishorder" value="Van Vishandelaar"/>
+  <key id="FishingZone" value="Visgebied:{0}"/>
+  <key id="fishRewarded" value="Ontvang beloningen:{0}"/>
+  <key id="HighestRecord" value="Hoogste Record: {0} pond"/>
+  <key id="WeightChart" value="Gewicht Ranglijst"/>
+  <key id="diaoyuinfo11" value="Laten we ons voorbereiden!"/>
+  <key id="openfishfinish" value="Visserij is voltooid! Ga nu vissen!"/>
+  <key id="diaoyuinfo7" value="Klik op de visvijver en begin te vissen"/>
+  <key id="Boss_lure" value="Koning Aas"/>
+  <key id="Boss_fish1" value="Ondiep Water Vis Koning"/>
+  <key id="Boss_fish2" value="Riet Vis Koning"/>
+  <key id="Boss_fish3" value="Diep Water Vis Koning"/>
+  <key id="Boss_fish4" value="Lotus Vis Koning"/>
+  <key id="lbsfish" value="{0}pond"/>
+  <key id="achievement32" value="Vis Meester"/>
+  <key id="fish_action" value="Vang {0} vissen in totaal met aas"/>
+  <key id="achievement33" value="Grote Vis Terminator"/>
+  <key id="updateFishWeight_action" value="Vang een {0} pond vis"/>
+  <key id="achievement34" value="Visserskade"/>
+  <key id="expfish_action" value="Vergroot Visgebied {0} keer"/>
+  <key id="achievement35" value="Beste Visser"/>
+  <key id="updateFishDay_action" value="Vis voor {0} dagen in totaal"/>
+  <key id="achievement36" value="Boss Terminator"/>
+  <key id="updateBossFish_action" value="Vang {0} Boss Vissen met Aas"/>
+  <key id="sorry" value="Helaas!"/>
+  <key id="opennewfish" value="Nieuwste visgebied wordt snel geopend"/>
+  <key id="oldmantips1" value="Wanneer de dobber hevig beweegt op het water is het tijd om de hengel op te trekken"/>
+  <key id="oldmantips2" value="Hoe later je de hengel terugtrekt, hoe zwaarder de vis zal zijn!"/>
+  <key id="oldmantips3" value="Viskansen zijn beperkt, kom vaak eens kijken"/>
+  <key id="oldmantips4" value="Hoeveel Vis Koningen heb jij?"/>
+  <key id="oldmantips5" value="Iemand heeft een 50 pond vis gevangen!"/>
+  <key id="diaoyu_fishing3" value="Visloods is vol. Upgrade je Visloods nu!"/>
+  <key id="aniExTip" value="Geavanceerd Dier\nEens {0} keer gevoed, zullen dieren upgraden naar Geavanceerde Dieren.\nLoods\nTik op &quot;Opslaan&quot; om het Geavanceerde Dier in de Loods op te slaan.\nGeavanceerde Dieren opgeslagen in de Loods nemen geen plaats van de Dierenhut in."/>
+  <key id="NativePig" value="Rood Varken"/>
+  <key id="alreadySatisfied" value="Huidige voorwaarden is voldaan"/>
+  <key id="NoChart" value="Niet in lijst"/>
+  <key id="fishMachine" value="Vis Verwerker"/>
+  <key id="makeNumKey" value="Produceer {0}"/>
+  <key id="make" value="Produceer"/>
+  <key id="CannedFish" value="Vis in Blik"/>
+  <key id="Sashimi" value="Visvlees"/>
+  <key id="fishMachineNum" value="De productiecapaciteit van Vis Verwerker heeft plafond bereikt"/>
+  <key id="fishMachineLess" value="Geen vis beschikbaar, ga vissen!"/>
+  <key id="BarbecueFish" value="Geroosterde Vis"/>
+  <key id="FriedFish" value="Vis Steak"/>
+  <key id="FishboneFishbone" value="Visgraat Ketting"/>
+  <key id="FishSoup" value="Vis Soep"/>
+  <key id="FishPlatter" value="Vis Schotel"/>
+  <key id="FishboneBracelet" value="Visgraat Armband"/>
+  <key id="ChangeFishRodTips5" value="Tik op mij om de Vishengel te veranderen!"/>
+  <key id="ChangeFishRodTips6" value="1 kans meer om {0} te gebruiken"/>
+  <key id="ChangeFishRodTitle" value="Vervang de hengel"/>
+  <key id="FishingLine" value="Vis Lijn"/>
+  <key id="Reel" value="Klos"/>
+  <key id="fish_line_Tips" value="Verbeter de succesgraad van visvangst:"/>
+  <key id="fish_rod_Tips" value="Verhoog het gewicht van gevangen vis:"/>
+  <key id="fish_reel_Tips" value="Verhoog de vistijd:"/>
+  <key id="ChangeFishRodTips4" value="Bruikbaar Tijden:"/>
+  <key id="FishingLine1" value="Gevlochten Lijn"/>
+  <key id="FishingLine2" value="Koolstof Lijn"/>
+  <key id="FishingLine3" value="Synthetische Lijn"/>
+  <key id="FishingLine4" value="Nylon Lijn"/>
+  <key id="FishingLine5" value="Stalen Draad"/>
+  <key id="FishingLine6" value="Keramische Lijn"/>
+  <key id="Reel1" value="Gewone Klos"/>
+  <key id="Reel2" value="EVA Milieubewuste Klos"/>
+  <key id="Reel3" value="Tinnen Klos"/>
+  <key id="Reel4" value="Stalen Trommel Wiel"/>
+  <key id="Reel5" value="Vol Metalen Trommel Wiel"/>
+  <key id="Reel6" value="Lichtmetalen Trommel Wiel"/>
+  <key id="FishingRod1" value="Bamboe Hengel"/>
+  <key id="FishingRod2" value="Glazen Hengel"/>
+  <key id="FishingRod3" value="Koolstof Hengel"/>
+  <key id="FishingRod4" value="Vezel Hengel"/>
+  <key id="FishingRod5" value="Nano Hengel"/>
+  <key id="FishingRod6" value="Titanium Hengel"/>
+  <key id="SaleInfo" value="Een superkorting! Enkel 1 aankoopkans voor elke speler!"/>
+  <key id="TotalConsumerTitle" value="Landbouwuitgaven seizoen"/>
+  <key id="TotalConsumerTime" value="Countdown:"/>
+  <key id="TotalConsumerDesc1" value="In de gelukkige consument, terwijl er gratis geschenken te krijgen, oh!"/>
+  <key id="TotalConsumerDesc2" value="Consument {0} Diamond award"/>
+  <key id="setting_push" value="Prompt Toon"/>
+  <key id="setting_more" value="Meer"/>
+  <key id="setting_Advanced" value="GEAVANCEERDE INSTELLINGEN"/>
+  <key id="setting_push1" value="MELDINGEN OVER BOERDERIJ:"/>
+  <key id="setting_push1_1" value="Meldingen over gewassen"/>
+  <key id="setting_push1_2" value="Meldingen over dieren"/>
+  <key id="setting_push1_3" value="Meldingen over marktkraam"/>
+  <key id="setting_push1_4" value="Meldingen over machines"/>
+  <key id="setting_push1_5" value="Meldingen over treinbestelling"/>
+  <key id="setting_push1_6" value="Meldingen over events"/>
+  <key id="setting_push1_7" value="Meldingen over meldingen van Tom"/>
+  <key id="setting_push1_8" value="Meldingen over vrienden"/>
+  <key id="setting_push1_9" value="Meldingen over circus"/>
+  <key id="setting_push1_10" value="Meldingen over andere"/>
+  <key id="setting_push2" value="MELDINGEN OVER VISPLEK:"/>
+  <key id="setting_push2_1" value="Meldingen over Vissen met kunstaas"/>
+  <key id="setting_pushdesc2_1" value="Je kunt nu in je vijver vissen!"/>
+  <key id="setting_pushdesc2_2" value="Iemand heeft je record verbroken! Kijk wie het was!"/>
+  <key id="Cactus" value="Cactus"/>
+  <key id="Hammocks" value="Hangmat"/>
+  <key id="Stove" value="Fornuis"/>
+  <key id="Clothesline" value="Waslijn"/>
+  <key id="StoneRoad" value="Steenweg"/>
+  <key id="CactusJelly" value="Cactus Jelly"/>
+  <key id="CactusWine" value="Cactus Wijn"/>
+  <key id="CactusJuice" value="Cactus Sap"/>
+  <key id="ChocolateCactus" value="Chocolade Cactus"/>
+  <key id="Rice" value="Rijst"/>
+  <key id="ProcessorMaker" value="Bont Verwerker"/>
+  <key id="TrainInfo" value="Voor het welzijn van de meerderheid van de spelers, zijn de regels van het ontvangen van beloningen bij de Trein Ranglijst onlangs geoptimaliseerd. Spelers die hun beloningen nog niet hebben opgehaald, worden verzocht om de huidige beloningen zo snel mogelijk op te halen."/>
+  <key id="TrainInfo_1" value="1. Beloningen voor de Globale Ranglijst werden toegevoegd tot de eerste 1000 spelers."/>
+  <key id="TrainInfo_2" value="2. Deelnamebeloning voor Globale Ranglijst geannuleerd."/>
+  <key id="TrainInfo_3" value="3. Specifieke beloning als volgt:"/>
+  <key id="TrainInfo_4" value="Plaats {0}: {1} Diamanten"/>
+  <key id="setting_tipsIOS" value="Om notificaties te ontvangen, ga naar Setup->Notificatie Centrum en schakel Happy Farm in"/>
+  <key id="setting_tipsAndroid" value="Om notificaties voor Android Versie 2.5.9 en hoger te ontvangen, moet je deze functie inschakelen: Setup->Applicaties->Happy Farm->Notificaties Weergeven"/>
+  <key id="Sunflower" value="Zonnebloem"/>
+  <key id="SunflowerBiscuits" value="Zonnebloem Koekjes"/>
+  <key id="SunflowerPerfume" value="Zonnebloem Parfum"/>
+  <key id="SunflowerOil" value="Zonnebloem Olie"/>
+  <key id="_forgetinfoLb_Text" value="Gefeliciteerd! Je wint de Laatste Beloning voor Opeenvolgend Aanmelden!"/>
+  <key id="Fans_title" value="Fan Kamp"/>
+  <key id="Fans_desc" value="Controleer de laatste event-update:"/>
+  <key id="Newcomers_title" value="Helpt je groeien"/>
+  <key id="Newcomers_desc" value="Tijdens het event kunnen spelers beloningen ophalen bij Lv.{0}, {1} en {2}!"/>
+  <key id="Newcomers_packs" value="Lv.{0} Cadeaupakket"/>
+  <key id="Treasure_title" value="Schattenjacht met Vrienden"/>
+  <key id="Treasure_info1" value="{0} nodigt je uit voor een schattenjacht!"/>
+  <key id="Treasure_btn2" value="Akkoord"/>
+  <key id="Treasure_info2" value="{0} nodigt je uit voor een schattenjacht! Wil je dat?"/>
+  <key id="Treasure_desc2" value="Voltooi de bestelling om de Schatkaart te ontvangen!"/>
+  <key id="Treasure_btn3" value="Start de Jacht"/>
+  <key id="Treasure_reconfirmed2" value="Onvoldoende bronnen om de bestelling te voltooien? Gebruik Diamanten om het onmiddellijk te voltooien!"/>
+  <key id="Treasure_reconfirmed3" value="Bij het wijzigen van de vriend zal je bestelling berekening verwijderd worden, doorgaan?"/>
+  <key id="Treasure_tips1" value="Nodig {0}"/>
+  <key id="Treasure_details1" value="Voltooi bestellingen om schatkaartstukken te ontvangen"/>
+  <key id="Treasure_details2" value="Verkrijg een volledige schatkaart om schatkistbeloningen te ontvangen"/>
+  <key id="Treasure_details3" value="Nodig vrienden uit om samen schatten te zoeken"/>
+  <key id="Treasure_details4" value="Nodig succesvol vrienden uit en ontvang extra beloningen"/>
+  <key id="Treasure_haveFriends" value="Deze vriend zoekt al naar schatten met iemand! Zoek iemand anders!"/>
+  <key id="Treasure_NoFriends" value="Als er geen geschikte vrienden zijn, kun je zelf op schattenjacht. Misschien kom je onderweg vrienden tegen!"/>
+  <key id="WeekPaiHang" value="1, de toegenomen mondiale ranglijst week train klassement.\n2, door de week, een totaal van trein bestellingen integrale wereldwijde ranking van de top 1000 ranglijst kunnen beloningen ontvangen.\n3, in de lijst week, vult u een tweede trein bestellingen, kunt u wekelijkse chart deelname prijs in ontvangst vijf boren.\n4, week die eindigde op de lijst deze week, en beginnen met de uitgifte van beloning punten geleegd.\n5, een award niet een week tijd, dat deze week, vorige week gaf een beloning, en zo de cyclus.\n6, de top duizend prijzen werden als volgt:\n de eerste: 100 Diamond \n Hoofdstuk 2: 80 diamond \n artikel 3: 60 diamond \n Hoofdstuk 4-6: 50 diamond \n 7-18 10: 40 diamond \n Sectie 11-50: 30 diamond \n Sectie 51-100: 20 diamond \n Sectie 101-1000 Naam: 10 diamanten"/>
+  <key id="had_invite_friend" value="De schattenjacht is begonnen. De uitnodiging van deze vriend kan niet meer worden aanvaard!"/>
+  <key id="Fans_desc2" value="Krijg gratis een cadeaucode:"/>
+  <key id="Scallop" value="Jacobsschelp"/>
+  <key id="Clams" value="Schelpdier"/>
+  <key id="Bangzhu" value="Mossel Parels"/>
+  <key id="Tortoise" value="Schildpad"/>
+  <key id="Crayfish" value="Kreeft"/>
+  <key id="Crab" value="Krab"/>
+  <key id="SpicyLobster" value="Pikante Kreeft"/>
+  <key id="SteamedCrabs" value="Gestoomde Krabben"/>
+  <key id="SteamingClams" value="Gestoomde eieren met schelpdieren"/>
+  <key id="SteamedScallops" value="Gestoomde Jacobsschelp"/>
+  <key id="TurtleSoup" value="Schildpad Soep"/>
+  <key id="PearlNecklace" value="Parel Ketting"/>
+  <key id="LittleNets" value="Kleine Visnetten"/>
+  <key id="OrdinaryNets" value="Normale Visnetten"/>
+  <key id="LuxuryNets" value="Luxe Visnetten"/>
+  <key id="NetProcessingMachine" value="Visnet Machine"/>
+  <key id="SeafoodProcessingMachines" value="Zeevrucht Verwerker"/>
+  <key id="CatchOn" value="Geweldig, je ving:"/>
+  <key id="WaitTime" value="Wachttijd:"/>
+  <key id="HoneyFish" value="Honing Vis"/>
+  <key id="FriedFishRow" value="Gebakken Vissticks"/>
+  <key id="SeafoodNoodles" value="Zeevrucht Noedels"/>
+  <key id="FishSoup" value="Visballen Soep"/>
+  <key id="FishTacos" value="Vis Taco"/>
+  <key id="FishBurger" value="Vis Burger"/>
+  <key id="SteamedFish" value="Gestoomde Vis"/>
+  <key id="CannedFish" value="Vis in Blik"/>
+  <key id="Sushi" value="Sushi"/>
+  <key id="Ceviche" value="Ceviche"/>
+  <key id="FishScaleCollagenCapsules" value="Vis Collageen Tabletten"/>
+  <key id="RetroScaleBracelet" value="Vintage Schubben Armband"/>
+  <key id="NobleScaleShoes" value="Nobele Schubben Schoenen"/>
+  <key id="ToothBoneNecklace" value="Graat Ketting"/>
+  <key id="WSJ_Rules" value="1, tijdens het evenement, gewassen hebben een kans om Halloween snoep te krijgen.\n2, het gebruik van Halloween snoep en pompoenen converteerbare exorcisme siroop.\n3, het gebruik van exorcisme drankje om zombies te vernietigen, verbruiken verschillende hoeveelheden exorcisme siroop volgens zombie niveaus.\n4, te vernietigen zombies beloond of magische kristal.\n5, kan het gebruik van magische kristal worden ingewisseld voor decoratie.\n6, na het behalen van de eerste drie decoraties, kunt u een gratis vierde decoratie ontvangen.\n7, de vierde decoratie slechts eenmaal ontvangen versierde de voorzijde drie keer beperkte inwisselbaarheid.\n8, zijn Halloween snoep, exorcisme drankjes en magische kristallen niet verhandeld."/>
+  <key id="WSJ_Candy" value="Halloween Candy"/>
+  <key id="WSJ_Potion" value="Exorcisme siroop"/>
+  <key id="WSJ_Spar" value="Magic Crystal"/>
+  <key id="WSJ_CZombie" value="Primaire zombies"/>
+  <key id="WSJ_ZZombie" value="Intermediate zombies"/>
+  <key id="WSJ_GZombie" value="Senior zombies"/>
+  <key id="WSJ_Story" value="Halloween, Zhu Ling seculiere, hebben zombies al verwarde leger rechtstreeks van de boerderij!"/>
+  <key id="WSJ_Theme" value="Elimineer zombies"/>
+  <key id="WSJ_Pumpkins1" value="Pompoenen"/>
+  <key id="WSJ_Pumpkins2" value="Grappige pompoenen"/>
+  <key id="WSJ_Ghost" value="Ghost Tree"/>
+  <key id="WSJ_Witch" value="Boze heks"/>
+  <key id="levelInfo_fishpond280002" value="Hier kun je Zeevruchten verwerken."/>
+  <key id="levelInfo_fishpond280003" value="Hier kun je Visnetten maken."/>
+  <key id="OpenMachine" value="Start {0}"/>
+  <key id="BuildingMachineCoin" value="Deze Verwerker starten voor {0} Goudstukken?"/>
+  <key id="WSJ_Buy" value="Exorcisme Drankje gekocht!"/>
+  <key id="WSJ_DuiHuan" value="Geruild!"/>
+  <key id="WSJ_NoBuy" value="Je hoeft geen exorcisme toverdrank!"/>
+  <key id="CaptureNumber" value="Aantal Gevangen: {0}"/>
+  <key id="NumberRankings" value="Aantal Ranglijst"/>
+  <key id="Number" value="{0}"/>
+  <key id="Ghost" value="Spook Ballon"/>
+  <key id="Monster" value="Monster Struik"/>
+  <key id="DYFishing" value="Hey! Laten we gaan vissen en ze opslaan vanaf nu! Hoe zwaarder, hoe beter! Ik verzeker je dat de prijs tijdens de winter zal stijgen. Voltooi Het Globale Event met Boeren van over de hele wereld en ontvang vruchtbare beloningen! Diamanten wachten op je!"/>
+  <key id="Sandcastle" value="Zandkasteel"/>
+  
+  <key id="ChristmasRepairTitle" value="Herstel Slee"/>
+  <key id="ChristmasRepairDesc1" value="Mijn Slee"/>
+  <key id="ChristmasRepairBtn1" value="Naar Herstellen"/>
+  <key id="ChristmasRepairDesc3" value="Verkrijg bij omhakken van fruitboom;"/>
+  <key id="ChristmasRepairDesc4" value="Kans om te verkrijgen bij het oogsten van gewassen;"/>
+  <key id="ChristmasRepairDesc5" value="Kans om te verkrijgen bij het oogsten van gevogelte;"/>
+  <key id="ChristmasRepairDesc6" value="Verkrijg bij het herstellen van slee met materiaal;"/>
+  <key id="ChristmasRepairDesc7" value="Verkrijg 1 gratis na het verkrijgen van de eerste 3 beloningen."/>
+  
+  <key id="ChristmasPig" value="Kerst Varken"/>
+  <key id="ElkAlpaca" value="Rendier Alpaca"/>
+  <key id="ChristmasColorfulTree" value="Kleurrijke Kerstboom"/>
+  <key id="ChristmasSnowMan" value="Heer Sneeuwman"/>
+  <key id="ChristmasSnowWoman" value="Dame Sneeuwman"/>
+  <key id="Snowmobile" value="Kerst Slee"/>
+  <key id="ChristmasSantaClaus" value="Kerstman"/>
+  <key id="IcePool" value="IJs Bad"/>
+  <key id="ChristmasFence" value="Kerst Hek"/>
+  <key id="SnowBall" value="Sneeuwbal"/>
+  <key id="MistletoeTree" value="Maretak"/>
+  <key id="LittleCandyTree" value="Snoep Boom"/>
+  <key id="BigCandyTree" value="Magische Snoep Boom"/>
+  <key id="ChristmasStockingSpree" value="Kerst Kous Cadeaupakket"/>
+  
+  <key id="ChristmasGiftExchange" value="Ruil voor Kerstcadeaus"/>
+  <key id="ChristmasRepairDesc2" value="Je kunt het krijgen tijdens het verzamelen van producten bij machines;"/>
+  <key id="ChristmasRepairTips" value="Onvoldoende materiaal, herstelling niet mogelijk"/>
+  <key id="ChristmasBells" value="Kerst Bel"/>
+  
+  <key id="ElkAlpaca_info" value="Een exclusief item voor de Kerstmis van 2014, een zeer zeldzaam dier. Je moet het hebben!"/>
+  <key id="Pay_Xmasalpaca_1" value="Herlaad Beloningen"/>
+  <key id="Pay_Xmasalpaca_4" value="Koop voor $9.99 en ontvang het gratis!"/>
+  <key id="Pay_Xmasalpaca_5" value="Terug naar Thuis na Aankoop"/>
+  <key id="2ChristmasCard1" value="Een mooie {Magische Snoep Boom} als cadeau, vrolijk kerstfeest!"/>
+  <key id="2ChristmasCard2" value="Van Happy Farm"/>
+  <key id="2ChristmasSnowflake" value="Beloning voor deze keer:"/>
+  <key id="2ChristmasTitle" value="Versier de Kerstboom"/>
+  <key id="2ChristmasSnowmanTip1" value="Voltooi de missie van de Kerstman en verkrijg Kerst Kousen, versier de Kerstboom en ontvang beloningen!"/>
+  <key id="2ChristmasSnowmanTip2" value="Voltooi mijn missie en ontvang Kerst Kousen!"/>
+  <key id="2ChristmasBtn1" value="Naar Missie"/>
+  <key id="2ChristmasTitle2" value="Event Introductie"/>
+  <key id="2ChristmasDesc1" value="Kerst Kous: Verkrijg het door de missie van de Kerstman te voltooien"/>
+  <key id="2ChristmasDesc2" value="Kerstboom Versiering: Verzamel voldoende Kerst Kousen om de Kerstboom te versieren"/>
+  <key id="2ChristmasDesc3" value="Kerstpakket: Versier de Kerstboom en ontvang een cadeaupakket"/>
+  <key id="2ChristmasDesc4" value="Kerstboom: Na het versieren heb je een kleurrijke Kerstboom"/>
+  <key id="2ChristmasTree" value="Haal je versierde Kerstboom op:"/>
+  
+  <key id="ChristmasHorse" value="Kerst Veulen"/>
+  <key id="ChristmasHorse_info" value="Met rode sjaal en kousen wandelend in de sneeuw, heel mooi!"/>
+  <key id="ChristmasColorfulTree1" value="Kerstboom"/>
+  <key id="ChristmasColorfulTree2" value="Thanksgiving Kerstboom"/>
+  
+  <key id="2ChristmasOrder1" value="Ik hoorde dat er veel items op je boerderij zijn. Kun je me helpen cadeaus voorbereiden?"/>
+  <key id="2ChristmasOrder2" value="Tijd nodig: {0} uur"/>
+  <key id="2ChristmasOrder3" value="De Kerstman is cadeaus aan het leveren"/>
+  <key id="2ChristmasOrder4" value="De Kerstman is aan het rusten"/>
+  <key id="2ChristmasOrder5" value="De Kerstman komt terug na: {0} uren {1} minuten"/>
+  <key id="2ChristmasOrder6" value="De Kerstman komt dadelijk terug"/>
+  <key id="2ChristmasOrder8" value="Ik wil wat cadeaus voorbereiden"/>
+  <key id="2ChristmasOrder9" value="De top 5000 ontvangt:"/>
+
+  
+  <key id="TwoYearTitle1" value="We bestaan 2 jaar!"/>
+  <key id="TwoYearDesc1" value="Hartelijk bedankt voor deze mooie tijd samen, jullie vriendschap en steun. Het feest voor het 2-jarig bestaan van Happy Farm is officieel geopend!"/>
+  <key id="TwoYearBtn1" value="Ontvang Verjaardagscadeau"/>
+  <key id="TwoYearBtn2" value="Open Mysterieuze Schatkist"/>
+  <key id="TwoYearBtn3" value="Souvenirs aan Halve Prijs"/>
+  <key id="TwoYearDesc2_1" value="Bij het 2-jarig bestaan schenkt Happy Farm je een mysterieuze dierenbaby. Het is onderweg met de trein. Stuur een aansporende brief!"/>
+  <key id="TwoYearDesc2_2" value="Tip: Haal de enveloppen in de Productie Kamer"/>
+  <key id="TwoYearDesc3" value="{0} dagen {1} uren"/>
+  <key id="TwoYearDesc4" value="Bij elk gebruik van een envelop, kan ik {0} uur versnellen."/>
+  <key id="TwoYearBtn4" value="Aansporen"/>
+  <key id="TwoYearDesc5" value="Er zijn nog meer mysterieuze schatkisten, maar je hebt sleutels nodig om ze te openen. Deze zitten verborgen in de Fruitbomen en onder de Champignons die je moet afsnijden! Je kunt ook sleutels ontvangen door vrienden te helpen!"/>
+  <key id="TwoYearDesc6" value="Tip: Telkens je een mysterieuze schatkist opent, moet je {0} uren wachten voordat je een andere kunt openen."/>
+  <key id="TwoYearDesc7" value="Voltooid"/>
+  
+  <key id="Envelope" value="Envelop"/>
+  <key id="Feather_Turkey" value="Veer"/>
+  <key id="Mask" value="Veer Masker"/>
+  <key id="Fan" value="Veer Waaier"/>
+  <key id="Shakes_Dolphin" value="Dolfijn Wip"/>
+  <key id="Shakes_Aircraft" value="Vliegtuig Wip"/>
+  <key id="Turkey_White" value="Bronzen Kalkoen"/>
+  <key id="Turkey_Gray" value="Nicholas Kalkoen"/>
+  <key id="Turkey_Black" value="Bettina Kalkoen"/>
+  <key id="Turkey_Red" value="Rode Kalkoen"/>
+  <key id="Turkey_Color" value="Gevulde Kalkoen"/>
+  <key id="SilveryTurkey" value="Zilveren Beeld (Kalkoen)"/>
+  <key id="TurkeyStatue" value="Eer Beeld (Kalkoen)"/>
+  <key id="SilveryTurkey_desc" value="Versiert je boerderij"/>
+  <key id="TurkeyStatue_desc" value="Versiert je boerderij"/>
+  <key id="Turkey_White_info" value="Bronzen lichaam, van ver lijkt het op een standbeeld!"/>
+  <key id="Turkey_Gray_info" value="Witte veren, grote staart, zoals een waaier."/>
+  <key id="Turkey_Black_info" value="God gaf het een zwart lichaam, een zwarte ziel, het wordt gebruikt om het licht te vinden..."/>
+  <key id="Turkey_Red_info" value="Een feest van kleuren, als je het ziet, lijkt het wel Nieuwjaar!"/>
+  <key id="Turkey_Color_info" value="Regenboog? Regenbogen kunnen de kleuren ervan niet beschrijven, toch? Zo kleurrijk, zo mooi!"/>
+  
+  <key id="diaoyuinfo6" value="We bestaan 2 jaar!"/>
+  
+</module>
+</root>

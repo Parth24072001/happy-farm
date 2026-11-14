@@ -1,0 +1,250 @@
+{
+    "skeleton": { "hash": "NWC5LNUjLWNxDp9QIvhrScc3PYc", "spine": "2.1.03", "width": 585.53, "height": 415.44 },
+    "bones": [
+              { "name": "root" },
+              { "name": "bone", "parent": "root", "y": 350.5 },
+              { "name": "bone2", "parent": "bone", "x": -37.5, "y": -104.68 },
+              { "name": "bone3", "parent": "bone", "x": 67.39, "y": -247.28 },
+              { "name": "bone5", "parent": "bone", "x": 110.14, "y": -302.83 },
+              { "name": "bone4", "parent": "bone3", "x": 36.31, "y": 21.29 }
+              ],
+    "slots": [
+              { "name": "ying", "bone": "bone5", "attachment": "images/ying" },
+              { "name": "bao_1", "bone": "bone", "attachment": "images/bao_1" },
+              { "name": "qi_1", "bone": "bone2", "attachment": "images/qi_1" },
+              { "name": "qiche_1", "bone": "bone3" },
+              { "name": "qiche_3", "bone": "bone4" },
+              { "name": "bone4", "bone": "bone4" },
+              { "name": "bone3", "bone": "bone3" },
+              { "name": "bone", "bone": "bone", "attachment": "images/bao_2" }
+              ],
+    "skins": {
+        "default": {
+            "bao_1": {
+                "images/bao_1": { "x": -56.97, "y": -206.28, "rotation": -26.3, "width": 515, "height": 209 }
+            },
+            "bone": {
+                "images/bao_2": { "x": -11.91, "y": -209.25, "rotation": 2.64, "width": 147, "height": 138 }
+            },
+            "bone3": {
+                "images/qiche_2": { "x": 11.19, "y": 17.74, "width": 42, "height": 40 },
+                "images/qiche_3": { "path": "images/qiche_2", "x": 35.19, "y": 25.51, "scaleX": -1, "width": 42, "height": 40 }
+            },
+            "bone4": {
+                "images/qiche_3": { "x": -3.82, "y": 11.73, "width": 51, "height": 45 },
+                "images/qiche_4": { "path": "images/qiche_3", "x": -22.57, "y": 19.08, "scaleX": -1, "width": 51, "height": 45 },
+                "images/qiche_5": { "x": -4.36, "y": 11.73, "width": 52, "height": 46 },
+                "images/qiche_6": { "path": "images/qiche_5", "x": -20.6, "y": 3.22, "scaleX": -1, "width": 52, "height": 46 }
+            },
+            "qi_1": {
+                "images/qi_1": { "x": 15.06, "y": 13.12, "width": 37, "height": 28 },
+                "images/qi_2": { "x": 15.3, "y": 13.36, "width": 38, "height": 29 },
+                "images/qi_3": { "x": 14.82, "y": 13.36, "width": 37, "height": 29 }
+            },
+            "qiche_1": {
+                "images/qiche_1": { "x": 22.38, "y": 7.64, "width": 87, "height": 48 },
+                "images/qiche_2": { "path": "images/qiche_1", "x": 23.28, "y": 15.57, "scaleX": -1, "width": 87, "height": 48 },
+                "images/qiche_4": { "x": 19.1, "y": 21.83, "width": 93, "height": 61 },
+                "images/qiche_5": { "path": "images/qiche_4", "x": 27.26, "y": 13.77, "scaleX": -1, "width": 93, "height": 61 }
+            },
+            "ying": {
+                "images/ying": { "x": -167.81, "y": 37.73, "scaleX": 4.402, "scaleY": 4.402, "width": 133, "height": 50 }
+            }
+        }
+    },
+    "animations": {
+        "Sandcastle": {
+            "slots": {
+                "bao_1": {
+                    "attachment": [
+                                   { "time": 0, "name": "images/bao_1" }
+                                   ]
+                },
+                "bone": {
+                    "attachment": [
+                                   { "time": 0, "name": "images/bao_2" }
+                                   ]
+                },
+                "bone3": {
+                    "attachment": [
+                                   { "time": 0, "name": "images/qiche_2" },
+                                   { "time": 1.3333, "name": null },
+                                   { "time": 3.6666, "name": "images/qiche_3" },
+                                   { "time": 4.6666, "name": "images/qiche_2" }
+                                   ]
+                },
+                "bone4": {
+                    "attachment": [
+                                   { "time": 0, "name": "images/qiche_3" },
+                                   { "time": 1.3333, "name": "images/qiche_5" },
+                                   { "time": 2.3333, "name": "images/qiche_6" },
+                                   { "time": 3.6666, "name": "images/qiche_4" },
+                                   { "time": 4.6666, "name": "images/qiche_3" }
+                                   ]
+                },
+                "qi_1": {
+                    "attachment": [
+                                   { "time": 0, "name": "images/qi_1" },
+                                   { "time": 0.1333, "name": "images/qi_2" },
+                                   { "time": 0.2666, "name": "images/qi_3" },
+                                   { "time": 0.4, "name": "images/qi_2" },
+                                   { "time": 0.5333, "name": "images/qi_1" },
+                                   { "time": 0.6666, "name": "images/qi_2" },
+                                   { "time": 0.8, "name": "images/qi_3" },
+                                   { "time": 0.9333, "name": "images/qi_2" },
+                                   { "time": 1.0666, "name": "images/qi_1" },
+                                   { "time": 1.2, "name": "images/qi_2" },
+                                   { "time": 1.3333, "name": "images/qi_3" },
+                                   { "time": 1.4666, "name": "images/qi_2" },
+                                   { "time": 1.6, "name": "images/qi_1" },
+                                   { "time": 1.7333, "name": "images/qi_2" },
+                                   { "time": 1.8666, "name": "images/qi_3" },
+                                   { "time": 2, "name": "images/qi_2" },
+                                   { "time": 2.1333, "name": "images/qi_1" },
+                                   { "time": 2.2666, "name": "images/qi_2" },
+                                   { "time": 2.4, "name": "images/qi_3" },
+                                   { "time": 2.5333, "name": "images/qi_2" },
+                                   { "time": 2.6666, "name": "images/qi_1" },
+                                   { "time": 2.8, "name": "images/qi_2" },
+                                   { "time": 2.9333, "name": "images/qi_3" },
+                                   { "time": 3.0666, "name": "images/qi_2" },
+                                   { "time": 3.2, "name": "images/qi_1" },
+                                   { "time": 3.3333, "name": "images/qi_2" },
+                                   { "time": 3.4666, "name": "images/qi_3" },
+                                   { "time": 3.6, "name": "images/qi_2" },
+                                   { "time": 3.7333, "name": "images/qi_1" },
+                                   { "time": 3.8666, "name": "images/qi_2" },
+                                   { "time": 4, "name": "images/qi_3" },
+                                   { "time": 4.1333, "name": "images/qi_2" },
+                                   { "time": 4.2666, "name": "images/qi_1" },
+                                   { "time": 4.4, "name": "images/qi_2" },
+                                   { "time": 4.5333, "name": "images/qi_3" },
+                                   { "time": 4.6666, "name": "images/qi_2" }
+                                   ]
+                },
+                "qiche_1": {
+                    "attachment": [
+                                   { "time": 0, "name": "images/qiche_1" },
+                                   { "time": 1.3333, "name": "images/qiche_4" },
+                                   { "time": 2.3333, "name": "images/qiche_5" },
+                                   { "time": 3.6666, "name": "images/qiche_2" },
+                                   { "time": 4.6666, "name": "images/qiche_1" }
+                                   ]
+                }
+            },
+            "bones": {
+                "bone3": {
+                    "rotate": [
+                               { "time": 1.3333, "angle": 0 },
+                               { "time": 2.3, "angle": 4.58, "curve": "stepped" },
+                               { "time": 2.3333, "angle": 4.58 },
+                               { "time": 3.6333, "angle": 0 }
+                               ],
+                    "translate": [
+                                  { "time": 0, "x": 16.01, "y": 8.89 },
+                                  { "time": 1.3, "x": -99.4, "y": -48.64 },
+                                  { "time": 1.3333, "x": -122.59, "y": -58.48 },
+                                  { "time": 2.3, "x": -182.35, "y": -30.69 },
+                                  { "time": 2.3333, "x": -175.26, "y": -5.61 },
+                                  { "time": 3.6333, "x": -74.49, "y": 42.89 },
+                                  { "time": 3.6666, "x": -36.66, "y": 41.21 },
+                                  { "time": 4.6333, "x": 11.29, "y": 16.36 },
+                                  { "time": 4.6666, "x": 16.01, "y": 8.89 }
+                                  ]
+                },
+                "bone4": {
+                    "translate": [
+                                  { "time": 0, "x": 0, "y": 0 },
+                                  { "time": 0.1666, "x": 0, "y": 1.03 },
+                                  { "time": 0.3333, "x": 0, "y": 0 },
+                                  { "time": 0.5, "x": 0, "y": 1.03 },
+                                  { "time": 0.6666, "x": 0, "y": 0 },
+                                  { "time": 0.8333, "x": 0, "y": 1.03 },
+                                  { "time": 1, "x": 0, "y": 0 },
+                                  { "time": 1.1666, "x": 0, "y": 1.03 },
+                                  { "time": 1.3333, "x": 0, "y": 0 },
+                                  { "time": 1.3666, "x": 0, "y": 1.03, "curve": "stepped" },
+                                  { "time": 1.5, "x": 0, "y": 1.03 },
+                                  { "time": 1.6666, "x": 0, "y": 0, "curve": "stepped" },
+                                  { "time": 2, "x": 0, "y": 0 },
+                                  { "time": 2.1666, "x": 0, "y": 1.03 },
+                                  { "time": 2.3333, "x": 0, "y": 0 },
+                                  { "time": 2.5, "x": 0, "y": 1.03 },
+                                  { "time": 2.6666, "x": 0, "y": 0 },
+                                  { "time": 2.8333, "x": 0, "y": 1.03 },
+                                  { "time": 3, "x": 0, "y": 0 },
+                                  { "time": 3.1666, "x": 0, "y": 1.03 },
+                                  { "time": 3.3333, "x": 0, "y": 0 },
+                                  { "time": 3.5, "x": 0, "y": 1.03 },
+                                  { "time": 3.6666, "x": 0, "y": 0 },
+                                  { "time": 3.8333, "x": 0, "y": 1.03 },
+                                  { "time": 4, "x": 0, "y": 0 },
+                                  { "time": 4.1666, "x": 0, "y": 1.03 },
+                                  { "time": 4.3333, "x": 0, "y": 0 },
+                                  { "time": 4.5, "x": 0, "y": 1.03 },
+                                  { "time": 4.6666, "x": 0, "y": 0 }
+                                  ],
+                    "scale": [
+                              { "time": 0, "x": 1, "y": 1 },
+                              { "time": 0.1666, "x": 1, "y": 1.117 },
+                              { "time": 0.3333, "x": 1, "y": 1 },
+                              { "time": 0.5, "x": 1, "y": 1.117 },
+                              { "time": 0.6666, "x": 1, "y": 1 },
+                              { "time": 0.8333, "x": 1, "y": 1.117 },
+                              { "time": 1, "x": 1, "y": 1 },
+                              { "time": 1.1666, "x": 1, "y": 1.117 },
+                              { "time": 1.3333, "x": 1, "y": 1 },
+                              { "time": 1.3666, "x": 1, "y": 1.117, "curve": "stepped" },
+                              { "time": 1.5, "x": 1, "y": 1.117 },
+                              { "time": 1.6666, "x": 1, "y": 1, "curve": "stepped" },
+                              { "time": 2, "x": 1, "y": 1 },
+                              { "time": 2.1666, "x": 1, "y": 1.117 },
+                              { "time": 2.3333, "x": 1, "y": 1 },
+                              { "time": 2.5, "x": 1, "y": 1.117 },
+                              { "time": 2.6666, "x": 1, "y": 1 },
+                              { "time": 2.8333, "x": 1, "y": 1.117 },
+                              { "time": 3, "x": 1, "y": 1 },
+                              { "time": 3.1666, "x": 1, "y": 1.117 },
+                              { "time": 3.3333, "x": 1, "y": 1 },
+                              { "time": 3.5, "x": 1, "y": 1.117 },
+                              { "time": 3.6666, "x": 1, "y": 1 },
+                              { "time": 3.8333, "x": 1, "y": 1.117 },
+                              { "time": 4, "x": 1, "y": 1 },
+                              { "time": 4.1666, "x": 1, "y": 1.117 },
+                              { "time": 4.3333, "x": 1, "y": 1 },
+                              { "time": 4.5, "x": 1, "y": 1.117 },
+                              { "time": 4.6666, "x": 1, "y": 1 }
+                              ]
+                },
+                "bone2": {
+                    "scale": [
+                              { "time": 0, "x": 1, "y": 1 },
+                              { "time": 0.3333, "x": 1.066, "y": 1 },
+                              { "time": 0.6666, "x": 1, "y": 1 },
+                              { "time": 1, "x": 1.066, "y": 1 },
+                              { "time": 1.3333, "x": 1, "y": 1 },
+                              { "time": 1.6666, "x": 1.066, "y": 1 },
+                              { "time": 2, "x": 1, "y": 1 },
+                              { "time": 2.3333, "x": 1.066, "y": 1 },
+                              { "time": 2.6666, "x": 1, "y": 1 },
+                              { "time": 3, "x": 1.066, "y": 1 },
+                              { "time": 3.3333, "x": 1, "y": 1 },
+                              { "time": 3.6666, "x": 1.066, "y": 1 },
+                              { "time": 4, "x": 1, "y": 1 },
+                              { "time": 4.3333, "x": 1.066, "y": 1 },
+                              { "time": 4.6666, "x": 1, "y": 1 }
+                              ]
+                }
+            },
+            "drawOrder": [
+                          {
+                          "time": 0,
+                          "offsets": [
+                                      { "slot": "bone", "offset": -5 }
+                                      ]
+                          },
+                          { "time": 2.3333 }
+                          ]
+        }
+    }
+}

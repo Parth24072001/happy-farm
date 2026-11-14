@@ -1,0 +1,628 @@
+{
+"skeleton": { "hash": "RyKMDUAuzMGIamoACayeMH9mkWY", "spine": "2.1.03", "width": 817.53, "height": 558 },
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone", "parent": "root", "x": 1.46, "y": 647.67 },
+	{ "name": "KA_dao", "parent": "bone", "x": 180.47, "y": -615.88 },
+	{ "name": "KA_di", "parent": "bone", "x": -12.4, "y": -520 },
+	{ "name": "KA_hou", "parent": "bone", "x": -321.47, "y": -442.17, "rotation": 46.2 },
+	{ "name": "KA_kai", "parent": "bone", "x": -11.28, "y": -503.08 },
+	{ "name": "KA_zi", "parent": "bone", "x": -205.29, "y": -466.99 },
+	{ "name": "bone2", "parent": "bone", "x": 2.93, "y": -201.99 },
+	{ "name": "bone3", "parent": "bone", "x": 2.93, "y": -201.99 },
+	{ "name": "bone4", "parent": "bone", "x": -45.16, "y": -223.44 },
+	{ "name": "KA_tou1", "parent": "KA_kai", "x": 15.79, "y": 379 },
+	{ "name": "KA_tou2", "parent": "KA_tou1", "x": -2.25, "y": -53.01 }
+],
+"slots": [
+	{ "name": "KA_hou", "bone": "KA_hou", "attachment": "KA_hou" },
+	{ "name": "KA_kai", "bone": "KA_kai", "attachment": "KA_kai" },
+	{ "name": "KA_tou", "bone": "KA_tou1", "attachment": "KA_tou" },
+	{ "name": "KA_di", "bone": "KA_di", "attachment": "KA_di" },
+	{ "name": "KA_dao2", "bone": "KA_dao", "color": "0000003d", "attachment": "KA_dao" },
+	{ "name": "KA_dao", "bone": "KA_dao", "attachment": "KA_dao" },
+	{ "name": "KA_tou1", "bone": "KA_tou2", "attachment": "KA_tou1" },
+	{ "name": "KA_zi", "bone": "KA_zi", "attachment": "KA_zi" },
+	{ "name": "guang1", "bone": "bone2", "attachment": "guang1" },
+	{ "name": "guang3", "bone": "bone4", "attachment": "guang1" },
+	{ "name": "guang2", "bone": "bone3", "attachment": "guang1" }
+],
+"skins": {
+	"default": {
+		"KA_dao": {
+			"KA_dao": {
+				"type": "mesh",
+				"uvs": [ 1, 1, 0.50319, 1, 0, 1, 0, 0, 0.50897, 0, 1, 0 ],
+				"triangles": [ 1, 4, 0, 4, 5, 0, 4, 1, 3, 1, 2, 3 ],
+				"vertices": [ 195.59, -11.78, -1.14, -11.78, -200.4, -11.78, -200.4, 397.21, 1.14, 397.21, 195.59, 397.21 ],
+				"hull": 6
+			}
+		},
+		"KA_dao2": {
+			"KA_dao": {
+				"type": "mesh",
+				"uvs": [ 1, 0.77931, 1, 1, 0, 1, 0, 0.77436, 0, 0, 1, 0 ],
+				"triangles": [ 2, 0, 1, 2, 3, 0, 3, 5, 0, 3, 4, 5 ],
+				"vertices": [ 202.69, 82.52, 202.69, -7.73, -193.3, -7.73, -193.3, 84.55, -193.3, 401.26, 202.69, 401.26 ],
+				"hull": 6
+			}
+		},
+		"KA_di": {
+			"KA_di": { "x": 6.98, "y": -54.66, "width": 775, "height": 146 }
+		},
+		"KA_hou": {
+			"KA_hou": { "x": 2.64, "y": 57.02, "rotation": -5.35, "width": 89, "height": 122 }
+		},
+		"KA_kai": {
+			"KA_kai": {
+				"type": "mesh",
+				"uvs": [ 1, 1, 0.50427, 1, 0, 1, 0, 0, 0.50427, 0, 1, 0 ],
+				"triangles": [ 1, 4, 0, 4, 5, 0, 4, 1, 3, 1, 2, 3 ],
+				"vertices": [ 343.35, -31.58, 11.21, -31.58, -326.64, -31.58, -326.64, 397.41, 11.21, 397.41, 343.35, 397.41 ],
+				"hull": 6
+			}
+		},
+		"KA_tou": {
+			"KA_tou": {
+				"type": "mesh",
+				"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+				"triangles": [ 1, 3, 0, 1, 2, 3 ],
+				"vertices": [ 174.56, -181.59, -186.43, -181.59, -186.43, 34.4, 174.56, 34.4 ],
+				"hull": 4
+			}
+		},
+		"KA_tou1": {
+			"KA_tou1": {
+				"type": "mesh",
+				"uvs": [ 0.99346, 0.97633, 0, 0.97633, 0, 0, 0.99346, 0 ],
+				"triangles": [ 1, 3, 0, 1, 2, 3 ],
+				"vertices": [ 151.81, -98.57, -152.18, -98.57, -152.18, 66.42, 151.81, 66.42 ],
+				"hull": 4
+			}
+		},
+		"KA_zi": {
+			"KA_zi": { "x": 4.86, "y": 2.54, "rotation": 5.93, "width": 388, "height": 114 }
+		},
+		"guang1": {
+			"guang1": { "width": 19, "height": 22 }
+		},
+		"guang2": {
+			"guang1": { "width": 19, "height": 22 }
+		},
+		"guang3": {
+			"guang1": { "width": 19, "height": 22 }
+		}
+	}
+},
+"animations": {
+	"Greetingcard_1": {
+		"slots": {
+			"KA_dao": {
+				"attachment": [
+					{ "time": 0, "name": "KA_dao" },
+					{ "time": 0.0666, "name": "KA_dao" },
+					{ "time": 0.5666, "name": "KA_dao" }
+				],
+				"color": [
+					{ "time": 0, "color": "80784dd8" },
+					{ "time": 0.0666, "color": "8c8454ff" },
+					{ "time": 0.3333, "color": "ffffffff" }
+				]
+			},
+			"KA_dao2": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.1, "name": "KA_dao" }
+				],
+				"color": [
+					{ "time": 0.1, "color": "00000000" },
+					{ "time": 0.3333, "color": "0000003d" }
+				]
+			},
+			"KA_di": {
+				"attachment": [
+					{ "time": 0.5, "name": "KA_di" }
+				],
+				"color": [
+					{ "time": 0, "color": "a3a3a3ff" },
+					{ "time": 0.1666, "color": "ffffffff" }
+				]
+			},
+			"KA_hou": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 1, "name": null },
+					{ "time": 1.1, "name": "KA_hou" },
+					{ "time": 1.3, "name": "KA_hou" }
+				]
+			},
+			"KA_kai": {
+				"attachment": [
+					{ "time": 0.5, "name": "KA_kai" }
+				],
+				"color": [
+					{ "time": 0, "color": "9a9aabff" },
+					{ "time": 0.1666, "color": "fdfdffff" }
+				]
+			},
+			"KA_tou": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.1, "name": "KA_tou" },
+					{ "time": 0.5, "name": "KA_tou" }
+				]
+			},
+			"KA_tou1": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.1, "name": "KA_tou1" },
+					{ "time": 0.5, "name": "KA_tou1" }
+				]
+			},
+			"KA_zi": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.3333, "name": "KA_zi" }
+				]
+			},
+			"guang1": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"guang2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"guang3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"KA_hou": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0, "curve": "stepped" },
+					{ "time": 1.1, "angle": 0, "curve": "stepped" },
+					{ "time": 1.3, "angle": 0, "curve": "stepped" },
+					{ "time": 1.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1, "x": 0, "y": 0 },
+					{ "time": 1.1, "x": 73.54, "y": -49.97 },
+					{ "time": 1.3, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1, "x": 1, "y": 1 },
+					{ "time": 1.1, "x": 0.898, "y": 0.884 },
+					{ "time": 1.3, "x": 1, "y": 1.123 },
+					{ "time": 1.3666, "x": 1, "y": 1.143 },
+					{ "time": 1.4333, "x": 1, "y": 0.922 },
+					{ "time": 1.5, "x": 1, "y": 1 }
+				]
+			},
+			"root": {
+				"rotate": [
+					{ "time": 1, "angle": 0, "curve": "stepped" },
+					{ "time": 1.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 1, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 1, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.6666, "x": 1, "y": 1 }
+				]
+			},
+			"KA_dao": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.8333, "angle": 0, "curve": "stepped" },
+					{ "time": 1.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.8333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.921, "y": 0.186, "curve": "stepped" },
+					{ "time": 0.0666, "x": 0.921, "y": 0.186 },
+					{ "time": 0.5666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.8333, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.6666, "x": 1, "y": 1 }
+				]
+			},
+			"KA_di": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.8333, "angle": 0, "curve": "stepped" },
+					{ "time": 1.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.8333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.5, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.8333, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.6666, "x": 1, "y": 1 }
+				]
+			},
+			"KA_kai": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.8333, "angle": 0, "curve": "stepped" },
+					{ "time": 1.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": -5.79 },
+					{ "time": 0.0666, "x": 0, "y": -2.99 },
+					{ "time": 0.1, "x": 0, "y": -13.34 },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.8333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 0.432 },
+					{ "time": 0.5, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.8333, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.6666, "x": 1, "y": 1 }
+				]
+			},
+			"KA_zi": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6, "angle": 0, "curve": "stepped" },
+					{ "time": 1.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 1.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.3333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.3333, "x": 0.303, "y": 0.303 },
+					{ "time": 0.6, "x": 1, "y": 1 },
+					{ "time": 0.7, "x": 1.399, "y": 1.399 },
+					{ "time": 0.7666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.6666, "x": 1, "y": 1 }
+				]
+			},
+			"KA_tou1": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 1.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1, "x": 0, "y": -238.43 },
+					{ "time": 0.1666, "x": 0, "y": -214.49 },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.5, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.6666, "x": 1, "y": 1 }
+				]
+			},
+			"KA_tou2": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.8333, "angle": 0, "curve": "stepped" },
+					{ "time": 1.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.8333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.4, "x": 1, "y": 1 },
+					{ "time": 0.5, "x": 1.197, "y": 1.197 },
+					{ "time": 0.5666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.8333, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.6666, "x": 1, "y": 1 }
+				]
+			},
+			"bone2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone4": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"ffd": {
+			"default": {
+				"KA_dao": {
+					"KA_dao": [
+						{
+							"time": 0,
+							"vertices": [ -10.09, 0, 0, 0, 0, 0, 37.52, 0, 0, 0, -56.76 ],
+							"curve": "stepped"
+						},
+						{
+							"time": 0.0666,
+							"vertices": [ -10.09, 0, 0, 0, 0, 0, 37.52, 0, 0, 0, -56.76 ]
+						},
+						{
+							"time": 0.2333,
+							"offset": 6,
+							"vertices": [ 25.01, 0, 0, 0, -20.79 ]
+						},
+						{ "time": 0.5333 },
+						{
+							"time": 0.5666,
+							"offset": 6,
+							"vertices": [ -11.2, 0, 0, 0, 9.97 ]
+						},
+						{ "time": 0.6666 }
+					]
+				},
+				"KA_dao2": {
+					"KA_dao": [
+						{ "time": 0.3333 },
+						{
+							"time": 1.1666,
+							"vertices": [ -0.39, 7.15, -4.6, -3.06, 0, 0, 5.07, 5.12 ]
+						}
+					]
+				},
+				"KA_kai": {
+					"KA_kai": [
+						{
+							"time": 0,
+							"vertices": [ -10.43, 37.55, 0, 40.23, 12.74, 37.55, -96.71, -563.28, 0, -563.28, 88.6, -568.65 ]
+						},
+						{
+							"time": 0.1666,
+							"vertices": [ -2.83, 8.78, 0.01, 10.57, 4.36, 8.78, -84.6, -251.63, 0.18, -251.63, 79, -255.21 ]
+						},
+						{
+							"time": 0.4333,
+							"offset": 6,
+							"vertices": [ -43.74, 0, 0.36, 0, 43.67 ]
+						},
+						{ "time": 0.5 }
+					]
+				},
+				"KA_tou": {
+					"KA_tou": [
+						{ "time": 0 },
+						{
+							"time": 0.1,
+							"vertices": [ -56.48, 19.45, 56.48, 19.45, 0, -126.26, 0, -126.26 ]
+						},
+						{
+							"time": 0.1666,
+							"vertices": [ -25.99, 46.62, 25.99, 46.62, -44.37, -14.92, 44.37, -14.92 ]
+						},
+						{
+							"time": 0.3333,
+							"vertices": [ -28.24, 28.32, 28.24, 28.32, 0, 21.16, 0, 21.16 ]
+						},
+						{ "time": 0.5 }
+					]
+				},
+				"KA_tou1": {
+					"KA_tou1": [
+						{ "time": 0 },
+						{
+							"time": 0.1,
+							"vertices": [ -26.65, 2.39, 24.33, 2.39, 0, -128.34, 0, -128.34 ]
+						},
+						{
+							"time": 0.1666,
+							"vertices": [ -26.65, 42.89, 24.33, 42.89, -25.27, -33.57, 25.27, -33.57 ]
+						},
+						{
+							"time": 0.3333,
+							"vertices": [ -13.32, 30.05, 12.16, 30.05, 0, 7.97, 0, 7.97 ]
+						},
+						{ "time": 0.5 }
+					]
+				}
+			}
+		},
+		"drawOrder": [
+			{
+				"time": 0,
+				"offsets": [
+					{ "slot": "KA_kai", "offset": 6 }
+				]
+			},
+			{ "time": 0.1 }
+		]
+	},
+	"Greetingcard_2": {
+		"slots": {
+			"KA_zi": {
+				"attachment": [
+					{ "time": 0, "name": "KA_zi" }
+				]
+			},
+			"guang2": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.4, "name": "guang1" }
+				]
+			},
+			"guang3": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.5333, "name": "guang1" },
+					{ "time": 1.2333, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"KA_zi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.3333, "angle": 1.74 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 1, "angle": 1.74 },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.3333, "x": 1.065, "y": 1.065 },
+					{ "time": 0.6666, "x": 1, "y": 1 },
+					{ "time": 1, "x": 1.065, "y": 1.065 },
+					{ "time": 1.3333, "x": 1, "y": 1 }
+				]
+			},
+			"KA_tou2": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.6666, "x": 0, "y": 3.18 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.6666, "x": 1.063, "y": 1.047 },
+					{ "time": 1.3333, "x": 1, "y": 1 }
+				]
+			},
+			"bone2": {
+				"rotate": [
+					{ "time": 0, "angle": 0.6 },
+					{ "time": 0.1666, "angle": -88.58 },
+					{ "time": 0.3333, "angle": -178.58 },
+					{ "time": 0.5, "angle": 90.34 },
+					{ "time": 0.6666, "angle": 0.6 },
+					{ "time": 0.8333, "angle": -88.58 },
+					{ "time": 1, "angle": -178.58 },
+					{ "time": 1.1666, "angle": 90.34 },
+					{ "time": 1.3333, "angle": 0.6 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.641, "y": 0.641 },
+					{ "time": 0.3333, "x": 1.765, "y": 1.765 },
+					{ "time": 0.6666, "x": 0.641, "y": 0.641 },
+					{ "time": 1, "x": 1.765, "y": 1.765 },
+					{ "time": 1.3333, "x": 0.641, "y": 0.641 }
+				]
+			},
+			"bone3": {
+				"rotate": [
+					{ "time": 0.4, "angle": 0.6 },
+					{ "time": 0.5666, "angle": -88.58 },
+					{ "time": 0.7333, "angle": -178.58 },
+					{ "time": 0.9, "angle": 90.34 },
+					{ "time": 1.0666, "angle": 0.6 }
+				],
+				"translate": [
+					{ "time": 0.4, "x": 50.04, "y": -19.49 }
+				],
+				"scale": [
+					{ "time": 0.4, "x": 0.641, "y": 0.641 },
+					{ "time": 0.7333, "x": 1.765, "y": 1.765 },
+					{ "time": 1.0666, "x": 0.641, "y": 0.641 }
+				]
+			},
+			"bone4": {
+				"rotate": [
+					{ "time": 0.5333, "angle": 0.6 },
+					{ "time": 0.7, "angle": -88.58 },
+					{ "time": 0.8666, "angle": -178.58 },
+					{ "time": 1.0333, "angle": 90.34 },
+					{ "time": 1.2, "angle": 0.6 }
+				],
+				"scale": [
+					{ "time": 0.5333, "x": 0.641, "y": 0.641 },
+					{ "time": 0.8666, "x": 1.765, "y": 1.765 },
+					{ "time": 1.2, "x": 0.641, "y": 0.641 }
+				]
+			}
+		},
+		"ffd": {
+			"default": {
+				"KA_dao": {
+					"KA_dao": [
+						{ "time": 0 },
+						{
+							"time": 0.6666,
+							"offset": 6,
+							"vertices": [ 4.05, 1.35, 4.05, 1.35, 4.05, 1.35 ]
+						},
+						{ "time": 1.3333 }
+					]
+				}
+			}
+		}
+	}
+}
+}

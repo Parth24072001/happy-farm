@@ -1,0 +1,59 @@
+{
+"bones": [
+	{ "name": "TutorialCaress" },
+	{ "name": "Hand", "parent": "TutorialCaress" }
+],
+"slots": [
+	{ "name": "Hand", "bone": "Hand", "attachment": "Png/Hand" }
+],
+"skins": {
+	"default": {
+		"Hand": {
+			"Png/Hand": { "x": 37.23, "y": -31.65, "scaleX": 1.25, "scaleY": 1.25, "width": 73, "height": 68 }
+		}
+	}
+},
+"animations": {
+	"TutorialCaress2": {
+		"bones": {
+			"Hand": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0 },
+					{ "time": 0.2666, "angle": 3.5 },
+					{ "time": 0.3333, "angle": 0, "curve": "stepped" },
+					{ "time": 1.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2666, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": 12.36, "y": 4.11, "curve": "stepped" },
+					{ "time": 0.6666, "x": 12.36, "y": 4.11 },
+					{ "time": 1.1333, "x": 195.24, "y": 22.82, "curve": "stepped" },
+					{ "time": 1.5, "x": 195.24, "y": 22.82 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1 },
+					{ "time": 0.2666, "x": 0.85, "y": 0.85 },
+					{ "time": 0.3333, "x": 0.9, "y": 0.9, "curve": "stepped" },
+					{ "time": 1.5, "x": 0.9, "y": 0.9 }
+				]
+			}
+		},
+		"slots": {
+			"Hand": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Hand" }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1.3, "color": "ffffffff" },
+					{ "time": 1.5, "color": "ffffff00" }
+				]
+			}
+		}
+	}
+}
+}

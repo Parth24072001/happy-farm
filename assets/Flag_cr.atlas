@@ -1,0 +1,68 @@
+
+Flag_cr.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Png/Flag1
+  rotate: true
+  xy: 2, 7
+  size: 80, 58
+  orig: 81, 59
+  offset: 0, 0
+  index: -1
+Png/Flag2
+  rotate: true
+  xy: 62, 11
+  size: 76, 60
+  orig: 78, 61
+  offset: 1, 1
+  index: -1
+Png/Flag3
+  rotate: false
+  xy: 299, 10
+  size: 72, 62
+  orig: 73, 64
+  offset: 1, 1
+  index: -1
+Png/Flag4
+  rotate: true
+  xy: 237, 3
+  size: 69, 60
+  orig: 72, 61
+  offset: 2, 0
+  index: -1
+Png/Flag5
+  rotate: true
+  xy: 124, 13
+  size: 74, 57
+  orig: 76, 59
+  offset: 1, 1
+  index: -1
+Png/Flag6
+  rotate: true
+  xy: 183, 14
+  size: 73, 52
+  orig: 75, 53
+  offset: 1, 0
+  index: -1
+Png/Flagpole1
+  rotate: false
+  xy: 373, 47
+  size: 32, 25
+  orig: 34, 27
+  offset: 1, 1
+  index: -1
+Png/Flagpole2
+  rotate: true
+  xy: 237, 74
+  size: 13, 161
+  orig: 15, 163
+  offset: 1, 1
+  index: -1
+Png/Shadow
+  rotate: false
+  xy: 124, 2
+  size: 13, 9
+  orig: 14, 11
+  offset: 0, 0
+  index: -1

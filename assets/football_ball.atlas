@@ -1,0 +1,40 @@
+
+football_ball.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Png/Ball
+  rotate: false
+  xy: 2, 10
+  size: 92, 92
+  orig: 96, 97
+  offset: 2, 2
+  index: -1
+Png/Ball_1
+  rotate: true
+  xy: 96, 11
+  size: 91, 93
+  orig: 96, 97
+  offset: 2, 2
+  index: -1
+Png/Guang
+  rotate: false
+  xy: 191, 46
+  size: 33, 56
+  orig: 35, 56
+  offset: 1, 0
+  index: -1
+Png/Muzhuang
+  rotate: false
+  xy: 191, 17
+  size: 21, 27
+  orig: 22, 28
+  offset: 1, 0
+  index: -1
+Png/Shengzi
+  rotate: true
+  xy: 2, 2
+  size: 6, 16
+  orig: 6, 16
+  offset: 0, 0
+  index: -1

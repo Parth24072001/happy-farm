@@ -1,0 +1,54 @@
+
+chest.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chest_png/404_sunbeam01
+  rotate: false
+  xy: 2, 10
+  size: 125, 127
+  orig: 128, 128
+  offset: 1, 1
+  index: -1
+chest_png/Chest00
+  rotate: false
+  xy: 418, 2
+  size: 100, 52
+  orig: 100, 52
+  offset: 0, 0
+  index: -1
+chest_png/Chest01
+  rotate: false
+  xy: 129, 20
+  size: 154, 48
+  orig: 154, 48
+  offset: 0, 0
+  index: -1
+chest_png/Chest02
+  rotate: false
+  xy: 418, 56
+  size: 95, 81
+  orig: 95, 81
+  offset: 0, 0
+  index: -1
+chest_png/Chest03
+  rotate: false
+  xy: 129, 70
+  size: 170, 67
+  orig: 170, 67
+  offset: 0, 0
+  index: -1
+chest_png/Chest04
+  rotate: true
+  xy: 301, 32
+  size: 105, 115
+  orig: 105, 115
+  offset: 0, 0
+  index: -1
+chest_png/s_00
+  rotate: false
+  xy: 515, 89
+  size: 46, 48
+  orig: 46, 48
+  offset: 0, 0
+  index: -1

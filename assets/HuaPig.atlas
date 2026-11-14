@@ -1,0 +1,243 @@
+
+HuaPig.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+PigPng/Ban
+  rotate: false
+  xy: 200, 4
+  size: 14, 20
+  orig: 14, 20
+  offset: 0, 0
+  index: -1
+PigPng/Body1
+  rotate: true
+  xy: 54, 15
+  size: 45, 53
+  orig: 46, 53
+  offset: 1, 0
+  index: -1
+PigPng/Body2
+  rotate: true
+  xy: 109, 19
+  size: 41, 50
+  orig: 42, 50
+  offset: 1, 0
+  index: -1
+PigPng/EarL
+  rotate: false
+  xy: 288, 34
+  size: 17, 26
+  orig: 18, 26
+  offset: 1, 0
+  index: -1
+PigPng/EarR
+  rotate: false
+  xy: 307, 35
+  size: 18, 25
+  orig: 18, 26
+  offset: 0, 0
+  index: -1
+PigPng/Eye
+  rotate: true
+  xy: 280, 4
+  size: 9, 10
+  orig: 9, 10
+  offset: 0, 0
+  index: -1
+PigPng/EyeballL
+  rotate: false
+  xy: 280, 15
+  size: 10, 15
+  orig: 10, 15
+  offset: 0, 0
+  index: -1
+PigPng/EyeballR
+  rotate: false
+  xy: 232, 10
+  size: 14, 18
+  orig: 14, 18
+  offset: 0, 0
+  index: -1
+PigPng/EyelidL1
+  rotate: true
+  xy: 316, 3
+  size: 7, 9
+  orig: 7, 9
+  offset: 0, 0
+  index: -1
+PigPng/EyelidL2
+  rotate: false
+  xy: 316, 12
+  size: 10, 9
+  orig: 10, 9
+  offset: 0, 0
+  index: -1
+PigPng/EyelidL3
+  rotate: true
+  xy: 307, 23
+  size: 10, 15
+  orig: 10, 15
+  offset: 0, 0
+  index: -1
+PigPng/EyelidL4
+  rotate: false
+  xy: 328, 12
+  size: 9, 9
+  orig: 10, 9
+  offset: 0, 0
+  index: -1
+PigPng/EyelidR1
+  rotate: true
+  xy: 68, 3
+  size: 10, 18
+  orig: 10, 19
+  offset: 0, 1
+  index: -1
+PigPng/EyelidR2
+  rotate: false
+  xy: 292, 2
+  size: 10, 15
+  orig: 10, 15
+  offset: 0, 0
+  index: -1
+PigPng/EyelidR3
+  rotate: false
+  xy: 248, 10
+  size: 14, 18
+  orig: 14, 18
+  offset: 0, 0
+  index: -1
+PigPng/EyelidR4
+  rotate: false
+  xy: 264, 5
+  size: 14, 9
+  orig: 14, 9
+  offset: 0, 0
+  index: -1
+PigPng/FaceL
+  rotate: true
+  xy: 109, 2
+  size: 15, 34
+  orig: 15, 34
+  offset: 0, 0
+  index: -1
+PigPng/FaceR
+  rotate: true
+  xy: 209, 30
+  size: 30, 41
+  orig: 30, 41
+  offset: 0, 0
+  index: -1
+PigPng/Head
+  rotate: false
+  xy: 2, 10
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+PigPng/Hoof
+  rotate: true
+  xy: 2, 2
+  size: 6, 5
+  orig: 6, 5
+  offset: 0, 0
+  index: -1
+PigPng/Ku
+  rotate: true
+  xy: 252, 32
+  size: 28, 34
+  orig: 28, 34
+  offset: 0, 0
+  index: -1
+PigPng/LLegB
+  rotate: true
+  xy: 88, 3
+  size: 10, 18
+  orig: 10, 18
+  offset: 0, 0
+  index: -1
+PigPng/LLegF
+  rotate: true
+  xy: 324, 23
+  size: 9, 13
+  orig: 9, 13
+  offset: 0, 0
+  index: -1
+PigPng/Mouth
+  rotate: false
+  xy: 264, 16
+  size: 14, 14
+  orig: 14, 14
+  offset: 0, 0
+  index: -1
+PigPng/NaiZui
+  rotate: false
+  xy: 292, 19
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+PigPng/NaiZui2
+  rotate: true
+  xy: 54, 2
+  size: 11, 12
+  orig: 13, 13
+  offset: 1, 1
+  index: -1
+PigPng/Neck
+  rotate: true
+  xy: 161, 26
+  size: 34, 46
+  orig: 35, 47
+  offset: 0, 1
+  index: -1
+PigPng/Nose1
+  rotate: false
+  xy: 216, 8
+  size: 14, 20
+  orig: 14, 20
+  offset: 0, 0
+  index: -1
+PigPng/Nose2
+  rotate: true
+  xy: 145, 2
+  size: 15, 20
+  orig: 15, 25
+  offset: 0, 0
+  index: -1
+PigPng/Shadow
+  rotate: true
+  xy: 339, 53
+  size: 7, 3
+  orig: 11, 7
+  offset: 2, 2
+  index: -1
+PigPng/Sleep
+  rotate: false
+  xy: 167, 2
+  size: 16, 22
+  orig: 16, 22
+  offset: 0, 0
+  index: -1
+PigPng/Tail
+  rotate: false
+  xy: 327, 34
+  size: 10, 26
+  orig: 11, 26
+  offset: 0, 0
+  index: -1
+PigPng/ULegB
+  rotate: false
+  xy: 185, 2
+  size: 13, 22
+  orig: 14, 22
+  offset: 0, 0
+  index: -1
+PigPng/ULegF
+  rotate: false
+  xy: 304, 2
+  size: 10, 15
+  orig: 10, 15
+  offset: 0, 0
+  index: -1

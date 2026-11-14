@@ -1,0 +1,283 @@
+{
+"bones": [
+	{ "name": "root" },
+	{ "name": "muzhuang", "parent": "root", "x": -12.56, "y": 89.74 },
+	{ "name": "shuiche", "parent": "root", "x": 17.72, "y": 64.31 },
+	{ "name": "shuihua1", "parent": "root", "x": -13.95, "y": 120.36 },
+	{ "name": "shuihua1-copy", "parent": "root", "x": -0.67, "y": 71.48 },
+	{ "name": "shuiwen1", "parent": "root", "x": -3.47, "y": 159.72 },
+	{ "name": "shuiwen2", "parent": "root", "x": -22.9, "y": 116.55 },
+	{ "name": "shuiwen3", "parent": "root", "x": -11.67, "y": 152.29 },
+	{ "name": "shuiwen4", "parent": "root", "x": -10.54, "y": 105.3 },
+	{ "name": "tong", "parent": "root", "x": 42.8, "y": 62.57 },
+	{ "name": "yingzi", "parent": "root", "x": 52, "y": 73.5 }
+],
+"slots": [
+	{ "name": "shuiyingzi", "bone": "yingzi", "attachment": "shui/shuiyingzi" },
+	{ "name": "muzhuang1", "bone": "muzhuang", "attachment": "shui/muzhuang1" },
+	{ "name": "muzhuang", "bone": "muzhuang", "attachment": "shui/muzhuang2" },
+	{ "name": "muzhuang2", "bone": "muzhuang", "attachment": "shui/muzhuang3" },
+	{ "name": "mutong3", "bone": "tong", "attachment": "shui/mutong3" },
+	{ "name": "muzhuang3", "bone": "muzhuang", "attachment": "shui/shuiliu" },
+	{ "name": "shuihua", "bone": "shuihua1", "attachment": "shui/shuihua" },
+	{ "name": "shuihua-copy", "bone": "shuihua1-copy", "attachment": "shui/shuihua" },
+	{ "name": "muzhuang4", "bone": "muzhuang", "attachment": "shui/shuiliu" },
+	{ "name": "shuiwen1_1", "bone": "shuiwen1", "attachment": "shui/shuiwen1_4" },
+	{ "name": "shuiwen2_1", "bone": "shuiwen2", "attachment": "shui/shuiwen2_4" },
+	{ "name": "lun1", "bone": "shuiche", "attachment": "shui/lun1" },
+	{ "name": "tong", "bone": "tong", "attachment": "shui/mutong1" },
+	{ "name": "tong2", "bone": "tong", "attachment": "shui/mutong2" },
+	{ "name": "shuiwen3", "bone": "shuiwen3", "attachment": "shui/shuiwen3" },
+	{ "name": "shuiwen32", "bone": "shuiwen3", "attachment": "shui/shuiwen3" },
+	{ "name": "shuiwen33", "bone": "shuiwen4", "attachment": "shui/shuiwen3" },
+	{ "name": "shuiwen4", "bone": "shuiwen4", "attachment": "shui/shuiwen3" },
+	{ "name": "shuiwen42", "bone": "shuiwen4", "attachment": "shui/shuiwen3" }
+],
+"skins": {
+	"default": {
+		"lun1": {
+			"shui/lun1": { "rotation": -19.78, "width": 55, "height": 42 },
+			"shui/lun2": { "x": -0.38, "y": 0.38, "rotation": -25.91, "width": 54, "height": 42 }
+		},
+		"mutong3": {
+			"shui/mutong3": { "width": 15, "height": 15 }
+		},
+		"muzhuang": {
+			"shui/muzhuang2": { "x": 42.47, "y": 17.61, "rotation": -63.43, "width": 15, "height": 23 }
+		},
+		"muzhuang1": {
+			"shui/muzhuang1": { "width": 94, "height": 123 }
+		},
+		"muzhuang2": {
+			"shui/muzhuang3": { "x": 8.02, "y": 66.82, "width": 46, "height": 38 }
+		},
+		"muzhuang3": {
+			"shui/shuiliu": { "x": -1.64, "y": 42.74, "rotation": -1.64, "width": 9, "height": 30 }
+		},
+		"muzhuang4": {
+			"shui/shuiliu": { "x": 11.23, "y": -6.57, "scaleX": -1, "rotation": 3.99, "width": 9, "height": 30 }
+		},
+		"shuihua": {
+			"shui/shuihua": { "x": -0.61, "scaleX": 2.5, "scaleY": 2.3, "rotation": -11.71, "width": 8, "height": 4 }
+		},
+		"shuihua-copy": {
+			"shui/shuihua": { "path": "shui/shuihua", "x": -0.61, "scaleX": 2.5, "scaleY": 2.5, "rotation": -11.71, "width": 8, "height": 4 }
+		},
+		"shuiwen1_1": {
+			"shui/shuiwen1_1": { "width": 26, "height": 11 },
+			"shui/shuiwen1_2": { "width": 27, "height": 12 },
+			"shui/shuiwen1_3": { "width": 28, "height": 12 },
+			"shui/shuiwen1_4": { "width": 27, "height": 11 }
+		},
+		"shuiwen2_1": {
+			"shui/shuiwen2_1": { "width": 30, "height": 11 },
+			"shui/shuiwen2_2": { "width": 30, "height": 11 },
+			"shui/shuiwen2_4": { "width": 30, "height": 11 },
+			"shui/shuiwen3_3": { "width": 30, "height": 11 }
+		},
+		"shuiwen3": {
+			"shui/shuiwen3": { "x": 1.15, "y": -1.03, "scaleX": 1.537, "rotation": -7.43, "width": 7, "height": 7 }
+		},
+		"shuiwen32": {
+			"shui/shuiwen3": { "x": -0.65, "y": -9.05, "rotation": -14.66, "width": 7, "height": 7 }
+		},
+		"shuiwen33": {
+			"shui/shuiwen3": { "x": -0.54, "y": 2.1, "scaleX": 1.3, "rotation": 33.19, "width": 7, "height": 7 }
+		},
+		"shuiwen4": {
+			"shui/shuiwen3": { "x": 6.39, "y": -9.59, "scaleX": 0.8, "scaleY": 0.9, "rotation": 26.63, "width": 7, "height": 7 }
+		},
+		"shuiwen42": {
+			"shui/shuiwen3": { "x": 3.11, "y": -4.05, "scaleX": 1.1, "scaleY": 1.2, "rotation": 30.31, "width": 7, "height": 7 }
+		},
+		"shuiyingzi": {
+			"shui/shuiyingzi": { "x": -52, "y": -47.48, "rotation": -109.04, "width": 46, "height": 133 }
+		},
+		"tong": {
+			"shui/mutong1": { "x": -25.8, "y": -34.14, "rotation": -19.15, "width": 91, "height": 44 }
+		},
+		"tong2": {
+			"shui/mutong2": { "x": 6.98, "y": -12.99, "rotation": -18.36, "width": 41, "height": 24 }
+		}
+	}
+},
+"animations": {
+	"FlowWater": {
+		"bones": {
+			"muzhuang": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6, "x": 0, "y": 0 }
+				]
+			},
+			"shuihua1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": -3.82 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.4666, "angle": 10.74 },
+					{ "time": 0.6, "angle": 0.98 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 0.77, "y": -1.44 },
+					{ "time": 0.3333, "x": 0, "y": 0 },
+					{ "time": 0.4666, "x": 0.77, "y": -1.44 },
+					{ "time": 0.6, "x": 0.15, "y": -0.28 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.1666, "x": 1.118, "y": 1.118 },
+					{ "time": 0.3333, "x": 1, "y": 1 },
+					{ "time": 0.4666, "x": 1.118, "y": 1.118 },
+					{ "time": 0.6, "x": 1.023, "y": 1.023 }
+				]
+			},
+			"shuihua1-copy": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": -7.64 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.4666, "angle": 13.75 },
+					{ "time": 0.6, "angle": 2.75 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 1.65, "y": -1.74 },
+					{ "time": 0.3333, "x": 0, "y": 0 },
+					{ "time": 0.4666, "x": 3.37, "y": 0.24 },
+					{ "time": 0.6, "x": 0.39, "y": -0.04 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.1666, "x": 1.568, "y": 1.568 },
+					{ "time": 0.3333, "x": 1, "y": 1 },
+					{ "time": 0.4666, "x": 1.568, "y": 1.568 },
+					{ "time": 0.6, "x": 1.113, "y": 1.113 }
+				]
+			}
+		},
+		"slots": {
+			"lun1": {
+				"attachment": [
+					{ "time": 0, "name": "shui/lun1" },
+					{ "time": 0.1, "name": "shui/lun2" },
+					{ "time": 0.2, "name": "shui/lun1" },
+					{ "time": 0.3, "name": "shui/lun2" },
+					{ "time": 0.4, "name": "shui/lun1" },
+					{ "time": 0.5, "name": "shui/lun2" }
+				]
+			},
+			"mutong3": {
+				"attachment": [
+					{ "time": 0, "name": "shui/mutong3" }
+				]
+			},
+			"muzhuang": {
+				"attachment": [
+					{ "time": 0, "name": "shui/muzhuang2" }
+				]
+			},
+			"muzhuang1": {
+				"attachment": [
+					{ "time": 0, "name": "shui/muzhuang1" }
+				]
+			},
+			"muzhuang2": {
+				"attachment": [
+					{ "time": 0, "name": "shui/muzhuang3" }
+				]
+			},
+			"muzhuang3": {
+				"attachment": [
+					{ "time": 0, "name": "shui/shuiliu" }
+				]
+			},
+			"muzhuang4": {
+				"attachment": [
+					{ "time": 0, "name": "shui/shuiliu" }
+				]
+			},
+			"shuiwen1_1": {
+				"attachment": [
+					{ "time": 0, "name": "shui/shuiwen1_1" },
+					{ "time": 0.2, "name": "shui/shuiwen1_2" },
+					{ "time": 0.4, "name": "shui/shuiwen1_3" }
+				]
+			},
+			"shuiwen2_1": {
+				"attachment": [
+					{ "time": 0, "name": "shui/shuiwen2_1" },
+					{ "time": 0.2, "name": "shui/shuiwen2_2" },
+					{ "time": 0.4, "name": "shui/shuiwen2_4" }
+				]
+			},
+			"shuiwen3": {
+				"attachment": [
+					{ "time": 0, "name": "shui/shuiwen3" },
+					{ "time": 0.1, "name": null },
+					{ "time": 0.2, "name": "shui/shuiwen3" },
+					{ "time": 0.3, "name": null },
+					{ "time": 0.4, "name": "shui/shuiwen3" },
+					{ "time": 0.5, "name": null }
+				]
+			},
+			"shuiwen32": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.1, "name": "shui/shuiwen3" },
+					{ "time": 0.2, "name": null },
+					{ "time": 0.3, "name": "shui/shuiwen3" },
+					{ "time": 0.4, "name": null },
+					{ "time": 0.5, "name": "shui/shuiwen3" }
+				]
+			},
+			"shuiwen33": {
+				"attachment": [
+					{ "time": 0, "name": "shui/shuiwen3" },
+					{ "time": 0.1, "name": null },
+					{ "time": 0.2, "name": "shui/shuiwen3" },
+					{ "time": 0.3, "name": null },
+					{ "time": 0.4, "name": "shui/shuiwen3" },
+					{ "time": 0.5, "name": null }
+				]
+			},
+			"shuiwen4": {
+				"attachment": [
+					{ "time": 0, "name": "shui/shuiwen3" },
+					{ "time": 0.1, "name": null },
+					{ "time": 0.2, "name": "shui/shuiwen3" },
+					{ "time": 0.3, "name": null },
+					{ "time": 0.4, "name": "shui/shuiwen3" },
+					{ "time": 0.5, "name": null }
+				]
+			},
+			"shuiwen42": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.1, "name": "shui/shuiwen3" },
+					{ "time": 0.2, "name": null },
+					{ "time": 0.3, "name": "shui/shuiwen3" },
+					{ "time": 0.4, "name": null },
+					{ "time": 0.5, "name": "shui/shuiwen3" }
+				]
+			},
+			"shuiyingzi": {
+				"attachment": [
+					{ "time": 0, "name": "shui/shuiyingzi" }
+				]
+			},
+			"tong": {
+				"attachment": [
+					{ "time": 0, "name": "shui/mutong1" }
+				]
+			},
+			"tong2": {
+				"attachment": [
+					{ "time": 0, "name": "shui/mutong2" }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,62 @@
+
+Greetingcard.png
+size: 993,844
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+KA_dao
+  rotate: false
+  xy: 150, 2
+  size: 396, 409
+  orig: 396, 409
+  offset: 0, 0
+  index: -1
+KA_di
+  rotate: true
+  xy: 2, 67
+  size: 775, 146
+  orig: 775, 146
+  offset: 0, 0
+  index: -1
+KA_hou
+  rotate: true
+  xy: 822, 445
+  size: 89, 122
+  orig: 89, 122
+  offset: 0, 0
+  index: -1
+KA_kai
+  rotate: false
+  xy: 150, 413
+  size: 670, 429
+  orig: 670, 429
+  offset: 0, 0
+  index: -1
+KA_tou
+  rotate: true
+  xy: 664, 50
+  size: 361, 216
+  orig: 361, 216
+  offset: 0, 0
+  index: -1
+KA_tou1
+  rotate: true
+  xy: 822, 536
+  size: 306, 169
+  orig: 306, 169
+  offset: 0, 0
+  index: -1
+KA_zi
+  rotate: true
+  xy: 548, 23
+  size: 388, 114
+  orig: 388, 114
+  offset: 0, 0
+  index: -1
+guang1
+  rotate: false
+  xy: 2, 43
+  size: 19, 22
+  orig: 19, 22
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Farm: Candy Day — Live Animations</title>
+<style>
+:root{ --ink:#4a3218; }
+*{box-sizing:border-box}
+body{
+  margin:0; min-height:100vh; display:flex; justify-content:center; align-items:center;
+  padding:12px; color:var(--ink);
+  background:radial-gradient(ellipse at 50% 0,#c8eb9f,#6fa85a 55%,#355f32);
+  font-family:"Trebuchet MS",system-ui,sans-serif;
+}
+.game{
+  width:min(1280px,100%); border:7px solid #8a542a; border-radius:20px; overflow:hidden;
+  background:#9fd46a; box-shadow:0 22px 60px #1f3d1f88, inset 0 0 0 3px #e9bd63;
+}
+.hud{
+  display:flex; justify-content:space-between; gap:10px; align-items:center; flex-wrap:wrap;
+  padding:8px 12px; background:linear-gradient(#ffe9a4,#efbd57); border-bottom:4px solid #a66a2c;
+}
+.level{display:flex; align-items:center; gap:8px; font-weight:900}
+.star{
+  width:48px; height:48px; border-radius:50%;
+  background:radial-gradient(#7ec8ff,#2f78d8); border:3px solid #fff;
+  box-shadow:0 3px 0 #1d4f92; display:grid; place-items:center; color:#fff; font-size:18px;
+  animation:pulse 2.4s ease-in-out infinite;
+}
+.xp{width:160px; height:14px; background:#d7b878; border-radius:10px; overflow:hidden; border:2px solid #9a6a2e}
+.xp i{display:block; height:100%; width:42%; background:linear-gradient(#9be35a,#4ea728); transition:width .4s}
+.pills{display:flex; gap:8px; flex-wrap:wrap}
+.pill{
+  background:linear-gradient(#fff8db,#f8d57d); border:2px solid #bd843a; border-radius:18px;
+  padding:6px 10px; font-weight:900; box-shadow:0 2px 0 #9e682e; font-size:13px;
+}
+.pill b{color:#3f8a22}
+.scene{
+  position:relative; aspect-ratio:16/9; min-height:520px; overflow:hidden;
+  background:
+    radial-gradient(ellipse at 28% 18%,#b7e57c 0,transparent 45%),
+    radial-gradient(ellipse at 82% 72%,#6dae4a 0,transparent 42%),
+    linear-gradient(160deg,#a8d878,#74b84f 55%,#5a9a40);
+}
+.path{
+  position:absolute; left:26%; top:32%; width:48%; height:72%;
+  background:linear-gradient(90deg,#c9a56a,#e4c790 50%,#c5a06a);
+  clip-path:polygon(42% 0,60% 0,100% 100%,0 100%); opacity:.88;
+}
+.obj{position:absolute; filter:drop-shadow(0 4px 2px #355f2d77); user-select:none}
+.obj > img, .obj .layer{width:100%; height:auto; display:block; pointer-events:none}
+.clickable{cursor:pointer}
+.clickable:hover{filter:drop-shadow(0 7px 3px #355f2d99) brightness(1.06)}
+
+/* ---- animations ---- */
+.anim-bob{animation:bob 2.4s ease-in-out infinite}
+.anim-bob-fast{animation:bob .55s ease-in-out infinite}
+.anim-sway{animation:sway 3.2s ease-in-out infinite}
+.anim-hop{animation:hop 1.1s ease-in-out infinite}
+.anim-walk{animation:walkx 7s ease-in-out infinite}
+.anim-wag{animation:wag .35s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2.5deg)}}
+@keyframes hop{0%,100%{transform:translate(0,0)}40%{transform:translate(8px,-14px)}70%{transform:translate(14px,-4px)}}
+@keyframes walkx{0%,100%{transform:translateX(0)}50%{transform:translateX(28px)}}
+@keyframes wag{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(14deg)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes heartPop{
+  0%{opacity:0; transform:translate(-50%,0) scale(.6)}
+  20%{opacity:1; transform:translate(-50%,-8px) scale(1.1)}
+  100%{opacity:0; transform:translate(-50%,-42px) scale(.9)}
+}
+@keyframes paddle{
+  0%{transform:rotate(0deg)}
+  100%{transform:rotate(360deg)}
+}
+
+.machine{position:absolute}
+.machine .base{width:100%; display:block}
+.machine .paddle{
+  position:absolute; left:22%; top:2%; width:48%;
+  transform-origin:50% 70%;
+  animation:paddle 1.1s linear infinite;
+  pointer-events:none; filter:drop-shadow(0 2px 1px #0004);
+}
+.machine.running .paddle{animation-duration:.7s}
+.machine .steam{
+  position:absolute; left:55%; top:-2%; width:10px; height:10px; border-radius:50%;
+  background:#fff8; animation:bob 1.4s ease-in-out infinite; pointer-events:none;
+}
+.fire{
+  position:absolute; left:42%; bottom:38%; width:12%;
+  animation:bob .35s ease-in-out infinite; pointer-events:none;
+}
+
+.puppy{
+  position:absolute; width:7%;
+}
+.puppy img{width:100%; display:block; pointer-events:none}
+.puppy.playing{animation:bob-fast .45s ease-in-out infinite}
+.puppy .hearts{
+  position:absolute; left:50%; top:-8%; transform:translateX(-50%);
+  font-size:14px; white-space:nowrap; animation:heartPop 1.4s ease-out infinite;
+}
+
+.speech{
+  position:absolute; z-index:25; background:#fff; border:2px solid #e38; border-radius:14px;
+  padding:2px 7px; font-size:14px; box-shadow:0 2px 0 #c45;
+  animation:bob 1.6s ease-in-out infinite;
+}
+.heart-float{
+  position:absolute; z-index:40; pointer-events:none; font-size:16px;
+  left:50%; animation:heartPop 1.2s ease-out forwards;
+}
+
+.bubble{
+  position:absolute; z-index:30; left:50%; top:11%; transform:translateX(-50%);
+  background:#fff7d9; border:3px solid #b47732; border-radius:14px; padding:8px 14px;
+  font-weight:900; font-size:13px; box-shadow:0 4px 0 #875225;
+  opacity:0; pointer-events:none; transition:opacity .2s; max-width:70%; text-align:center;
+}
+.bubble.show{opacity:1}
+.dock{
+  position:absolute; z-index:20; left:50%; bottom:10px; transform:translateX(-50%);
+  display:flex; gap:8px; background:#fff0c9ef; border:3px solid #b47a39; border-radius:22px;
+  padding:7px; box-shadow:0 5px 0 #875323;
+}
+.btn{
+  min-width:66px; border:2px solid #a66b2d; border-radius:14px; cursor:pointer;
+  background:linear-gradient(#fff2a7,#f2b94d); padding:6px 8px; text-align:center;
+  font-size:10px; font-weight:1000; color:#75411c; box-shadow:0 2px 0 #a16a31;
+}
+.btn span{display:block; font-size:20px; line-height:20px}
+.footer{
+  display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; align-items:center;
+  background:linear-gradient(#f4cf79,#e8ae4c); padding:8px 14px; border-top:4px solid #a76d32;
+  font-size:11px; font-weight:800;
+}
+.footer a{color:#5a3518}
+.pen{position:absolute}
+.pen .front{position:absolute; left:0; top:40%; width:100%; z-index:4; pointer-events:none}
+@media(max-width:750px){
+  body{padding:0}.game{border:0;border-radius:0}.scene{min-height:600px;aspect-ratio:auto}
+}
+</style>
+</head>
+<body>
+<div class="game">
+  <header class="hud">
+    <div class="level">
+      <div class="star" id="lvl">18</div>
+      <div>
+        <div style="font-size:12px;font-weight:900">HAPPY FARM · LIVE ANIMS</div>
+        <div class="xp"><i id="xpbar"></i></div>
+      </div>
+    </div>
+    <div class="pills">
+      <div class="pill">⚡ <b id="energy">16</b>/16</div>
+      <div class="pill">🪙 <b id="coins">2,480</b></div>
+      <div class="pill">💎 <b>28</b></div>
+      <div class="pill"><button id="musicHud" style="border:none;background:none;font:inherit;cursor:pointer;font-weight:900">🔊</button></div>
+    </div>
+  </header>
+
+  <main class="scene" id="scene">
+    <div class="path"></div>
+
+    <div class="obj anim-sway" style="width:11%;left:1%;top:2%"><img src="assets/scene/apple_tree.png" alt=""></div>
+    <div class="obj anim-sway" style="width:13%;left:86%;top:1%"><img src="assets/scene/cherry_tree.png" alt=""></div>
+
+    <!-- house -->
+    <div class="obj" style="width:18%;left:6%;top:5%"><img src="assets/scene/house.png" alt="House"></div>
+    <div class="obj" style="width:7%;left:1%;top:22%"><img src="assets/scene/doghouse.png" alt=""></div>
+
+    <!-- RUNNING FEED MACHINES -->
+    <div class="machine clickable running" id="feed1" style="width:14%; left:34%; top:10%" title="Feed mill running">
+      <img class="base" src="assets/scene/machine_base.png" alt="Feed mill">
+      <img class="paddle" id="pad1" src="assets/scene/machine_spin/frame1.png" alt="">
+      <i class="steam"></i>
+    </div>
+    <div class="machine clickable running" id="feed2" style="width:13%; left:58%; top:28%" title="Feed mill running">
+      <img class="base" src="assets/scene/machine_base.png" alt="Feed mill">
+      <img class="paddle" id="pad2" src="assets/scene/machine_spin/frame2.png" alt="">
+      <i class="steam" style="animation-delay:.3s"></i>
+    </div>
+
+    <!-- bakery with fire -->
+    <div class="obj clickable" id="bakery" style="width:14%; left:46%; top:12%" title="Bakery">
+      <img src="assets/scene/bakery_base.png" alt="Bakery">
+      <img class="fire" id="fireImg" src="assets/scene/bakery_fire/fire1.png" alt="">
+    </div>
+    <div class="obj clickable" id="candy" style="width:13%; left:70%; top:12%" title="Candy Maker"><img src="assets/scene/candymaker.png" alt=""></div>
+
+    <!-- HAPPY PLAYING PUPPY -->
+    <div class="puppy playing clickable" id="puppy" style="left:28%; top:30%" title="Happy puppy">
+      <img id="puppyImg" src="assets/scene/puppy_anim/p1.png" alt="Puppy">
+      <div class="hearts">💖</div>
+    </div>
+
+    <!-- farm girl walking/bobbing -->
+    <div class="obj anim-walk clickable" id="girl" style="width:7%; left:16%; top:24%" title="Farm girl">
+      <img class="anim-bob" src="assets/scene/farm_girl_2x.png" alt="Girl" style="width:100%">
+    </div>
+
+    <div class="obj" style="width:4%; left:25%; top:15%"><img src="assets/scene/mailbox.png" alt=""></div>
+    <div class="obj anim-float clickable" id="gift" style="width:5%; left:78%; top:36%" title="Gift"><img src="assets/scene/gift.png" alt=""></div>
+    <div class="obj" style="width:8%; left:84%; top:28%"><img src="assets/scene/fountain.png" alt=""></div>
+
+    <!-- pig pen with hearts -->
+    <div class="pen clickable" id="pigPen" style="width:20%; left:30%; top:52%" title="Pigs">
+      <img class="obj" style="width:100%;position:relative" src="assets/scene/pig_base.png" alt="">
+      <img class="obj anim-bob" style="width:16%;left:30%;top:6%;z-index:3" src="assets/scene/pig_yellow.png" alt="">
+      <img class="obj anim-bob" style="width:18%;left:50%;top:8%;z-index:3;animation-delay:.3s" src="assets/scene/pig_full.png" alt="">
+      <div class="speech" style="left:48%; top:-2%">💕</div>
+      <img class="obj front" src="assets/scene/pig_front.png" alt="">
+    </div>
+
+    <div class="pen clickable" id="cowPen" style="width:20%; left:4%; top:50%" title="Cows">
+      <img class="obj" style="width:100%;position:relative" src="assets/scene/cow_base.png" alt="">
+      <img class="obj anim-bob" style="width:24%;left:36%;top:6%;z-index:3" src="assets/scene/char_b.png" alt="">
+      <img class="obj front" src="assets/scene/cow_front.png" alt="">
+    </div>
+
+    <div class="pen clickable" id="goatPen" style="width:17%; left:54%; top:50%" title="Goats">
+      <img class="obj" style="width:100%;position:relative" src="assets/scene/goat_base.png" alt="">
+      <img class="obj anim-bob" style="width:22%;left:38%;top:4%;z-index:3" src="assets/scene/rabbit.png" alt="">
+      <img class="obj front" src="assets/scene/goat_front.png" alt="">
+    </div>
+
+    <!-- hopping rabbit on path -->
+    <div class="obj anim-hop clickable" id="rabbit" style="width:5%; left:72%; top:62%" title="Rabbit">
+      <img src="assets/scene/char_a.png" alt="Rabbit">
+    </div>
+
+    <!-- crops -->
+    <div class="obj clickable crop" data-state="seed" style="width:10%;left:22%;top:74%"><img src="assets/scene/cropland.png" alt=""><div style="position:absolute;left:35%;top:5%;font-size:26px;animation:bob 2s infinite">🌱</div></div>
+    <div class="obj clickable crop" data-state="ready" style="width:10%;left:36%;top:78%"><img src="assets/scene/cropland.png" alt=""><div style="position:absolute;left:35%;top:5%;font-size:26px;animation:bob 1.2s infinite">🌽</div></div>
+    <div class="obj clickable crop" data-state="ready" style="width:10%;left:50%;top:74%"><img src="assets/scene/cropland.png" alt=""><div style="position:absolute;left:35%;top:5%;font-size:26px;animation:bob 1.4s infinite">🍬</div></div>
+
+    <div class="obj clickable" id="truck" style="width:9%;left:88%;top:64%"><img src="assets/scene/truck.png" alt="Truck"></div>
+    <div class="obj anim-bob clickable" id="monkey" style="width:6%;left:64%;top:40%"><img src="assets/scene/monkey.png" alt=""></div>
+
+    <div class="bubble" id="bubble">Machines running · puppy playing!</div>
+    <nav class="dock">
+      <button class="btn" data-say="Shop"><span>🏪</span>SHOP</button>
+      <button class="btn" data-say="Barn"><span>📦</span>BARN</button>
+      <button class="btn" id="btnPlayPuppy" data-say="Puppy play!"><span>🐶</span>PUPPY</button>
+      <button class="btn" id="btnMachines" data-say="Machines"><span>⚙️</span>MACHINES</button>
+      <button class="btn" data-say="Friends"><span>👥</span>FRIENDS</button>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <span>Machinery spinning · happy puppy frames · hearts · girl walk · hop rabbit</span>
+    <span><a href="loading_screen.html">Loading</a> · <a href="aloot_farm_visual_preview.html">Assets</a></span>
+  </footer>
+</div>
+
+<audio id="bgm" src="assets/ingame_music_01.ogg" loop preload="auto"></audio>
+<audio id="sfxFeed" src="assets/FeedMill.ogg" preload="auto"></audio>
+<audio id="sfxBakery" src="assets/Bakery.ogg" preload="auto"></audio>
+<audio id="sfxPig" src="assets/PigCall.ogg" preload="auto"></audio>
+<audio id="sfxCow" src="assets/CowMoo.ogg" preload="auto"></audio>
+<audio id="sfxRabbit" src="assets/Rabbit.ogg" preload="auto"></audio>
+<audio id="sfxClick" src="assets/ClickTip.ogg" preload="auto"></audio>
+<audio id="sfxPop" src="assets/PopUpOpen.ogg" preload="auto"></audio>
+<audio id="sfxHarvest" src="assets/FarmHarvest.ogg" preload="auto"></audio>
+<audio id="sfxTruck" src="assets/TruckWhistle.ogg" preload="auto"></audio>
+<audio id="sfxAnimal" src="assets/AnimalAppear.ogg" preload="auto"></audio>
+
+<script>
+const $ = id => document.getElementById(id);
+const bgm = $('bgm'); bgm.volume = 0.38;
+let musicOn = true, coins = 2480, energy = 16, xp = 42, level = 18, t;
+let machinesOn = true, puppyPlaying = true;
+
+function play(id){
+  const a=$(id); if(!a) return;
+  try{ a.currentTime=0; a.play().catch(()=>{}); }catch(e){}
+}
+function say(msg){
+  const b=$('bubble'); b.textContent=msg; b.classList.add('show');
+  clearTimeout(t); t=setTimeout(()=>b.classList.remove('show'),1600);
+}
+function money(n){ coins+=n; $('coins').textContent=coins.toLocaleString(); }
+function useEnergy(){ if(energy<=0){say('No energy!');return false;} energy--; $('energy').textContent=energy; return true; }
+function setMusic(on){
+  musicOn=on; $('musicHud').textContent=on?'🔊':'🔇';
+  if(on) bgm.play().catch(()=>{}); else bgm.pause();
+}
+
+/* ---- frame animators ---- */
+function cycleFrames(imgEl, urls, fps){
+  let i=0;
+  return setInterval(()=>{
+    i=(i+1)%urls.length;
+    imgEl.src=urls[i];
+  }, 1000/fps);
+}
+
+const spinFrames = [1,2,3,4].map(n=>`assets/scene/machine_spin/frame${n}.png`);
+const puppyFrames = [1,2,3,4,5,6].map(n=>`assets/scene/puppy_anim/p${n}.png`);
+const fireFrames = [1,2,3,4,5,6].map(n=>`assets/scene/bakery_fire/fire${n}.png`);
+
+let spinTimer1 = cycleFrames($('pad1'), spinFrames, 8);
+let spinTimer2 = cycleFrames($('pad2'), spinFrames.slice().reverse(), 7);
+let puppyTimer = cycleFrames($('puppyImg'), puppyFrames, 6);
+let fireTimer = cycleFrames($('fireImg'), fireFrames, 10);
+
+// keep feed SFX looping softly while machines run
+const feedLoop = $('sfxFeed'); feedLoop.loop = true; feedLoop.volume = 0.22;
+function syncMachineAudio(){
+  if(machinesOn && musicOn) feedLoop.play().catch(()=>{});
+  else feedLoop.pause();
+}
+
+function toggleMachines(){
+  machinesOn=!machinesOn;
+  document.querySelectorAll('.machine').forEach(m=>m.classList.toggle('running', machinesOn));
+  if(machinesOn){
+    if(!spinTimer1) spinTimer1=cycleFrames($('pad1'), spinFrames, 8);
+    if(!spinTimer2) spinTimer2=cycleFrames($('pad2'), spinFrames.slice().reverse(), 7);
+    say('⚙️ Machinery running!');
+    play('sfxFeed');
+  } else {
+    clearInterval(spinTimer1); clearInterval(spinTimer2); spinTimer1=spinTimer2=null;
+    say('Machines stopped');
+  }
+  syncMachineAudio();
+}
+
+function togglePuppy(){
+  puppyPlaying=!puppyPlaying;
+  const el=$('puppy');
+  el.classList.toggle('playing', puppyPlaying);
+  if(puppyPlaying){
+    if(!puppyTimer) puppyTimer=cycleFrames($('puppyImg'), puppyFrames, 6);
+    say('🐶 Happy puppy playing!');
+    play('sfxAnimal');
+    burstHearts(el);
+  } else {
+    clearInterval(puppyTimer); puppyTimer=null;
+    say('Puppy resting');
+  }
+}
+
+function burstHearts(el){
+  for(let i=0;i<3;i++){
+    setTimeout(()=>{
+      const h=document.createElement('div');
+      h.className='heart-float';
+      h.textContent=['💖','❤️','💕'][i%3];
+      const r=el.getBoundingClientRect(), s=$('scene').getBoundingClientRect();
+      h.style.left=((r.left+r.width/2-s.left)/s.width*100)+'%';
+      h.style.top=((r.top-s.top)/s.height*100)+'%';
+      $('scene').appendChild(h);
+      setTimeout(()=>h.remove(),1200);
+    }, i*180);
+  }
+}
+
+// periodic pig hearts like the game
+setInterval(()=>{
+  const pen=$('pigPen');
+  if(!pen) return;
+  burstHearts(pen);
+}, 3200);
+
+$('feed1').onclick=()=>{ play('sfxFeed'); say('Feed mill spinning!'); toggleMachines(); };
+$('feed2').onclick=()=>{ play('sfxFeed'); say('Second mill running!'); };
+$('bakery').onclick=()=>{ play('sfxBakery'); say('Bakery oven fire 🔥'); };
+$('candy').onclick=()=>{ play('sfxPop'); say('Candy maker bubbling!'); };
+$('puppy').onclick=()=>{ togglePuppy(); };
+$('girl').onclick=()=>{ play('sfxClick'); say('Farm girl walking around!'); burstHearts($('girl')); };
+$('pigPen').onclick=()=>{ if(!useEnergy())return; play('sfxPig'); money(40); say('Pigs are happy 💕'); burstHearts($('pigPen')); };
+$('cowPen').onclick=()=>{ if(!useEnergy())return; play('sfxCow'); money(35); say('Milked cows!'); };
+$('goatPen').onclick=()=>{ if(!useEnergy())return; play('sfxRabbit'); money(30); say('Collected!'); };
+$('rabbit').onclick=()=>{ play('sfxRabbit'); say('Bunny hop!'); };
+$('monkey').onclick=()=>{ if(!useEnergy())return; play('sfxClick'); money(15); say('Monkey chased!'); };
+$('gift').onclick=()=>{ play('sfxPop'); money(50); say('Gift +50!'); };
+$('truck').onclick=()=>{ play('sfxTruck'); money(20); say('Order delivered!'); };
+$('btnPlayPuppy').onclick=()=>togglePuppy();
+$('btnMachines').onclick=()=>toggleMachines();
+document.querySelectorAll('.btn').forEach(b=>{
+  if(b.id) return;
+  b.onclick=()=>{ play('sfxClick'); say(b.dataset.say); };
+});
+
+$('musicHud').onclick=()=>{ setMusic(!musicOn); syncMachineAudio(); };
+document.body.addEventListener('click',()=>{ if(musicOn&&bgm.paused) bgm.play().catch(()=>{}); syncMachineAudio(); },{once:true});
+
+$('xpbar').style.width=xp+'%';
+setMusic(true);
+syncMachineAudio();
+say('⚙️ Machines ON · 🐶 puppy playing · tap them!');
+</script>
+</body>
+</html>

@@ -1,0 +1,2129 @@
+{
+"bones": [
+	{ "name": "root" },
+	{ "name": "Shadow", "parent": "root", "x": 2.97, "y": 3.93 },
+	{ "name": "Star", "parent": "root", "x": 114.86, "y": 122.05 },
+	{ "name": "Star1", "parent": "root", "x": 68.08, "y": 121.13 },
+	{ "name": "Star3", "parent": "root", "x": 114.86, "y": 122.05 },
+	{ "name": "Tail3", "parent": "root", "x": 3.16, "y": 21.38, "rotation": 11.04 },
+	{ "name": "body", "parent": "root", "x": -2.26, "y": 19.27 },
+	{ "name": "star2", "parent": "root", "x": 90.16, "y": 134.93 },
+	{ "name": "Tail2", "parent": "Tail3", "x": 7.16, "y": 6.28 },
+	{ "name": "body1", "parent": "body", "x": 7.18, "y": -9.56 },
+	{ "name": "Tail1", "parent": "Tail2", "x": 8.18, "y": 2.39 },
+	{ "name": "body2", "parent": "body1", "x": -7.47, "y": -0.37 },
+	{ "name": "body3", "parent": "body2", "x": -5.6, "y": 4.11 },
+	{ "name": "body4", "parent": "body3", "x": -2.24, "y": 8.78 },
+	{ "name": "body5", "parent": "body4", "x": 3.55, "y": 8.41 },
+	{ "name": "body6", "parent": "body5", "x": 5.42, "y": 7.85 },
+	{ "name": "head", "parent": "body6", "x": 7.85, "y": 20.38 },
+	{ "name": "ST5", "parent": "head", "length": 7.14, "x": -10.84, "y": -7.1, "rotation": -132.65 },
+	{ "name": "eyeballL", "parent": "head", "x": -14.02, "y": 14.39 },
+	{ "name": "eyeballR", "parent": "head", "x": 0.74, "y": 13.27 },
+	{ "name": "mouth1", "parent": "head", "x": -8.6, "y": 1.49 },
+	{ "name": "mouth2", "parent": "head", "x": -3.92, "y": -9.91 },
+	{ "name": "EyelidR1", "parent": "eyeballR", "x": -3.16, "y": 1.87 },
+	{ "name": "ST4", "parent": "ST5", "length": 8.35, "x": 8.99, "y": -0.1, "rotation": 1.81 },
+	{ "name": "bone12", "parent": "eyeballR", "x": -3.36, "y": -3.92 },
+	{ "name": "bone13", "parent": "eyeballL", "x": -0.93, "y": -4.48 },
+	{ "name": "bone2", "parent": "eyeballL", "x": -1.96, "y": 1.45 },
+	{ "name": "koushui1", "parent": "mouth2", "x": 82.06, "y": 31.49, "rotation": 13.99 },
+	{ "name": "ST3", "parent": "ST4", "length": 6.54, "x": 10.24, "y": -1.28, "rotation": -47.59 },
+	{ "name": "koushui2", "parent": "koushui1", "x": 2.51, "y": -2.62 },
+	{ "name": "ST1", "parent": "ST3", "length": 8.86, "x": 6.77, "y": 1.3, "rotation": 60.79 },
+	{ "name": "koushui3", "parent": "koushui2", "x": 2.62, "y": -3.67 },
+	{ "name": "st2", "parent": "ST3", "length": 12, "x": 8.96, "y": -0.43, "rotation": 16.24 }
+],
+"slots": [
+	{ "name": "Shadow", "bone": "Shadow", "attachment": "SnakePng/Shadow" },
+	{ "name": "body", "bone": "body", "attachment": "SnakePng/body" },
+	{ "name": "tail1", "bone": "Tail1", "attachment": "SnakePng/tail1" },
+	{ "name": "tail2", "bone": "Tail2", "attachment": "SnakePng/tail2" },
+	{ "name": "tail3", "bone": "Tail3", "attachment": "SnakePng/tail3" },
+	{ "name": "body1", "bone": "body1", "attachment": "SnakePng/body1" },
+	{ "name": "body2", "bone": "body2", "attachment": "SnakePng/body2" },
+	{ "name": "body3", "bone": "body3", "attachment": "SnakePng/body3" },
+	{ "name": "body4", "bone": "body4", "attachment": "SnakePng/body4" },
+	{ "name": "body5", "bone": "body5", "attachment": "SnakePng/body5" },
+	{ "name": "body6", "bone": "body6", "attachment": "SnakePng/body6" },
+	{ "name": "mouth2", "bone": "mouth2", "attachment": "SnakePng/mouth2" },
+	{ "name": "st1", "bone": "ST1", "attachment": "SnakePng/st1" },
+	{ "name": "st2", "bone": "st2", "attachment": "SnakePng/st2" },
+	{ "name": "st3", "bone": "ST3", "attachment": "SnakePng/st3" },
+	{ "name": "st4", "bone": "ST4", "attachment": "SnakePng/st4" },
+	{ "name": "st5", "bone": "ST5", "attachment": "SnakePng/st5" },
+	{ "name": "head", "bone": "head", "attachment": "SnakePng/head" },
+	{ "name": "eyeballL", "bone": "eyeballL", "attachment": "SnakePng/eyeballL" },
+	{ "name": "eyeballR", "bone": "eyeballR", "attachment": "SnakePng/eyeballR" },
+	{ "name": "eye", "bone": "bone13", "attachment": "SnakePng/eye" },
+	{ "name": "eye2", "bone": "bone12", "attachment": "SnakePng/eye" },
+	{ "name": "eyelidR1", "bone": "EyelidR1" },
+	{ "name": "mouth1", "bone": "mouth1", "attachment": "SnakePng/mouth1" },
+	{ "name": "koushui1", "bone": "koushui1" },
+	{ "name": "koushui", "bone": "koushui2" },
+	{ "name": "koushui2", "bone": "koushui3" },
+	{ "name": "star1", "bone": "Star1" },
+	{ "name": "star2", "bone": "star2" },
+	{ "name": "star3", "bone": "Star3" },
+	{ "name": "star32", "bone": "Star", "color": "fffe00ff" },
+	{ "name": "Tail2", "bone": "Tail2" },
+	{ "name": "eyelidL", "bone": "bone2" }
+],
+"skins": {
+	"default": {
+		"Shadow": {
+			"SnakePng/Shadow": { "x": -3.51, "y": 3.67, "scaleX": 5.785, "scaleY": 5.785, "width": 10, "height": 4 }
+		},
+		"Tail2": {
+			"SnakePng/TailW2": { "x": 7.62, "y": 1.87, "rotation": -11.04, "width": 23, "height": 16 }
+		},
+		"body": {
+			"SnakePng/body": { "x": 1.69, "y": -1.33, "width": 42, "height": 31 }
+		},
+		"body1": {
+			"SnakePng/body1": { "x": -1.36, "y": -0.18, "width": 21, "height": 15 }
+		},
+		"body2": {
+			"SnakePng/body2": { "x": -1.72, "width": 19, "height": 14 }
+		},
+		"body3": {
+			"SnakePng/body3": { "x": -2.27, "y": 1.27, "rotation": 0.88, "width": 18, "height": 14 }
+		},
+		"body4": {
+			"SnakePng/body4": { "x": -1.27, "y": 2, "width": 16, "height": 14 }
+		},
+		"body5": {
+			"SnakePng/body5": { "x": 0.82, "y": 3.31, "rotation": -25.13, "width": 18, "height": 18 }
+		},
+		"body6": {
+			"SnakePng/body6": { "x": 1.43, "y": 3.64, "rotation": -8.12, "width": 16, "height": 21 }
+		},
+		"eye": {
+			"SnakePng/eye": { "x": -0.54, "y": 0.76, "scaleX": 0.8, "scaleY": 0.8, "width": 4, "height": 5 }
+		},
+		"eye2": {
+			"SnakePng/eye": { "x": 0.21, "y": 0.43, "width": 4, "height": 5 }
+		},
+		"eyeballL": {
+			"SnakePng/eyeD": { "x": -0.82, "y": -2.77, "scaleX": 0.889, "width": 13, "height": 12 },
+			"SnakePng/eyeballL": { "x": -1.41, "y": -3.92, "rotation": -2.85, "width": 9, "height": 10 }
+		},
+		"eyeballR": {
+			"SnakePng/eyeD": { "x": -2.32, "y": -2.17, "width": 13, "height": 12 },
+			"SnakePng/eyeballR": { "x": -1.96, "y": -3.62, "width": 10, "height": 12 }
+		},
+		"eyelidL": {
+			"SnakePng/eyelidL1": { "x": 0.64, "y": -5.27, "width": 9, "height": 10 },
+			"SnakePng/eyelidL2": { "x": 0.75, "y": -2.47, "width": 9, "height": 5 }
+		},
+		"eyelidR1": {
+			"SnakePng/eyelidR1": { "x": 1.09, "y": -5.46, "rotation": 3.07, "width": 10, "height": 12 },
+			"SnakePng/eyelidR2": { "x": 1.24, "y": -2.82, "width": 10, "height": 7 }
+		},
+		"head": {
+			"SnakePng/head": { "x": -5.34, "y": 9.37, "width": 36, "height": 28 }
+		},
+		"koushui": {
+			"SnakePng/koushui": { "x": 0.28, "y": -2, "scaleX": 0.652, "scaleY": 0.715, "rotation": -13.09, "width": 27, "height": 9 }
+		},
+		"koushui1": {
+			"SnakePng/koushui1": { "width": 9, "height": 7 }
+		},
+		"koushui2": {
+			"SnakePng/koushui": { "x": -0.44, "y": -4.09, "scaleX": 0.996, "scaleY": 0.996, "rotation": -13.99, "width": 27, "height": 9 }
+		},
+		"mouth1": {
+			"SnakePng/mouth1": { "x": 2.94, "y": -2.5, "rotation": 94.02, "width": 22, "height": 39 }
+		},
+		"mouth2": {
+			"SnakePng/mouth2": { "x": -1.63, "y": 4, "rotation": 89.33, "width": 17, "height": 32 }
+		},
+		"st1": {
+			"SnakePng/st1": { "x": 5.03, "y": -0.71, "rotation": -92.53, "width": 5, "height": 13 }
+		},
+		"st2": {
+			"SnakePng/st2": { "x": 4.57, "y": -0.34, "rotation": -93.68, "width": 6, "height": 16 }
+		},
+		"st3": {
+			"SnakePng/st3": { "x": 2.93, "y": -0.4, "rotation": -86.84, "width": 6, "height": 13 }
+		},
+		"st4": {
+			"SnakePng/st4": { "x": 3.2, "y": 0.46, "rotation": -85.54, "width": 5, "height": 13 }
+		},
+		"st5": {
+			"SnakePng/st5": { "x": 2.84, "y": -0.19, "rotation": -91.09, "width": 5, "height": 12 }
+		},
+		"star1": {
+			"SnakePng/star": { "width": 9, "height": 12 }
+		},
+		"star2": {
+			"SnakePng/star": { "width": 9, "height": 12 }
+		},
+		"star3": {
+			"SnakePng/star": { "width": 9, "height": 12 }
+		},
+		"star32": {
+			"SnakePng/star": { "width": 9, "height": 12 }
+		},
+		"tail1": {
+			"SnakePng/tail1": { "x": 2.56, "y": 1.04, "rotation": -50.41, "width": 5, "height": 12 },
+			"SnakePng/tailW1": { "x": 10.84, "y": 5.95, "rotation": -78.57, "width": 18, "height": 29 }
+		},
+		"tail2": {
+			"SnakePng/tail2": { "x": 1.43, "y": -1.16, "rotation": -69.14, "width": 8, "height": 18 }
+		},
+		"tail3": {
+			"SnakePng/TailW3": { "x": 3.13, "y": -0.47, "rotation": -62.82, "width": 17, "height": 21 },
+			"SnakePng/tail3": { "x": -0.07, "y": 0.76, "rotation": -47.06, "width": 12, "height": 16 }
+		}
+	}
+},
+"animations": {
+	"Beat": {
+		"bones": {
+			"Tail3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1333, "angle": 17.41 },
+					{ "time": 0.3, "angle": -24.12 },
+					{ "time": 0.6666, "angle": 0 }
+				]
+			},
+			"Tail2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1333, "angle": 17.41 },
+					{ "time": 0.3, "angle": 24.43 },
+					{ "time": 0.4333, "angle": -23.94 },
+					{ "time": 0.5666, "angle": -11.88 },
+					{ "time": 0.6666, "angle": 0 }
+				]
+			},
+			"body1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.4, "angle": 1.36 },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Tail1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1333, "angle": 36.28 },
+					{ "time": 0.3, "angle": -0.75 },
+					{ "time": 0.4333, "angle": 24.14 },
+					{ "time": 0.5666, "angle": -40.2 },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				]
+			},
+			"body2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.4, "angle": 7.24 },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"body3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.4, "angle": -1.83 },
+					{ "time": 0.6666, "angle": 0 }
+				]
+			},
+			"body4": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1333, "angle": -10.56 },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"body5": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1, "angle": -1.66 },
+					{ "time": 0.1333, "angle": -4.49 },
+					{ "time": 0.5, "angle": -9.55 },
+					{ "time": 0.6666, "angle": 0 }
+				]
+			},
+			"body6": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1, "angle": -19.85 },
+					{ "time": 0.1666, "angle": -26.19 },
+					{ "time": 0.3, "angle": -33.49 },
+					{ "time": 0.4, "angle": -42.91 },
+					{ "time": 0.6666, "angle": 0 }
+				]
+			},
+			"head": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1, "angle": 10.55 },
+					{ "time": 0.3, "angle": -37.46 },
+					{ "time": 0.4333, "angle": -45.74 },
+					{ "time": 0.5333, "angle": -16.1 },
+					{ "time": 0.6666, "angle": 0 }
+				]
+			},
+			"eyeballL": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				]
+			},
+			"eyeballR": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				]
+			},
+			"mouth1": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 0 },
+					{ "time": 0.3, "x": 0.09, "y": 0.77 },
+					{ "time": 0.4, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				]
+			},
+			"mouth2": {
+				"rotate": [
+					{ "time": 0.2333, "angle": 4.69 },
+					{ "time": 0.4666, "angle": 1.28 }
+				],
+				"translate": [
+					{ "time": 0, "x": -0.14, "y": 2.75 },
+					{ "time": 0.1, "x": -0.6, "y": -1.82 },
+					{ "time": 0.4666, "x": 0.02, "y": -2.38 },
+					{ "time": 0.5333, "x": -0.24, "y": 0.43 },
+					{ "time": 0.6, "x": -0.14, "y": 2.75, "curve": "stepped" },
+					{ "time": 0.6666, "x": -0.14, "y": 2.75 }
+				]
+			},
+			"ST4": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.0333, "angle": 18.91 },
+					{ "time": 0.0666, "angle": 10.8 },
+					{ "time": 0.1333, "angle": 24.76 },
+					{ "time": 0.2, "angle": -1 },
+					{ "time": 0.4333, "angle": 17.34 },
+					{ "time": 0.5333, "angle": -9.64 },
+					{ "time": 0.5666, "angle": 19.26 },
+					{ "time": 0.6333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": -8.57, "y": 1.28 },
+					{ "time": 0.0666, "x": -0.42, "y": -0.31 },
+					{ "time": 0.1333, "x": -0.4, "y": -0.4 },
+					{ "time": 0.5666, "x": -0.42, "y": -0.31 },
+					{ "time": 0.6333, "x": -8.57, "y": 1.28, "curve": "stepped" },
+					{ "time": 0.6666, "x": -8.57, "y": 1.28 }
+				]
+			},
+			"bone12": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				]
+			},
+			"bone13": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				]
+			},
+			"ST3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.0666, "angle": 42.44 },
+					{ "time": 0.1333, "angle": 69.97 },
+					{ "time": 0.2, "angle": 30.63 },
+					{ "time": 0.2666, "angle": 39.7 },
+					{ "time": 0.3333, "angle": 67 },
+					{ "time": 0.4333, "angle": 71.49 },
+					{ "time": 0.5333, "angle": 39.7 },
+					{ "time": 0.5666, "angle": 38.87 },
+					{ "time": 0.6, "angle": 32.45 },
+					{ "time": 0.6333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": -4.77, "y": 0.64 },
+					{ "time": 0.0666, "x": 0.56, "y": 1.6, "curve": "stepped" },
+					{ "time": 0.5333, "x": 0.56, "y": 1.6 },
+					{ "time": 0.5666, "x": -0.02, "y": 0.47 },
+					{ "time": 0.6333, "x": -4.77, "y": 0.64, "curve": "stepped" },
+					{ "time": 0.6666, "x": -4.77, "y": 0.64 }
+				]
+			},
+			"ST1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.0666, "angle": -42.69 },
+					{ "time": 0.1333, "angle": -11.09 },
+					{ "time": 0.1666, "angle": -40.23 },
+					{ "time": 0.2, "angle": -11.09 },
+					{ "time": 0.2333, "angle": 6.04 },
+					{ "time": 0.2666, "angle": -11.09 },
+					{ "time": 0.3, "angle": -40.23 },
+					{ "time": 0.3333, "angle": -11.09 },
+					{ "time": 0.3666, "angle": 6.04 },
+					{ "time": 0.5333, "angle": -11.09 },
+					{ "time": 0.5666, "angle": -58.74 },
+					{ "time": 0.6333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0 }
+				]
+			},
+			"st2": {
+				"rotate": [
+					{ "time": 0, "angle": 21.08 },
+					{ "time": 0.0666, "angle": 11.93 },
+					{ "time": 0.1333, "angle": -2.75 },
+					{ "time": 0.1666, "angle": 17.17 },
+					{ "time": 0.2, "angle": -2.75 },
+					{ "time": 0.2333, "angle": -26.64 },
+					{ "time": 0.2666, "angle": -2.75 },
+					{ "time": 0.3, "angle": 17.17 },
+					{ "time": 0.3333, "angle": -2.75 },
+					{ "time": 0.3666, "angle": -26.64 },
+					{ "time": 0.5333, "angle": -2.75 },
+					{ "time": 0.5666, "angle": -33.01 },
+					{ "time": 0.6333, "angle": 21.08, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 21.08 }
+				]
+			},
+			"ST5": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.0666, "angle": 16.19 },
+					{ "time": 0.1333, "angle": 36.06 },
+					{ "time": 0.2333, "angle": 86.98 },
+					{ "time": 0.5333, "angle": 73.54 },
+					{ "time": 0.5666, "angle": 59.72 },
+					{ "time": 0.6333, "angle": 0.54 },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 10.47, "y": 21.22 },
+					{ "time": 0.1333, "x": 8.44, "y": 9.97 },
+					{ "time": 0.5333, "x": 6.56, "y": 15.43 },
+					{ "time": 0.6333, "x": 10.47, "y": 21.22, "curve": "stepped" },
+					{ "time": 0.6666, "x": 10.47, "y": 21.22 }
+				]
+			},
+			"Star3": {
+				"translate": [
+					{ "time": 0.3, "x": -71.5, "y": -64.16 }
+				],
+				"scale": [
+					{ "time": 0.3, "x": 1, "y": 1 },
+					{ "time": 0.4, "x": 1.916, "y": 1.959 },
+					{ "time": 0.5333, "x": 2.514, "y": 1.778 }
+				]
+			},
+			"star2": {
+				"rotate": [
+					{ "time": 0, "angle": -49.31 }
+				],
+				"translate": [
+					{ "time": 0, "x": -91.57, "y": -79.47 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.0666, "x": 14.138, "y": 1.782 },
+					{ "time": 0.1666, "x": 14.988, "y": 1.889 }
+				]
+			},
+			"Star1": {
+				"rotate": [
+					{ "time": 0, "angle": -48.04 }
+				],
+				"translate": [
+					{ "time": 0, "x": -67.92, "y": -68.47 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.0666, "x": 3.933, "y": 11.404 },
+					{ "time": 0.1666, "x": 3.83, "y": 11.106 }
+				]
+			},
+			"Star": {
+				"translate": [
+					{ "time": 0.3666, "x": -94.9, "y": -41.03 }
+				],
+				"scale": [
+					{ "time": 0.3666, "x": 1, "y": 1 },
+					{ "time": 0.4333, "x": 1.923, "y": 1.803 }
+				]
+			}
+		},
+		"slots": {
+			"eyeballL": {
+				"attachment": [
+					{ "time": 0.0333, "name": "SnakePng/eyeD" }
+				]
+			},
+			"eyeballR": {
+				"attachment": [
+					{ "time": 0.0333, "name": "SnakePng/eyeD" }
+				]
+			},
+			"star1": {
+				"attachment": [
+					{ "time": 0, "name": "SnakePng/star" }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffff" },
+					{ "time": 0.0666, "color": "fffdfeff" },
+					{ "time": 0.1666, "color": "fdfffb00" }
+				]
+			},
+			"star2": {
+				"attachment": [
+					{ "time": 0, "name": "SnakePng/star" }
+				],
+				"color": [
+					{ "time": 0, "color": "fafffeff" },
+					{ "time": 0.1666, "color": "feffff00" }
+				]
+			},
+			"star3": {
+				"attachment": [
+					{ "time": 0.3, "name": "SnakePng/star" }
+				],
+				"color": [
+					{ "time": 0.3666, "color": "fff400ff" },
+					{ "time": 0.4666, "color": "fff82aff" },
+					{ "time": 0.5333, "color": "f2fff800" }
+				]
+			},
+			"star32": {
+				"attachment": [
+					{ "time": 0.3666, "name": "SnakePng/star" }
+				],
+				"color": [
+					{ "time": 0.4333, "color": "fffe00ff" },
+					{ "time": 0.6666, "color": "fffe0000" }
+				]
+			}
+		}
+	},
+	"Dead": {
+		"bones": {
+			"Tail3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1333, "angle": 17.41 },
+					{ "time": 0.3, "angle": -24.12 },
+					{ "time": 0.8333, "angle": 0 },
+					{ "time": 1.0666, "angle": -27.71, "curve": "stepped" },
+					{ "time": 1.3333, "angle": -27.71 }
+				]
+			},
+			"Tail2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1333, "angle": 17.41 },
+					{ "time": 0.3, "angle": 24.43 },
+					{ "time": 0.4333, "angle": -23.94 },
+					{ "time": 0.5666, "angle": -11.88 },
+					{ "time": 0.8333, "angle": 0 },
+					{ "time": 1.0666, "angle": -24.36 },
+					{ "time": 1.2, "angle": -25.06 },
+					{ "time": 1.3333, "angle": -24.36 }
+				]
+			},
+			"body1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.4, "angle": 1.36 },
+					{ "time": 0.8, "angle": -8.31 },
+					{ "time": 1.0666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.8, "x": -4.04, "y": -0.5 }
+				]
+			},
+			"Tail1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1333, "angle": 36.28 },
+					{ "time": 0.3, "angle": -0.75 },
+					{ "time": 0.4333, "angle": 24.14 },
+					{ "time": 0.5666, "angle": -40.2 },
+					{ "time": 0.8333, "angle": 0 },
+					{ "time": 1.0666, "angle": -16.24, "curve": "stepped" },
+					{ "time": 1.3333, "angle": -16.24 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.8333, "x": 0, "y": 0 }
+				]
+			},
+			"body2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.4, "angle": 7.24 },
+					{ "time": 1.0666, "angle": 35.24 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 1.0666, "x": 1.26, "y": 0.5 }
+				]
+			},
+			"body3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.4, "angle": -1.83 },
+					{ "time": 0.8666, "angle": 14.35 },
+					{ "time": 1.0666, "angle": 41.47 }
+				]
+			},
+			"body4": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1333, "angle": -10.56 },
+					{ "time": 0.8666, "angle": 24.32 },
+					{ "time": 1.0666, "angle": 43.23 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 1.0666, "x": 1.4, "y": -3.56 }
+				]
+			},
+			"body5": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1, "angle": -1.66 },
+					{ "time": 0.1333, "angle": -4.49 },
+					{ "time": 0.5, "angle": -9.55 },
+					{ "time": 0.8666, "angle": -4.75 },
+					{ "time": 1.0333, "angle": -0.01 },
+					{ "time": 1.0666, "angle": 20.7 }
+				]
+			},
+			"body6": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1, "angle": -19.85 },
+					{ "time": 0.1666, "angle": -26.19 },
+					{ "time": 0.3, "angle": -33.49 },
+					{ "time": 0.4, "angle": -42.91 },
+					{ "time": 0.8666, "angle": -58.86 },
+					{ "time": 1.0333, "angle": -53.75 },
+					{ "time": 1.0666, "angle": -30.66 },
+					{ "time": 1.1333, "angle": -45.83 },
+					{ "time": 1.2333, "angle": -25.15 },
+					{ "time": 1.3333, "angle": -32.25 }
+				],
+				"translate": [
+					{ "time": 0.8666, "x": 0.46, "y": -0.31 },
+					{ "time": 1.0666, "x": -1.91, "y": -4.71 }
+				]
+			},
+			"head": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1, "angle": 10.55 },
+					{ "time": 0.3, "angle": -37.46 },
+					{ "time": 0.4333, "angle": -45.74 },
+					{ "time": 0.5333, "angle": -16.1 },
+					{ "time": 0.6666, "angle": -42.97 },
+					{ "time": 1, "angle": -90.57 },
+					{ "time": 1.0666, "angle": -106.5 },
+					{ "time": 1.1333, "angle": -90.64 },
+					{ "time": 1.2333, "angle": -126.85 },
+					{ "time": 1.3, "angle": -110.38 },
+					{ "time": 1.3333, "angle": -106.5 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.6666, "x": -0.33, "y": -3.62 },
+					{ "time": 0.8666, "x": 3.48, "y": -10.47 },
+					{ "time": 1, "x": 2.51, "y": -10.49 },
+					{ "time": 1.0666, "x": -2.74, "y": -8.42, "curve": "stepped" },
+					{ "time": 1.3333, "x": -2.74, "y": -8.42 }
+				]
+			},
+			"eyeballL": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0, "curve": "stepped" },
+					{ "time": 1.0666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.0666, "x": 0, "y": 0 }
+				]
+			},
+			"eyeballR": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0, "curve": "stepped" },
+					{ "time": 1.0666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.0666, "x": 0, "y": 0 }
+				]
+			},
+			"mouth1": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0 },
+					{ "time": 1.0666, "angle": 0.45 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 0 },
+					{ "time": 0.3, "x": 0.09, "y": 0.77 },
+					{ "time": 0.4, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.0666, "x": 0, "y": 0 }
+				]
+			},
+			"mouth2": {
+				"rotate": [
+					{ "time": 0.2333, "angle": 4.69 },
+					{ "time": 0.4666, "angle": 1.28, "curve": "stepped" },
+					{ "time": 1.0666, "angle": 1.28 }
+				],
+				"translate": [
+					{ "time": 0, "x": -0.14, "y": 2.75 },
+					{ "time": 0.1, "x": -0.6, "y": -1.82 },
+					{ "time": 0.4666, "x": 0.02, "y": -2.38 },
+					{ "time": 0.5333, "x": -0.24, "y": 0.43 },
+					{ "time": 0.6, "x": -0.14, "y": 2.75, "curve": "stepped" },
+					{ "time": 1.0666, "x": -0.14, "y": 2.75 }
+				]
+			},
+			"ST4": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.0333, "angle": 18.91 },
+					{ "time": 0.0666, "angle": 10.8 },
+					{ "time": 0.1333, "angle": 24.76 },
+					{ "time": 0.2, "angle": -1 },
+					{ "time": 0.4333, "angle": 17.34 },
+					{ "time": 0.5333, "angle": -9.64 },
+					{ "time": 0.5666, "angle": 19.26 },
+					{ "time": 0.6333, "angle": 0, "curve": "stepped" },
+					{ "time": 1.0666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": -8.57, "y": 1.28 },
+					{ "time": 0.0666, "x": -0.42, "y": -0.31 },
+					{ "time": 0.1333, "x": -0.4, "y": -0.4 },
+					{ "time": 0.5666, "x": -0.42, "y": -0.31 },
+					{ "time": 0.6333, "x": -8.57, "y": 1.28, "curve": "stepped" },
+					{ "time": 1.0666, "x": -8.57, "y": 1.28 }
+				]
+			},
+			"bone12": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0, "curve": "stepped" },
+					{ "time": 1.0666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.0666, "x": 0, "y": 0 }
+				]
+			},
+			"bone13": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0, "curve": "stepped" },
+					{ "time": 1.0666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.0666, "x": 0, "y": 0 }
+				]
+			},
+			"ST3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.0666, "angle": 42.44 },
+					{ "time": 0.1333, "angle": 69.97 },
+					{ "time": 0.2, "angle": 30.63 },
+					{ "time": 0.2666, "angle": 39.7 },
+					{ "time": 0.3333, "angle": 67 },
+					{ "time": 0.4333, "angle": 71.49 },
+					{ "time": 0.5333, "angle": 39.7 },
+					{ "time": 0.5666, "angle": 38.87 },
+					{ "time": 0.6, "angle": 32.45 },
+					{ "time": 0.6333, "angle": 0, "curve": "stepped" },
+					{ "time": 1.0666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": -4.77, "y": 0.64 },
+					{ "time": 0.0666, "x": 0.56, "y": 1.6, "curve": "stepped" },
+					{ "time": 0.5333, "x": 0.56, "y": 1.6 },
+					{ "time": 0.5666, "x": -0.02, "y": 0.47 },
+					{ "time": 0.6333, "x": -4.77, "y": 0.64, "curve": "stepped" },
+					{ "time": 1.0666, "x": -4.77, "y": 0.64 }
+				]
+			},
+			"ST1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.0666, "angle": -42.69 },
+					{ "time": 0.1333, "angle": -11.09 },
+					{ "time": 0.1666, "angle": -40.23 },
+					{ "time": 0.2, "angle": -11.09 },
+					{ "time": 0.2333, "angle": 6.04 },
+					{ "time": 0.2666, "angle": -11.09 },
+					{ "time": 0.3, "angle": -40.23 },
+					{ "time": 0.3333, "angle": -11.09 },
+					{ "time": 0.3666, "angle": 6.04 },
+					{ "time": 0.5333, "angle": -11.09 },
+					{ "time": 0.5666, "angle": -58.74 },
+					{ "time": 0.6333, "angle": 0, "curve": "stepped" },
+					{ "time": 1.0666, "angle": 0 }
+				]
+			},
+			"st2": {
+				"rotate": [
+					{ "time": 0, "angle": 21.08 },
+					{ "time": 0.0666, "angle": 11.93 },
+					{ "time": 0.1333, "angle": -2.75 },
+					{ "time": 0.1666, "angle": 17.17 },
+					{ "time": 0.2, "angle": -2.75 },
+					{ "time": 0.2333, "angle": -26.64 },
+					{ "time": 0.2666, "angle": -2.75 },
+					{ "time": 0.3, "angle": 17.17 },
+					{ "time": 0.3333, "angle": -2.75 },
+					{ "time": 0.3666, "angle": -26.64 },
+					{ "time": 0.5333, "angle": -2.75 },
+					{ "time": 0.5666, "angle": -33.01 },
+					{ "time": 0.6333, "angle": 21.08, "curve": "stepped" },
+					{ "time": 1.0666, "angle": 21.08 }
+				]
+			},
+			"ST5": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.0666, "angle": 16.19 },
+					{ "time": 0.1333, "angle": 36.06 },
+					{ "time": 0.2333, "angle": 86.98 },
+					{ "time": 0.5333, "angle": 73.54 },
+					{ "time": 0.5666, "angle": 59.72 },
+					{ "time": 0.6333, "angle": 0.54 },
+					{ "time": 1.0666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 10.47, "y": 21.22 },
+					{ "time": 0.1333, "x": 8.44, "y": 9.97 },
+					{ "time": 0.5333, "x": 6.56, "y": 15.43 },
+					{ "time": 0.6333, "x": 10.47, "y": 21.22, "curve": "stepped" },
+					{ "time": 1.0666, "x": 10.47, "y": 21.22 }
+				]
+			},
+			"Star3": {
+				"rotate": [
+					{ "time": 1.4111, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 1, "x": -183.33, "y": -95.03, "curve": "stepped" },
+					{ "time": 1.4333, "x": -183.33, "y": -95.03 }
+				],
+				"scale": [
+					{ "time": 1, "x": 1, "y": 1 },
+					{ "time": 1.2, "x": 1.916, "y": 1.959 },
+					{ "time": 1.3888, "x": 2.514, "y": 1.778 }
+				]
+			},
+			"star2": {
+				"translate": [
+					{ "time": 1.1333, "x": -122, "y": -113.32 }
+				],
+				"scale": [
+					{ "time": 1.1333, "x": 1, "y": 1 },
+					{ "time": 1.4333, "x": 1.504, "y": 1.504 }
+				]
+			},
+			"Star1": {
+				"rotate": [
+					{ "time": 1.0666, "angle": -48.04 }
+				],
+				"translate": [
+					{ "time": 0.9, "x": -156.1, "y": -88.29 }
+				],
+				"scale": [
+					{ "time": 0.9, "x": 1, "y": 1 }
+				]
+			},
+			"Star": {
+				"rotate": [
+					{ "time": 1.4, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 1.0333, "x": -157.49, "y": -83.5, "curve": "stepped" },
+					{ "time": 1.5666, "x": -157.49, "y": -83.5 }
+				],
+				"scale": [
+					{ "time": 1.0666, "x": 1, "y": 1 },
+					{ "time": 1.3666, "x": 1.923, "y": 1.803 }
+				]
+			},
+			"Shadow": {
+				"rotate": [
+					{ "time": 1.0666, "angle": 0 }
+				]
+			},
+			"body": {
+				"rotate": [
+					{ "time": 1.0666, "angle": 0 }
+				]
+			},
+			"EyelidR1": {
+				"rotate": [
+					{ "time": 1.0666, "angle": 0 }
+				]
+			},
+			"bone2": {
+				"rotate": [
+					{ "time": 1.0666, "angle": 0 }
+				]
+			},
+			"koushui1": {
+				"rotate": [
+					{ "time": 1.2, "angle": -12.45 },
+					{ "time": 2, "angle": -4.04 }
+				],
+				"translate": [
+					{ "time": 1.2, "x": -80.85, "y": -32.69 },
+					{ "time": 1.6666, "x": -79.3, "y": -34.43 }
+				],
+				"scale": [
+					{ "time": 1.2, "x": 1, "y": 0.515 },
+					{ "time": 2, "x": 1, "y": 1 }
+				]
+			},
+			"koushui2": {
+				"translate": [
+					{ "time": 1.2, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 1.2, "x": 0.509, "y": 0.18 },
+					{ "time": 2, "x": 1, "y": 1 }
+				]
+			},
+			"koushui3": {
+				"translate": [
+					{ "time": 1.3333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.6666, "x": 0, "y": 0 }
+				]
+			}
+		},
+		"slots": {
+			"eyeballL": {
+				"attachment": [
+					{ "time": 0.0333, "name": "SnakePng/eyeD" }
+				]
+			},
+			"eyeballR": {
+				"attachment": [
+					{ "time": 0.0333, "name": "SnakePng/eyeD" }
+				]
+			},
+			"koushui": {
+				"attachment": [
+					{ "time": 1.2, "name": "SnakePng/koushui" }
+				]
+			},
+			"koushui1": {
+				"attachment": [
+					{ "time": 1.2, "name": "SnakePng/koushui1" }
+				]
+			},
+			"koushui2": {
+				"attachment": [
+					{ "time": 1.3333, "name": "SnakePng/koushui" }
+				]
+			},
+			"star2": {
+				"attachment": [
+					{ "time": 1.1333, "name": "SnakePng/star" }
+				],
+				"color": [
+					{ "time": 1.3333, "color": "ffffffff" },
+					{ "time": 1.7333, "color": "ffffff00" }
+				]
+			},
+			"star3": {
+				"attachment": [
+					{ "time": 1, "name": "SnakePng/star" }
+				],
+				"color": [
+					{ "time": 1.0666, "color": "fff400ff" },
+					{ "time": 1.1, "color": "fff82aff" },
+					{ "time": 1.3888, "color": "f2fff800", "curve": "stepped" },
+					{ "time": 1.4333, "color": "f2fff800" }
+				]
+			},
+			"star32": {
+				"attachment": [
+					{ "time": 1.0666, "name": "SnakePng/star" }
+				],
+				"color": [
+					{ "time": 1.1333, "color": "fffe00ff" },
+					{ "time": 1.4, "color": "fffe0000", "curve": "stepped" },
+					{ "time": 1.5666, "color": "fffe0000" }
+				]
+			}
+		}
+	},
+	"Exist": {
+		"bones": {
+			"Tail3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.5, "angle": 11.6 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.5, "angle": 11.6 },
+					{ "time": 2, "angle": 0 },
+					{ "time": 2.5, "angle": 11.6 },
+					{ "time": 3, "angle": 0 }
+				]
+			},
+			"Tail2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2666, "angle": -14.62 },
+					{ "time": 0.5, "angle": 0 },
+					{ "time": 0.7666, "angle": 14.45 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.2666, "angle": -14.62 },
+					{ "time": 1.5, "angle": 0 },
+					{ "time": 1.7666, "angle": 14.45 },
+					{ "time": 2, "angle": 0 },
+					{ "time": 2.2666, "angle": -14.62 },
+					{ "time": 2.5, "angle": 0 },
+					{ "time": 2.7666, "angle": 14.45 },
+					{ "time": 3, "angle": 0 }
+				]
+			},
+			"body1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.5, "angle": 1.36 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.5, "angle": 1.36 },
+					{ "time": 2, "angle": 0 },
+					{ "time": 2.5, "angle": 1.36 },
+					{ "time": 3, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Tail1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.0666, "angle": 21.13 },
+					{ "time": 0.1333, "angle": 0 },
+					{ "time": 0.2, "angle": -16.27 },
+					{ "time": 0.2666, "angle": 0 },
+					{ "time": 0.3333, "angle": 21.13 },
+					{ "time": 0.4, "angle": 0 },
+					{ "time": 0.4666, "angle": -16.27 },
+					{ "time": 0.5333, "angle": 0 },
+					{ "time": 0.6, "angle": 21.13 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.7333, "angle": -16.27 },
+					{ "time": 0.8, "angle": 0 },
+					{ "time": 0.8666, "angle": 21.13 },
+					{ "time": 0.9333, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.0666, "angle": 21.13 },
+					{ "time": 1.1333, "angle": 0 },
+					{ "time": 1.2, "angle": -16.27 },
+					{ "time": 1.2666, "angle": 0 },
+					{ "time": 1.3333, "angle": 21.13 },
+					{ "time": 1.4, "angle": 0 },
+					{ "time": 1.4666, "angle": -16.27 },
+					{ "time": 1.5333, "angle": 0 },
+					{ "time": 1.6, "angle": 21.13 },
+					{ "time": 1.6666, "angle": 0 },
+					{ "time": 1.7333, "angle": -16.27 },
+					{ "time": 1.8, "angle": 0 },
+					{ "time": 1.8666, "angle": 21.13 },
+					{ "time": 1.9333, "angle": 0, "curve": "stepped" },
+					{ "time": 2, "angle": 0 },
+					{ "time": 2.0666, "angle": 21.13 },
+					{ "time": 2.1333, "angle": 0 },
+					{ "time": 2.2, "angle": -16.27 },
+					{ "time": 2.2666, "angle": 0 },
+					{ "time": 2.3333, "angle": 21.13 },
+					{ "time": 2.4, "angle": 0 },
+					{ "time": 2.4666, "angle": -16.27 },
+					{ "time": 2.5333, "angle": 0 },
+					{ "time": 2.6, "angle": 21.13 },
+					{ "time": 2.6666, "angle": 0 },
+					{ "time": 2.7333, "angle": -16.27 },
+					{ "time": 2.8, "angle": 0 },
+					{ "time": 2.8666, "angle": 21.13 },
+					{ "time": 2.9333, "angle": 0, "curve": "stepped" },
+					{ "time": 3, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.0666, "x": -0.09, "y": 0.68 },
+					{ "time": 0.1333, "x": 0, "y": 0 },
+					{ "time": 0.2, "x": 0.02, "y": 0.3 },
+					{ "time": 0.2666, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": -0.09, "y": 0.68 },
+					{ "time": 0.4, "x": 0, "y": 0 },
+					{ "time": 0.4666, "x": 0.02, "y": 0.3 },
+					{ "time": 0.5333, "x": 0, "y": 0 },
+					{ "time": 0.6, "x": -0.09, "y": 0.68 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 0.7333, "x": 0.02, "y": 0.3 },
+					{ "time": 0.8, "x": 0, "y": 0 },
+					{ "time": 0.8666, "x": -0.09, "y": 0.68 },
+					{ "time": 0.9333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1, "x": 0, "y": 0 },
+					{ "time": 1.0666, "x": -0.09, "y": 0.68 },
+					{ "time": 1.1333, "x": 0, "y": 0 },
+					{ "time": 1.2, "x": 0.02, "y": 0.3 },
+					{ "time": 1.2666, "x": 0, "y": 0 },
+					{ "time": 1.3333, "x": -0.09, "y": 0.68 },
+					{ "time": 1.4, "x": 0, "y": 0 },
+					{ "time": 1.4666, "x": 0.02, "y": 0.3 },
+					{ "time": 1.5333, "x": 0, "y": 0 },
+					{ "time": 1.6, "x": -0.09, "y": 0.68 },
+					{ "time": 1.6666, "x": 0, "y": 0 },
+					{ "time": 1.7333, "x": 0.02, "y": 0.3 },
+					{ "time": 1.8, "x": 0, "y": 0 },
+					{ "time": 1.8666, "x": -0.09, "y": 0.68 },
+					{ "time": 1.9333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2, "x": 0, "y": 0 },
+					{ "time": 2.0666, "x": -0.09, "y": 0.68 },
+					{ "time": 2.1333, "x": 0, "y": 0 },
+					{ "time": 2.2, "x": 0.02, "y": 0.3 },
+					{ "time": 2.2666, "x": 0, "y": 0 },
+					{ "time": 2.3333, "x": -0.09, "y": 0.68 },
+					{ "time": 2.4, "x": 0, "y": 0 },
+					{ "time": 2.4666, "x": 0.02, "y": 0.3 },
+					{ "time": 2.5333, "x": 0, "y": 0 },
+					{ "time": 2.6, "x": -0.09, "y": 0.68 },
+					{ "time": 2.6666, "x": 0, "y": 0 },
+					{ "time": 2.7333, "x": 0.02, "y": 0.3 },
+					{ "time": 2.8, "x": 0, "y": 0 },
+					{ "time": 2.8666, "x": -0.09, "y": 0.68 },
+					{ "time": 2.9333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 3, "x": 0, "y": 0 }
+				]
+			},
+			"body2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.5, "angle": 7.24 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.5, "angle": 7.24 },
+					{ "time": 2, "angle": 0 },
+					{ "time": 2.5, "angle": 7.24 },
+					{ "time": 3, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"body3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.5, "angle": -1.83 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.5, "angle": -1.83 },
+					{ "time": 2, "angle": 0 },
+					{ "time": 2.5, "angle": -1.83 },
+					{ "time": 3, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 3, "x": 0, "y": 0 }
+				]
+			},
+			"body4": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.5, "angle": -10.56 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.5, "angle": -10.56 },
+					{ "time": 2, "angle": 0 },
+					{ "time": 2.5, "angle": -10.56 },
+					{ "time": 3, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 3, "x": 0, "y": 0 }
+				]
+			},
+			"body5": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.5, "angle": -4.49 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.5, "angle": -4.49 },
+					{ "time": 2, "angle": 0 },
+					{ "time": 2.5, "angle": -4.49 },
+					{ "time": 3, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 3, "x": 0, "y": 0 }
+				]
+			},
+			"body6": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.5, "angle": 6.95 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.5, "angle": 6.95 },
+					{ "time": 2, "angle": 0 },
+					{ "time": 2.5, "angle": 6.95 },
+					{ "time": 3, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 3, "x": 0, "y": 0 }
+				]
+			},
+			"head": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.5, "angle": -12.99 },
+					{ "time": 1, "angle": -23.08 },
+					{ "time": 1.5, "angle": -14.97 },
+					{ "time": 2, "angle": -13.61 },
+					{ "time": 2.5, "angle": -4.81 },
+					{ "time": 3, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 3, "x": 0, "y": 0 }
+				]
+			},
+			"eyeballL": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0, "curve": "stepped" },
+					{ "time": 1.5, "angle": 0, "curve": "stepped" },
+					{ "time": 2, "angle": 0, "curve": "stepped" },
+					{ "time": 2.5, "angle": 0, "curve": "stepped" },
+					{ "time": 3, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 3, "x": 0, "y": 0 }
+				]
+			},
+			"eyeballR": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0, "curve": "stepped" },
+					{ "time": 1.5, "angle": 0, "curve": "stepped" },
+					{ "time": 2, "angle": 0, "curve": "stepped" },
+					{ "time": 2.5, "angle": 0, "curve": "stepped" },
+					{ "time": 3, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 3, "x": 0, "y": 0 }
+				]
+			},
+			"mouth1": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0, "curve": "stepped" },
+					{ "time": 1.5, "angle": 0, "curve": "stepped" },
+					{ "time": 2, "angle": 0, "curve": "stepped" },
+					{ "time": 2.5, "angle": 0, "curve": "stepped" },
+					{ "time": 3, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 3, "x": 0, "y": 0 }
+				]
+			},
+			"mouth2": {
+				"translate": [
+					{ "time": 0, "x": -0.14, "y": 2.75 },
+					{ "time": 0.1, "x": -0.24, "y": 0.43, "curve": "stepped" },
+					{ "time": 0.5, "x": -0.24, "y": 0.43 },
+					{ "time": 0.6, "x": -0.14, "y": 2.75, "curve": "stepped" },
+					{ "time": 1, "x": -0.14, "y": 2.75 },
+					{ "time": 1.1, "x": -0.24, "y": 0.43, "curve": "stepped" },
+					{ "time": 1.5, "x": -0.24, "y": 0.43 },
+					{ "time": 1.6, "x": -0.14, "y": 2.75, "curve": "stepped" },
+					{ "time": 2, "x": -0.14, "y": 2.75 },
+					{ "time": 2.1, "x": -0.24, "y": 0.43, "curve": "stepped" },
+					{ "time": 2.5, "x": -0.24, "y": 0.43 },
+					{ "time": 2.6, "x": -0.14, "y": 2.75 }
+				]
+			},
+			"ST4": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.0333, "angle": 18.91 },
+					{ "time": 0.0666, "angle": 10.8 },
+					{ "time": 0.1666, "angle": -9.64 },
+					{ "time": 0.2333, "angle": -1 },
+					{ "time": 0.4333, "angle": -9.64 },
+					{ "time": 0.5, "angle": 19.26 },
+					{ "time": 0.6, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.0333, "angle": 18.91 },
+					{ "time": 1.0666, "angle": 10.8 },
+					{ "time": 1.1666, "angle": -9.64 },
+					{ "time": 1.2333, "angle": -1 },
+					{ "time": 1.4333, "angle": -9.64 },
+					{ "time": 1.5, "angle": 19.26 },
+					{ "time": 1.6, "angle": 0, "curve": "stepped" },
+					{ "time": 2, "angle": 0 },
+					{ "time": 2.0333, "angle": 18.91 },
+					{ "time": 2.0666, "angle": 10.8 },
+					{ "time": 2.1666, "angle": -9.64 },
+					{ "time": 2.2333, "angle": -1 },
+					{ "time": 2.4333, "angle": -9.64 },
+					{ "time": 2.5, "angle": 19.26 },
+					{ "time": 2.6, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": -8.57, "y": 1.28 },
+					{ "time": 0.0666, "x": -0.42, "y": -0.31 },
+					{ "time": 0.1666, "x": -0.4, "y": -0.4 },
+					{ "time": 0.5, "x": -0.42, "y": -0.31 },
+					{ "time": 0.6, "x": -8.57, "y": 1.28, "curve": "stepped" },
+					{ "time": 1, "x": -8.57, "y": 1.28 },
+					{ "time": 1.0666, "x": -0.42, "y": -0.31 },
+					{ "time": 1.1666, "x": -0.4, "y": -0.4 },
+					{ "time": 1.5, "x": -0.42, "y": -0.31 },
+					{ "time": 1.6, "x": -8.57, "y": 1.28, "curve": "stepped" },
+					{ "time": 2, "x": -8.57, "y": 1.28 },
+					{ "time": 2.0666, "x": -0.42, "y": -0.31 },
+					{ "time": 2.1666, "x": -0.4, "y": -0.4 },
+					{ "time": 2.5, "x": -0.42, "y": -0.31 },
+					{ "time": 2.6, "x": -8.57, "y": 1.28 }
+				]
+			},
+			"bone12": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0, "curve": "stepped" },
+					{ "time": 1.5, "angle": 0, "curve": "stepped" },
+					{ "time": 2, "angle": 0, "curve": "stepped" },
+					{ "time": 2.5, "angle": 0, "curve": "stepped" },
+					{ "time": 3, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 3, "x": 0, "y": 0 }
+				]
+			},
+			"bone13": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0, "curve": "stepped" },
+					{ "time": 1.5, "angle": 0, "curve": "stepped" },
+					{ "time": 2, "angle": 0, "curve": "stepped" },
+					{ "time": 2.5, "angle": 0, "curve": "stepped" },
+					{ "time": 3, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 3, "x": 0, "y": 0 }
+				]
+			},
+			"ST3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.0666, "angle": 42.44 },
+					{ "time": 0.1666, "angle": 39.7 },
+					{ "time": 0.2333, "angle": 30.63 },
+					{ "time": 0.3, "angle": 39.7 },
+					{ "time": 0.3666, "angle": 30.63 },
+					{ "time": 0.4333, "angle": 39.7 },
+					{ "time": 0.5, "angle": 18.08 },
+					{ "time": 0.5666, "angle": 32.45 },
+					{ "time": 0.6, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.0666, "angle": 42.44 },
+					{ "time": 1.1666, "angle": 39.7 },
+					{ "time": 1.2333, "angle": 30.63 },
+					{ "time": 1.3, "angle": 39.7 },
+					{ "time": 1.3666, "angle": 30.63 },
+					{ "time": 1.4333, "angle": 39.7 },
+					{ "time": 1.5, "angle": 18.08 },
+					{ "time": 1.5666, "angle": 32.45 },
+					{ "time": 1.6, "angle": 0, "curve": "stepped" },
+					{ "time": 2, "angle": 0 },
+					{ "time": 2.0666, "angle": 42.44 },
+					{ "time": 2.1666, "angle": 39.7 },
+					{ "time": 2.2333, "angle": 30.63 },
+					{ "time": 2.3, "angle": 39.7 },
+					{ "time": 2.3666, "angle": 30.63 },
+					{ "time": 2.4333, "angle": 39.7 },
+					{ "time": 2.5, "angle": 18.08 },
+					{ "time": 2.5666, "angle": 32.45 },
+					{ "time": 2.6, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": -4.77, "y": 0.64 },
+					{ "time": 0.0666, "x": 0.56, "y": 1.6, "curve": "stepped" },
+					{ "time": 0.4333, "x": 0.56, "y": 1.6 },
+					{ "time": 0.5, "x": -0.02, "y": 0.47 },
+					{ "time": 0.6, "x": -4.77, "y": 0.64, "curve": "stepped" },
+					{ "time": 1, "x": -4.77, "y": 0.64 },
+					{ "time": 1.0666, "x": 0.56, "y": 1.6, "curve": "stepped" },
+					{ "time": 1.4333, "x": 0.56, "y": 1.6 },
+					{ "time": 1.5, "x": -0.02, "y": 0.47 },
+					{ "time": 1.6, "x": -4.77, "y": 0.64, "curve": "stepped" },
+					{ "time": 2, "x": -4.77, "y": 0.64 },
+					{ "time": 2.0666, "x": 0.56, "y": 1.6, "curve": "stepped" },
+					{ "time": 2.4333, "x": 0.56, "y": 1.6 },
+					{ "time": 2.5, "x": -0.02, "y": 0.47 },
+					{ "time": 2.6, "x": -4.77, "y": 0.64 }
+				]
+			},
+			"ST1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.0666, "angle": -42.69 },
+					{ "time": 0.1666, "angle": -11.09 },
+					{ "time": 0.2, "angle": -40.23 },
+					{ "time": 0.2333, "angle": -11.09 },
+					{ "time": 0.2666, "angle": 6.04 },
+					{ "time": 0.3, "angle": -11.09 },
+					{ "time": 0.3333, "angle": -40.23 },
+					{ "time": 0.3666, "angle": -11.09 },
+					{ "time": 0.4, "angle": 6.04 },
+					{ "time": 0.4333, "angle": -11.09 },
+					{ "time": 0.5, "angle": -58.74 },
+					{ "time": 0.6, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.0666, "angle": -42.69 },
+					{ "time": 1.1666, "angle": -11.09 },
+					{ "time": 1.2, "angle": -40.23 },
+					{ "time": 1.2333, "angle": -11.09 },
+					{ "time": 1.2666, "angle": 6.04 },
+					{ "time": 1.3, "angle": -11.09 },
+					{ "time": 1.3333, "angle": -40.23 },
+					{ "time": 1.3666, "angle": -11.09 },
+					{ "time": 1.4, "angle": 6.04 },
+					{ "time": 1.4333, "angle": -11.09 },
+					{ "time": 1.5, "angle": -58.74 },
+					{ "time": 1.6, "angle": 0, "curve": "stepped" },
+					{ "time": 2, "angle": 0 },
+					{ "time": 2.0666, "angle": -42.69 },
+					{ "time": 2.1666, "angle": -11.09 },
+					{ "time": 2.2, "angle": -40.23 },
+					{ "time": 2.2333, "angle": -11.09 },
+					{ "time": 2.2666, "angle": 6.04 },
+					{ "time": 2.3, "angle": -11.09 },
+					{ "time": 2.3333, "angle": -40.23 },
+					{ "time": 2.3666, "angle": -11.09 },
+					{ "time": 2.4, "angle": 6.04 },
+					{ "time": 2.4333, "angle": -11.09 },
+					{ "time": 2.5, "angle": -58.74 },
+					{ "time": 2.6, "angle": 0 }
+				]
+			},
+			"st2": {
+				"rotate": [
+					{ "time": 0, "angle": 21.08 },
+					{ "time": 0.0666, "angle": 11.93 },
+					{ "time": 0.1666, "angle": -2.75 },
+					{ "time": 0.2, "angle": 17.17 },
+					{ "time": 0.2333, "angle": -2.75 },
+					{ "time": 0.2666, "angle": -26.64 },
+					{ "time": 0.3, "angle": -2.75 },
+					{ "time": 0.3333, "angle": 17.17 },
+					{ "time": 0.3666, "angle": -2.75 },
+					{ "time": 0.4, "angle": -26.64 },
+					{ "time": 0.4333, "angle": -2.75 },
+					{ "time": 0.5, "angle": -33.01 },
+					{ "time": 0.6, "angle": 21.08, "curve": "stepped" },
+					{ "time": 1, "angle": 21.08 },
+					{ "time": 1.0666, "angle": 11.93 },
+					{ "time": 1.1666, "angle": -2.75 },
+					{ "time": 1.2, "angle": 17.17 },
+					{ "time": 1.2333, "angle": -2.75 },
+					{ "time": 1.2666, "angle": -26.64 },
+					{ "time": 1.3, "angle": -2.75 },
+					{ "time": 1.3333, "angle": 17.17 },
+					{ "time": 1.3666, "angle": -2.75 },
+					{ "time": 1.4, "angle": -26.64 },
+					{ "time": 1.4333, "angle": -2.75 },
+					{ "time": 1.5, "angle": -33.01 },
+					{ "time": 1.6, "angle": 21.08, "curve": "stepped" },
+					{ "time": 2, "angle": 21.08 },
+					{ "time": 2.0666, "angle": 11.93 },
+					{ "time": 2.1666, "angle": -2.75 },
+					{ "time": 2.2, "angle": 17.17 },
+					{ "time": 2.2333, "angle": -2.75 },
+					{ "time": 2.2666, "angle": -26.64 },
+					{ "time": 2.3, "angle": -2.75 },
+					{ "time": 2.3333, "angle": 17.17 },
+					{ "time": 2.3666, "angle": -2.75 },
+					{ "time": 2.4, "angle": -26.64 },
+					{ "time": 2.4333, "angle": -2.75 },
+					{ "time": 2.5, "angle": -33.01 },
+					{ "time": 2.6, "angle": 21.08 }
+				]
+			},
+			"ST5": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.0666, "angle": 16.19 },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4333, "angle": 0 },
+					{ "time": 0.5, "angle": 16.19 },
+					{ "time": 0.6, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.0666, "angle": 16.19 },
+					{ "time": 1.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 1.4333, "angle": 0 },
+					{ "time": 1.5, "angle": 16.19 },
+					{ "time": 1.6, "angle": 0, "curve": "stepped" },
+					{ "time": 2, "angle": 0 },
+					{ "time": 2.0666, "angle": 16.19 },
+					{ "time": 2.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 2.4333, "angle": 0 },
+					{ "time": 2.5, "angle": 16.19 },
+					{ "time": 2.6, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 10.47, "y": 21.22 },
+					{ "time": 0.1666, "x": 0.59, "y": 1.87, "curve": "stepped" },
+					{ "time": 0.4333, "x": 0.59, "y": 1.87 },
+					{ "time": 0.6, "x": 10.47, "y": 21.22, "curve": "stepped" },
+					{ "time": 1, "x": 10.47, "y": 21.22 },
+					{ "time": 1.1666, "x": 0.59, "y": 1.87, "curve": "stepped" },
+					{ "time": 1.4333, "x": 0.59, "y": 1.87 },
+					{ "time": 1.6, "x": 10.47, "y": 21.22, "curve": "stepped" },
+					{ "time": 2, "x": 10.47, "y": 21.22 },
+					{ "time": 2.1666, "x": 0.59, "y": 1.87, "curve": "stepped" },
+					{ "time": 2.4333, "x": 0.59, "y": 1.87 },
+					{ "time": 2.6, "x": 10.47, "y": 21.22 }
+				]
+			}
+		},
+		"slots": {
+			"eyelidL": {
+				"attachment": [
+					{ "time": 0.7, "name": "SnakePng/eyelidL2" },
+					{ "time": 0.7666, "name": "SnakePng/eyelidL1" },
+					{ "time": 0.8666, "name": "SnakePng/eyelidL2" },
+					{ "time": 0.9333, "name": null }
+				]
+			},
+			"eyelidR1": {
+				"attachment": [
+					{ "time": 0.7, "name": "SnakePng/eyelidR2" },
+					{ "time": 0.7666, "name": "SnakePng/eyelidR1" },
+					{ "time": 0.8666, "name": "SnakePng/eyelidR2" },
+					{ "time": 0.9333, "name": null }
+				]
+			}
+		}
+	},
+	"Show": {
+		"bones": {
+			"Tail3": {
+				"rotate": [
+					{ "time": 0, "angle": -1.35 },
+					{ "time": 0.1666, "angle": 17.62 },
+					{ "time": 0.5, "angle": -54.16 },
+					{ "time": 0.6666, "angle": -1.35 }
+				],
+				"translate": [
+					{ "time": 0, "x": 7.54, "y": -6.85 },
+					{ "time": 0.1666, "x": 1.08, "y": -8.26 },
+					{ "time": 0.5, "x": 28.9, "y": -9.38 },
+					{ "time": 0.6666, "x": 7.54, "y": -6.85 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"Tail2": {
+				"rotate": [
+					{ "time": 0, "angle": -64.82 },
+					{ "time": 0.1666, "angle": -98.32 },
+					{ "time": 0.5, "angle": 21.85 },
+					{ "time": 0.6666, "angle": -64.82 }
+				],
+				"translate": [
+					{ "time": 0, "x": 3.57, "y": -0.59 },
+					{ "time": 0.1666, "x": 5.77, "y": -2.43 },
+					{ "time": 0.5, "x": 1.94, "y": -1.73 },
+					{ "time": 0.6666, "x": 3.57, "y": -0.59 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"Tail1": {
+				"rotate": [
+					{ "time": 0, "angle": 79.07 },
+					{ "time": 0.1666, "angle": 39.06 },
+					{ "time": 0.5, "angle": 20.32 },
+					{ "time": 0.6666, "angle": 79.07 }
+				],
+				"translate": [
+					{ "time": 0, "x": 8.5, "y": 0.18, "curve": "stepped" },
+					{ "time": 0.1666, "x": 8.5, "y": 0.18, "curve": "stepped" },
+					{ "time": 0.5, "x": 8.5, "y": 0.18, "curve": "stepped" },
+					{ "time": 0.6666, "x": 8.5, "y": 0.18 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.5, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"body": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"Shadow": {
+				"rotate": [
+					{ "time": 0, "angle": 3.08, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 3.08, "curve": "stepped" },
+					{ "time": 0.5, "angle": 3.08, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 3.08 }
+				],
+				"translate": [
+					{ "time": 0, "x": 13.06, "y": -0.18, "curve": "stepped" },
+					{ "time": 0.1666, "x": 13.06, "y": -0.18, "curve": "stepped" },
+					{ "time": 0.5, "x": 13.06, "y": -0.18, "curve": "stepped" },
+					{ "time": 0.6666, "x": 13.06, "y": -0.18 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.435, "y": 1.029, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1.435, "y": 1.029, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1.435, "y": 1.029 }
+				]
+			},
+			"ST5": {
+				"rotate": [
+					{ "time": 0, "angle": 26.25, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 26.25, "curve": "stepped" },
+					{ "time": 0.5, "angle": 26.25, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 26.25 }
+				],
+				"translate": [
+					{ "time": 0, "x": 10.92, "y": 21.31, "curve": "stepped" },
+					{ "time": 0.1666, "x": 10.92, "y": 21.31, "curve": "stepped" },
+					{ "time": 0.5, "x": 10.92, "y": 21.31, "curve": "stepped" },
+					{ "time": 0.6666, "x": 10.92, "y": 21.31 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"ST4": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": -10.16, "y": 0.06, "curve": "stepped" },
+					{ "time": 0.1666, "x": -10.16, "y": 0.06, "curve": "stepped" },
+					{ "time": 0.5, "x": -10.16, "y": 0.06, "curve": "stepped" },
+					{ "time": 0.6666, "x": -10.16, "y": 0.06 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"mouth2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": 11.24 },
+					{ "time": 0.5, "angle": -2.67 },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0.25, "y": 2.59, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0.25, "y": 2.59, "curve": "stepped" },
+					{ "time": 0.5, "x": 0.25, "y": 2.59, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0.25, "y": 2.59 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"body1": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": -3.37, "y": -0.84 },
+					{ "time": 0.5, "x": 15.45, "y": -1.68 },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"body2": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": -2.24, "y": -0.28 },
+					{ "time": 0.5, "x": -3.65, "y": -0.28 },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"body3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": -5.08 },
+					{ "time": 0.5, "angle": 11.53 },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": 0.28, "y": -2.52 },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"body4": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": 9.72 },
+					{ "time": 0.5, "angle": -6.56 },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"body5": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": -7.9 },
+					{ "time": 0.5, "angle": 17.46 },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"body6": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": 3.14 },
+					{ "time": 0.5, "angle": -23.15 },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": -0.29, "y": -0.55 },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"head": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": -0.07 },
+					{ "time": 0.5, "angle": -10.59 },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": -1.33, "y": -0.71 },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"eyeballL": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"eyeballR": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"mouth1": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"EyelidR1": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"bone12": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"bone13": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"bone2": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"ST3": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"ST1": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"st2": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"slots": {
+			"body": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.1666, "name": null },
+					{ "time": 0.6666, "name": null }
+				]
+			},
+			"tail1": {
+				"attachment": [
+					{ "time": 0, "name": "SnakePng/tailW1" },
+					{ "time": 0.1666, "name": "SnakePng/tailW1" },
+					{ "time": 0.6666, "name": "SnakePng/tailW1" }
+				]
+			},
+			"Tail2": {
+				"attachment": [
+					{ "time": 0, "name": "SnakePng/TailW2" },
+					{ "time": 0.1666, "name": "SnakePng/TailW2" },
+					{ "time": 0.6666, "name": "SnakePng/TailW2" }
+				]
+			},
+			"tail2": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.1666, "name": null },
+					{ "time": 0.6666, "name": null }
+				]
+			},
+			"tail3": {
+				"attachment": [
+					{ "time": 0, "name": "SnakePng/TailW3" },
+					{ "time": 0.1666, "name": "SnakePng/TailW3" },
+					{ "time": 0.6666, "name": "SnakePng/TailW3" }
+				]
+			}
+		}
+	}
+}
+}

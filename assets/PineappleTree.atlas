@@ -1,0 +1,33 @@
+
+PineappleTree.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tu/PineappleTree1
+  rotate: true
+  xy: 301, 74
+  size: 79, 100
+  orig: 81, 100
+  offset: 2, 0
+  index: -1
+tu/PineappleTree2
+  rotate: true
+  xy: 188, 25
+  size: 128, 111
+  orig: 128, 111
+  offset: 0, 0
+  index: -1
+tu/PineappleTree3
+  rotate: false
+  xy: 2, 2
+  size: 184, 151
+  orig: 184, 151
+  offset: 0, 0
+  index: -1
+tu/PineappleTreeHua
+  rotate: true
+  xy: 301, 16
+  size: 56, 93
+  orig: 56, 93
+  offset: 0, 0
+  index: -1

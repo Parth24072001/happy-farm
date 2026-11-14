@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>gateway_backup</key>
+	<string>http://pocketfarm.elexapp.com/V150115/www/gateway/json.php?_</string>
+	<key>gateway</key>
+	<string>http://pocket.elexapp.com/V150115/www/gateway/json.php?_</string>
+	<key>upgrade_url</key>
+	<string>http://pocket.elexapp.com/V150115/update/</string>
+	<key>max_resend_count</key>
+	<string>3</string>
+	<key>upload_url</key>
+	<string>http://pocketimg.elexapp.com/www/latest/www/gateway/json.php?_</string>
+	<key>user_photo_url</key>
+	<string>http://pocketimg.eleximg.com/data/</string>
+	<key>send_timeout</key>
+	<string>120</string>
+	<key>connect_timeout</key>
+	<string>20</string>
+	<key>max_seconds_inbackground</key>
+	<string>300</string>
+	<key>google_play_link</key>
+	<string>https://play.google.com/store/apps/details?id=air.com.elextech.happyfarm</string>
+	<key>feed_trade_pic</key>
+	<string>http://pocket.eleximg.com/latest/public/assets/feed_trade.png</string>
+	<key>feed_pic_url_base</key>
+	<string>http://pocket.eleximg.com/latest/public/assets/</string>
+	<key>faq_url_base</key>
+	<string>http://pocket.elexapp.com/latest/public/faq.php?lang=</string>
+	<key>log_stat_url</key>
+	<string>http://pocketfarm.elexapp.com/latest/log.php</string>
+	<key>action_stat_url</key>
+	<string>http://pocketfarm.elexapp.com/latest/stats.php</string>
+	<key>xingcloud_stat_url</key>
+	<string>http://xa.xingcloud.com/v4/happyfarm/</string>
+	<key>GAME_NAME</key>
+	<string>happyfarm</string>
+	<key>DEVICE_NAME</key>
+	<string>cocos2d</string>
+	<key>openStats</key>
+	<true/>
+	<key>bundle_identifier_default</key>
+	<string>com.elextech.happyfarm</string>
+	<key>bundle_identifier_HD</key>
+	<string>com.elextech.happyfarmHD</string>
+	<key>bundle_identifier_91</key>
+	<string>com.elextech.happyfarmIso91</string>
+	<key>recruit_moderators_url</key>
+	<string>http://forum.337.com/tw/topic-214686-1-1.html</string>
+	<key>gateway_local</key>
+	<string>http://10.1.7.250/mobilefarm/www/gateway/json.php?_</string>
+</dict>
+</plist>

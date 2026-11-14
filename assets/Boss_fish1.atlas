@@ -1,0 +1,152 @@
+
+Boss_fish1-1.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Png/Body1
+  rotate: false
+  xy: 2, 4
+  size: 63, 69
+  orig: 63, 69
+  offset: 0, 0
+  index: -1
+Png/Body2
+  rotate: false
+  xy: 124, 7
+  size: 43, 66
+  orig: 43, 66
+  offset: 0, 0
+  index: -1
+Png/Eye1
+  rotate: false
+  xy: 238, 8
+  size: 19, 22
+  orig: 19, 22
+  offset: 0, 0
+  index: -1
+Png/Eye2
+  rotate: true
+  xy: 209, 2
+  size: 26, 27
+  orig: 27, 27
+  offset: 0, 0
+  index: -1
+Png/Eyelids1
+  rotate: true
+  xy: 295, 15
+  size: 15, 13
+  orig: 16, 13
+  offset: 0, 0
+  index: -1
+Png/Eyelids2
+  rotate: true
+  xy: 282, 7
+  size: 21, 11
+  orig: 21, 12
+  offset: 0, 1
+  index: -1
+Png/EyelidsB1
+  rotate: false
+  xy: 292, 32
+  size: 16, 20
+  orig: 16, 20
+  offset: 0, 0
+  index: -1
+Png/EyelidsB2
+  rotate: false
+  xy: 259, 8
+  size: 21, 20
+  orig: 21, 20
+  offset: 0, 0
+  index: -1
+Png/Eyes2
+  rotate: false
+  xy: 331, 56
+  size: 15, 17
+  orig: 15, 17
+  offset: 0, 0
+  index: -1
+Png/FinsB1
+  rotate: false
+  xy: 299, 60
+  size: 30, 13
+  orig: 30, 14
+  offset: 0, 0
+  index: -1
+Png/FinsB2
+  rotate: false
+  xy: 259, 54
+  size: 38, 19
+  orig: 38, 20
+  offset: 0, 0
+  index: -1
+Png/FinsB3
+  rotate: false
+  xy: 259, 30
+  size: 31, 22
+  orig: 31, 24
+  offset: 0, 1
+  index: -1
+Png/FinsF1
+  rotate: false
+  xy: 310, 41
+  size: 17, 17
+  orig: 18, 19
+  offset: 0, 1
+  index: -1
+Png/FinsF2
+  rotate: false
+  xy: 329, 44
+  size: 15, 10
+  orig: 16, 11
+  offset: 1, 0
+  index: -1
+Png/Head
+  rotate: false
+  xy: 67, 4
+  size: 55, 69
+  orig: 56, 69
+  offset: 0, 0
+  index: -1
+Png/Mouth
+  rotate: false
+  xy: 169, 36
+  size: 45, 37
+  orig: 45, 37
+  offset: 0, 0
+  index: -1
+Png/Tail
+  rotate: true
+  xy: 169, 2
+  size: 32, 38
+  orig: 33, 38
+  offset: 0, 0
+  index: -1
+Png/guang2
+  rotate: false
+  xy: 216, 32
+  size: 41, 41
+  orig: 41, 41
+  offset: 0, 0
+  index: -1
+Png/shuipao1
+  rotate: false
+  xy: 325, 26
+  size: 12, 13
+  orig: 12, 13
+  offset: 0, 0
+  index: -1
+Png/shuipao2
+  rotate: false
+  xy: 310, 26
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+Png/xing
+  rotate: true
+  xy: 295, 2
+  size: 11, 16
+  orig: 12, 18
+  offset: 1, 1
+  index: -1

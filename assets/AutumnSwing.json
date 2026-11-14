@@ -1,0 +1,480 @@
+{
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone6-copy", "parent": "root", "x": 151.43, "y": 338.76 },
+	{ "name": "bone6-copy2", "parent": "root", "x": 166.68, "y": 140.44 },
+	{ "name": "bone6-copy3", "parent": "root", "x": 62.95, "y": 290.96 },
+	{ "name": "bone6-copy4", "parent": "root", "x": 75.15, "y": 116.03 },
+	{ "name": "bone6-copy5", "parent": "root", "x": -8.23, "y": 164.85 },
+	{ "name": "budong", "parent": "root", "x": -7.26, "y": 13.34 },
+	{ "name": "shu", "parent": "root", "x": -7.26, "y": 102.42 },
+	{ "name": "yezi", "parent": "root", "x": 18.31, "y": -13.11 },
+	{ "name": "yingzi", "parent": "root", "x": -1.97, "y": 20.4 },
+	{ "name": "bone5", "parent": "yezi", "x": 113.33, "y": 11.62 },
+	{ "name": "bone6", "parent": "yezi", "x": 132.55, "y": -7.46 },
+	{ "name": "bone7", "parent": "yezi", "x": -66.14, "y": 78.49 },
+	{ "name": "shugan", "parent": "shu", "x": 0.88, "y": -50.27 },
+	{ "name": "shuzhi1", "parent": "shu", "length": 60.75, "x": 32.63, "y": 29.1, "rotation": 39.8 },
+	{ "name": "shuzhi2", "parent": "shu", "length": 47.11, "x": -23.81, "y": 17.63, "rotation": 127.93 },
+	{ "name": "bone1", "parent": "shugan", "length": 66.62, "x": 2.64, "y": 63.5, "rotation": 83.26 },
+	{ "name": "bone2", "parent": "shuzhi1", "length": 77.93, "x": 34.78, "y": -10.61, "rotation": -34.41 },
+	{ "name": "ye1", "parent": "shugan", "x": 2.64, "y": 211.68 },
+	{ "name": "ye2", "parent": "shugan", "x": 75.85, "y": 194.92 },
+	{ "name": "ye3", "parent": "shuzhi1", "x": 106.71, "y": -2.81 },
+	{ "name": "ye4", "parent": "shuzhi2", "x": 105.29, "y": 7.39 },
+	{ "name": "bone3", "parent": "bone2", "length": 74.99, "x": 4.52, "y": -8.4, "rotation": -96.73 },
+	{ "name": "bone4", "parent": "bone2", "length": 92.62, "x": 38.68, "y": -12.51, "rotation": -96.29 },
+	{ "name": "qiuqian", "parent": "bone2", "x": 2.39, "y": -115.39 },
+	{ "name": "ye5", "parent": "ye4", "x": -73.16, "y": -63.74 }
+],
+"slots": [
+	{ "name": "AutumnSwing00", "bone": "yingzi", "attachment": "AutumnSwing/AutumnSwing00" },
+	{ "name": "AutumnSwing02", "bone": "budong", "attachment": "AutumnSwing/AutumnSwing02" },
+	{ "name": "AutumnSwing03", "bone": "bone7", "attachment": "AutumnSwing/AutumnSwing03" },
+	{ "name": "AutumnSwing04", "bone": "bone1", "attachment": "AutumnSwing/AutumnSwing04" },
+	{ "name": "AutumnSwing05", "bone": "shuzhi2", "attachment": "AutumnSwing/AutumnSwing05" },
+	{ "name": "AutumnSwing06", "bone": "shuzhi1", "attachment": "AutumnSwing/AutumnSwing06" },
+	{ "name": "AutumnSwing07", "bone": "bone1", "attachment": "AutumnSwing/AutumnSwing07" },
+	{ "name": "AutumnSwing08", "bone": "shugan", "attachment": "AutumnSwing/AutumnSwing08" },
+	{ "name": "AutumnSwing09", "bone": "budong", "attachment": "AutumnSwing/AutumnSwing09" },
+	{ "name": "AutumnSwing10", "bone": "bone2", "attachment": "AutumnSwing/AutumnSwing10" },
+	{ "name": "AutumnSwing11", "bone": "bone2", "attachment": "AutumnSwing/AutumnSwing11" },
+	{ "name": "AutumnSwing01", "bone": "yezi", "attachment": "AutumnSwing/AutumnSwing01" },
+	{ "name": "AutumnSwing12", "bone": "budong", "attachment": "AutumnSwing/AutumnSwing12" },
+	{ "name": "AutumnSwing13", "bone": "qiuqian", "attachment": "AutumnSwing/AutumnSwing13" },
+	{ "name": "AutumnSwing14", "bone": "bone3", "attachment": "AutumnSwing/AutumnSwing14" },
+	{ "name": "AutumnSwing15", "bone": "bone4", "attachment": "AutumnSwing/AutumnSwing15" },
+	{ "name": "AutumnSwing16", "bone": "bone2", "attachment": "AutumnSwing/AutumnSwing16" },
+	{ "name": "AutumnSwing17", "bone": "ye1", "attachment": "AutumnSwing/AutumnSwing17" },
+	{ "name": "AutumnSwing18", "bone": "ye4", "attachment": "AutumnSwing/AutumnSwing18" },
+	{ "name": "AutumnSwing19", "bone": "ye2", "attachment": "AutumnSwing/AutumnSwing19" },
+	{ "name": "AutumnSwing20", "bone": "ye3", "attachment": "AutumnSwing/AutumnSwing20" },
+	{ "name": "AutumnSwing21", "bone": "ye5", "attachment": "AutumnSwing/AutumnSwing21" },
+	{ "name": "AutumnSwing22", "bone": "bone6", "attachment": "AutumnSwing/AutumnSwing22" },
+	{ "name": "AutumnSwing22-copy", "bone": "bone6-copy", "attachment": "AutumnSwing/AutumnSwing22" },
+	{ "name": "AutumnSwing22-copy2", "bone": "bone6-copy2", "attachment": "AutumnSwing/AutumnSwing22" },
+	{ "name": "AutumnSwing22-copy22", "bone": "bone6-copy3", "attachment": "AutumnSwing/AutumnSwing22" },
+	{ "name": "AutumnSwing22-copy222", "bone": "bone6-copy4", "attachment": "AutumnSwing/AutumnSwing22" },
+	{ "name": "AutumnSwing22-copy2222", "bone": "bone6-copy5", "attachment": "AutumnSwing/AutumnSwing22" },
+	{ "name": "AutumnSwing23", "bone": "bone5", "attachment": "AutumnSwing/AutumnSwing23" }
+],
+"skins": {
+	"default": {
+		"AutumnSwing00": {
+			"AutumnSwing/AutumnSwing00": { "path": "AutumnSwing/AutumnSwing00", "x": 0.52, "y": -8.58, "scaleX": 6, "scaleY": 6, "width": 39, "height": 24 }
+		},
+		"AutumnSwing01": {
+			"AutumnSwing/AutumnSwing01": { "path": "AutumnSwing/AutumnSwing01", "x": -7.71, "y": 24.32, "width": 153, "height": 93 }
+		},
+		"AutumnSwing02": {
+			"AutumnSwing/AutumnSwing02": { "path": "AutumnSwing/AutumnSwing02", "x": -43.23, "y": 41.06, "width": 61, "height": 73 }
+		},
+		"AutumnSwing03": {
+			"AutumnSwing/AutumnSwing03": { "path": "AutumnSwing/AutumnSwing03", "x": -11.16, "y": -4.38, "width": 58, "height": 59 }
+		},
+		"AutumnSwing04": {
+			"AutumnSwing/AutumnSwing04": { "path": "AutumnSwing/AutumnSwing04", "x": 87.19, "y": -11.62, "rotation": -83.26, "width": 57, "height": 62 }
+		},
+		"AutumnSwing05": {
+			"AutumnSwing/AutumnSwing05": { "path": "AutumnSwing/AutumnSwing05", "x": 58.73, "y": 20.32, "rotation": -127.93, "width": 112, "height": 81 }
+		},
+		"AutumnSwing06": {
+			"AutumnSwing/AutumnSwing06": { "path": "AutumnSwing/AutumnSwing06", "x": 62.23, "y": -1.21, "rotation": -39.8, "width": 82, "height": 85 }
+		},
+		"AutumnSwing07": {
+			"AutumnSwing/AutumnSwing07": { "path": "AutumnSwing/AutumnSwing07", "x": 20.84, "y": -0.23, "rotation": -83.26, "width": 96, "height": 100 }
+		},
+		"AutumnSwing08": {
+			"AutumnSwing/AutumnSwing08": { "path": "AutumnSwing/AutumnSwing08", "x": -2.73, "y": 27.71, "width": 73, "height": 77 }
+		},
+		"AutumnSwing09": {
+			"AutumnSwing/AutumnSwing09": { "path": "AutumnSwing/AutumnSwing09", "x": 9.76, "y": 16.82, "width": 98, "height": 59 }
+		},
+		"AutumnSwing10": {
+			"AutumnSwing/AutumnSwing10": { "path": "AutumnSwing/AutumnSwing10", "x": 31.53, "y": 0.27, "rotation": -5.39, "width": 74, "height": 30 }
+		},
+		"AutumnSwing11": {
+			"AutumnSwing/AutumnSwing11": { "path": "AutumnSwing/AutumnSwing11", "x": 96.19, "y": 0.23, "rotation": -5.39, "width": 87, "height": 38 }
+		},
+		"AutumnSwing12": {
+			"AutumnSwing/AutumnSwing12": { "path": "AutumnSwing/AutumnSwing12", "x": -0.26, "y": 2.83, "width": 64, "height": 23 }
+		},
+		"AutumnSwing13": {
+			"AutumnSwing/AutumnSwing13": { "path": "AutumnSwing/AutumnSwing13", "x": 5.29, "y": -1.31, "rotation": -5.39, "width": 74, "height": 52 }
+		},
+		"AutumnSwing14": {
+			"AutumnSwing/AutumnSwing14": { "path": "AutumnSwing/AutumnSwing14", "x": 34.87, "y": -2.71, "rotation": 91.34, "width": 26, "height": 131 }
+		},
+		"AutumnSwing15": {
+			"AutumnSwing/AutumnSwing15": { "path": "AutumnSwing/AutumnSwing15", "x": 58.09, "y": -1.57, "rotation": 90.89, "width": 26, "height": 118 }
+		},
+		"AutumnSwing16": {
+			"AutumnSwing/AutumnSwing16": { "path": "AutumnSwing/AutumnSwing16", "x": 17.27, "y": -0.52, "rotation": -5.39, "width": 53, "height": 29 }
+		},
+		"AutumnSwing17": {
+			"AutumnSwing/AutumnSwing17": { "path": "AutumnSwing/AutumnSwing17", "x": -13.98, "y": 5.86, "width": 182, "height": 129 }
+		},
+		"AutumnSwing18": {
+			"AutumnSwing/AutumnSwing18": { "path": "AutumnSwing/AutumnSwing18", "x": -5.38, "y": -23.48, "rotation": -127.93, "width": 191, "height": 140 }
+		},
+		"AutumnSwing19": {
+			"AutumnSwing/AutumnSwing19": { "path": "AutumnSwing/AutumnSwing19", "x": 21.24, "y": 2.86, "width": 124, "height": 103 }
+		},
+		"AutumnSwing20": {
+			"AutumnSwing/AutumnSwing20": { "path": "AutumnSwing/AutumnSwing20", "x": -1.79, "y": 3.13, "rotation": -39.8, "width": 139, "height": 111 }
+		},
+		"AutumnSwing21": {
+			"AutumnSwing/AutumnSwing21": { "path": "AutumnSwing/AutumnSwing21", "x": -2.95, "y": 4.23, "rotation": -127.93, "width": 58, "height": 82 }
+		},
+		"AutumnSwing22": {
+			"AutumnSwing/AutumnSwing22": { "path": "AutumnSwing/AutumnSwing22", "x": 2.03, "y": -0.59, "width": 18, "height": 11 }
+		},
+		"AutumnSwing22-copy": {
+			"AutumnSwing/AutumnSwing22": { "path": "AutumnSwing/AutumnSwing22", "x": 2.03, "y": -0.59, "width": 18, "height": 11 }
+		},
+		"AutumnSwing22-copy2": {
+			"AutumnSwing/AutumnSwing22": { "path": "AutumnSwing/AutumnSwing22", "x": 2.03, "y": -0.59, "width": 18, "height": 11 }
+		},
+		"AutumnSwing22-copy22": {
+			"AutumnSwing/AutumnSwing22": { "path": "AutumnSwing/AutumnSwing22", "x": 2.03, "y": -0.59, "width": 18, "height": 11 }
+		},
+		"AutumnSwing22-copy222": {
+			"AutumnSwing/AutumnSwing22": { "path": "AutumnSwing/AutumnSwing22", "x": 2.03, "y": -0.59, "width": 18, "height": 11 }
+		},
+		"AutumnSwing22-copy2222": {
+			"AutumnSwing/AutumnSwing22": { "path": "AutumnSwing/AutumnSwing22", "x": 2.03, "y": -0.59, "width": 18, "height": 11 }
+		},
+		"AutumnSwing23": {
+			"AutumnSwing/AutumnSwing23": { "path": "AutumnSwing/AutumnSwing23", "x": 0.77, "y": -1.79, "rotation": 1.28, "width": 17, "height": 14 }
+		}
+	}
+},
+"animations": {
+	"AutumnSwing": {
+		"bones": {
+			"shuzhi2": {
+				"rotate": [
+					{ "time": 0, "angle": 1.27 },
+					{ "time": 0.7, "angle": 4.43 },
+					{ "time": 1.4, "angle": 1.27 },
+					{ "time": 2.1, "angle": 4.43 },
+					{ "time": 2.8333, "angle": 1.27 }
+				]
+			},
+			"qiuqian": {
+				"rotate": [
+					{ "time": 0, "angle": -3.12 },
+					{ "time": 0.7, "angle": 5.68 },
+					{ "time": 1.4333, "angle": -3.12 },
+					{ "time": 2.1333, "angle": 5.68 },
+					{ "time": 2.8333, "angle": -3.12 }
+				],
+				"translate": [
+					{ "time": 0, "x": -7.42, "y": 1.29 },
+					{ "time": 0.7, "x": 10.75, "y": -0.4 },
+					{ "time": 1.4333, "x": -7.42, "y": 1.29 },
+					{ "time": 2.1333, "x": 10.75, "y": -0.4 },
+					{ "time": 2.8333, "x": -7.42, "y": 1.29 }
+				]
+			},
+			"bone4": {
+				"rotate": [
+					{ "time": 0, "angle": -4.23 },
+					{ "time": 0.7333, "angle": 5.82 },
+					{ "time": 1.4333, "angle": -4.23 },
+					{ "time": 2.1333, "angle": 5.82 },
+					{ "time": 2.8333, "angle": -4.23 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.008, "y": 1.008 },
+					{ "time": 0.7333, "x": 0.969, "y": 1 },
+					{ "time": 1.4333, "x": 1.008, "y": 1.008 },
+					{ "time": 2.1333, "x": 0.969, "y": 1 },
+					{ "time": 2.8333, "x": 1.008, "y": 1.008 }
+				]
+			},
+			"bone3": {
+				"rotate": [
+					{ "time": 0, "angle": -4.95 },
+					{ "time": 0.7333, "angle": 5.3 },
+					{ "time": 1.4333, "angle": -4.95 },
+					{ "time": 2.1333, "angle": 5.3 },
+					{ "time": 2.8333, "angle": -4.95 }
+				]
+			},
+			"shuzhi1": {
+				"rotate": [
+					{ "time": 0, "angle": 0.42 },
+					{ "time": 0.7, "angle": -0.24 },
+					{ "time": 1.4, "angle": 0.42 },
+					{ "time": 2.1, "angle": -0.24 },
+					{ "time": 2.8333, "angle": 0.42 }
+				]
+			},
+			"ye1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.7, "angle": 2 },
+					{ "time": 1.4, "angle": 0 },
+					{ "time": 2.1, "angle": 2 },
+					{ "time": 2.8333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.7, "x": -5.22, "y": -1.39 },
+					{ "time": 1.4, "x": 0, "y": 0 },
+					{ "time": 2.1, "x": -5.22, "y": -1.39 },
+					{ "time": 2.8333, "x": 0, "y": 0 }
+				]
+			},
+			"shugan": {
+				"rotate": [
+					{ "time": 0, "angle": 0.79 },
+					{ "time": 0.7, "angle": 0.03 },
+					{ "time": 1.4, "angle": 0.79 },
+					{ "time": 2.1, "angle": 0.03 },
+					{ "time": 2.8333, "angle": 0.79 }
+				]
+			},
+			"bone6-copy5": {
+				"rotate": [
+					{ "time": 0.5, "angle": 0 },
+					{ "time": 1.5, "angle": 164.33 },
+					{ "time": 2.3333, "angle": 12.01 }
+				],
+				"translate": [
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 1, "x": -37.62, "y": -70.17 },
+					{ "time": 1.1666, "x": -56.95, "y": -64.07 },
+					{ "time": 1.3333, "x": -48.81, "y": -48.81 },
+					{ "time": 1.5, "x": -30.51, "y": -76.27 },
+					{ "time": 2, "x": -82.37, "y": -138.31 },
+					{ "time": 2.1666, "x": -97.63, "y": -146.44 },
+					{ "time": 2.3333, "x": -96.61, "y": -150.51 }
+				]
+			},
+			"bone6-copy4": {
+				"translate": [
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 1, "x": -75.25, "y": -48.81 },
+					{ "time": 1.1666, "x": -88.47, "y": -41.69 },
+					{ "time": 1.6666, "x": -120, "y": -102.71 }
+				]
+			},
+			"bone6-copy3": {
+				"rotate": [
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 1.5, "angle": -178.97 },
+					{ "time": 2.8333, "angle": 16.66 }
+				],
+				"translate": [
+					{ "time": 0.3333, "x": 0, "y": 0 },
+					{ "time": 0.8333, "x": -98.64, "y": -69.15 },
+					{ "time": 1, "x": -124.07, "y": -81.35 },
+					{ "time": 1.1666, "x": -116.95, "y": -102.71 },
+					{ "time": 1.3333, "x": -138.31, "y": -117.97 },
+					{ "time": 1.5, "x": -167.8, "y": -98.64 },
+					{ "time": 1.6666, "x": -147.46, "y": -70.17 },
+					{ "time": 1.8333, "x": -121.02, "y": -85.42 },
+					{ "time": 2, "x": -129.15, "y": -114.92 },
+					{ "time": 2.5, "x": -199.33, "y": -207.46 },
+					{ "time": 2.6666, "x": -193.23, "y": -219.67 },
+					{ "time": 2.8333, "x": -219.67, "y": -230.85 }
+				]
+			},
+			"bone6-copy2": {
+				"rotate": [
+					{ "time": 0.1666, "angle": 0 },
+					{ "time": 0.6666, "angle": -56.64 },
+					{ "time": 0.8666, "angle": -108.95 },
+					{ "time": 1.0666, "angle": -154.77 },
+					{ "time": 1.2666, "angle": 151.54 },
+					{ "time": 1.7, "angle": 29.9 },
+					{ "time": 1.8666, "angle": 34.82 },
+					{ "time": 2.0333, "angle": 29.9 }
+				],
+				"translate": [
+					{ "time": 0.1666, "x": 0, "y": 0 },
+					{ "time": 0.6666, "x": -37.62, "y": -56.95 },
+					{ "time": 0.8666, "x": -68.13, "y": -47.79 },
+					{ "time": 1.0666, "x": -51.86, "y": -31.52 },
+					{ "time": 1.2666, "x": -27.45, "y": -67.12 },
+					{ "time": 1.7, "x": -76.27, "y": -131.19 },
+					{ "time": 1.8666, "x": -66.1, "y": -140.34 },
+					{ "time": 2.0333, "x": -80.34, "y": -147.46 },
+					{ "time": 2.2, "x": -80.34, "y": -165.77 }
+				]
+			},
+			"bone6-copy": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.5, "angle": -60.48 },
+					{ "time": 0.6666, "angle": -79.23 },
+					{ "time": 0.8333, "angle": -98.37 },
+					{ "time": 1, "angle": -111.58 },
+					{ "time": 1.5, "angle": 168.66 },
+					{ "time": 1.6666, "angle": 155.27 },
+					{ "time": 1.8333, "angle": 168.66 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": -83.39, "y": -114.92 },
+					{ "time": 0.6666, "x": -120, "y": -102.71 },
+					{ "time": 0.8333, "x": -92.54, "y": -87.46 },
+					{ "time": 1, "x": -77.29, "y": -116.95 },
+					{ "time": 1.5, "x": -173.9, "y": -240.01 },
+					{ "time": 1.6666, "x": -194.24, "y": -251.19 },
+					{ "time": 1.8333, "x": -189.16, "y": -269.5 },
+					{ "time": 2, "x": -204.41, "y": -285.77 }
+				]
+			}
+		},
+		"slots": {
+			"AutumnSwing01": {
+				"attachment": [
+					{ "time": 0, "name": "AutumnSwing/AutumnSwing01" }
+				]
+			},
+			"AutumnSwing02": {
+				"attachment": [
+					{ "time": 0, "name": "AutumnSwing/AutumnSwing02" }
+				]
+			},
+			"AutumnSwing03": {
+				"attachment": [
+					{ "time": 0, "name": "AutumnSwing/AutumnSwing03" }
+				]
+			},
+			"AutumnSwing04": {
+				"attachment": [
+					{ "time": 0, "name": "AutumnSwing/AutumnSwing04" }
+				]
+			},
+			"AutumnSwing05": {
+				"attachment": [
+					{ "time": 0, "name": "AutumnSwing/AutumnSwing05" }
+				]
+			},
+			"AutumnSwing06": {
+				"attachment": [
+					{ "time": 0, "name": "AutumnSwing/AutumnSwing06" }
+				]
+			},
+			"AutumnSwing07": {
+				"attachment": [
+					{ "time": 0, "name": "AutumnSwing/AutumnSwing07" }
+				]
+			},
+			"AutumnSwing08": {
+				"attachment": [
+					{ "time": 0, "name": "AutumnSwing/AutumnSwing08" }
+				]
+			},
+			"AutumnSwing09": {
+				"attachment": [
+					{ "time": 0, "name": "AutumnSwing/AutumnSwing09" }
+				]
+			},
+			"AutumnSwing10": {
+				"attachment": [
+					{ "time": 0, "name": "AutumnSwing/AutumnSwing10" }
+				]
+			},
+			"AutumnSwing11": {
+				"attachment": [
+					{ "time": 0, "name": "AutumnSwing/AutumnSwing11" }
+				]
+			},
+			"AutumnSwing12": {
+				"attachment": [
+					{ "time": 0, "name": "AutumnSwing/AutumnSwing12" }
+				]
+			},
+			"AutumnSwing13": {
+				"attachment": [
+					{ "time": 0, "name": "AutumnSwing/AutumnSwing13" }
+				]
+			},
+			"AutumnSwing14": {
+				"attachment": [
+					{ "time": 0, "name": "AutumnSwing/AutumnSwing14" }
+				]
+			},
+			"AutumnSwing15": {
+				"attachment": [
+					{ "time": 0, "name": "AutumnSwing/AutumnSwing15" }
+				]
+			},
+			"AutumnSwing16": {
+				"attachment": [
+					{ "time": 0, "name": "AutumnSwing/AutumnSwing16" }
+				]
+			},
+			"AutumnSwing17": {
+				"attachment": [
+					{ "time": 0, "name": "AutumnSwing/AutumnSwing17" }
+				]
+			},
+			"AutumnSwing18": {
+				"attachment": [
+					{ "time": 0, "name": "AutumnSwing/AutumnSwing18" }
+				]
+			},
+			"AutumnSwing19": {
+				"attachment": [
+					{ "time": 0, "name": "AutumnSwing/AutumnSwing19" }
+				]
+			},
+			"AutumnSwing20": {
+				"attachment": [
+					{ "time": 0, "name": "AutumnSwing/AutumnSwing20" }
+				]
+			},
+			"AutumnSwing22": {
+				"attachment": [
+					{ "time": 0, "name": "AutumnSwing/AutumnSwing22" }
+				]
+			},
+			"AutumnSwing22-copy": {
+				"attachment": [
+					{ "time": 0, "name": "AutumnSwing/AutumnSwing22" },
+					{ "time": 2, "name": null }
+				]
+			},
+			"AutumnSwing22-copy2": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.1666, "name": "AutumnSwing/AutumnSwing22" },
+					{ "time": 2.2, "name": null }
+				]
+			},
+			"AutumnSwing22-copy22": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.3333, "name": "AutumnSwing/AutumnSwing22" },
+					{ "time": 2.8333, "name": null }
+				]
+			},
+			"AutumnSwing22-copy222": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.5, "name": "AutumnSwing/AutumnSwing22" },
+					{ "time": 2, "name": null }
+				]
+			},
+			"AutumnSwing22-copy2222": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.5, "name": "AutumnSwing/AutumnSwing22" },
+					{ "time": 2.3333, "name": null }
+				]
+			},
+			"AutumnSwing23": {
+				"attachment": [
+					{ "time": 0, "name": "AutumnSwing/AutumnSwing23" }
+				]
+			}
+		}
+	}
+}
+}

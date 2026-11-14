@@ -1,0 +1,89 @@
+
+Clothesline.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/Ku
+  rotate: false
+  xy: 154, 3
+  size: 36, 73
+  orig: 36, 73
+  offset: 0, 0
+  index: -1
+images/Maojin_1
+  rotate: false
+  xy: 246, 23
+  size: 18, 53
+  orig: 18, 53
+  offset: 0, 0
+  index: -1
+images/Maojin_2
+  rotate: true
+  xy: 192, 8
+  size: 16, 46
+  orig: 17, 47
+  offset: 0, 1
+  index: -1
+images/Mu_1
+  rotate: true
+  xy: 2, 35
+  size: 20, 140
+  orig: 20, 140
+  offset: 0, 0
+  index: -1
+images/Mu_2
+  rotate: false
+  xy: 78, 14
+  size: 32, 19
+  orig: 32, 20
+  offset: 0, 0
+  index: -1
+images/Mu_3
+  rotate: false
+  xy: 2, 57
+  size: 150, 19
+  orig: 150, 19
+  offset: 0, 0
+  index: -1
+images/Mu_4
+  rotate: false
+  xy: 2, 3
+  size: 35, 30
+  orig: 36, 32
+  offset: 0, 1
+  index: -1
+images/Pen
+  rotate: true
+  xy: 192, 26
+  size: 50, 52
+  orig: 51, 54
+  offset: 0, 1
+  index: -1
+images/Qazi_1
+  rotate: true
+  xy: 240, 2
+  size: 19, 22
+  orig: 19, 24
+  offset: 0, 2
+  index: -1
+images/Qazi_2
+  rotate: false
+  xy: 144, 35
+  size: 8, 20
+  orig: 9, 20
+  offset: 0, 0
+  index: -1
+images/Wazi
+  rotate: true
+  xy: 39, 9
+  size: 24, 37
+  orig: 27, 37
+  offset: 2, 0
+  index: -1
+images/Yinying
+  rotate: true
+  xy: 112, 9
+  size: 24, 11
+  orig: 24, 11
+  offset: 0, 0
+  index: -1

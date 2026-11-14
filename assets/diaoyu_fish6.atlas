@@ -1,0 +1,180 @@
+
+diaoyu_fish6-1.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Png/Body1
+  rotate: false
+  xy: 2, 86
+  size: 49, 48
+  orig: 49, 50
+  offset: 0, 1
+  index: -1
+Png/Body2
+  rotate: true
+  xy: 53, 93
+  size: 41, 48
+  orig: 41, 50
+  offset: 0, 1
+  index: -1
+Png/Eye1
+  rotate: true
+  xy: 92, 2
+  size: 12, 11
+  orig: 19, 20
+  offset: 3, 5
+  index: -1
+Png/Eye1p
+  rotate: true
+  xy: 87, 16
+  size: 14, 6
+  orig: 16, 9
+  offset: 1, 1
+  index: -1
+Png/Eye2
+  rotate: false
+  xy: 29, 33
+  size: 20, 19
+  orig: 22, 23
+  offset: 2, 0
+  index: -1
+Png/Eye2p
+  rotate: true
+  xy: 87, 32
+  size: 16, 7
+  orig: 20, 9
+  offset: 2, 1
+  index: -1
+Png/Eyelids1
+  rotate: true
+  xy: 77, 25
+  size: 11, 8
+  orig: 13, 9
+  offset: 1, 0
+  index: -1
+Png/Eyelids2
+  rotate: false
+  xy: 59, 3
+  size: 15, 10
+  orig: 16, 12
+  offset: 1, 1
+  index: -1
+Png/EyelidsB1
+  rotate: true
+  xy: 105, 3
+  size: 11, 10
+  orig: 13, 12
+  offset: 1, 1
+  index: -1
+Png/EyelidsB2
+  rotate: false
+  xy: 103, 93
+  size: 15, 15
+  orig: 17, 17
+  offset: 1, 1
+  index: -1
+Png/Eyes2
+  rotate: true
+  xy: 77, 18
+  size: 5, 7
+  orig: 11, 12
+  offset: 3, 3
+  index: -1
+Png/Eyesg
+  rotate: true
+  xy: 117, 128
+  size: 6, 1
+  orig: 8, 3
+  offset: 1, 1
+  index: -1
+Png/FinsB1
+  rotate: true
+  xy: 96, 61
+  size: 30, 21
+  orig: 32, 23
+  offset: 1, 1
+  index: -1
+Png/FinsB2
+  rotate: true
+  xy: 96, 31
+  size: 28, 21
+  orig: 31, 24
+  offset: 2, 2
+  index: -1
+Png/FinsB3
+  rotate: false
+  xy: 2, 31
+  size: 25, 21
+  orig: 27, 23
+  offset: 1, 1
+  index: -1
+Png/FinsF1
+  rotate: false
+  xy: 69, 38
+  size: 16, 10
+  orig: 18, 13
+  offset: 1, 1
+  index: -1
+Png/FinsF2
+  rotate: true
+  xy: 103, 110
+  size: 24, 12
+  orig: 26, 14
+  offset: 1, 1
+  index: -1
+Png/FinsS
+  rotate: false
+  xy: 59, 15
+  size: 16, 20
+  orig: 19, 22
+  offset: 2, 1
+  index: -1
+Png/Head
+  rotate: true
+  xy: 2, 54
+  size: 30, 47
+  orig: 34, 49
+  offset: 3, 1
+  index: -1
+Png/Mouth
+  rotate: true
+  xy: 29, 2
+  size: 29, 28
+  orig: 31, 29
+  offset: 2, 1
+  index: -1
+Png/Tail
+  rotate: true
+  xy: 2, 3
+  size: 26, 25
+  orig: 27, 26
+  offset: 0, 0
+  index: -1
+Png/guang2
+  rotate: false
+  xy: 53, 50
+  size: 41, 41
+  orig: 41, 41
+  offset: 0, 0
+  index: -1
+Png/shuipao1
+  rotate: true
+  xy: 77, 2
+  size: 12, 13
+  orig: 12, 13
+  offset: 0, 0
+  index: -1
+Png/shuipao2
+  rotate: false
+  xy: 95, 16
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+Png/xing
+  rotate: true
+  xy: 51, 37
+  size: 11, 16
+  orig: 12, 18
+  offset: 1, 1
+  index: -1

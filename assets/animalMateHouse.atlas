@@ -1,0 +1,104 @@
+
+animalMateHouse.png
+size: 1000,385
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Png/Body
+  rotate: true
+  xy: 640, 8
+  size: 17, 43
+  orig: 17, 43
+  offset: 0, 0
+  index: -1
+Png/Shu
+  rotate: true
+  xy: 316, 4
+  size: 379, 250
+  orig: 379, 250
+  offset: 0, 0
+  index: -1
+Png/Shu2
+  rotate: true
+  xy: 2, 4
+  size: 379, 312
+  orig: 379, 312
+  offset: 0, 0
+  index: -1
+Png/Wing11
+  rotate: true
+  xy: 605, 2
+  size: 23, 33
+  orig: 23, 33
+  offset: 0, 0
+  index: -1
+Png/Wing12
+  rotate: true
+  xy: 721, 9
+  size: 21, 33
+  orig: 21, 33
+  offset: 0, 0
+  index: -1
+Png/Wing21
+  rotate: true
+  xy: 568, 2
+  size: 23, 35
+  orig: 23, 35
+  offset: 0, 0
+  index: -1
+Png/Wing22
+  rotate: false
+  xy: 756, 2
+  size: 19, 28
+  orig: 19, 28
+  offset: 0, 0
+  index: -1
+Png/Ye
+  rotate: false
+  xy: 685, 2
+  size: 34, 28
+  orig: 34, 28
+  offset: 0, 0
+  index: -1
+Png/xue
+  rotate: false
+  xy: 568, 222
+  size: 430, 161
+  orig: 430, 161
+  offset: 0, 0
+  index: -1
+Png/xue_1
+  rotate: true
+  xy: 668, 76
+  size: 144, 94
+  orig: 144, 94
+  offset: 0, 0
+  index: -1
+Png/xue_2
+  rotate: false
+  xy: 764, 90
+  size: 47, 31
+  orig: 47, 31
+  offset: 0, 0
+  index: -1
+Png/xue_3
+  rotate: true
+  xy: 764, 123
+  size: 97, 68
+  orig: 97, 68
+  offset: 0, 0
+  index: -1
+Png/xue_4
+  rotate: false
+  xy: 668, 32
+  size: 101, 42
+  orig: 101, 42
+  offset: 0, 0
+  index: -1
+Png/xue_5
+  rotate: true
+  xy: 568, 27
+  size: 193, 98
+  orig: 193, 98
+  offset: 0, 0
+  index: -1

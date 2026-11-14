@@ -1,0 +1,75 @@
+
+WishingPond.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tu/Guang
+  rotate: true
+  xy: 132, 2
+  size: 9, 10
+  orig: 9, 10
+  offset: 0, 0
+  index: -1
+tu/Guang1
+  rotate: false
+  xy: 149, 193
+  size: 64, 72
+  orig: 64, 72
+  offset: 0, 0
+  index: -1
+tu/ShiTou
+  rotate: true
+  xy: 2, 3
+  size: 161, 78
+  orig: 161, 78
+  offset: 0, 0
+  index: -1
+tu/ShiTou1
+  rotate: false
+  xy: 2, 166
+  size: 145, 99
+  orig: 145, 100
+  offset: 0, 0
+  index: -1
+tu/Shui
+  rotate: false
+  xy: 132, 13
+  size: 30, 12
+  orig: 30, 12
+  offset: 0, 0
+  index: -1
+tu/Shui1
+  rotate: true
+  xy: 215, 215
+  size: 50, 25
+  orig: 50, 25
+  offset: 0, 0
+  index: -1
+tu/Shui2
+  rotate: false
+  xy: 186, 39
+  size: 41, 125
+  orig: 41, 125
+  offset: 0, 0
+  index: -1
+tu/Shui3
+  rotate: true
+  xy: 149, 166
+  size: 25, 65
+  orig: 25, 65
+  offset: 0, 0
+  index: -1
+tu/YinYing
+  rotate: false
+  xy: 82, 3
+  size: 48, 22
+  orig: 50, 23
+  offset: 1, 1
+  index: -1
+tu/Yu
+  rotate: false
+  xy: 82, 27
+  size: 102, 137
+  orig: 103, 137
+  offset: 1, 0
+  index: -1

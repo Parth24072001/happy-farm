@@ -1,0 +1,173 @@
+
+CageMaker.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+CageMakerPng/Ba
+  rotate: true
+  xy: 668, 168
+  size: 34, 7
+  orig: 34, 7
+  offset: 0, 0
+  index: -1
+CageMakerPng/Crown
+  rotate: false
+  xy: 470, 4
+  size: 68, 85
+  orig: 71, 98
+  offset: 3, 0
+  index: -1
+CageMakerPng/Di
+  rotate: false
+  xy: 535, 117
+  size: 131, 85
+  orig: 131, 85
+  offset: 0, 0
+  index: -1
+CageMakerPng/Ding
+  rotate: false
+  xy: 250, 91
+  size: 283, 111
+  orig: 283, 114
+  offset: 0, 3
+  index: -1
+CageMakerPng/Jia
+  rotate: false
+  xy: 2, 15
+  size: 246, 187
+  orig: 246, 187
+  offset: 0, 0
+  index: -1
+CageMakerPng/Ju
+  rotate: false
+  xy: 586, 33
+  size: 38, 37
+  orig: 38, 37
+  offset: 0, 0
+  index: -1
+CageMakerPng/Ju1
+  rotate: false
+  xy: 540, 27
+  size: 44, 43
+  orig: 44, 43
+  offset: 0, 0
+  index: -1
+CageMakerPng/Ju2
+  rotate: false
+  xy: 619, 72
+  size: 43, 43
+  orig: 43, 43
+  offset: 0, 0
+  index: -1
+CageMakerPng/Long
+  rotate: true
+  xy: 362, 6
+  size: 83, 106
+  orig: 83, 106
+  offset: 0, 0
+  index: -1
+CageMakerPng/MX0001
+  rotate: false
+  xy: 586, 27
+  size: 4, 4
+  orig: 10, 10
+  offset: 0, 4
+  index: -1
+CageMakerPng/MX0002
+  rotate: false
+  xy: 540, 4
+  size: 5, 5
+  orig: 10, 10
+  offset: 0, 4
+  index: -1
+CageMakerPng/MX0003
+  rotate: false
+  xy: 640, 56
+  size: 8, 6
+  orig: 10, 10
+  offset: 0, 4
+  index: -1
+CageMakerPng/MX0004
+  rotate: true
+  xy: 668, 122
+  size: 9, 6
+  orig: 10, 10
+  offset: 0, 4
+  index: -1
+CageMakerPng/MX0005
+  rotate: false
+  xy: 640, 64
+  size: 10, 6
+  orig: 10, 10
+  offset: 0, 4
+  index: -1
+CageMakerPng/MX0006
+  rotate: false
+  xy: 33, 7
+  size: 10, 6
+  orig: 10, 10
+  offset: 0, 3
+  index: -1
+CageMakerPng/MX0007
+  rotate: true
+  xy: 668, 133
+  size: 9, 7
+  orig: 10, 10
+  offset: 0, 2
+  index: -1
+CageMakerPng/MX0008
+  rotate: true
+  xy: 668, 156
+  size: 10, 7
+  orig: 10, 10
+  offset: 0, 1
+  index: -1
+CageMakerPng/MX0009
+  rotate: true
+  xy: 668, 144
+  size: 10, 7
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+CageMakerPng/MX0010
+  rotate: false
+  xy: 2, 2
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+CageMakerPng/Mu
+  rotate: false
+  xy: 540, 11
+  size: 58, 14
+  orig: 58, 14
+  offset: 0, 0
+  index: -1
+CageMakerPng/MuB
+  rotate: true
+  xy: 626, 28
+  size: 42, 12
+  orig: 42, 12
+  offset: 0, 0
+  index: -1
+CageMakerPng/MuD
+  rotate: false
+  xy: 540, 72
+  size: 77, 43
+  orig: 78, 43
+  offset: 0, 0
+  index: -1
+CageMakerPng/Zao
+  rotate: true
+  xy: 2, 5
+  size: 8, 29
+  orig: 8, 29
+  offset: 0, 0
+  index: -1
+CageMakerPng/Zhuo
+  rotate: false
+  xy: 250, 7
+  size: 110, 82
+  orig: 113, 84
+  offset: 0, 2
+  index: -1

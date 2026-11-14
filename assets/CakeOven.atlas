@@ -1,0 +1,117 @@
+
+CakeOven.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+CakeOvenPng/Crown
+  rotate: false
+  xy: 102, 5
+  size: 39, 50
+  orig: 40, 55
+  offset: 1, 0
+  index: -1
+CakeOvenPng/Dai
+  rotate: false
+  xy: 374, 24
+  size: 46, 55
+  orig: 46, 55
+  offset: 0, 0
+  index: -1
+CakeOvenPng/Deng
+  rotate: true
+  xy: 282, 22
+  size: 57, 90
+  orig: 57, 90
+  offset: 0, 0
+  index: -1
+CakeOvenPng/Di
+  rotate: false
+  xy: 282, 81
+  size: 139, 58
+  orig: 139, 58
+  offset: 0, 0
+  index: -1
+CakeOvenPng/Gai
+  rotate: true
+  xy: 423, 6
+  size: 133, 63
+  orig: 134, 67
+  offset: 1, 2
+  index: -1
+CakeOvenPng/Huo
+  rotate: false
+  xy: 254, 22
+  size: 10, 4
+  orig: 10, 4
+  offset: 0, 0
+  index: -1
+CakeOvenPng/Kou
+  rotate: false
+  xy: 226, 2
+  size: 26, 49
+  orig: 26, 49
+  offset: 0, 0
+  index: -1
+CakeOvenPng/Mian
+  rotate: false
+  xy: 320, 5
+  size: 30, 15
+  orig: 30, 15
+  offset: 0, 0
+  index: -1
+CakeOvenPng/Pan
+  rotate: true
+  xy: 75, 2
+  size: 53, 25
+  orig: 53, 25
+  offset: 0, 0
+  index: -1
+CakeOvenPng/Qi
+  rotate: false
+  xy: 352, 10
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+CakeOvenPng/Tong
+  rotate: true
+  xy: 2, 5
+  size: 50, 71
+  orig: 50, 71
+  offset: 0, 0
+  index: -1
+CakeOvenPng/Xiang1
+  rotate: false
+  xy: 2, 57
+  size: 141, 82
+  orig: 141, 82
+  offset: 0, 0
+  index: -1
+CakeOvenPng/Xiang2
+  rotate: false
+  xy: 145, 53
+  size: 135, 86
+  orig: 135, 86
+  offset: 0, 0
+  index: -1
+CakeOvenPng/YanC
+  rotate: true
+  xy: 143, 12
+  size: 39, 81
+  orig: 39, 83
+  offset: 0, 2
+  index: -1
+CakeOvenPng/YanCG
+  rotate: false
+  xy: 254, 28
+  size: 24, 23
+  orig: 24, 23
+  offset: 0, 0
+  index: -1
+CakeOvenPng/Zhang
+  rotate: false
+  xy: 254, 6
+  size: 64, 14
+  orig: 64, 14
+  offset: 0, 0
+  index: -1

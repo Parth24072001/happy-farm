@@ -1,0 +1,187 @@
+
+Corsair-1.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/hai_01
+  rotate: true
+  xy: 479, 17
+  size: 131, 61
+  orig: 132, 62
+  offset: 1, 0
+  index: -1
+images/hai_02
+  rotate: false
+  xy: 605, 59
+  size: 72, 73
+  orig: 72, 75
+  offset: 0, 1
+  index: -1
+images/hai_022
+  rotate: true
+  xy: 542, 2
+  size: 72, 59
+  orig: 72, 75
+  offset: 0, 5
+  index: -1
+images/hai_0222
+  rotate: true
+  xy: 542, 76
+  size: 72, 61
+  orig: 72, 75
+  offset: 0, 5
+  index: -1
+images/hai_03
+  rotate: true
+  xy: 587, 416
+  size: 346, 18
+  orig: 349, 20
+  offset: 3, 2
+  index: -1
+images/hai_04
+  rotate: false
+  xy: 479, 150
+  size: 134, 68
+  orig: 135, 69
+  offset: 0, 1
+  index: -1
+images/hai_11
+  rotate: false
+  xy: 342, 214
+  size: 45, 30
+  orig: 48, 33
+  offset: 0, 3
+  index: -1
+images/hai_12
+  rotate: true
+  xy: 653, 532
+  size: 116, 43
+  orig: 116, 43
+  offset: 0, 0
+  index: -1
+images/hai_13
+  rotate: true
+  xy: 607, 432
+  size: 330, 22
+  orig: 335, 24
+  offset: 5, 1
+  index: -1
+images/hai_14
+  rotate: false
+  xy: 560, 253
+  size: 109, 86
+  orig: 113, 86
+  offset: 2, 0
+  index: -1
+images/hai_15
+  rotate: true
+  xy: 2, 208
+  size: 554, 266
+  orig: 559, 266
+  offset: 0, 0
+  index: -1
+images/hai_16
+  rotate: false
+  xy: 671, 267
+  size: 24, 63
+  orig: 25, 65
+  offset: 1, 0
+  index: -1
+images/hai_17
+  rotate: false
+  xy: 631, 503
+  size: 20, 259
+  orig: 20, 259
+  offset: 0, 0
+  index: -1
+images/hai_18
+  rotate: true
+  xy: 615, 134
+  size: 84, 81
+  orig: 92, 81
+  offset: 6, 0
+  index: -1
+images/hai_19
+  rotate: true
+  xy: 631, 421
+  size: 80, 78
+  orig: 80, 80
+  offset: 0, 1
+  index: -1
+images/hai_20
+  rotate: true
+  xy: 587, 342
+  size: 72, 79
+  orig: 72, 80
+  offset: 0, 1
+  index: -1
+images/hai_21
+  rotate: false
+  xy: 459, 266
+  size: 99, 73
+  orig: 99, 73
+  offset: 0, 0
+  index: -1
+images/hai_22
+  rotate: false
+  xy: 653, 510
+  size: 20, 20
+  orig: 23, 21
+  offset: 1, 1
+  index: -1
+images/hai_23
+  rotate: true
+  xy: 270, 246
+  size: 516, 187
+  orig: 516, 187
+  offset: 0, 0
+  index: -1
+images/hai_24
+  rotate: true
+  xy: 459, 341
+  size: 421, 126
+  orig: 423, 126
+  offset: 2, 0
+  index: -1
+images/hai_25
+  rotate: false
+  xy: 2, 11
+  size: 475, 195
+  orig: 475, 201
+  offset: 0, 6
+  index: -1
+images/hai_5
+  rotate: true
+  xy: 653, 650
+  size: 112, 51
+  orig: 112, 51
+  offset: 0, 0
+  index: -1
+images/hai_6
+  rotate: true
+  xy: 389, 219
+  size: 25, 31
+  orig: 27, 34
+  offset: 1, 2
+  index: -1
+images/hai_7
+  rotate: false
+  xy: 270, 214
+  size: 70, 30
+  orig: 74, 34
+  offset: 3, 4
+  index: -1
+images/hai_8
+  rotate: true
+  xy: 671, 332
+  size: 87, 37
+  orig: 87, 38
+  offset: 0, 1
+  index: -1
+images/hai_9
+  rotate: false
+  xy: 422, 220
+  size: 257, 24
+  orig: 258, 24
+  offset: 0, 0
+  index: -1

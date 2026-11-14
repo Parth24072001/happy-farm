@@ -1,0 +1,61 @@
+
+fruitAnimal.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tu/Chibang1
+  rotate: false
+  xy: 2, 2
+  size: 15, 8
+  orig: 15, 8
+  offset: 0, 0
+  index: -1
+tu/Chibang2
+  rotate: false
+  xy: 66, 15
+  size: 15, 13
+  orig: 15, 13
+  offset: 0, 0
+  index: -1
+tu/Chibang3
+  rotate: false
+  xy: 66, 2
+  size: 11, 11
+  orig: 11, 11
+  offset: 0, 0
+  index: -1
+tu/Chibang4
+  rotate: true
+  xy: 83, 14
+  size: 14, 8
+  orig: 14, 8
+  offset: 0, 0
+  index: -1
+tu/Si
+  rotate: false
+  xy: 2, 12
+  size: 21, 16
+  orig: 21, 16
+  offset: 0, 0
+  index: -1
+tu/Tou
+  rotate: false
+  xy: 46, 14
+  size: 18, 14
+  orig: 18, 14
+  offset: 0, 0
+  index: -1
+tu/Ying
+  rotate: false
+  xy: 25, 14
+  size: 19, 14
+  orig: 19, 14
+  offset: 0, 0
+  index: -1
+tu/xing
+  rotate: true
+  xy: 79, 5
+  size: 7, 11
+  orig: 7, 11
+  offset: 0, 0
+  index: -1

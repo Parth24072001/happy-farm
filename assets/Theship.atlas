@@ -1,0 +1,271 @@
+
+Theship.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ChePng/Box
+  rotate: false
+  xy: 2, 34
+  size: 98, 94
+  orig: 109, 95
+  offset: 1, 1
+  index: -1
+ChePng/Chuan1
+  rotate: false
+  xy: 2, 412
+  size: 262, 106
+  orig: 263, 106
+  offset: 1, 0
+  index: -1
+ChePng/Chuan2
+  rotate: false
+  xy: 31, 329
+  size: 208, 81
+  orig: 208, 82
+  offset: 0, 1
+  index: -1
+ChePng/Chuan3
+  rotate: false
+  xy: 31, 261
+  size: 208, 66
+  orig: 208, 66
+  offset: 0, 0
+  index: -1
+ChePng/Chuan4
+  rotate: true
+  xy: 222, 142
+  size: 93, 53
+  orig: 93, 53
+  offset: 0, 0
+  index: -1
+ChePng/Chuan5
+  rotate: false
+  xy: 276, 25
+  size: 55, 25
+  orig: 56, 25
+  offset: 1, 0
+  index: -1
+ChePng/Chuan6
+  rotate: false
+  xy: 341, 117
+  size: 48, 35
+  orig: 49, 35
+  offset: 0, 0
+  index: -1
+ChePng/FAN
+  rotate: false
+  xy: 2, 132
+  size: 27, 278
+  orig: 27, 278
+  offset: 0, 0
+  index: -1
+ChePng/FAN1
+  rotate: false
+  xy: 31, 237
+  size: 244, 22
+  orig: 244, 22
+  offset: 0, 0
+  index: -1
+ChePng/Fan2
+  rotate: true
+  xy: 276, 2
+  size: 21, 30
+  orig: 25, 30
+  offset: 4, 0
+  index: -1
+ChePng/Fan3
+  rotate: true
+  xy: 343, 274
+  size: 19, 18
+  orig: 19, 18
+  offset: 0, 0
+  index: -1
+ChePng/Fan4
+  rotate: true
+  xy: 249, 38
+  size: 22, 25
+  orig: 23, 26
+  offset: 0, 1
+  index: -1
+ChePng/Fan5
+  rotate: false
+  xy: 173, 2
+  size: 22, 30
+  orig: 25, 30
+  offset: 0, 0
+  index: -1
+ChePng/FanY1
+  rotate: false
+  xy: 230, 62
+  size: 45, 78
+  orig: 46, 78
+  offset: 0, 0
+  index: -1
+ChePng/FanY2
+  rotate: false
+  xy: 241, 292
+  size: 100, 116
+  orig: 100, 117
+  offset: 0, 1
+  index: -1
+ChePng/FanY3
+  rotate: true
+  xy: 31, 130
+  size: 69, 136
+  orig: 69, 136
+  offset: 0, 0
+  index: -1
+ChePng/FanZ1
+  rotate: false
+  xy: 184, 37
+  size: 44, 96
+  orig: 46, 96
+  offset: 0, 0
+  index: -1
+ChePng/FanZ2
+  rotate: true
+  xy: 102, 34
+  size: 94, 80
+  orig: 95, 80
+  offset: 1, 0
+  index: -1
+ChePng/FanZ3
+  rotate: true
+  xy: 343, 295
+  size: 113, 47
+  orig: 115, 50
+  offset: 2, 3
+  index: -1
+ChePng/Jin-4
+  rotate: true
+  xy: 333, 40
+  size: 10, 8
+  orig: 10, 8
+  offset: 0, 0
+  index: -1
+ChePng/JinB
+  rotate: false
+  xy: 341, 166
+  size: 17, 10
+  orig: 21, 14
+  offset: 2, 2
+  index: -1
+ChePng/JinD
+  rotate: false
+  xy: 277, 105
+  size: 62, 71
+  orig: 62, 71
+  offset: 0, 0
+  index: -1
+ChePng/Qi1
+  rotate: false
+  xy: 277, 52
+  size: 70, 51
+  orig: 74, 51
+  offset: 1, 0
+  index: -1
+ChePng/Qi2
+  rotate: true
+  xy: 349, 40
+  size: 75, 38
+  orig: 75, 38
+  offset: 0, 0
+  index: -1
+ChePng/Qi3
+  rotate: false
+  xy: 197, 3
+  size: 77, 32
+  orig: 78, 32
+  offset: 0, 0
+  index: -1
+ChePng/Qi4
+  rotate: true
+  xy: 363, 154
+  size: 72, 39
+  orig: 74, 39
+  offset: 0, 0
+  index: -1
+ChePng/Quan1
+  rotate: true
+  xy: 383, 428
+  size: 26, 16
+  orig: 26, 17
+  offset: 0, 1
+  index: -1
+ChePng/Quan2
+  rotate: true
+  xy: 230, 37
+  size: 23, 17
+  orig: 23, 17
+  offset: 0, 0
+  index: -1
+ChePng/Quan3
+  rotate: false
+  xy: 169, 135
+  size: 51, 64
+  orig: 51, 64
+  offset: 0, 0
+  index: -1
+ChePng/ShuiHua
+  rotate: false
+  xy: 363, 228
+  size: 43, 65
+  orig: 50, 76
+  offset: 5, 7
+  index: -1
+ChePng/ShuiHua2
+  rotate: false
+  xy: 333, 2
+  size: 26, 36
+  orig: 35, 48
+  offset: 4, 8
+  index: -1
+ChePng/ShuiWen
+  rotate: false
+  xy: 241, 270
+  size: 92, 20
+  orig: 109, 34
+  offset: 7, 6
+  index: -1
+ChePng/ShuiWen1
+  rotate: false
+  xy: 31, 201
+  size: 184, 34
+  orig: 201, 51
+  offset: 9, 6
+  index: -1
+ChePng/ShuiWen2
+  rotate: false
+  xy: 2, 6
+  size: 169, 26
+  orig: 170, 27
+  offset: 1, 0
+  index: -1
+ChePng/ShuiWen3
+  rotate: true
+  xy: 383, 456
+  size: 62, 18
+  orig: 63, 18
+  offset: 0, 0
+  index: -1
+ChePng/Xing
+  rotate: false
+  xy: 361, 25
+  size: 13, 13
+  orig: 17, 17
+  offset: 2, 2
+  index: -1
+ChePng/Yingzi
+  rotate: false
+  xy: 266, 410
+  size: 115, 108
+  orig: 115, 117
+  offset: 0, 9
+  index: -1
+ChePng/guang
+  rotate: false
+  xy: 277, 178
+  size: 84, 90
+  orig: 88, 90
+  offset: 4, 0
+  index: -1

@@ -1,0 +1,82 @@
+
+The Fly.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tu/Yan0001
+  rotate: true
+  xy: 41, 9
+  size: 5, 22
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+tu/Yan0002
+  rotate: true
+  xy: 36, 2
+  size: 5, 28
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+tu/Yan0003
+  rotate: true
+  xy: 2, 2
+  size: 5, 32
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+tu/Yan0004
+  rotate: true
+  xy: 2, 9
+  size: 5, 37
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+tu/Yan0005
+  rotate: true
+  xy: 52, 23
+  size: 5, 39
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+tu/Yan0006
+  rotate: true
+  xy: 2, 16
+  size: 5, 45
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+tu/Yan0007
+  rotate: true
+  xy: 2, 23
+  size: 5, 48
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+tu/Yan0008
+  rotate: true
+  xy: 49, 16
+  size: 5, 19
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+tu/cangying_01
+  rotate: false
+  xy: 93, 9
+  size: 14, 19
+  orig: 14, 19
+  offset: 0, 0
+  index: -1
+tu/cangying_02
+  rotate: false
+  xy: 70, 12
+  size: 13, 9
+  orig: 13, 9
+  offset: 0, 0
+  index: -1
+tu/cangying_03
+  rotate: true
+  xy: 66, 2
+  size: 8, 7
+  orig: 8, 7
+  offset: 0, 0
+  index: -1

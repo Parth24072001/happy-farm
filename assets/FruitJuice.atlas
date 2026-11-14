@@ -1,0 +1,222 @@
+
+FruitJuice.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FruitJuicePng/Ba1
+  rotate: true
+  xy: 135, 86
+  size: 39, 52
+  orig: 39, 52
+  offset: 0, 0
+  index: -1
+FruitJuicePng/Ba2
+  rotate: true
+  xy: 204, 208
+  size: 57, 24
+  orig: 57, 24
+  offset: 0, 0
+  index: -1
+FruitJuicePng/Ba3
+  rotate: true
+  xy: 187, 138
+  size: 33, 46
+  orig: 33, 46
+  offset: 0, 0
+  index: -1
+FruitJuicePng/Ba4
+  rotate: true
+  xy: 96, 44
+  size: 41, 37
+  orig: 41, 37
+  offset: 0, 0
+  index: -1
+FruitJuicePng/Bei
+  rotate: false
+  xy: 189, 51
+  size: 35, 35
+  orig: 35, 35
+  offset: 0, 0
+  index: -1
+FruitJuicePng/Crown
+  rotate: true
+  xy: 135, 45
+  size: 39, 50
+  orig: 40, 55
+  offset: 1, 0
+  index: -1
+FruitJuicePng/Deng
+  rotate: false
+  xy: 2, 207
+  size: 127, 58
+  orig: 127, 58
+  offset: 0, 0
+  index: -1
+FruitJuicePng/Di
+  rotate: false
+  xy: 2, 149
+  size: 121, 56
+  orig: 121, 56
+  offset: 0, 0
+  index: -1
+FruitJuicePng/DouL
+  rotate: false
+  xy: 131, 173
+  size: 57, 38
+  orig: 57, 38
+  offset: 0, 0
+  index: -1
+FruitJuicePng/DouW
+  rotate: true
+  xy: 96, 87
+  size: 60, 37
+  orig: 60, 37
+  offset: 0, 0
+  index: -1
+FruitJuicePng/GZ
+  rotate: false
+  xy: 46, 9
+  size: 21, 10
+  orig: 21, 10
+  offset: 0, 0
+  index: -1
+FruitJuicePng/Guan
+  rotate: false
+  xy: 70, 69
+  size: 24, 78
+  orig: 24, 78
+  offset: 0, 0
+  index: -1
+FruitJuicePng/Guan2
+  rotate: false
+  xy: 189, 88
+  size: 42, 48
+  orig: 42, 48
+  offset: 0, 0
+  index: -1
+FruitJuicePng/HGuo
+  rotate: false
+  xy: 187, 31
+  size: 30, 18
+  orig: 30, 18
+  offset: 0, 0
+  index: -1
+FruitJuicePng/Ji
+  rotate: false
+  xy: 135, 127
+  size: 50, 44
+  orig: 50, 44
+  offset: 0, 0
+  index: -1
+FruitJuicePng/Jiu
+  rotate: true
+  xy: 211, 186
+  size: 20, 22
+  orig: 20, 22
+  offset: 0, 0
+  index: -1
+FruitJuicePng/JiuLiu1
+  rotate: false
+  xy: 2, 2
+  size: 20, 17
+  orig: 20, 17
+  offset: 0, 0
+  index: -1
+FruitJuicePng/JiuLiu2
+  rotate: false
+  xy: 24, 2
+  size: 20, 17
+  orig: 20, 17
+  offset: 0, 0
+  index: -1
+FruitJuicePng/JiuLiu3
+  rotate: true
+  xy: 70, 51
+  size: 16, 18
+  orig: 16, 18
+  offset: 0, 0
+  index: -1
+FruitJuicePng/Kou
+  rotate: false
+  xy: 185, 2
+  size: 26, 27
+  orig: 26, 27
+  offset: 0, 0
+  index: -1
+FruitJuicePng/MTL
+  rotate: false
+  xy: 69, 5
+  size: 47, 37
+  orig: 47, 37
+  offset: 0, 0
+  index: -1
+FruitJuicePng/MTW
+  rotate: false
+  xy: 135, 6
+  size: 48, 37
+  orig: 48, 37
+  offset: 0, 0
+  index: -1
+FruitJuicePng/QGuo
+  rotate: true
+  xy: 190, 173
+  size: 33, 19
+  orig: 33, 19
+  offset: 0, 0
+  index: -1
+FruitJuicePng/SW
+  rotate: true
+  xy: 118, 2
+  size: 18, 9
+  orig: 18, 9
+  offset: 0, 0
+  index: -1
+FruitJuicePng/TDi
+  rotate: false
+  xy: 2, 67
+  size: 66, 80
+  orig: 66, 80
+  offset: 0, 0
+  index: -1
+FruitJuicePng/TDing
+  rotate: false
+  xy: 2, 21
+  size: 65, 44
+  orig: 65, 44
+  offset: 0, 0
+  index: -1
+FruitJuicePng/Tong
+  rotate: true
+  xy: 131, 213
+  size: 52, 71
+  orig: 52, 71
+  offset: 0, 0
+  index: -1
+FruitJuicePng/Zhi
+  rotate: false
+  xy: 213, 7
+  size: 10, 9
+  orig: 10, 9
+  offset: 0, 0
+  index: -1
+FruitJuicePng/ZhiM1
+  rotate: false
+  xy: 211, 173
+  size: 20, 11
+  orig: 20, 11
+  offset: 0, 0
+  index: -1
+FruitJuicePng/ZhiM2
+  rotate: true
+  xy: 118, 22
+  size: 20, 12
+  orig: 20, 12
+  offset: 0, 0
+  index: -1
+FruitJuicePng/ZhiM3
+  rotate: false
+  xy: 213, 18
+  size: 20, 11
+  orig: 20, 11
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,2226 @@
+{
+"bones": [
+	{ "name": "root" },
+	{ "name": "Di", "parent": "root", "x": -0.55, "y": 76.46 },
+	{ "name": "Qiang", "parent": "Di", "x": -28.07, "y": 41.39 },
+	{ "name": "Sai", "parent": "Di", "x": 113.75, "y": 5.39 },
+	{ "name": "Xiang", "parent": "Di", "x": 35.99, "y": 28.43 },
+	{ "name": "Xiang2", "parent": "Di", "x": 64.43, "y": 4.31 },
+	{ "name": "Ding", "parent": "Qiang", "x": -38.87, "y": 21.59 },
+	{ "name": "Feng1", "parent": "Qiang", "x": -8.99, "y": -42.11 },
+	{ "name": "Guang", "parent": "Qiang", "x": -29.51, "y": -11.87 },
+	{ "name": "HHua", "parent": "Xiang", "x": 10.08, "y": 16.55 },
+	{ "name": "Hua", "parent": "Qiang", "x": -81.71, "y": -21.59 },
+	{ "name": "Kuang", "parent": "Qiang", "x": -65.51, "y": -10.8 },
+	{ "name": "SuiH", "parent": "Sai", "x": 12.59, "y": -11.87 },
+	{ "name": "TDi", "parent": "Qiang", "x": 19.07, "y": 20.87 },
+	{ "name": "ZHua", "parent": "Xiang2", "x": 11.88, "y": 12.95 },
+	{ "name": "Feng2", "parent": "Feng1", "x": 3.59, "y": 4.31 },
+	{ "name": "Feng3", "parent": "Feng1", "x": 4.67, "y": 21.23 },
+	{ "name": "GuanD", "parent": "Ding", "x": 4.31, "y": 17.99 },
+	{ "name": "Huo", "parent": "Guang", "x": 6.47, "y": -2.87 },
+	{ "name": "Tong", "parent": "TDi", "x": 0.35, "y": 39.95 },
+	{ "name": "XiangS", "parent": "TDi", "x": -4.31, "y": 15.11 },
+	{ "name": "YanC1", "parent": "Ding", "x": -12.95, "y": 17.99 },
+	{ "name": "bone", "parent": "Ding", "x": 11.09, "y": -4.29 },
+	{ "name": "Feng23", "parent": "Feng2", "x": 3.95, "y": 5.39 },
+	{ "name": "Gai", "parent": "Tong", "x": -3.95, "y": 34.91 },
+	{ "name": "ShuiM", "parent": "XiangS", "x": -0.72, "y": 17.27 },
+	{ "name": "YanC2", "parent": "YanC1", "x": -10.43, "y": 15.11 },
+	{ "name": "Feng22", "parent": "Feng23", "x": -6.83, "y": 1.8 },
+	{ "name": "Guan", "parent": "Gai", "x": -1.79, "y": 17.64 },
+	{ "name": "YanC3", "parent": "YanC2", "x": -14.75, "y": 5.03 },
+	{ "name": "Qi", "parent": "YanC3", "x": -9, "y": 9 },
+	{ "name": "Qi2", "parent": "YanC3", "x": 8.27, "y": 11.16 }
+],
+"slots": [
+	{ "name": "Di", "bone": "Di", "attachment": "PerfumeMakerPng/Di" },
+	{ "name": "Qiang", "bone": "Qiang", "attachment": "PerfumeMakerPng/Qiang" },
+	{ "name": "TDi", "bone": "TDi", "attachment": "PerfumeMakerPng/TDi" },
+	{ "name": "XiangS", "bone": "XiangS" },
+	{ "name": "ShuiM", "bone": "ShuiM" },
+	{ "name": "Tong", "bone": "Tong", "attachment": "PerfumeMakerPng/Tong" },
+	{ "name": "Gai", "bone": "Gai", "attachment": "PerfumeMakerPng/Gai" },
+	{ "name": "Hua", "bone": "Hua" },
+	{ "name": "Kuang", "bone": "Kuang", "attachment": "PerfumeMakerPng/Kuang" },
+	{ "name": "Ding", "bone": "Ding", "attachment": "PerfumeMakerPng/Ding" },
+	{ "name": "Guan", "bone": "Guan", "attachment": "PerfumeMakerPng/Guan" },
+	{ "name": "GuanD", "bone": "GuanD", "attachment": "PerfumeMakerPng/GuanD" },
+	{ "name": "YanC1", "bone": "YanC1", "attachment": "PerfumeMakerPng/YanC1" },
+	{ "name": "YanC2", "bone": "YanC2", "attachment": "PerfumeMakerPng/YanC2" },
+	{ "name": "YanC3", "bone": "YanC3", "attachment": "PerfumeMakerPng/YanC3" },
+	{ "name": "Qi", "bone": "Qi" },
+	{ "name": "Qi2", "bone": "Qi2" },
+	{ "name": "Xiang", "bone": "Xiang", "attachment": "PerfumeMakerPng/Xiang" },
+	{ "name": "Hhua", "bone": "HHua" },
+	{ "name": "Xiang2", "bone": "Xiang2", "attachment": "PerfumeMakerPng/Xiang" },
+	{ "name": "ZHua", "bone": "ZHua" },
+	{ "name": "Sai", "bone": "Sai", "attachment": "PerfumeMakerPng/Sai" },
+	{ "name": "SuiH", "bone": "SuiH" },
+	{ "name": "Guang", "bone": "Guang" },
+	{ "name": "Huo", "bone": "Huo" },
+	{ "name": "Feng1", "bone": "Feng1", "attachment": "PerfumeMakerPng/Feng1" },
+	{ "name": "Feng2", "bone": "Feng2", "attachment": "PerfumeMakerPng/Feng2" },
+	{ "name": "Feng22", "bone": "Feng22", "attachment": "PerfumeMakerPng/Feng2" },
+	{ "name": "Feng23", "bone": "Feng23", "attachment": "PerfumeMakerPng/Feng2" },
+	{ "name": "Feng3", "bone": "Feng3", "attachment": "PerfumeMakerPng/Feng3" },
+	{ "name": "Crown", "bone": "bone" }
+],
+"skins": {
+	"default": {
+		"Crown": {
+			"PerfumeMakerPng/Crown": { "x": -0.69, "y": 1.04, "scaleX": -0.75, "scaleY": 0.745, "rotation": 22.49, "width": 34, "height": 39 }
+		},
+		"Di": {
+			"PerfumeMakerPng/Di": { "x": -2.51, "y": -21.22, "scaleX": 1.924, "scaleY": 1.924, "width": 147, "height": 65 }
+		},
+		"Ding": {
+			"PerfumeMakerPng/Ding": { "x": -9.72, "y": -3.23, "rotation": 28.11, "width": 101, "height": 51 }
+		},
+		"Feng1": {
+			"PerfumeMakerPng/Feng1": { "x": 3.6, "y": 5.75, "rotation": -38.65, "width": 50, "height": 22 }
+		},
+		"Feng2": {
+			"PerfumeMakerPng/Feng2": { "x": -1.73, "y": 9.18, "rotation": -47.25, "width": 30, "height": 24 }
+		},
+		"Feng22": {
+			"PerfumeMakerPng/Feng2": { "x": 1.26, "y": 5.98, "scaleY": 1.004, "rotation": -45.14, "width": 30, "height": 24 }
+		},
+		"Feng23": {
+			"PerfumeMakerPng/Feng2": { "x": -7.29, "y": 10, "scaleX": 0.953, "scaleY": 0.873, "rotation": -40.97, "width": 30, "height": 24 }
+		},
+		"Feng3": {
+			"PerfumeMakerPng/Feng3": { "x": 1.44, "y": -6.83, "width": 44, "height": 25 }
+		},
+		"Gai": {
+			"PerfumeMakerPng/Gai": { "x": -1.44, "y": -2.88, "width": 67, "height": 48 }
+		},
+		"Guan": {
+			"PerfumeMakerPng/Guan": { "x": -25.92, "y": -4.43, "rotation": 26.57, "width": 75, "height": 29 }
+		},
+		"GuanD": {
+			"PerfumeMakerPng/GuanD": { "x": 0.72, "y": 19.88, "width": 25, "height": 66 }
+		},
+		"Guang": {
+			"PerfumeMakerPng/Guang": { "x": 11.16, "y": -3.95, "width": 20, "height": 26 }
+		},
+		"Hhua": {
+			"PerfumeMakerPng/Hhua": { "x": 4.32, "y": 0.72, "width": 57, "height": 33 }
+		},
+		"Hua": {
+			"PerfumeMakerPng/Hua1": { "x": -5.75, "y": -3.59, "width": 42, "height": 30 },
+			"PerfumeMakerPng/Hua2": { "x": -5.04, "y": -0.35, "width": 41, "height": 27 },
+			"PerfumeMakerPng/Hua3": { "x": -5.04, "y": -0.72, "width": 41, "height": 28 }
+		},
+		"Huo": {
+			"PerfumeMakerPng/Huo": { "x": 1.08, "y": -3.59, "width": 13, "height": 16 }
+		},
+		"Kuang": {
+			"PerfumeMakerPng/Kuang": { "x": -6.78, "y": -7.12, "rotation": -114.93, "width": 34, "height": 60 }
+		},
+		"Qi": {
+			"PerfumeMakerPng/Qi": { "scaleX": 1.727, "scaleY": 1.727, "width": 10, "height": 10 }
+		},
+		"Qi2": {
+			"PerfumeMakerPng/Qi": { "scaleX": 1.788, "scaleY": 1.788, "width": 10, "height": 10 }
+		},
+		"Qiang": {
+			"PerfumeMakerPng/Qiang": { "x": -27.73, "y": 2.89, "scaleX": 1.453, "scaleY": 1.453, "rotation": 27.84, "width": 127, "height": 58 }
+		},
+		"Sai": {
+			"PerfumeMakerPng/Sai": { "x": 0.71, "y": -0.72, "width": 39, "height": 38 }
+		},
+		"ShuiM": {
+			"PerfumeMakerPng/ShuiM": { "x": 0.47, "y": 1.4, "scaleX": 2.727, "scaleY": 2.727, "width": 20, "height": 9 }
+		},
+		"SuiH": {
+			"PerfumeMakerPng/SuiH": { "x": -2.88, "y": 3.95, "width": 13, "height": 12 }
+		},
+		"TDi": {
+			"PerfumeMakerPng/TDi": { "x": -5.75, "y": 16.55, "width": 69, "height": 43 }
+		},
+		"Tong": {
+			"PerfumeMakerPng/Tong": { "x": -6.12, "y": 2.15, "width": 53, "height": 73 }
+		},
+		"Xiang": {
+			"PerfumeMakerPng/Xiang": { "x": 14.03, "y": 8.99, "width": 75, "height": 50 }
+		},
+		"Xiang2": {
+			"PerfumeMakerPng/Xiang": { "x": 12.95, "y": 10.08, "width": 75, "height": 50 }
+		},
+		"XiangS": {
+			"PerfumeMakerPng/XiangS": { "x": -1.04, "y": 6, "scaleX": 3.455, "scaleY": 3.455, "width": 15, "height": 8 }
+		},
+		"YanC1": {
+			"PerfumeMakerPng/YanC1": { "y": 0.36, "width": 26, "height": 51 }
+		},
+		"YanC2": {
+			"PerfumeMakerPng/YanC2": { "x": 1.43, "y": -1.07, "rotation": 22.18, "width": 33, "height": 15 }
+		},
+		"YanC3": {
+			"PerfumeMakerPng/YanC3": { "x": 0.36, "y": 3.6, "width": 22, "height": 48 }
+		},
+		"ZHua": {
+			"PerfumeMakerPng/ZHua": { "x": 1.44, "y": 4.68, "width": 57, "height": 33 }
+		}
+	}
+},
+"animations": {
+	"Click": {
+		"bones": {
+			"Di": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Sai": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1333, "angle": 0 },
+					{ "time": 0.3333, "angle": 13.84 },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1333, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": -14.52, "y": -5.22 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Xiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.0666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.0666, "x": -0.58, "y": -2.32 },
+					{ "time": 0.1666, "x": 1.16, "y": 11.03 },
+					{ "time": 0.2666, "x": -0.58, "y": -2.32 },
+					{ "time": 0.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.0666, "x": 1, "y": 0.941 },
+					{ "time": 0.1666, "x": 1, "y": 1 },
+					{ "time": 0.2666, "x": 1, "y": 0.941 },
+					{ "time": 0.3333, "x": 1, "y": 1 }
+				]
+			},
+			"Xiang2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Ding": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Feng1": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Guang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"HHua": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Hua": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Kuang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"SuiH": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"TDi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ZHua": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Feng2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": -0.9 },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 0, "y": -0.95 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Feng3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": -7.51 },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": -0.82, "y": -8.49 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"GuanD": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Huo": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Tong": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"XiangS": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"YanC1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Feng23": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": 1.14 },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": -1.03, "y": -3.85 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Gai": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.0666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.0666, "x": 0, "y": 1.42 },
+					{ "time": 0.2333, "x": 0, "y": -9 },
+					{ "time": 0.4333, "x": 0, "y": 1.42 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"ShuiM": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"YanC2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": 16.72 },
+					{ "time": 0.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 1.08, "y": -2.83 },
+					{ "time": 0.3333, "x": 0, "y": 0 }
+				]
+			},
+			"Feng22": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 0.27, "y": 0.54 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Guan": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"YanC3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": -17.23 },
+					{ "time": 0.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 6.11, "y": 2.94 },
+					{ "time": 0.3333, "x": 0, "y": 0 }
+				]
+			},
+			"Qi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qi2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			}
+		}
+	},
+	"Click_Crown": {
+		"bones": {
+			"Di": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Sai": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1333, "angle": 0 },
+					{ "time": 0.3333, "angle": 13.84 },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1333, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": -14.52, "y": -5.22 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Xiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.0666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.0666, "x": -0.58, "y": -2.32 },
+					{ "time": 0.1666, "x": 1.16, "y": 11.03 },
+					{ "time": 0.2666, "x": -0.58, "y": -2.32 },
+					{ "time": 0.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.0666, "x": 1, "y": 0.941 },
+					{ "time": 0.1666, "x": 1, "y": 1 },
+					{ "time": 0.2666, "x": 1, "y": 0.941 },
+					{ "time": 0.3333, "x": 1, "y": 1 }
+				]
+			},
+			"Xiang2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Ding": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Feng1": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Guang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"HHua": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Hua": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Kuang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"SuiH": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"TDi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ZHua": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Feng2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": -0.9 },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 0, "y": -0.95 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Feng3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": -7.51 },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": -0.82, "y": -8.49 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"GuanD": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Huo": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Tong": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"XiangS": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"YanC1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Feng23": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": 1.14 },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": -1.03, "y": -3.85 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Gai": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.0666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.0666, "x": 0, "y": 1.42 },
+					{ "time": 0.2333, "x": 0, "y": -9 },
+					{ "time": 0.4333, "x": 0, "y": 1.42 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"ShuiM": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"YanC2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": 16.72 },
+					{ "time": 0.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 1.08, "y": -2.83 },
+					{ "time": 0.3333, "x": 0, "y": 0 }
+				]
+			},
+			"Feng22": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 0.27, "y": 0.54 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Guan": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"YanC3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": -17.23 },
+					{ "time": 0.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 6.11, "y": 2.94 },
+					{ "time": 0.3333, "x": 0, "y": 0 }
+				]
+			},
+			"Qi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qi2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			}
+		},
+		"slots": {
+			"Crown": {
+				"attachment": [
+					{ "time": 0, "name": "PerfumeMakerPng/Crown" }
+				]
+			}
+		}
+	},
+	"Close": {
+		"bones": {
+			"Di": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Sai": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Xiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Xiang2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Ding": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Feng1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Guang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"HHua": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Hua": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Kuang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"SuiH": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"TDi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ZHua": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Feng2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Feng3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"GuanD": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Huo": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Tong": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"XiangS": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"YanC1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Feng23": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Gai": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ShuiM": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"YanC2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Feng22": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Guan": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"YanC3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qi2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			}
+		}
+	},
+	"Close_Crown": {
+		"bones": {
+			"Di": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Sai": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Xiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Xiang2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Ding": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.0333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Feng1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Guang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"HHua": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Hua": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Kuang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"SuiH": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"TDi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ZHua": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Feng2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Feng3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"GuanD": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Huo": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Tong": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"XiangS": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"YanC1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Feng23": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Gai": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ShuiM": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"YanC2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Feng22": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Guan": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"YanC3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qi2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			}
+		},
+		"slots": {
+			"Crown": {
+				"attachment": [
+					{ "time": 0, "name": "PerfumeMakerPng/Crown" }
+				]
+			}
+		}
+	},
+	"Working": {
+		"bones": {
+			"Di": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Sai": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Xiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Xiang2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Ding": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Feng1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Guang": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.7333, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.7333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"HHua": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Hua": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.0666, "angle": 0.6 },
+					{ "time": 0.1666, "angle": 0 },
+					{ "time": 0.2333, "angle": 0.6 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.4, "angle": 0.6 },
+					{ "time": 0.5, "angle": 0 },
+					{ "time": 0.5666, "angle": 0.6 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.7333, "angle": 0.6 },
+					{ "time": 0.8333, "angle": 0 },
+					{ "time": 0.9, "angle": 0.6 },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.0666, "x": 2.37, "y": 0.17 },
+					{ "time": 0.1666, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": 2.37, "y": 0.17 },
+					{ "time": 0.3333, "x": 0, "y": 0 },
+					{ "time": 0.4, "x": 2.37, "y": 0.17 },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.5666, "x": 2.37, "y": 0.17 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 0.7333, "x": 2.37, "y": 0.17 },
+					{ "time": 0.8333, "x": 0, "y": 0 },
+					{ "time": 0.9, "x": 2.37, "y": 0.17 },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"Kuang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"SuiH": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"TDi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ZHua": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Feng2": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.7333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.8333, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": -0.23, "y": -0.45, "curve": "stepped" },
+					{ "time": 0.3333, "x": -0.23, "y": -0.45 },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.7333, "x": -0.23, "y": -0.45, "curve": "stepped" },
+					{ "time": 0.8333, "x": -0.23, "y": -0.45 },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"Feng3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2333, "angle": -9.19, "curve": "stepped" },
+					{ "time": 0.3333, "angle": -9.19 },
+					{ "time": 0.5, "angle": 0 },
+					{ "time": 0.7333, "angle": -9.19, "curve": "stepped" },
+					{ "time": 0.8333, "angle": -9.19 },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": -1.84, "y": -7.81, "curve": "stepped" },
+					{ "time": 0.3333, "x": -1.84, "y": -7.81 },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.7333, "x": -1.84, "y": -7.81, "curve": "stepped" },
+					{ "time": 0.8333, "x": -1.84, "y": -7.81 },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"GuanD": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Huo": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.7333, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.7333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"Tong": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"XiangS": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"YanC1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Feng23": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.7333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.8333, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": -0.22, "y": -6.43, "curve": "stepped" },
+					{ "time": 0.3333, "x": -0.22, "y": -6.43 },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.7333, "x": -0.22, "y": -6.43, "curve": "stepped" },
+					{ "time": 0.8333, "x": -0.22, "y": -6.43 },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"Gai": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.6666, "x": 0, "y": -5 },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"ShuiM": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.0666, "angle": -7.6 },
+					{ "time": 0.1333, "angle": 0 },
+					{ "time": 0.2, "angle": 2.7 },
+					{ "time": 0.2666, "angle": -7.6 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.4, "angle": 2.7 },
+					{ "time": 0.4666, "angle": -7.6 },
+					{ "time": 0.5333, "angle": 0 },
+					{ "time": 0.6, "angle": 2.7 },
+					{ "time": 0.6666, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.6666, "x": 0, "y": 10.45 },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"YanC2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2333, "angle": 28.75 },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": 2.5, "y": -3.4 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Feng22": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.7333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.8333, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": -0.46, "y": 2.98, "curve": "stepped" },
+					{ "time": 0.3333, "x": -0.46, "y": 2.98 },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.7333, "x": -0.46, "y": 2.98, "curve": "stepped" },
+					{ "time": 0.8333, "x": -0.46, "y": 2.98 },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"Guan": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"YanC3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2333, "angle": -25.63 },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": 6.25, "y": 0.24 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Qi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.6666, "angle": -177.32 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.6666, "x": -41.97, "y": -5.17 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.6666, "x": 3.358, "y": 3.358 }
+				]
+			},
+			"Qi2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.6666, "angle": -177.16 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.6666, "x": 41.4, "y": 5.17 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.6666, "x": 3.133, "y": 3.133 }
+				]
+			}
+		},
+		"slots": {
+			"Guang": {
+				"attachment": [
+					{ "time": 0, "name": "PerfumeMakerPng/Guang" },
+					{ "time": 0.5, "name": "PerfumeMakerPng/Guang" }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" },
+					{ "time": 0.2666, "color": "ffffffd6" },
+					{ "time": 0.3, "color": "ffffffff" },
+					{ "time": 0.3333, "color": "ffffffd6" },
+					{ "time": 0.3666, "color": "ffffffff" },
+					{ "time": 0.5, "color": "ffffff00" },
+					{ "time": 0.7333, "color": "ffffffff" },
+					{ "time": 0.7666, "color": "ffffffd6" },
+					{ "time": 0.8, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffffd6" },
+					{ "time": 0.8666, "color": "ffffffff" },
+					{ "time": 1, "color": "ffffff00" }
+				]
+			},
+			"Hhua": {
+				"attachment": [
+					{ "time": 0, "name": "PerfumeMakerPng/Hhua" }
+				]
+			},
+			"Hua": {
+				"attachment": [
+					{ "time": 0, "name": "PerfumeMakerPng/Hua3" },
+					{ "time": 0.1666, "name": "PerfumeMakerPng/Hua1" },
+					{ "time": 0.3333, "name": "PerfumeMakerPng/Hua2" },
+					{ "time": 0.5, "name": "PerfumeMakerPng/Hua3" },
+					{ "time": 0.6666, "name": "PerfumeMakerPng/Hua1" },
+					{ "time": 0.8333, "name": "PerfumeMakerPng/Hua2" },
+					{ "time": 1, "name": "PerfumeMakerPng/Hua2" }
+				]
+			},
+			"Huo": {
+				"attachment": [
+					{ "time": 0, "name": "PerfumeMakerPng/Huo" },
+					{ "time": 0.5, "name": "PerfumeMakerPng/Huo" }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" },
+					{ "time": 0.2666, "color": "ffffffaa" },
+					{ "time": 0.3, "color": "ffffffff" },
+					{ "time": 0.3333, "color": "ffffffaa" },
+					{ "time": 0.3666, "color": "ffffffff" },
+					{ "time": 0.5, "color": "ffffff00" },
+					{ "time": 0.7333, "color": "ffffffff" },
+					{ "time": 0.7666, "color": "ffffffaa" },
+					{ "time": 0.8, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffffaa" },
+					{ "time": 0.8666, "color": "ffffffff" },
+					{ "time": 1, "color": "ffffff00" }
+				]
+			},
+			"Qi": {
+				"attachment": [
+					{ "time": 0.0333, "name": "PerfumeMakerPng/Qi" },
+					{ "time": 0.7, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffff" },
+					{ "time": 0.6666, "color": "ffffff00" }
+				]
+			},
+			"Qi2": {
+				"attachment": [
+					{ "time": 0.0333, "name": "PerfumeMakerPng/Qi" },
+					{ "time": 0.7, "name": null }
+				],
+				"color": [
+					{ "time": 0.0333, "color": "ffffffff" },
+					{ "time": 0.6666, "color": "ffffff00" }
+				]
+			},
+			"ShuiM": {
+				"attachment": [
+					{ "time": 0, "name": "PerfumeMakerPng/ShuiM" }
+				]
+			},
+			"SuiH": {
+				"attachment": [
+					{ "time": 0, "name": "PerfumeMakerPng/SuiH" }
+				]
+			},
+			"XiangS": {
+				"attachment": [
+					{ "time": 0, "name": "PerfumeMakerPng/XiangS" }
+				]
+			},
+			"ZHua": {
+				"attachment": [
+					{ "time": 0, "name": "PerfumeMakerPng/ZHua" }
+				]
+			}
+		}
+	},
+	"Working_Crown": {
+		"bones": {
+			"Di": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Sai": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Xiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Xiang2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Ding": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Feng1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Guang": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.7333, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.7333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"HHua": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Hua": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.0666, "angle": 0.6 },
+					{ "time": 0.1666, "angle": 0 },
+					{ "time": 0.2333, "angle": 0.6 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.4, "angle": 0.6 },
+					{ "time": 0.5, "angle": 0 },
+					{ "time": 0.5666, "angle": 0.6 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.7333, "angle": 0.6 },
+					{ "time": 0.8333, "angle": 0 },
+					{ "time": 0.9, "angle": 0.6 },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.0666, "x": 2.37, "y": 0.17 },
+					{ "time": 0.1666, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": 2.37, "y": 0.17 },
+					{ "time": 0.3333, "x": 0, "y": 0 },
+					{ "time": 0.4, "x": 2.37, "y": 0.17 },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.5666, "x": 2.37, "y": 0.17 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 0.7333, "x": 2.37, "y": 0.17 },
+					{ "time": 0.8333, "x": 0, "y": 0 },
+					{ "time": 0.9, "x": 2.37, "y": 0.17 },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"Kuang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"SuiH": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"TDi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ZHua": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Feng2": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.7333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.8333, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": -0.23, "y": -0.45, "curve": "stepped" },
+					{ "time": 0.3333, "x": -0.23, "y": -0.45 },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.7333, "x": -0.23, "y": -0.45, "curve": "stepped" },
+					{ "time": 0.8333, "x": -0.23, "y": -0.45 },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"Feng3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2333, "angle": -9.19, "curve": "stepped" },
+					{ "time": 0.3333, "angle": -9.19 },
+					{ "time": 0.5, "angle": 0 },
+					{ "time": 0.7333, "angle": -9.19, "curve": "stepped" },
+					{ "time": 0.8333, "angle": -9.19 },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": -1.84, "y": -7.81, "curve": "stepped" },
+					{ "time": 0.3333, "x": -1.84, "y": -7.81 },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.7333, "x": -1.84, "y": -7.81, "curve": "stepped" },
+					{ "time": 0.8333, "x": -1.84, "y": -7.81 },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"GuanD": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Huo": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.7333, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.7333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"Tong": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"XiangS": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"YanC1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Feng23": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.7333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.8333, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": -0.22, "y": -6.43, "curve": "stepped" },
+					{ "time": 0.3333, "x": -0.22, "y": -6.43 },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.7333, "x": -0.22, "y": -6.43, "curve": "stepped" },
+					{ "time": 0.8333, "x": -0.22, "y": -6.43 },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"Gai": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.6666, "x": 0, "y": -5 },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"ShuiM": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.0666, "angle": -7.6 },
+					{ "time": 0.1333, "angle": 0 },
+					{ "time": 0.2, "angle": 2.7 },
+					{ "time": 0.2666, "angle": -7.6 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.4, "angle": 2.7 },
+					{ "time": 0.4666, "angle": -7.6 },
+					{ "time": 0.5333, "angle": 0 },
+					{ "time": 0.6, "angle": 2.7 },
+					{ "time": 0.6666, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.6666, "x": 0, "y": 10.45 },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"YanC2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2333, "angle": 28.75 },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": 2.5, "y": -3.4 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Feng22": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.7333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.8333, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": -0.46, "y": 2.98, "curve": "stepped" },
+					{ "time": 0.3333, "x": -0.46, "y": 2.98 },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.7333, "x": -0.46, "y": 2.98, "curve": "stepped" },
+					{ "time": 0.8333, "x": -0.46, "y": 2.98 },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"Guan": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"YanC3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2333, "angle": -25.63 },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": 6.25, "y": 0.24 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Qi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.6666, "angle": -177.32 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.6666, "x": -41.97, "y": -5.17 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.6666, "x": 3.358, "y": 3.358 }
+				]
+			},
+			"Qi2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.6666, "angle": -177.16 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.6666, "x": 41.4, "y": 5.17 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.6666, "x": 3.133, "y": 3.133 }
+				]
+			}
+		},
+		"slots": {
+			"Crown": {
+				"attachment": [
+					{ "time": 0, "name": "PerfumeMakerPng/Crown" }
+				]
+			},
+			"Guang": {
+				"attachment": [
+					{ "time": 0, "name": "PerfumeMakerPng/Guang" },
+					{ "time": 0.5, "name": "PerfumeMakerPng/Guang" }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" },
+					{ "time": 0.2666, "color": "ffffffd6" },
+					{ "time": 0.3, "color": "ffffffff" },
+					{ "time": 0.3333, "color": "ffffffd6" },
+					{ "time": 0.3666, "color": "ffffffff" },
+					{ "time": 0.5, "color": "ffffff00" },
+					{ "time": 0.7333, "color": "ffffffff" },
+					{ "time": 0.7666, "color": "ffffffd6" },
+					{ "time": 0.8, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffffd6" },
+					{ "time": 0.8666, "color": "ffffffff" },
+					{ "time": 1, "color": "ffffff00" }
+				]
+			},
+			"Hhua": {
+				"attachment": [
+					{ "time": 0, "name": "PerfumeMakerPng/Hhua" }
+				]
+			},
+			"Hua": {
+				"attachment": [
+					{ "time": 0, "name": "PerfumeMakerPng/Hua3" },
+					{ "time": 0.1666, "name": "PerfumeMakerPng/Hua1" },
+					{ "time": 0.3333, "name": "PerfumeMakerPng/Hua2" },
+					{ "time": 0.5, "name": "PerfumeMakerPng/Hua3" },
+					{ "time": 0.6666, "name": "PerfumeMakerPng/Hua1" },
+					{ "time": 0.8333, "name": "PerfumeMakerPng/Hua2" },
+					{ "time": 1, "name": "PerfumeMakerPng/Hua2" }
+				]
+			},
+			"Huo": {
+				"attachment": [
+					{ "time": 0, "name": "PerfumeMakerPng/Huo" },
+					{ "time": 0.5, "name": "PerfumeMakerPng/Huo" }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" },
+					{ "time": 0.2666, "color": "ffffffaa" },
+					{ "time": 0.3, "color": "ffffffff" },
+					{ "time": 0.3333, "color": "ffffffaa" },
+					{ "time": 0.3666, "color": "ffffffff" },
+					{ "time": 0.5, "color": "ffffff00" },
+					{ "time": 0.7333, "color": "ffffffff" },
+					{ "time": 0.7666, "color": "ffffffaa" },
+					{ "time": 0.8, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffffaa" },
+					{ "time": 0.8666, "color": "ffffffff" },
+					{ "time": 1, "color": "ffffff00" }
+				]
+			},
+			"Qi": {
+				"attachment": [
+					{ "time": 0.0333, "name": "PerfumeMakerPng/Qi" },
+					{ "time": 0.7, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffff" },
+					{ "time": 0.6666, "color": "ffffff00" }
+				]
+			},
+			"Qi2": {
+				"attachment": [
+					{ "time": 0.0333, "name": "PerfumeMakerPng/Qi" },
+					{ "time": 0.7, "name": null }
+				],
+				"color": [
+					{ "time": 0.0333, "color": "ffffffff" },
+					{ "time": 0.6666, "color": "ffffff00" }
+				]
+			},
+			"ShuiM": {
+				"attachment": [
+					{ "time": 0, "name": "PerfumeMakerPng/ShuiM" }
+				]
+			},
+			"SuiH": {
+				"attachment": [
+					{ "time": 0, "name": "PerfumeMakerPng/SuiH" }
+				]
+			},
+			"XiangS": {
+				"attachment": [
+					{ "time": 0, "name": "PerfumeMakerPng/XiangS" }
+				]
+			},
+			"ZHua": {
+				"attachment": [
+					{ "time": 0, "name": "PerfumeMakerPng/ZHua" }
+				]
+			}
+		}
+	}
+}
+}

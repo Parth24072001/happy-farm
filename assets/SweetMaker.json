@@ -1,0 +1,2472 @@
+{
+"bones": [
+	{ "name": "root" },
+	{ "name": "Di", "parent": "root", "x": 5.83, "y": 60.07 },
+	{ "name": "Madai1", "parent": "Di", "x": -9.38, "y": -19.39 },
+	{ "name": "Madai2", "parent": "Di", "x": -28.19, "y": -15.29 },
+	{ "name": "Qiang", "parent": "Di", "x": -9.95, "y": 18.49 },
+	{ "name": "San", "parent": "Di", "x": -109.61, "y": -0.36 },
+	{ "name": "Xiaoche", "parent": "Di", "x": -70.23, "y": -2.09 },
+	{ "name": "Ding", "parent": "Qiang", "x": 7.91, "y": 81.38 },
+	{ "name": "Guang", "parent": "Qiang", "x": 83.91, "y": 17.38, "rotation": -6.78 },
+	{ "name": "Huo", "parent": "Qiang", "x": 93.15, "y": 13.65, "scaleX": 2, "scaleY": 2, "rotation": 22.71 },
+	{ "name": "Lun", "parent": "Xiaoche", "x": 26.47, "y": -0.98 },
+	{ "name": "Lun2", "parent": "Xiaoche", "x": -25.54, "y": -2.56 },
+	{ "name": "Lun3", "parent": "Xiaoche", "x": -0.11, "y": -16.04 },
+	{ "name": "Men1", "parent": "Qiang", "x": 32.87, "y": -10.74 },
+	{ "name": "Men2", "parent": "Qiang", "x": 74.19, "y": 10.18 },
+	{ "name": "Men3", "parent": "Qiang", "x": 32.87, "y": -14.37 },
+	{ "name": "Men4", "parent": "Qiang", "x": 75.24, "y": 9.77 },
+	{ "name": "Mianfen1", "parent": "Madai1", "x": 0.48, "y": 8.93 },
+	{ "name": "Mianfen2", "parent": "Madai2", "x": 0.69, "y": 6.92 },
+	{ "name": "San1", "parent": "San", "x": -32.74, "y": 84.49 },
+	{ "name": "Zhuo", "parent": "Xiaoche", "x": -1.04, "y": 18.84 },
+	{ "name": "Crown", "parent": "Ding", "x": 22.55, "y": -19.74, "rotation": 3.95 },
+	{ "name": "Guozhi", "parent": "Zhuo", "x": -14.02, "y": 10.1 },
+	{ "name": "Luzi", "parent": "Ding", "x": 86.66, "y": -75.84 },
+	{ "name": "Pen", "parent": "Zhuo", "x": 8.29, "y": 3.43 },
+	{ "name": "Yanchong", "parent": "Ding", "x": 70.59, "y": -21.57 },
+	{ "name": "Qi", "parent": "Yanchong", "x": -8.99, "y": 22.83 },
+	{ "name": "Qi2", "parent": "Yanchong", "x": 3.11, "y": 19.72 },
+	{ "name": "Qi3", "parent": "Yanchong", "x": -3.8, "y": 14.53 },
+	{ "name": "Shala", "parent": "Pen", "x": 0.34, "y": 5.23 }
+],
+"slots": [
+	{ "name": "Yingzi", "bone": "Di", "attachment": "Png/tiandianwu_15" },
+	{ "name": "Suishizi", "bone": "Di", "attachment": "Png/tiandianwu_12" },
+	{ "name": "Luzi", "bone": "Luzi", "attachment": "Png/tiandianwu_08" },
+	{ "name": "Huo", "bone": "Huo", "attachment": "Png/Huo0001" },
+	{ "name": "Guang", "bone": "Guang", "attachment": "Png/Guang" },
+	{ "name": "Yanchong", "bone": "Yanchong", "attachment": "Png/tiandianwu_07" },
+	{ "name": "Qi2", "bone": "Qi2" },
+	{ "name": "Qi3", "bone": "Qi3" },
+	{ "name": "Qi", "bone": "Qi" },
+	{ "name": "Qiang", "bone": "Qiang", "attachment": "Png/tiandianwu_09" },
+	{ "name": "Qiang2", "bone": "Qiang", "attachment": "Png/tiandianwu_06" },
+	{ "name": "Ditan", "bone": "Di", "attachment": "Png/tiandianwu_10" },
+	{ "name": "Men2", "bone": "Men2", "attachment": "Png/tiandianwu_03" },
+	{ "name": "Men1", "bone": "Men1", "attachment": "Png/tiandianwu_03" },
+	{ "name": "Madai2", "bone": "Madai2", "attachment": "Png/mianfen" },
+	{ "name": "Mianfen2", "bone": "Mianfen2", "attachment": "Png/mianfen1" },
+	{ "name": "Madai1", "bone": "Madai1", "attachment": "Png/mianfen" },
+	{ "name": "Mianfen1", "bone": "Mianfen1", "attachment": "Png/mianfen1" },
+	{ "name": "Men3", "bone": "Men3" },
+	{ "name": "Men32", "bone": "Men4" },
+	{ "name": "Lun", "bone": "Lun", "attachment": "Png/tiandianwu_18" },
+	{ "name": "Xiaoche", "bone": "Xiaoche", "attachment": "Png/tiandianwu_11" },
+	{ "name": "Lun2", "bone": "Lun2", "attachment": "Png/tiandianwu_18" },
+	{ "name": "Lun22", "bone": "Lun3", "attachment": "Png/tiandianwu_18" },
+	{ "name": "Zhuo", "bone": "Zhuo", "attachment": "Png/tiandianwu_16" },
+	{ "name": "Pen", "bone": "Pen", "attachment": "Png/tiandianwu_20" },
+	{ "name": "Shala", "bone": "Shala", "attachment": "Png/tiandianwu_17" },
+	{ "name": "GzKong", "bone": "Guozhi", "attachment": "Png/tiandianwu_13" },
+	{ "name": "GzMan", "bone": "Guozhi", "attachment": "Png/tiandianwu_14" },
+	{ "name": "Ding1", "bone": "Ding", "attachment": "Png/tiandianwu_02" },
+	{ "name": "Ding2", "bone": "Ding", "attachment": "Png/tiandianwu_04" },
+	{ "name": "Ding3", "bone": "Ding", "attachment": "Png/tiandianwu_05" },
+	{ "name": "tiandianwu_19", "bone": "San", "attachment": "Png/tiandianwu_19" },
+	{ "name": "tiandianwu_01", "bone": "San1", "attachment": "Png/tiandianwu_01" },
+	{ "name": "Crown", "bone": "Crown" }
+],
+"skins": {
+	"default": {
+		"Crown": {
+			"Png/Crown": { "scaleX": 0.795, "scaleY": 0.795, "rotation": -0.71, "width": 42, "height": 47 }
+		},
+		"Ding1": {
+			"Png/tiandianwu_02": { "x": -3.8, "y": 19.2, "width": 121, "height": 54 }
+		},
+		"Ding2": {
+			"Png/tiandianwu_04": { "x": -82.67, "y": -1.24, "width": 37, "height": 45 }
+		},
+		"Ding3": {
+			"Png/tiandianwu_05": { "x": 25.27, "y": -48.98, "width": 129, "height": 86 }
+		},
+		"Ditan": {
+			"Png/tiandianwu_10": { "x": 48.33, "y": -3.64, "width": 65, "height": 41 }
+		},
+		"Guang": {
+			"Png/Guang": { "x": 5.3, "y": -4.68, "scaleX": 0.75, "scaleY": 0.75, "width": 31, "height": 33 }
+		},
+		"GzKong": {
+			"Png/tiandianwu_13": { "width": 23, "height": 33 }
+		},
+		"GzMan": {
+			"Png/tiandianwu_14": { "x": -0.5, "y": 4.49, "width": 20, "height": 23 }
+		},
+		"Huo": {
+			"Png/Huo0001": { "width": 10, "height": 10 },
+			"Png/Huo0002": { "width": 10, "height": 10 },
+			"Png/Huo0003": { "width": 10, "height": 10 },
+			"Png/Huo0004": { "width": 10, "height": 10 },
+			"Png/Huo0005": { "width": 10, "height": 10 },
+			"Png/Huo0006": { "width": 10, "height": 10 }
+		},
+		"Lun": {
+			"Png/tiandianwu_18": { "scaleX": 0.9, "scaleY": 0.9, "width": 21, "height": 22 }
+		},
+		"Lun2": {
+			"Png/tiandianwu_18": { "scaleX": 0.9, "scaleY": 0.9, "width": 21, "height": 22 }
+		},
+		"Lun22": {
+			"Png/tiandianwu_18": { "width": 21, "height": 22 }
+		},
+		"Luzi": {
+			"Png/tiandianwu_08": { "x": -2.7, "y": 12.54, "width": 47, "height": 69 }
+		},
+		"Madai1": {
+			"Png/mianfen": { "scaleX": 0.9, "scaleY": 0.9, "width": 39, "height": 36 }
+		},
+		"Madai2": {
+			"Png/mianfen": { "color": "ccccccff", "scaleX": 0.7, "scaleY": 0.7, "width": 39, "height": 36 }
+		},
+		"Men1": {
+			"Png/tiandianwu_03": { "x": 10.53, "y": 5.26, "width": 26, "height": 44 }
+		},
+		"Men2": {
+			"Png/tiandianwu_03": { "x": -8.83, "y": -4.41, "width": 26, "height": 44 }
+		},
+		"Men3": {
+			"Png/tiandianwu_03": { "x": -9.69, "y": -2.12, "width": 26, "height": 44 }
+		},
+		"Men32": {
+			"Png/tiandianwu_03": { "x": 11.55, "y": 6.44, "width": 26, "height": 44 }
+		},
+		"Mianfen1": {
+			"Png/mianfen1": { "scaleX": 0.9, "scaleY": 0.9, "width": 19, "height": 11 }
+		},
+		"Mianfen2": {
+			"Png/mianfen1": { "color": "d9d9d9ff", "scaleX": 0.7, "scaleY": 0.7, "width": 19, "height": 11 }
+		},
+		"Pen": {
+			"Png/tiandianwu_20": { "width": 28, "height": 23 }
+		},
+		"Qi": {
+			"Png/Qi": { "scaleX": 2, "scaleY": 2, "width": 10, "height": 10 }
+		},
+		"Qi2": {
+			"Png/Qi": { "scaleX": 2.16, "scaleY": 2.16, "width": 10, "height": 10 }
+		},
+		"Qi3": {
+			"Png/Qi": { "scaleX": 2.09, "scaleY": 2.09, "width": 10, "height": 10 }
+		},
+		"Qiang": {
+			"Png/tiandianwu_09": { "width": 174, "height": 67 }
+		},
+		"Qiang2": {
+			"Png/tiandianwu_06": { "x": -43.31, "y": 62.78, "width": 87, "height": 59 }
+		},
+		"Shala": {
+			"Png/tiandianwu_17": { "width": 25, "height": 15 }
+		},
+		"Suishizi": {
+			"Png/tiandianwu_12": { "x": 94.93, "y": 15.5, "width": 43, "height": 22 }
+		},
+		"Xiaoche": {
+			"Png/tiandianwu_11": { "width": 59, "height": 31 }
+		},
+		"Yanchong": {
+			"Png/tiandianwu_07": { "width": 35, "height": 44 }
+		},
+		"Yingzi": {
+			"Png/tiandianwu_15": { "scaleX": 2, "scaleY": 2, "width": 119, "height": 43 }
+		},
+		"Zhuo": {
+			"Png/tiandianwu_16": { "width": 67, "height": 52 }
+		},
+		"tiandianwu_01": {
+			"Png/tiandianwu_01": { "x": 10.52, "y": -25.04, "width": 99, "height": 82 }
+		},
+		"tiandianwu_19": {
+			"Png/tiandianwu_19": { "x": -6.51, "y": 12.52, "width": 26, "height": 39 }
+		}
+	}
+},
+"animations": {
+	"Click": {
+		"bones": {
+			"Di": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Madai1": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1333, "x": 0, "y": 0 },
+					{ "time": 0.2, "x": 1.1, "y": -1.66 },
+					{ "time": 0.3, "x": -0.55, "y": 20.53 },
+					{ "time": 0.4, "x": 0, "y": 0 },
+					{ "time": 0.4666, "x": 0, "y": 2 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0.1333, "x": 1, "y": 1 },
+					{ "time": 0.2, "x": 1, "y": 0.911 },
+					{ "time": 0.3, "x": 1, "y": 1 },
+					{ "time": 0.4, "x": 1, "y": 0.927 },
+					{ "time": 0.4666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"Qiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Madai2": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.0666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0666, "x": 0, "y": 0 },
+					{ "time": 0.2, "x": -2.22, "y": 23.86 },
+					{ "time": 0.3, "x": 0, "y": 0 },
+					{ "time": 0.3666, "x": 0, "y": 6.1 },
+					{ "time": 0.4, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.0666, "x": 1, "y": 0.855 },
+					{ "time": 0.2, "x": 1, "y": 1 },
+					{ "time": 0.3, "x": 1, "y": 0.855 },
+					{ "time": 0.3666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.4, "x": 1, "y": 1 }
+				]
+			},
+			"Xiaoche": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2666, "x": 0, "y": 0.9 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Guang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Huo": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Mianfen2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Pen": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Ding": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Yanchong": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qi2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qi3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Mianfen1": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Luzi": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"Men1": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.0333, "x": 0.896, "y": 1, "curve": "stepped" },
+					{ "time": 0.4666, "x": 0.896, "y": 1 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"Men2": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.1, "x": -1, "y": 1, "curve": "stepped" },
+					{ "time": 0.4333, "x": -1, "y": 1 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"San": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"San1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.0666, "angle": 4.98 },
+					{ "time": 0.2666, "angle": -8.63 },
+					{ "time": 0.4333, "angle": 4.98 },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2666, "x": 0.98, "y": 0.49 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Guozhi": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Lun": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Lun2": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Lun3": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Zhuo": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2666, "x": 0, "y": 1.46 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Men3": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0666, "x": 0, "y": 0 },
+					{ "time": 0.1333, "x": 1.1, "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "x": 1.1, "y": 0 },
+					{ "time": 0.4666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": -0.865, "y": 1 },
+					{ "time": 0.0666, "x": -0.468, "y": 1 },
+					{ "time": 0.1333, "x": 0.937, "y": 1, "curve": "stepped" },
+					{ "time": 0.4, "x": 0.937, "y": 1 },
+					{ "time": 0.4666, "x": -1, "y": 1 }
+				]
+			},
+			"Men4": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			}
+		},
+		"slots": {
+			"Crown": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Ding1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_02" }
+				]
+			},
+			"Ding2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_04" }
+				]
+			},
+			"Ding3": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_05" }
+				]
+			},
+			"Ditan": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_10" }
+				]
+			},
+			"Guang": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"GzKong": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_13" }
+				]
+			},
+			"GzMan": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Huo": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Lun": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_18" }
+				]
+			},
+			"Lun2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_18" }
+				]
+			},
+			"Lun22": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_18" }
+				]
+			},
+			"Luzi": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_08" }
+				]
+			},
+			"Madai1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen" }
+				]
+			},
+			"Madai2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen" }
+				]
+			},
+			"Men1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_03" },
+					{ "time": 0.0333, "name": null },
+					{ "time": 0.5, "name": "Png/tiandianwu_03" }
+				]
+			},
+			"Men2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_03" },
+					{ "time": 0.1333, "name": null },
+					{ "time": 0.4333, "name": "Png/tiandianwu_03" }
+				]
+			},
+			"Men3": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.0333, "name": "Png/tiandianwu_03" },
+					{ "time": 0.5, "name": null }
+				]
+			},
+			"Men32": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.1333, "name": "Png/tiandianwu_03" },
+					{ "time": 0.4333, "name": null }
+				]
+			},
+			"Mianfen1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen1" }
+				]
+			},
+			"Mianfen2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen1" }
+				]
+			},
+			"Pen": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_20" }
+				]
+			},
+			"Qi": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Qi2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Qi3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Qiang": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_09" }
+				]
+			},
+			"Qiang2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_06" }
+				]
+			},
+			"Shala": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Suishizi": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_12" }
+				]
+			},
+			"Xiaoche": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_11" }
+				]
+			},
+			"Yanchong": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_07" }
+				]
+			},
+			"Yingzi": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_15" }
+				]
+			},
+			"Zhuo": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_16" }
+				]
+			},
+			"tiandianwu_01": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_01" }
+				]
+			},
+			"tiandianwu_19": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_19" }
+				]
+			}
+		}
+	},
+	"Click_Crown": {
+		"bones": {
+			"Di": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Madai1": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1333, "x": 0, "y": 0 },
+					{ "time": 0.2, "x": 1.1, "y": -1.66 },
+					{ "time": 0.3, "x": -0.55, "y": 20.53 },
+					{ "time": 0.4, "x": 0, "y": 0 },
+					{ "time": 0.4666, "x": 0, "y": 2 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0.1333, "x": 1, "y": 1 },
+					{ "time": 0.2, "x": 1, "y": 0.911 },
+					{ "time": 0.3, "x": 1, "y": 1 },
+					{ "time": 0.4, "x": 1, "y": 0.927 },
+					{ "time": 0.4666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"Qiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Madai2": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.0666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0666, "x": 0, "y": 0 },
+					{ "time": 0.2, "x": -2.22, "y": 23.86 },
+					{ "time": 0.3, "x": 0, "y": 0 },
+					{ "time": 0.3666, "x": 0, "y": 6.1 },
+					{ "time": 0.4, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.0666, "x": 1, "y": 0.855 },
+					{ "time": 0.2, "x": 1, "y": 1 },
+					{ "time": 0.3, "x": 1, "y": 0.855 },
+					{ "time": 0.3666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.4, "x": 1, "y": 1 }
+				]
+			},
+			"Xiaoche": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2666, "x": 0, "y": 0.9 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Guang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Huo": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Mianfen2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Pen": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Ding": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Yanchong": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qi2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qi3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Mianfen1": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Luzi": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"Men1": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.0333, "x": 0.896, "y": 1, "curve": "stepped" },
+					{ "time": 0.4666, "x": 0.896, "y": 1 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"Men2": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.1, "x": -1, "y": 1, "curve": "stepped" },
+					{ "time": 0.4333, "x": -1, "y": 1 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"San": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"San1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.0666, "angle": 4.98 },
+					{ "time": 0.2666, "angle": -8.63 },
+					{ "time": 0.4333, "angle": 4.98 },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2666, "x": 0.98, "y": 0.49 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Guozhi": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Lun": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Lun2": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Lun3": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Zhuo": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2666, "x": 0, "y": 1.46 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Men3": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0666, "x": 0, "y": 0 },
+					{ "time": 0.1333, "x": 1.1, "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "x": 1.1, "y": 0 },
+					{ "time": 0.4666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": -0.865, "y": 1 },
+					{ "time": 0.0666, "x": -0.468, "y": 1 },
+					{ "time": 0.1333, "x": 0.937, "y": 1, "curve": "stepped" },
+					{ "time": 0.4, "x": 0.937, "y": 1 },
+					{ "time": 0.4666, "x": -1, "y": 1 }
+				]
+			},
+			"Men4": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			}
+		},
+		"slots": {
+			"Crown": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Crown" }
+				]
+			},
+			"Ding1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_02" }
+				]
+			},
+			"Ding2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_04" }
+				]
+			},
+			"Ding3": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_05" }
+				]
+			},
+			"Ditan": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_10" }
+				]
+			},
+			"Guang": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"GzKong": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_13" }
+				]
+			},
+			"GzMan": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Huo": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Lun": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_18" }
+				]
+			},
+			"Lun2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_18" }
+				]
+			},
+			"Lun22": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_18" }
+				]
+			},
+			"Luzi": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_08" }
+				]
+			},
+			"Madai1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen" }
+				]
+			},
+			"Madai2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen" }
+				]
+			},
+			"Men1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_03" },
+					{ "time": 0.0333, "name": null },
+					{ "time": 0.5, "name": "Png/tiandianwu_03" }
+				]
+			},
+			"Men2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_03" },
+					{ "time": 0.1333, "name": null },
+					{ "time": 0.4333, "name": "Png/tiandianwu_03" }
+				]
+			},
+			"Men3": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.0333, "name": "Png/tiandianwu_03" },
+					{ "time": 0.5, "name": null }
+				]
+			},
+			"Men32": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.1333, "name": "Png/tiandianwu_03" },
+					{ "time": 0.4333, "name": null }
+				]
+			},
+			"Mianfen1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen1" }
+				]
+			},
+			"Mianfen2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen1" }
+				]
+			},
+			"Pen": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_20" }
+				]
+			},
+			"Qi": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Qi2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Qi3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Qiang": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_09" }
+				]
+			},
+			"Qiang2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_06" }
+				]
+			},
+			"Shala": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Suishizi": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_12" }
+				]
+			},
+			"Xiaoche": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_11" }
+				]
+			},
+			"Yanchong": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_07" }
+				]
+			},
+			"Yingzi": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_15" }
+				]
+			},
+			"Zhuo": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_16" }
+				]
+			},
+			"tiandianwu_01": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_01" }
+				]
+			},
+			"tiandianwu_19": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_19" }
+				]
+			}
+		}
+	},
+	"Close": {
+		"bones": {
+			"Di": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Madai1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Madai2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Xiaoche": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Guang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Huo": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Mianfen1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Mianfen2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Pen": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Ding": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Yanchong": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qi2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qi3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			}
+		},
+		"slots": {
+			"Crown": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Ding1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_02" }
+				]
+			},
+			"Ding2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_04" }
+				]
+			},
+			"Ding3": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_05" }
+				]
+			},
+			"Ditan": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_10" }
+				]
+			},
+			"Guang": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"GzKong": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_13" }
+				]
+			},
+			"GzMan": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Huo": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Lun": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_18" }
+				]
+			},
+			"Lun2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_18" }
+				]
+			},
+			"Lun22": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_18" }
+				]
+			},
+			"Luzi": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_08" }
+				]
+			},
+			"Madai1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen" }
+				]
+			},
+			"Madai2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen" }
+				]
+			},
+			"Men1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_03" }
+				]
+			},
+			"Men2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_03" }
+				]
+			},
+			"Men3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Men32": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Mianfen1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen1" }
+				]
+			},
+			"Mianfen2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen1" }
+				]
+			},
+			"Pen": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_20" }
+				]
+			},
+			"Qi": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Qi2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Qi3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Qiang": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_09" }
+				]
+			},
+			"Qiang2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_06" }
+				]
+			},
+			"Shala": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Suishizi": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_12" }
+				]
+			},
+			"Xiaoche": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_11" }
+				]
+			},
+			"Yanchong": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_07" }
+				]
+			},
+			"Yingzi": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_15" }
+				]
+			},
+			"Zhuo": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_16" }
+				]
+			},
+			"tiandianwu_01": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_01" }
+				]
+			},
+			"tiandianwu_19": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_19" }
+				]
+			}
+		}
+	},
+	"Close_Crown": {
+		"bones": {
+			"Di": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				]
+			},
+			"Madai1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Madai2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Xiaoche": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Guang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Huo": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Mianfen1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Mianfen2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Pen": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Ding": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Yanchong": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qi2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qi3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			}
+		},
+		"slots": {
+			"Crown": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Crown" }
+				]
+			},
+			"Ding1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_02" }
+				]
+			},
+			"Ding2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_04" }
+				]
+			},
+			"Ding3": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_05" }
+				]
+			},
+			"Ditan": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_10" }
+				]
+			},
+			"Guang": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"GzKong": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_13" }
+				]
+			},
+			"GzMan": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Huo": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Lun": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_18" }
+				]
+			},
+			"Lun2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_18" }
+				]
+			},
+			"Lun22": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_18" }
+				]
+			},
+			"Luzi": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_08" }
+				]
+			},
+			"Madai1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen" }
+				]
+			},
+			"Madai2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen" }
+				]
+			},
+			"Men1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_03" }
+				]
+			},
+			"Men2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_03" }
+				]
+			},
+			"Men3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Men32": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Mianfen1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen1" }
+				]
+			},
+			"Mianfen2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen1" }
+				]
+			},
+			"Pen": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_20" }
+				]
+			},
+			"Qi": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Qi2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Qi3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Qiang": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_09" }
+				]
+			},
+			"Qiang2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_06" }
+				]
+			},
+			"Shala": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Suishizi": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_12" }
+				]
+			},
+			"Xiaoche": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_11" }
+				]
+			},
+			"Yanchong": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_07" }
+				]
+			},
+			"Yingzi": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_15" }
+				]
+			},
+			"Zhuo": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_16" }
+				]
+			},
+			"tiandianwu_01": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_01" }
+				]
+			},
+			"tiandianwu_19": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_19" }
+				]
+			}
+		}
+	},
+	"Working": {
+		"bones": {
+			"Di": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Madai1": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qiang": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Madai2": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Xiaoche": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Guang": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Huo": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Mianfen1": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Mianfen2": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Pen": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Ding": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Yanchong": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": 0, "y": 2.57 },
+					{ "time": 0.9333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.5, "x": 1.083, "y": 1.072 },
+					{ "time": 0.9333, "x": 1, "y": 1 }
+				]
+			},
+			"Qi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.5, "angle": -178.78 }
+				],
+				"translate": [
+					{ "time": 0, "x": 4, "y": -14 },
+					{ "time": 0.5, "x": 0.93, "y": 48.98 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.5, "x": 3.583, "y": 3.583 }
+				]
+			},
+			"Qi2": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0 },
+					{ "time": 0.6666, "angle": 177.54 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": -0.86, "y": -12.19 },
+					{ "time": 0.6666, "x": -1.35, "y": 48.56 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1 },
+					{ "time": 0.6666, "x": 3.939, "y": 3.939 }
+				]
+			},
+			"Qi3": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 },
+					{ "time": 0.9333, "angle": 176.28 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.9333, "x": 0, "y": 74.96 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.5, "x": 1, "y": 1 },
+					{ "time": 0.9333, "x": 4.093, "y": 4.093 }
+				]
+			},
+			"Luzi": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.4666, "x": 1.05, "y": 1.05 },
+					{ "time": 0.9333, "x": 1, "y": 1 }
+				]
+			},
+			"Zhuo": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Shala": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Lun3": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Lun2": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Lun": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Guozhi": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"San1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.4666, "angle": 357 },
+					{ "time": 0.9333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"San": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.4666, "angle": 0.3 },
+					{ "time": 0.9333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Men2": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Men1": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			}
+		},
+		"slots": {
+			"Crown": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Ding1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_02" }
+				]
+			},
+			"Ding2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_04" }
+				]
+			},
+			"Ding3": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_05" }
+				]
+			},
+			"Ditan": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_10" }
+				]
+			},
+			"Guang": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Guang" }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffff" },
+					{ "time": 0.1666, "color": "ffffff81" },
+					{ "time": 0.3333, "color": "ffffffff" },
+					{ "time": 0.5, "color": "ffffff81" },
+					{ "time": 0.6666, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffff81" }
+				]
+			},
+			"GzKong": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_13" }
+				]
+			},
+			"GzMan": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_14" }
+				]
+			},
+			"Huo": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Huo0001" },
+					{ "time": 0.0666, "name": "Png/Huo0002" },
+					{ "time": 0.1333, "name": "Png/Huo0003" },
+					{ "time": 0.2, "name": "Png/Huo0004" },
+					{ "time": 0.2666, "name": "Png/Huo0005" },
+					{ "time": 0.3333, "name": "Png/Huo0001" },
+					{ "time": 0.4, "name": "Png/Huo0002" },
+					{ "time": 0.4666, "name": "Png/Huo0003" },
+					{ "time": 0.5333, "name": "Png/Huo0004" },
+					{ "time": 0.6, "name": "Png/Huo0005" },
+					{ "time": 0.6666, "name": "Png/Huo0001" },
+					{ "time": 0.7333, "name": "Png/Huo0002" },
+					{ "time": 0.8, "name": "Png/Huo0003" },
+					{ "time": 0.8666, "name": "Png/Huo0004" },
+					{ "time": 0.9333, "name": "Png/Huo0005" }
+				]
+			},
+			"Lun": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_18" }
+				]
+			},
+			"Lun2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_18" }
+				]
+			},
+			"Lun22": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_18" }
+				]
+			},
+			"Luzi": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_08" }
+				]
+			},
+			"Madai1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen" }
+				]
+			},
+			"Madai2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen" }
+				]
+			},
+			"Men1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_03" }
+				]
+			},
+			"Men2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_03" }
+				]
+			},
+			"Men3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Men32": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Mianfen1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen1" }
+				]
+			},
+			"Mianfen2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen1" }
+				]
+			},
+			"Pen": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_20" }
+				]
+			},
+			"Qi": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Qi" },
+					{ "time": 0.5333, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffff" },
+					{ "time": 0.5, "color": "ffffff00" }
+				]
+			},
+			"Qi2": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.1666, "name": "Png/Qi" },
+					{ "time": 0.7, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.1666, "color": "ffffffff" },
+					{ "time": 0.6666, "color": "ffffff00" }
+				]
+			},
+			"Qi3": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.5, "name": "Png/Qi" },
+					{ "time": 0.9333, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffffff" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				]
+			},
+			"Qiang": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_09" }
+				]
+			},
+			"Qiang2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_06" }
+				]
+			},
+			"Shala": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_17" }
+				]
+			},
+			"Suishizi": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_12" }
+				]
+			},
+			"Xiaoche": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_11" }
+				]
+			},
+			"Yanchong": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_07" }
+				]
+			},
+			"Yingzi": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_15" }
+				]
+			},
+			"Zhuo": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_16" }
+				]
+			},
+			"tiandianwu_01": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_01" }
+				]
+			},
+			"tiandianwu_19": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_19" }
+				]
+			}
+		}
+	},
+	"Working_Crown": {
+		"bones": {
+			"Di": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Madai1": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qiang": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Madai2": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Xiaoche": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Guang": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Huo": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Mianfen1": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Mianfen2": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Pen": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Ding": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Yanchong": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": 0, "y": 2.57 },
+					{ "time": 0.9333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.5, "x": 1.083, "y": 1.072 },
+					{ "time": 0.9333, "x": 1, "y": 1 }
+				]
+			},
+			"Qi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.5, "angle": -178.78 }
+				],
+				"translate": [
+					{ "time": 0, "x": 4, "y": -14 },
+					{ "time": 0.5, "x": 0.93, "y": 48.98 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.5, "x": 3.583, "y": 3.583 }
+				]
+			},
+			"Qi2": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0 },
+					{ "time": 0.6666, "angle": 177.54 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": -0.86, "y": -12.19 },
+					{ "time": 0.6666, "x": -1.35, "y": 48.56 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1666, "x": 1, "y": 1 },
+					{ "time": 0.6666, "x": 3.939, "y": 3.939 }
+				]
+			},
+			"Qi3": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 },
+					{ "time": 0.9333, "angle": 176.28 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.9333, "x": 0, "y": 74.96 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.5, "x": 1, "y": 1 },
+					{ "time": 0.9333, "x": 4.093, "y": 4.093 }
+				]
+			},
+			"Luzi": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.4666, "x": 1.05, "y": 1.05 },
+					{ "time": 0.9333, "x": 1, "y": 1 }
+				]
+			},
+			"Zhuo": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Shala": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Lun3": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Lun2": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Lun": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Guozhi": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"San1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.4666, "angle": 357 },
+					{ "time": 0.9333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"San": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.4666, "angle": 0.3 },
+					{ "time": 0.9333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Men2": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Men1": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			}
+		},
+		"slots": {
+			"Crown": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Crown" }
+				]
+			},
+			"Ding1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_02" }
+				]
+			},
+			"Ding2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_04" }
+				]
+			},
+			"Ding3": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_05" }
+				]
+			},
+			"Ditan": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_10" }
+				]
+			},
+			"Guang": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Guang" }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffff" },
+					{ "time": 0.1666, "color": "ffffff81" },
+					{ "time": 0.3333, "color": "ffffffff" },
+					{ "time": 0.5, "color": "ffffff81" },
+					{ "time": 0.6666, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffff81" }
+				]
+			},
+			"GzKong": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_13" }
+				]
+			},
+			"GzMan": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_14" }
+				]
+			},
+			"Huo": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Huo0001" },
+					{ "time": 0.0666, "name": "Png/Huo0002" },
+					{ "time": 0.1333, "name": "Png/Huo0003" },
+					{ "time": 0.2, "name": "Png/Huo0004" },
+					{ "time": 0.2666, "name": "Png/Huo0005" },
+					{ "time": 0.3333, "name": "Png/Huo0001" },
+					{ "time": 0.4, "name": "Png/Huo0002" },
+					{ "time": 0.4666, "name": "Png/Huo0003" },
+					{ "time": 0.5333, "name": "Png/Huo0004" },
+					{ "time": 0.6, "name": "Png/Huo0005" },
+					{ "time": 0.6666, "name": "Png/Huo0001" },
+					{ "time": 0.7333, "name": "Png/Huo0002" },
+					{ "time": 0.8, "name": "Png/Huo0003" },
+					{ "time": 0.8666, "name": "Png/Huo0004" },
+					{ "time": 0.9333, "name": "Png/Huo0005" }
+				]
+			},
+			"Lun": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_18" }
+				]
+			},
+			"Lun2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_18" }
+				]
+			},
+			"Lun22": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_18" }
+				]
+			},
+			"Luzi": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_08" }
+				]
+			},
+			"Madai1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen" }
+				]
+			},
+			"Madai2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen" }
+				]
+			},
+			"Men1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_03" }
+				]
+			},
+			"Men2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_03" }
+				]
+			},
+			"Men3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Men32": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Mianfen1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen1" }
+				]
+			},
+			"Mianfen2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/mianfen1" }
+				]
+			},
+			"Pen": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_20" }
+				]
+			},
+			"Qi": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Qi" },
+					{ "time": 0.5333, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffff" },
+					{ "time": 0.5, "color": "ffffff00" }
+				]
+			},
+			"Qi2": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.1666, "name": "Png/Qi" },
+					{ "time": 0.7, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.1666, "color": "ffffffff" },
+					{ "time": 0.6666, "color": "ffffff00" }
+				]
+			},
+			"Qi3": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.5, "name": "Png/Qi" },
+					{ "time": 0.9333, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffffff" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				]
+			},
+			"Qiang": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_09" }
+				]
+			},
+			"Qiang2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_06" }
+				]
+			},
+			"Shala": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_17" }
+				]
+			},
+			"Suishizi": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_12" }
+				]
+			},
+			"Xiaoche": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_11" }
+				]
+			},
+			"Yanchong": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_07" }
+				]
+			},
+			"Yingzi": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_15" }
+				]
+			},
+			"Zhuo": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_16" }
+				]
+			},
+			"tiandianwu_01": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_01" }
+				]
+			},
+			"tiandianwu_19": {
+				"attachment": [
+					{ "time": 0, "name": "Png/tiandianwu_19" }
+				]
+			}
+		}
+	}
+}
+}

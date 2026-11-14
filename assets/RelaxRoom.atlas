@@ -1,0 +1,180 @@
+
+RelaxRoom.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+RelaxRoomPng/Ba
+  rotate: true
+  xy: 181, 30
+  size: 8, 24
+  orig: 8, 24
+  offset: 0, 0
+  index: -1
+RelaxRoomPng/Bing
+  rotate: false
+  xy: 171, 9
+  size: 13, 18
+  orig: 13, 18
+  offset: 0, 0
+  index: -1
+RelaxRoomPng/Cup
+  rotate: false
+  xy: 181, 63
+  size: 30, 28
+  orig: 30, 28
+  offset: 0, 0
+  index: -1
+RelaxRoomPng/CupB
+  rotate: false
+  xy: 181, 40
+  size: 25, 21
+  orig: 25, 21
+  offset: 0, 0
+  index: -1
+RelaxRoomPng/CupW
+  rotate: false
+  xy: 145, 7
+  size: 24, 20
+  orig: 24, 20
+  offset: 0, 0
+  index: -1
+RelaxRoomPng/DH
+  rotate: false
+  xy: 145, 47
+  size: 34, 28
+  orig: 34, 28
+  offset: 0, 0
+  index: -1
+RelaxRoomPng/DQ
+  rotate: false
+  xy: 145, 29
+  size: 34, 16
+  orig: 34, 16
+  offset: 0, 0
+  index: -1
+RelaxRoomPng/Deng
+  rotate: true
+  xy: 147, 115
+  size: 36, 56
+  orig: 36, 56
+  offset: 0, 0
+  index: -1
+RelaxRoomPng/Di
+  rotate: false
+  xy: 95, 4
+  size: 48, 132
+  orig: 49, 133
+  offset: 1, 1
+  index: -1
+RelaxRoomPng/Ding
+  rotate: false
+  xy: 147, 153
+  size: 49, 111
+  orig: 49, 111
+  offset: 0, 0
+  index: -1
+RelaxRoomPng/JS
+  rotate: false
+  xy: 145, 77
+  size: 34, 36
+  orig: 34, 36
+  offset: 0, 0
+  index: -1
+RelaxRoomPng/KF
+  rotate: true
+  xy: 207, 16
+  size: 18, 10
+  orig: 18, 10
+  offset: 0, 0
+  index: -1
+RelaxRoomPng/Pai
+  rotate: false
+  xy: 2, 2
+  size: 91, 134
+  orig: 92, 134
+  offset: 1, 0
+  index: -1
+RelaxRoomPng/Pan
+  rotate: false
+  xy: 181, 93
+  size: 36, 20
+  orig: 36, 20
+  offset: 0, 0
+  index: -1
+RelaxRoomPng/Tiao
+  rotate: true
+  xy: 186, 13
+  size: 8, 16
+  orig: 8, 16
+  offset: 0, 0
+  index: -1
+RelaxRoomPng/Wu
+  rotate: false
+  xy: 2, 138
+  size: 143, 126
+  orig: 143, 126
+  offset: 0, 0
+  index: -1
+RelaxRoomPng/Yan0001
+  rotate: false
+  xy: 212, 162
+  size: 5, 22
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+RelaxRoomPng/Yan0002
+  rotate: false
+  xy: 198, 186
+  size: 5, 28
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+RelaxRoomPng/Yan0003
+  rotate: false
+  xy: 205, 185
+  size: 5, 32
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+RelaxRoomPng/Yan0004
+  rotate: false
+  xy: 212, 186
+  size: 5, 37
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+RelaxRoomPng/Yan0005
+  rotate: false
+  xy: 212, 225
+  size: 5, 39
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+RelaxRoomPng/Yan0006
+  rotate: false
+  xy: 205, 219
+  size: 5, 45
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+RelaxRoomPng/Yan0007
+  rotate: false
+  xy: 198, 216
+  size: 5, 48
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+RelaxRoomPng/Yan0008
+  rotate: true
+  xy: 186, 23
+  size: 5, 19
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+RelaxRoomPng/Zhu
+  rotate: false
+  xy: 208, 36
+  size: 9, 25
+  orig: 9, 25
+  offset: 0, 0
+  index: -1

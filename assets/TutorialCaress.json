@@ -1,0 +1,165 @@
+{
+"bones": [
+	{ "name": "TutorialCaress" },
+	{ "name": "Action", "parent": "TutorialCaress", "x": -202.57, "y": 239.49 },
+	{ "name": "Hand", "parent": "TutorialCaress", "x": 168.99, "y": 14.77 },
+	{ "name": "Panel", "parent": "TutorialCaress", "x": -203.04, "y": 244.06 },
+	{ "name": "Pig", "parent": "TutorialCaress", "x": 104.74, "y": 108.09 },
+	{ "name": "Arrow", "parent": "Panel", "x": 34.46, "y": -42.72 },
+	{ "name": "Love0", "parent": "Panel", "x": 0.14, "y": -4.77 }
+],
+"slots": [
+	{ "name": "Panel", "bone": "Panel" },
+	{ "name": "Arrow", "bone": "Arrow" },
+	{ "name": "Pig", "bone": "Pig" },
+	{ "name": "Love", "bone": "Action" },
+	{ "name": "Love0", "bone": "Love0" },
+	{ "name": "Hand", "bone": "Hand" }
+],
+"skins": {
+	"default": {
+		"Arrow": {
+			"Png/Arrow": { "scaleX": 1.25, "scaleY": 1.25, "rotation": 7.22, "width": 41, "height": 49 }
+		},
+		"Hand": {
+			"Png/Hand": { "x": 37.23, "y": -31.65, "scaleX": 1.25, "scaleY": 1.25, "width": 73, "height": 68 }
+		},
+		"Love": {
+			"Png/Love": { "scaleX": 1.25, "scaleY": 1.25, "width": 89, "height": 78 }
+		},
+		"Love0": {
+			"Png/Love0": { "scaleX": 1.25, "scaleY": 1.25, "width": 89, "height": 78 }
+		},
+		"Panel": {
+			"Png/Panel": { "scaleX": 1.25, "scaleY": 1.25, "width": 199, "height": 169 }
+		},
+		"Pig": {
+			"Png/Pig": { "width": 217, "height": 173 }
+		}
+	}
+},
+"animations": {
+	"TutorialCaress": {
+		"bones": {
+			"Hand": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.7666, "angle": 0 },
+					{ "time": 0.8666, "angle": 3.5 },
+					{ "time": 0.9333, "angle": 0, "curve": "stepped" },
+					{ "time": 1.3, "angle": 0 },
+					{ "time": 1.4333, "angle": 359 },
+					{ "time": 1.6333, "angle": 0, "curve": "stepped" },
+					{ "time": 2, "angle": 0 },
+					{ "time": 2.1, "angle": 3.5 },
+					{ "time": 2.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 3.1666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1333, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": -46.69, "y": 102.03, "curve": "stepped" },
+					{ "time": 1.3, "x": -46.69, "y": 102.03 },
+					{ "time": 1.6333, "x": -359.21, "y": 224.56, "curve": "stepped" },
+					{ "time": 2.1, "x": -359.21, "y": 224.56 },
+					{ "time": 2.1666, "x": -347.88, "y": 226.62, "curve": "stepped" },
+					{ "time": 2.4, "x": -347.88, "y": 226.62 },
+					{ "time": 2.7666, "x": -61.22, "y": 123.76, "curve": "stepped" },
+					{ "time": 2.8666, "x": -61.22, "y": 123.76 },
+					{ "time": 3.1, "x": 163.5, "y": 21.6, "curve": "stepped" },
+					{ "time": 3.1666, "x": 163.5, "y": 21.6 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.7666, "x": 1, "y": 1 },
+					{ "time": 0.8666, "x": 0.85, "y": 0.85 },
+					{ "time": 0.9333, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 2, "x": 1, "y": 1 },
+					{ "time": 2.1, "x": 0.85, "y": 0.85, "curve": "stepped" },
+					{ "time": 3.1666, "x": 0.85, "y": 0.85 }
+				]
+			},
+			"Action": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.1, "x": 0, "y": 0 },
+					{ "time": 2.1666, "x": 5.09, "y": 3.05, "curve": "stepped" },
+					{ "time": 2.4, "x": 5.09, "y": 3.05 },
+					{ "time": 2.7666, "x": 287.56, "y": -100.31, "curve": "stepped" },
+					{ "time": 3.1666, "x": 287.56, "y": -100.31 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 2.1, "x": 1, "y": 1 },
+					{ "time": 2.1666, "x": 1.05, "y": 1.05, "curve": "stepped" },
+					{ "time": 2.4, "x": 1.05, "y": 1.05 },
+					{ "time": 2.7666, "x": 1.099, "y": 1.099, "curve": "stepped" },
+					{ "time": 2.8666, "x": 1.099, "y": 1.099 },
+					{ "time": 3.1, "x": 0.85, "y": 0.85, "curve": "stepped" },
+					{ "time": 3.1666, "x": 0.85, "y": 0.85 }
+				]
+			},
+			"Pig": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			}
+		},
+		"slots": {
+			"Arrow": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.9333, "name": "Png/Arrow" },
+					{ "time": 2.2666, "name": null }
+				]
+			},
+			"Hand": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.0666, "name": "Png/Hand" },
+					{ "time": 3.1666, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.0666, "color": "ffffff00" },
+					{ "time": 0.1666, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 2.9, "color": "ffffffff" },
+					{ "time": 3.1, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 3.1666, "color": "ffffff00" }
+				]
+			},
+			"Love": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 2.1333, "name": "Png/Love" }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 2.8666, "color": "ffffffff" },
+					{ "time": 3.1, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 3.1666, "color": "ffffff00" }
+				]
+			},
+			"Love0": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.9333, "name": "Png/Love0" },
+					{ "time": 2.1333, "name": null }
+				]
+			},
+			"Panel": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.9333, "name": "Png/Panel" },
+					{ "time": 2.2666, "name": null }
+				]
+			},
+			"Pig": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Pig" }
+				]
+			}
+		}
+	}
+}
+}

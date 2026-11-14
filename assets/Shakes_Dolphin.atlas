@@ -1,0 +1,82 @@
+
+Shakes_Dolphin.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/cao
+  rotate: false
+  xy: 442, 500
+  size: 35, 21
+  orig: 37, 25
+  offset: 2, 3
+  index: -1
+images/feiji
+  rotate: false
+  xy: 2, 334
+  size: 290, 187
+  orig: 290, 187
+  offset: 0, 0
+  index: -1
+images/feiji_1
+  rotate: false
+  xy: 294, 375
+  size: 146, 146
+  orig: 148, 148
+  offset: 2, 0
+  index: -1
+images/feiji_2
+  rotate: false
+  xy: 2, 5
+  size: 125, 140
+  orig: 125, 144
+  offset: 0, 4
+  index: -1
+images/feiji_3
+  rotate: false
+  xy: 257, 14
+  size: 119, 131
+  orig: 119, 131
+  offset: 0, 0
+  index: -1
+images/haitun
+  rotate: false
+  xy: 2, 147
+  size: 289, 185
+  orig: 292, 188
+  offset: 3, 3
+  index: -1
+images/haitun_1
+  rotate: false
+  xy: 129, 9
+  size: 126, 136
+  orig: 126, 138
+  offset: 0, 2
+  index: -1
+images/haitun_2
+  rotate: false
+  xy: 293, 166
+  size: 122, 138
+  orig: 122, 138
+  offset: 0, 0
+  index: -1
+images/haitun_3
+  rotate: false
+  xy: 378, 43
+  size: 109, 121
+  orig: 109, 121
+  offset: 0, 0
+  index: -1
+images/tan
+  rotate: true
+  xy: 378, 2
+  size: 39, 26
+  orig: 40, 26
+  offset: 1, 0
+  index: -1
+images/yaoying
+  rotate: false
+  xy: 294, 306
+  size: 163, 67
+  orig: 167, 69
+  offset: 4, 2
+  index: -1

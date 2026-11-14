@@ -1,0 +1,145 @@
+
+Truck.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ChePng/BXGH
+  rotate: false
+  xy: 131, 67
+  size: 39, 131
+  orig: 43, 135
+  offset: 2, 2
+  index: -1
+ChePng/BXGQ
+  rotate: false
+  xy: 184, 300
+  size: 31, 60
+  orig: 35, 64
+  offset: 2, 2
+  index: -1
+ChePng/Box
+  rotate: true
+  xy: 258, 90
+  size: 70, 76
+  orig: 74, 80
+  offset: 2, 2
+  index: -1
+ChePng/CheDB2
+  rotate: false
+  xy: 2, 102
+  size: 127, 96
+  orig: 131, 100
+  offset: 2, 2
+  index: -1
+ChePng/CheDB3
+  rotate: true
+  xy: 131, 17
+  size: 48, 106
+  orig: 52, 110
+  offset: 2, 2
+  index: -1
+ChePng/CheDF1
+  rotate: false
+  xy: 2, 5
+  size: 127, 95
+  orig: 131, 99
+  offset: 2, 2
+  index: -1
+ChePng/CheDouB
+  rotate: true
+  xy: 224, 349
+  size: 169, 119
+  orig: 173, 123
+  offset: 2, 2
+  index: -1
+ChePng/CheDouF
+  rotate: false
+  xy: 184, 162
+  size: 140, 136
+  orig: 144, 140
+  offset: 2, 2
+  index: -1
+ChePng/CheTou
+  rotate: false
+  xy: 2, 200
+  size: 180, 160
+  orig: 184, 164
+  offset: 2, 2
+  index: -1
+ChePng/CheTou2
+  rotate: false
+  xy: 2, 362
+  size: 220, 156
+  orig: 224, 160
+  offset: 2, 2
+  index: -1
+ChePng/Jin-4
+  rotate: true
+  xy: 300, 322
+  size: 10, 8
+  orig: 10, 8
+  offset: 0, 0
+  index: -1
+ChePng/JinB
+  rotate: false
+  xy: 275, 302
+  size: 17, 10
+  orig: 21, 14
+  offset: 2, 2
+  index: -1
+ChePng/JinD
+  rotate: true
+  xy: 217, 301
+  size: 46, 56
+  orig: 50, 60
+  offset: 2, 2
+  index: -1
+ChePng/Lun
+  rotate: false
+  xy: 239, 2
+  size: 54, 66
+  orig: 58, 70
+  offset: 2, 2
+  index: -1
+ChePng/LunG
+  rotate: false
+  xy: 291, 316
+  size: 7, 16
+  orig: 10, 19
+  offset: 2, 2
+  index: -1
+ChePng/PQG
+  rotate: false
+  xy: 275, 314
+  size: 14, 33
+  orig: 18, 37
+  offset: 2, 2
+  index: -1
+ChePng/Xing
+  rotate: false
+  xy: 291, 334
+  size: 13, 13
+  orig: 17, 17
+  offset: 2, 2
+  index: -1
+ChePng/Yan
+  rotate: true
+  xy: 306, 337
+  size: 10, 8
+  orig: 10, 8
+  offset: 0, 0
+  index: -1
+ChePng/Ying
+  rotate: false
+  xy: 294, 307
+  size: 15, 7
+  orig: 17, 9
+  offset: 1, 1
+  index: -1
+ChePng/guang
+  rotate: false
+  xy: 172, 70
+  size: 84, 90
+  orig: 88, 90
+  offset: 4, 0
+  index: -1

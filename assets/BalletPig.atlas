@@ -1,0 +1,236 @@
+
+BalletPig.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+PigPng/Body1
+  rotate: false
+  xy: 202, 22
+  size: 46, 51
+  orig: 46, 53
+  offset: 0, 2
+  index: -1
+PigPng/Body2
+  rotate: false
+  xy: 250, 24
+  size: 39, 49
+  orig: 42, 50
+  offset: 1, 0
+  index: -1
+PigPng/EarL
+  rotate: false
+  xy: 21, 3
+  size: 18, 26
+  orig: 18, 26
+  offset: 0, 0
+  index: -1
+PigPng/EarR
+  rotate: true
+  xy: 250, 2
+  size: 20, 28
+  orig: 21, 28
+  offset: 0, 0
+  index: -1
+PigPng/Eye
+  rotate: false
+  xy: 178, 7
+  size: 10, 13
+  orig: 10, 13
+  offset: 0, 0
+  index: -1
+PigPng/EyeballL
+  rotate: true
+  xy: 324, 27
+  size: 12, 20
+  orig: 12, 20
+  offset: 0, 0
+  index: -1
+PigPng/EyeballR
+  rotate: false
+  xy: 41, 8
+  size: 18, 21
+  orig: 18, 21
+  offset: 0, 0
+  index: -1
+PigPng/EyelidL1
+  rotate: false
+  xy: 337, 2
+  size: 7, 10
+  orig: 7, 10
+  offset: 0, 0
+  index: -1
+PigPng/EyelidL2
+  rotate: false
+  xy: 93, 22
+  size: 11, 9
+  orig: 12, 10
+  offset: 0, 0
+  index: -1
+PigPng/EyelidL3
+  rotate: false
+  xy: 108, 2
+  size: 12, 15
+  orig: 12, 16
+  offset: 0, 0
+  index: -1
+PigPng/EyelidL4
+  rotate: false
+  xy: 165, 7
+  size: 11, 13
+  orig: 12, 16
+  offset: 0, 2
+  index: -1
+PigPng/EyelidR1
+  rotate: true
+  xy: 316, 2
+  size: 10, 19
+  orig: 10, 19
+  offset: 0, 0
+  index: -1
+PigPng/EyelidR2
+  rotate: true
+  xy: 280, 4
+  size: 18, 9
+  orig: 18, 10
+  offset: 0, 0
+  index: -1
+PigPng/EyelidR3
+  rotate: false
+  xy: 78, 2
+  size: 16, 18
+  orig: 17, 20
+  offset: 0, 1
+  index: -1
+PigPng/EyelidR4
+  rotate: false
+  xy: 108, 19
+  size: 16, 12
+  orig: 17, 20
+  offset: 0, 7
+  index: -1
+PigPng/Head
+  rotate: false
+  xy: 147, 22
+  size: 53, 51
+  orig: 54, 51
+  offset: 1, 0
+  index: -1
+PigPng/Hoof
+  rotate: true
+  xy: 139, 23
+  size: 8, 6
+  orig: 8, 6
+  offset: 0, 0
+  index: -1
+PigPng/LLegB
+  rotate: false
+  xy: 96, 2
+  size: 10, 18
+  orig: 10, 18
+  offset: 0, 0
+  index: -1
+PigPng/LLegF
+  rotate: true
+  xy: 79, 22
+  size: 9, 12
+  orig: 9, 13
+  offset: 0, 0
+  index: -1
+PigPng/Mouth
+  rotate: false
+  xy: 134, 3
+  size: 14, 14
+  orig: 14, 14
+  offset: 0, 0
+  index: -1
+PigPng/NaiZui
+  rotate: false
+  xy: 150, 7
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+PigPng/NaiZui2
+  rotate: false
+  xy: 126, 19
+  size: 11, 12
+  orig: 13, 13
+  offset: 1, 1
+  index: -1
+PigPng/Neck
+  rotate: false
+  xy: 291, 28
+  size: 31, 45
+  orig: 35, 47
+  offset: 1, 0
+  index: -1
+PigPng/Nose1
+  rotate: false
+  xy: 61, 8
+  size: 15, 21
+  orig: 15, 21
+  offset: 0, 0
+  index: -1
+PigPng/Nose2
+  rotate: false
+  xy: 2, 2
+  size: 17, 27
+  orig: 17, 27
+  offset: 0, 0
+  index: -1
+PigPng/Shadow
+  rotate: false
+  xy: 150, 2
+  size: 7, 3
+  orig: 11, 7
+  offset: 2, 2
+  index: -1
+PigPng/Sleep
+  rotate: true
+  xy: 324, 57
+  size: 16, 22
+  orig: 16, 22
+  offset: 0, 0
+  index: -1
+PigPng/Tail
+  rotate: true
+  xy: 316, 14
+  size: 11, 26
+  orig: 11, 26
+  offset: 0, 0
+  index: -1
+PigPng/ULegB
+  rotate: true
+  xy: 324, 41
+  size: 14, 22
+  orig: 14, 22
+  offset: 0, 0
+  index: -1
+PigPng/ULegF
+  rotate: false
+  xy: 122, 2
+  size: 10, 15
+  orig: 10, 15
+  offset: 0, 0
+  index: -1
+PigPng/Wing
+  rotate: true
+  xy: 79, 33
+  size: 40, 66
+  orig: 40, 66
+  offset: 0, 0
+  index: -1
+PigPng/Wing1
+  rotate: true
+  xy: 2, 31
+  size: 42, 75
+  orig: 42, 76
+  offset: 0, 1
+  index: -1
+PigPng/tou1
+  rotate: false
+  xy: 291, 2
+  size: 23, 24
+  orig: 23, 25
+  offset: 0, 1
+  index: -1

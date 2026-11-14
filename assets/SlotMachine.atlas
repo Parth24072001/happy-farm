@@ -1,0 +1,19 @@
+
+SlotMachine-1.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tu/guang
+  rotate: false
+  xy: 259, 109
+  size: 67, 65
+  orig: 67, 65
+  offset: 0, 0
+  index: -1
+tu/zhuanpan
+  rotate: true
+  xy: 2, 2
+  size: 172, 255
+  orig: 172, 255
+  offset: 0, 0
+  index: -1

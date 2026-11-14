@@ -1,0 +1,2529 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 被2011 rel. 2 sp1 (elex) 使用XMLSpy velex编辑的 (http://www.altova.com) by -->
+<root locale="text_pt" revision="1">
+<module name="All">
+  <key id="gameName" value="Fazenda Feliz"/>
+  <key id="workshopIsFull" value="Fila de produção está cheia"/>
+  <key id="workshopRipeFull" value="Os produtos atingiram o limite, favor colher primeiro"/>
+  <key id="energyTooltip" value="{0}/{1}"/>
+  <key id="levelTooltip" value="{0}/{1}"/>
+  <key id="coinTooltip" value="Moedas de ouro: {0}"/>
+  <key id="essenceTooltip" value="Comida: {0}"/>
+  <key id="zoomInTooltip" value="Mais zoom"/>
+  <key id="zoomOutTooltip" value="Menos zoom"/>
+  <key id="fullscreenTooltip" value="Tela cheia"/>
+  <key id="settingsTooltip" value="Configurações"/>
+  <key id="musicTooltip" value="Música"/>
+  <key id="soundTooltip" value="Áudio"/>
+  <key id="populationText" value="{0}/{1}"/>
+  <key id="points" value="Joias"/>
+  <key id="coin" value="Moeda de ouro"/>
+  <key id="Farm" value="Terras agrícolas"/>
+  <key id="CowHouse" value="Curral"/>
+  <key id="ChickHouse" value="Galinheiro"/>
+  <key id="PigHouse" value="Chiqueiro"/>
+  <key id="SheepHouse" value="Curral das ovelhas"/>
+  <key id="GoatHouse" value="Curral das cabras"/>
+  <key id="SwanHouse" value="Lago do cisne"/>
+  <key id="FeedMill" value="Forrageira"/>
+  <key id="Bakery" value="Forno de Pão"/>
+  <key id="Dairy" value="Oficina de laticínios"/>
+  <key id="SugarMill" value="Moinho de açúcar"/>
+  <key id="PopcornPot" value="Máquina de pipoca"/>
+  <key id="BBQGrill" value="Churrasqueira"/>
+  <key id="PieOven" value="Máquina de torta"/>
+  <key id="Loom" value="Tear"/>
+  <key id="Ore" value="Mina"/>
+  <key id="CakeOven" value="Forno de bolo"/>
+  <key id="PerfumeMaker" value="Máquina de perfume"/>
+  <key id="Smelter" value="Processador de minério"/>
+  <key id="BeerMaker" value="Máquina de cerveja"/>
+  <key id="CandyMaker" value="Máquina de doce"/>
+  <key id="GreenHaystack" value="Feno verde"/>
+  <key id="Box" value="Caixa"/>
+  <key id="YellowHaystack" value="Feno amarelo"/>
+  <key id="Garden" value="Canteiro de flores"/>
+  <key id="Scarecrow" value="Espantalho"/>
+  <key id="Bucket" value="Balde"/>
+  <key id="StoreRoad" value="Estrada de cascalho"/>
+  <key id="Wheelbarrow" value="Carrinho de mão"/>
+  <key id="Cactus" value="Cacto"/>
+  <key id="StoreWall" value="Cerca de pedra"/>
+  <key id="StoreWallRight" value="Cerca de pedra"/>
+  <key id="StreetLamp" value="Poste de rua"/>
+  <key id="FountainPool" value="Fonte"/>
+  <key id="FlowerPot" value="Vaso de flor"/>
+  <key id="BambooFence" value="Cerca de bambu"/>
+  <key id="BambooFenceRight" value="Cerca de bambu"/>
+  <key id="FreshHay" value="Feno fresco"/>
+  <key id="Pavilion" value="Coreto"/>
+  <key id="Bench" value="Banco"/>
+  <key id="Sunflower" value="Girassol"/>
+  <key id="Streetlight" value="Lustre antigo"/>
+  <key id="BirdNest" value="Ninho de pássaro"/>
+  <key id="WheelbarrowFlower" value="Carro alegórico"/>
+  <key id="Cow" value="Vaca-leiteira"/>
+  <key id="Chick" value="Galinha"/>
+  <key id="Pig" value="Porco"/>
+  <key id="Sheep" value="Ovelha"/>
+  <key id="Goat" value="Cabra"/>
+  <key id="Swan" value="Cisne"/>
+  <key id="cowfood" value="Forragem de vaca"/>
+  <key id="chickfood" value="Forragem de galinha"/>
+  <key id="pigfood" value="Forragem de porco"/>
+  <key id="sheepfood" value="Forragem de ovelha"/>
+  <key id="goatfood" value="Forragem de cabra"/>
+  <key id="swanfood" value="Forragem de cisne"/>
+  <key id="egg" value="Ovo"/>
+  <key id="milk" value="Leite"/>
+  <key id="GoatMilk" value="Leite de cabra"/>
+  <key id="feather" value="Pena do cisne"/>
+  <key id="bacon" value="Bacon"/>
+  <key id="wool" value="Lã"/>
+  <key id="Bread" value="Pão"/>
+  <key id="Cream" value="Creme"/>
+  <key id="Tortillas" value="Pão de milho"/>
+  <key id="Cookies" value="Biscoitos"/>
+  <key id="BrownSugar" value="Açúcar mascavo"/>
+  <key id="WhiteSugar" value="Açúcar refinado"/>
+  <key id="Syrup" value="Xarope"/>
+  <key id="CarrotPie" value="Torta de cenoura"/>
+  <key id="PumpkinPie" value="Torta de abóbora"/>
+  <key id="BaconPie" value="Torta de bacon"/>
+  <key id="ApplePie" value="Torta de maçã"/>
+  <key id="GoatPie" value="Torta de queijo de cabra"/>
+  <key id="Hamburger" value="Hambúrguer"/>
+  <key id="Pizza" value="Panqueca"/>
+  <key id="BaconEgg" value="Ovo com bacon"/>
+  <key id="Popcorn" value="Pipoca"/>
+  <key id="ButterPopcorn" value="Pipoca com manteiga"/>
+  <key id="Butter" value="Manteiga"/>
+  <key id="Cheese" value="Queijo"/>
+  <key id="GoatCheese" value="Queijo de cabra"/>
+  <key id="Sweater" value="Suéter branco"/>
+  <key id="BlueWoollyHat" value="Chapéu de veludo azul"/>
+  <key id="BlueSweater" value="Suéter azul"/>
+  <key id="Gloves" value="Luvas"/>
+  <key id="Scarf" value="Cachecol"/>
+  <key id="CarrotCake" value="Bolo de cenoura"/>
+  <key id="CreamCake" value="Bolo de creme"/>
+  <key id="CherryCake" value="Bolo de cereja"/>
+  <key id="CheeseCake" value="Bolo de queijo"/>
+  <key id="RosePerfume" value="Perfume de rosas"/>
+  <key id="SilverBar" value="Barra de prata"/>
+  <key id="GoldBar" value="Barra de ouro"/>
+  <key id="PlatinumBar" value="Barra de platina"/>
+  <key id="SilverOre" value="Minério de prata"/>
+  <key id="GoldOre" value="Minério de ouro"/>
+  <key id="PlatinumOre" value="Minério de platina"/>
+  <key id="Beer" value="Cerveja"/>
+  <key id="BakedTomato" value="Tomate assado"/>
+  <key id="ChilliPopcorn" value="Pipoca picante"/>
+  <key id="Caramel" value="Doce de leite"/>
+  <key id="Sugus" value="Doces suíços"/>
+  <key id="RainbowCandy" value="Doce confete"/>
+  <key id="Wheat" value="Trigo"/>
+  <key id="Corn" value="Milho"/>
+  <key id="Carrot" value="Cenoura"/>
+  <key id="Soybean" value="Soja verde"/>
+  <key id="Cane" value="Cana de açúcar"/>
+  <key id="Lavender" value="Lavanda"/>
+  <key id="Pumpkin" value="Abóbora"/>
+  <key id="Rose" value="Rosa"/>
+  <key id="Lupulus" value="Lúpulo"/>
+  <key id="Capsicum" value="Pimenta"/>
+  <key id="Tomato" value="Tomate"/>
+  <key id="Apple" value="Maçã"/>
+  <key id="Raspberry" value="Framboesa"/>
+  <key id="Cherry" value="Cerejeira"/>
+  <key id="Blackberry" value="Amora"/>
+  <key id="AppleTree" value="Macieira"/>
+  <key id="RaspberryTree" value="Arbusto de framboesa"/>
+  <key id="CherryTree" value="Cerejeira"/>
+  <key id="BlackberryTree" value="Arbustos de amora"/>
+  <key id="CocoaTree" value="Cacaueiro"/>
+  <key id="Farm_desc" value="Plantar colheita"/>
+  <key id="CowHouse_desc" value="Pode criar 5 vacas leiteiras"/>
+  <key id="ChickHouse_desc" value="Pode criar 6 galinhas"/>
+  <key id="PigHouse_desc" value="Pode criar 5 porcos"/>
+  <key id="SheepHouse_desc" value="Pode criar 5 ovelhas"/>
+  <key id="GoatHouse_desc" value="Pode criar 4 cabras"/>
+  <key id="cowfood_desc" value="Comida para as vacas leiteiras"/>
+  <key id="chickfood_desc" value="Comida para as galinhas"/>
+  <key id="FeedMill_desc" value="Produz forragem para animais"/>
+  <key id="Bakery_desc" value="Serve para assar"/>
+  <key id="Dairy_desc" value="Produzir laticínios"/>
+  <key id="SugarMill_desc" value="Produz açúcar"/>
+  <key id="PopcornPot_desc" value="Produz pipoca"/>
+  <key id="BBQGrill_desc" value="Grelha alimentos"/>
+  <key id="PieOven_desc" value="Assa tortas"/>
+  <key id="Loom_desc" value="Para tecer malhas"/>
+  <key id="CakeOven_desc" value="Assa bolos"/>
+  <key id="PerfumeMaker_desc" value="Produz perfumes"/>
+  <key id="Smelter_desc" value="Produz minérios"/>
+  <key id="BeerMaker_desc" value="Produz cerveja"/>
+  <key id="CandyMaker_desc" value="Produz doces"/>
+  <key id="Bench_desc" value="Decora sua fazenda"/>
+  <key id="Cow_desc" value="Leite/1 hora"/>
+  <key id="Chick_desc" value="Ovo/20 min"/>
+  <key id="Pig_desc" value="Bacon/4 horas"/>
+  <key id="Sheep_desc" value="Lã/6 horas"/>
+  <key id="Goat_desc" value="Leite de cabra/8 horas"/>
+  <key id="Bread_desc" value="Possível vender"/>
+  <key id="Cream_desc" value="Possível vender"/>
+  <key id="AppleTree_desc" value="pode coletar 3 vezes"/>
+  <key id="GrapeTree_desc" value="pode coletar 3 vezes"/>
+  <key id="RaspberryTree_desc" value="pode coletar 3 vezes"/>
+  <key id="CherryTree_desc" value="pode coletar 3 vezes"/>
+  <key id="BlackberryTree_desc" value="pode coletar 3 vezes"/>
+  <key id="CocoaTree_desc" value="pode coletar 3 vezes"/>
+  <key id="nail" value="Prego"/>
+  <key id="screw" value="Parafuso pequeno"/>
+  <key id="plank" value="Placa de madeira"/>
+  <key id="wood" value="Madeira"/>
+  <key id="bolt" value="Parafuso grande"/>
+  <key id="tape" value="Fita adesiva"/>
+  <key id="axe" value="Machado"/>
+  <key id="saw" value="Serra"/>
+  <key id="explosive" value="Dinamite"/>
+  <key id="bomb" value="Bomba"/>
+  <key id="shovel" value="Pá"/>
+  <key id="SeedStorage" value="Celeiro"/>
+  <key id="MaterialStorage" value="Armazém"/>
+  <key id="crop" value="Colheita"/>
+  <key id="facebook-CONNECT" value="Conectar ao Facebook"/>
+  <key id="CHANGE FARM NAME" value="Mudar o nome da fazenda"/>
+  <key id="HELP AND FEEDBACK" value="Ajuda e Suporte"/>
+  <key id="setting" value="Configurações"/>
+  <key id="About" value="Quem somos"/>
+  <key id="Language" value="Escolha um Idioma"/>
+  <key id="AboutContent" value="ELEX todos os direitos reservados\n Desenvolvido pela equipe Higame"/>
+  <key id="friends" value="Amigo"/>
+  <key id="follows" value="Parceiro"/>
+  <key id="Follow Count" value="Número de parceiros"/>
+  <key id="Here you will find people following you!" value="Você encontrará seus seguidores aqui!"/>
+  <key id="marketPopupCreateTip" value="Adicionar novos bens"/>
+  <key id="marketPopupPriceTip" value="Preço"/>
+  <key id="marketPopupNewsButton" value="Adicionar"/>
+  <key id="marketPopupAd" value="Anúncio: 3 horas"/>
+  <key id="marketPopupAdCool" value="O anúncio será aberto em:"/>
+  <key id="marketPopupNewsTip" value="Publicar anúncio no jornal"/>
+  <key id="marketTradeInfoTitle" value="Editar"/>
+  <key id="Sold" value="Vender"/>
+  <key id="levelNotEnough" value="Requer Nv{0}"/>
+  <key id="openLevel" value="Requer Nv{0} para ativar a função"/>
+  <key id="exp" value="Exp"/>
+  <key id="levelUp" value="Aprimorar"/>
+  <key id="levelUpInfo" value="Parabéns, você alcançou Nv.{0}"/>
+  <key id="levelUpUnlock" value="Ganhou as seguintes recompensas"/>
+  <key id="comingSoon" value="Em breve"/>
+  <key id="energyall" value="Energia cheia"/>
+  <key id="achievement1" value="Adoro ovos"/>
+  <key id="achievement2" value="Adoro leite"/>
+  <key id="achievement3" value="Pedido de talento"/>
+  <key id="achievement4" value="Adoro pintinhos"/>
+  <key id="achievement5" value="Adoro vacas"/>
+  <key id="achievement6" value="O Super-homem trigo"/>
+  <key id="achievement7" value="Bomba de milho"/>
+  <key id="achievement8" value="Eu tenho uma Cabeça de nabo"/>
+  <key id="achievement9" value="Haverá pão"/>
+  <key id="achievement10" value="Creme delicioso"/>
+  <key id="achievement11" value="Toda a fazenda"/>
+  <key id="achievement12" value="Caro fazendeiro(a)"/>
+  <key id="achievement13" value="Comerciante"/>
+  <key id="achievement14" value="Caros amigos fazendeiros"/>
+  <key id="achievement15" value="Muitos ovos"/>
+  <key id="achievement16" value="Muito leite"/>
+  <key id="achievement17" value="Muito bacon"/>
+  <key id="achievement18" value="Muitas colheitas"/>
+  <key id="collect_action" value="Coletar {0} de {1}"/>
+  <key id="make_action" value="Fazer {1} {0}"/>
+  <key id="steal_action" value="Pegar {1} {0}"/>
+  <key id="order_action" value="Completar {0} pedidos"/>
+  <key id="buyMachine_action" value="Construir {0} máquinas"/>
+  <key id="deal_action" value="Completou {0} negócios com o NPC visitante"/>
+  <key id="earn_action" value="Ganhou {0} moedas de ouro na barraca de estrada"/>
+  <key id="own_action" value="Possui {1} {0}"/>
+  <key id="completed" value="Completado: "/>
+  <key id="farm_score" value="Pontuação: "/>
+  <key id="get_reward" value="Receber recompensas"/>
+  <key id="canReward" value="Parabéns, você pode obter recompensas pelas conquistas"/>
+  <key id="building_click_collect" value="Coletar"/>
+  <key id="building_click_finish" value="Completar agora"/>
+  <key id="building_click_move" value="Mover"/>
+  <key id="building_click_upgrade" value="Aprimorar"/>
+  <key id="skillBuySkillButton" value="Comprar"/>
+  <key id="levelUpButton" value="Expandir capacidade."/>
+  <key id="guiBuildButton" value="Comprar/Construir"/>
+  <key id="guiInviteFriendButton" value="Convidar amigos"/>
+  <key id="guiReturnhomeButton" value="Voltar para casa"/>
+  <key id="guiBagButton" value="Mochila"/>
+  <key id="guiHandleButton" value="Operação"/>
+  <key id="guiCancelButton" value="Cancelar"/>
+  <key id="stopWorkButton" value="Parar de trabalhar"/>
+  <key id="askForhelpButton" value="Pedir ajuda."/>
+  <key id="finishButton" value="Precisa de {0}"/>
+  <key id="govermentUseMoneyButton" value="Usar {0}"/>
+  <key id="govermentShareReminderButton" value="Lembrar seu amigo"/>
+  <key id="dontStopWorkButton" value="Não pare"/>
+  <key id="StopBuildingWorkButton" value="Parar a produção"/>
+  <key id="finishConstructButton" value="Terminar imediatamente"/>
+  <key id="visitFriendButton" value="Visitar"/>
+  <key id="collectButton" value="Coletar"/>
+  <key id="need_resource" value="Precisa de mais recursos"/>
+  <key id="need_resource_explain" value="Pedir para amigos ou comprar diretamente"/>
+  <key id="need_resource_dynic" value="Diga a seus amigos"/>
+  <key id="need_resource_buy" value="Custo de {0}"/>
+  <key id="total" value="Total"/>
+  <key id="buyEnergyBtn" value="Comprar {Energy}"/>
+  <key id="pillageBuff" value="Aumentar a produção do edifício em {0}%"/>
+  <key id="chooseCardWin" value="Você tem 1 chance de Sorteio"/>
+  <key id="chooseCardLose" value="Você tem 0 chance de Sorteio"/>
+  <key id="clickToCollectTip" value="Clique para colher {0} {1}"/>
+  <key id="clickToMoveTip" value="Clique para mover"/>
+  <key id="clickToDestroyTip" value="Clique para destruir"/>
+  <key id="clickToPlantTip" value="Clique para plantar"/>
+  <key id="clickToEsTip" value="Clique para produzir {essence}"/>
+  <key id="clickToWoodTip" value="Clique para serrar madeira"/>
+  <key id="clickToGemTip" value="Clique para produzir minérios"/>
+  <key id="clickToRepairTip" value="Clique para restaurar"/>
+  <key id="clickToSpeedupTip" value="Clique para acelerar"/>
+  <key id="clickToCleanupTip" value="Clique para limpar a colheita murcha"/>
+  <key id="clickToSellTip" value="Clique para vender itens"/>
+  <key id="clickToCleanTip" value="Clique para limpar os detritos"/>
+  <key id="clickToStartProtectTip" value="Clique para iniciar ou prolongar o tempo de proteção"/>
+  <key id="moveOnfriendinvadeiconTip" value="Precisa de ajuda"/>
+  <key id="gohomeTip" value="Voltar para casa"/>
+  <key id="buildingNotReadyToClick" value="O edifício está em construção"/>
+  <key id="industryBuildingTips" value="Clique para saber mais"/>
+  <key id="clickToHelpbuildTip" value="Clique para ajudar a construir"/>
+  <key id="clickToHelpSpeedupTip" value="Clique para acelerar"/>
+  <key id="clickToHelpCollectTip" value="Clique para ajudar na colheita"/>
+  <key id="clickToHelpReviveTip" value="Clique para ajudar a reviver"/>
+  <key id="clickToHelpCleanTip" value="Clique para ajudar a limpar"/>
+  <key id="marketPopupForSale" value="Vender"/>
+  <key id="marketPopupForBuy" value="Carrinho de compras"/>
+  <key id="marketPopupRemove" value="Remover"/>
+  <key id="marketPopupQuantity" value="Quantidade"/>
+  <key id="marketPopupAddAll" value="Adicionar tudo"/>
+  <key id="marketPopupConfirm" value="Confirmar"/>
+  <key id="marketPopupTotalCost" value="Preço total"/>
+  <key id="marketPopupMyItems" value="Meus itens"/>
+  <key id="marketPopupSelectItem" value="Escolha um item"/>
+  <key id="mymarket" value="Minha "/>
+  <key id="friendmarket" value="Do amigo - "/>
+  <key id="marketPopupTitle" value=" barraca de estrada"/>
+  <key id="newShopPopupTitle" value="Loja"/>
+  <key id="marketPopupSelectedButton" value="Selecionar"/>
+  <key id="govermentPopupUnfinishTitle" value="Contratar empregados para a construção"/>
+  <key id="expasionPopupBond" value="Necessário Nv {0}"/>
+  <key id="PvePopupProgress" value="{0}/{1}"/>
+  <key id="buyAllUseMoney" value="Comprar todos {0}"/>
+  <key id="close" value="Fechar"/>
+  <key id="finished" value="Concluído"/>
+  <key id="accept" value="Aceitar"/>
+  <key id="islandDetail" value="Detalhes"/>
+  <key id="continue" value="Continuar"/>
+  <key id="move" value="Mover"/>
+  <key id="clear" value="Remover"/>
+  <key id="cancel" value="Cancelar"/>
+  <key id="ok" value="Confirmar"/>
+  <key id="and" value="e"/>
+  <key id="requireExitGame" value="Certeza em sair do jogo?"/>
+  <key id="next" value="Próximo"/>
+  <key id="select" value="Selecionar"/>
+  <key id="invite" value="Convidar"/>
+  <key id="inviteTooltip" value="Convidar amigos"/>
+  <key id="friend" value="Amigo"/>
+  <key id="back" value="Voltar"/>
+  <key id="ask_help" value="Ajuda de amigos"/>
+  <key id="buy" value="Loja"/>
+  <key id="packTitle" value="Mochila"/>
+  <key id="not_placeable" value="Não pode colocar aqui"/>
+  <key id="loading" value="Carregando, favor aguardar"/>
+  <key id="access_waring" value="Os usuários estão cheios!!!"/>
+  <key id="defensingHours" value="+6 horas"/>
+  <key id="canNotHelpToday" value="Você não pode mais ajudar por hoje"/>
+  <key id="buildingStatusGetting" value="Capturando"/>
+  <key id="buildingStatusHarvesting" value="Colhendo"/>
+  <key id="buildingStatusClearing" value="Trabalhando"/>
+  <key id="buildingStatusPouring" value="Construindo"/>
+  <key id="buildingStatusFinishing" value="Construção quase completa"/>
+  <key id="buildingStatusProducting" value="Pronto"/>
+  <key id="helpStatusbuild" value="Construindo"/>
+  <key id="helpStatusspeedup" value="Acelerando"/>
+  <key id="helpStatusharvest" value="Colhendo"/>
+  <key id="helpStatusrevive" value="Regando"/>
+  <key id="helpStatusclean" value="Limpando"/>
+  <key id="friendPanelVisitText" value="Clique para visitar."/>
+  <key id="produce" value="Produzir"/>
+  <key id="produceing" value="Produzindo"/>
+  <key id="producePannelProduceTime" value="Tempo de produção"/>
+  <key id="petProducePannelResource" value="Consumo de recursos"/>
+  <key id="industryProducePannelResource" value="Entrada"/>
+  <key id="industryProducePannelProduce" value="Renda"/>
+  <key id="timeSencond" value="Segundo"/>
+  <key id="timeMinute" value="Minutos"/>
+  <key id="timeHour" value="Hora"/>
+  <key id="timeDay" value="Dia"/>
+  <key id="default" value="Padrão"/>
+  <key id="reward" value="Recompensas"/>
+  <key id="server_error" value="Desculpe, erro de Internet, por favor, atualize o jogo."/>
+  <key id="needNewVersions" value="Sua versão precisa ser atualizada"/>
+  <key id="refresh_game" value="Atualizar o jogo"/>
+  <key id="getfromfriend" value="Peça ajuda aos amigos"/>
+  <key id="buyformoney" value="Custo"/>
+  <key id="extendButton" value="Estender"/>
+  <key id="buyforresource" value="Comprar"/>
+  <key id="unLockformoney" value="Custo para desbloquear"/>
+  <key id="requires" value="Necessário"/>
+  <key id="population" value="População"/>
+  <key id="requiresLevel" value="Nv. necessário"/>
+  <key id="ownCount" value="Possui:"/>
+  <key id="discardConfirm" value="Certeza em desistir de {0}? Não haverá reembolso se você desistir."/>
+  <key id="discard" value="Descartar"/>
+  <key id="buyMineConfirm" value="Explosivos, bombas e pás podem ser usadas na mina para cavar minério! Mina custa 26000 moedas de ouro!"/>
+  <key id="unlockTrainConfirm" value="O trenzinho pode trazer grandes benefícios, vá repará-lo! 16 mil moedas de ouro são necessárias"/>
+  <key id="giveUpTrainOrder" value="Tem a certeza que quer desistir deste pedido do trem?"/>
+  <key id="needToRepairTrain" value="Você precisa de consertar o trenzinho antes de usar a plataforma!"/>
+  <key id="nextTrainOrder" value="Próximo pedido do trem"/>
+  <key id="TrainLeave" value="O trenzinho partiu"/>
+  <key id="TrainRepair" value="Consertar"/>
+  <key id="AskForHelp" value="Pedir ajuda."/>
+  <key id="GetNow" value="Obter agora"/>
+  <key id="LoadCargo" value="Carregar mercadorias"/>
+  <key id="CompleteOrder" value="Recompensas pela conclusão"/>
+  <key id="startGrub" value="Ativar a mina"/>
+  <key id="requiresBuildingLevel" value="Precisa de {0} nível {1}"/>
+  <key id="maxLevelError" value="Mais alto nível alcançado"/>
+  <key id="hasBeenBuilded" value="Já construiu"/>
+  <key id="requiresOwn" value="Você precisa ter"/>
+  <key id="place" value="Colocar"/>
+  <key id="allalreayplaced" value="Todos já colocados"/>
+  <key id="mei" value="Cada"/>
+  <key id="needmore" value="Precisa de mais $$"/>
+  <key id="require_explain" value="Precisa de mais $$, você pode tanto pedir aos amigos ou comprar com {points}."/>
+  <key id="askforfriend" value="Peça ajuda aos amigos"/>
+  <key id="requesttofriend" value="Ajuda de amigos"/>
+  <key id="buyForSomeMoney" value="{0}"/>
+  <key id="buySomeResource" value="Comprar {0} {1}"/>
+  <key id="moneyNotEnoughTips" value="Não há {points} suficiente, por favor, clique para comprar."/>
+  <key id="finishedQuest" value="Objetivo completado!"/>
+  <key id="addPet" value="Adicionar novo(a)"/>
+  <key id="max_energy_tips" value="{energy} excedeu o limite."/>
+  <key id="build" value="Loja"/>
+  <key id="orderBuild" value="Pedido"/>
+  <key id="achievements" value="Sucesso"/>
+  <key id="friendReq" value="Pedido de amizade"/>
+  <key id="myGameUid" value="Seu ID de jogo: {0}"/>
+  <key id="friendUid" value="ID de jogo do amigo"/>
+  <key id="friAlready" value="O jogador já é seu amigo"/>
+  <key id="agree" value="Aceitar"/>
+  <key id="refuse" value="Recusar"/>
+  <key id="addFriendSuccess" value="Pedido de amizade enviado com sucesso!"/>
+  <key id="addFriendfail" value="Este ID do amigo não existe"/>
+  <key id="addFriend" value="Adicionar amigo"/>
+  <key id="MyFarm" value="Minha fazenda"/>
+  <key id="noAdvertisement" value="Nenhuma atualização, por favor, verifique mais tarde"/>
+  <key id="buildSheetText_0" value="Terra/Celeiro de animais"/>
+  <key id="buildSheetText_1" value="Semente/Pequenos animais"/>
+  <key id="buildSheetText_2" value="Armazenamento/Processador"/>
+  <key id="buildSheetText_3" value="Árvore frutífera"/>
+  <key id="buildSheetText_4" value="Decoração"/>
+  <key id="bagsheet_1" value="Construção"/>
+  <key id="bagsheet_2" value="Decoração"/>
+  <key id="bagsheet_6" value="Minério"/>
+  <key id="bagsheet_7" value="Material"/>
+  <key id="bagsheet_8" value="Mochila"/>
+  <key id="bonusCoinText" value="Recompensas: +{0} {coin}！"/>
+  <key id="cleanupText" value="Remover {0} dará a você {1} {coin}."/>
+  <key id="buycash" value="Desculpe, você não tem {points} suficientes, quer recarregar alguns?"/>
+  <key id="friendGiftTitle" value="Presente"/>
+  <key id="friendGiftInfo" value="Você já recebeu os seguintes presentes"/>
+  <key id="quest_remind" value="Oh, grande progresso"/>
+  <key id="quest_get" value="Novas tarefas disponíveis"/>
+  <key id="expansion_info" value="Clique para expandir"/>
+  <key id="battleMapInition" value="Preparando"/>
+  <key id="gohome" value="Voltar para casa"/>
+  <key id="Paycash" value="Pagar {0} {points}"/>
+  <key id="Paycash1" value="Reabastecer custa: {0}"/>
+  <key id="ArenaTime" value="Tempo de recebimento"/>
+  <key id="TheArenaRewards" value="Recompensa de ranking"/>
+  <key id="CurrentRank" value="Ranking atual"/>
+  <key id="ArenaTop" value="Ranking"/>
+  <key id="Level" value="Nível"/>
+  <key id="ArenaStart" value="Desafio"/>
+  <key id="UnitConfiguration_1" value="Salvar configuração"/>
+  <key id="ArenaStart2" value="Mais chances"/>
+  <key id="ArenaStart3" value="Diminuir o tempo"/>
+  <key id="Name" value="Nome do jogador"/>
+  <key id="Receive" value="Obter"/>
+  <key id="Received" value="Recebido"/>
+  <key id="Page up" value="Página anterior"/>
+  <key id="Next page" value="Página seguinte"/>
+  <key id="exchange" value="Trocar"/>
+  <key id="TOPlevel" value="Top 20"/>
+  <key id="logindays" value="{0}º dia"/>
+  <key id="upgradeToLevel" value="Alcançar nível {0}"/>
+  <key id="ReceiveSuc" value="Coletado com sucesso"/>
+  <key id="ActivityPay3" value="{0} {points}"/>
+  <key id="errorCode1201" value="Seu nível não é suficiente"/>
+  <key id="errorCode1202" value="Sem {coin} suficiente"/>
+  <key id="errorCode1203" value="Sem {points} suficiente"/>
+  <key id="errorCode1204" value="Sem {energy} suficiente"/>
+  <key id="errorCode1205" value="Sem {essence} suficiente"/>
+  <key id="errorCode1210" value="Já coletou hoje"/>
+  <key id="errorCode1301" value="Ainda não desbloqueado"/>
+  <key id="errorCode1302" value="O número máximo de casas alcançou o limite"/>
+  <key id="errorCode1303" value="O edifício não existe!"/>
+  <key id="errorCode1304" value="O edifício não existe!"/>
+  <key id="errorCode1308" value="Não é tempo para colheita"/>
+  <key id="errorCode1309" value="Já está em produção"/>
+  <key id="errorCode1311" value="O produto não existe"/>
+  <key id="sell" value="Vender"/>
+  <key id="sell_confirm" value="Confirmar a venda"/>
+  <key id="sell_coin" value="Obter"/>
+  <key id="recharge" value="Recarregar"/>
+  <key id="jinxu" value="Apenas"/>
+  <key id="xinshoutitle" value="Pacote do novato"/>
+  <key id="shouchongtitle" value="Pacote de presente da 1ª recarga"/>
+  <key id="seedStorageFullInfo" value="Celeiro está cheio, você pode aprimorá-lo para ter mais espaço"/>
+  <key id="materialStorageFullInfo" value="Armazém está cheio, você pode aprimorá-lo para ter mais espaço"/>
+  <key id="seedStorageMaxInfo" value="Celeiro está cheio , por favor, limpê-o antes da colheita"/>
+  <key id="materialStorageMaxInfo" value="Armazém está cheio, por favor, limpê-o antes da colheita"/>
+  <key id="seedStorageFullToClick" value="O celeiro está cheio"/>
+  <key id="materialStorageFullToClick" value="O Armazém está cheio"/>
+  <key id="FoodNotEnoughTip" value="Forragem não é suficiente para alimentar"/>
+  <key id="hungry" value="Faminto"/>
+  <key id="ready to collect" value="Preparar para colher"/>
+  <key id="need expanded" value="Necessário expandir"/>
+  <key id="clickToPlantTip" value="Arraste para plantar"/>
+  <key id="empty" value="Livre"/>
+  <key id="waiting" value="Aguardando…"/>
+  <key id="speedtext" value="Acelerar"/>
+  <key id="cowfood" value="Forragem de vaca"/>
+  <key id="days" value="Dia"/>
+  <key id="hours" value="Hora"/>
+  <key id="minutes" value="Minutos"/>
+  <key id="secondes" value="Segundos"/>
+  <key id="coinNotEnough" value="Moedas de ouro insuficientes"/>
+  <key id="moneyNotEnough" value="Joias insuficientes"/>
+  <key id="resourceNotEnough" value="Material insuficiente, você pode comprar para completar a sua operação"/>
+  <key id="resourceIsLast" value="Resta apenas um cultivo, confirmar para produzir?"/>
+  <key id="startAction" value="Executar"/>
+  <key id="warn" value="Aviso"/>
+  <key id="resource not enough" value="{0} é insuficiente."/>
+  <key id="not enough storage" value="Espaço restante insuficiente"/>
+  <key id="storageCapacity" value="Capacidade do armazém: {0}/{1}"/>
+  <key id="increase_storage_to" value="Expandir a capacidade para {0}"/>
+  <key id="cashChestAction" value="Abrir o baú"/>
+  <key id="locked" value="já bloqueado!"/>
+  <key id="lockedAction" value="O baú secreto está bloqueado, você pode gastar joias para abri-lo."/>
+  <key id="onStartPay" value="Em pagamento..."/>
+  <key id="onCheckingPay" value="Verificação de pagamento..."/>
+  <key id="recharge_title_coin" value="Troca de moedas de ouro"/>
+  <key id="recharge_coin0" value="Uma pilha de moedas de ouro"/>
+  <key id="recharge_coin1" value="Um pacote de moedas de ouro"/>
+  <key id="recharge_coin2" value="Um saco de moedas de ouro"/>
+  <key id="recharge_coin3" value="Uma caixa de moedas de ouro"/>
+  <key id="recharge_coin4" value="Um armário de ouro"/>
+  <key id="recharge_coin5" value="Um baú de moedas de ouro"/>
+  <key id="recharge_title_cash" value="Recarga de joias"/>
+  <key id="recharge_cash0" value="Uma pilha de joias"/>
+  <key id="recharge_cash1" value="Um pacote de joias"/>
+  <key id="recharge_cash2" value="Um saco de joias"/>
+  <key id="recharge_cash3" value="Uma caixa de joias"/>
+  <key id="recharge_cash4" value="Um armário de joias"/>
+  <key id="recharge_cash5" value="Um baú de joias"/>
+  <key id="order_waitTime" value="Favor esperar..."/>
+  <key id="order_waitInfo" value="O pedido não está disponível no momento, por favor, aguarde ou acelere!"/>
+  <key id="g_order_title" value="Eu quero comprar alguns materiais"/>
+  <key id="g_order_info" value="Você tem:"/>
+  <key id="g_order_yes" value="Bem, aqui está"/>
+  <key id="g_order_no" value="Desculpe"/>
+  <key id="g_order_wait" value="Por favor, aguarde um momento"/>
+  <key id="peddlersBeginInfoText" value="Olá, eu sou Tom. Eu posso encontrar o que você quiser com o melhor preço e mais rápido. Quer fazer uma tentativa?"/>
+  <key id="peddlersBeginBtnText" value="OK, vou tentar"/>
+  <key id="peddlersBackInfoText" value="Confira o que eu encontrei, qual destes você quer comprar?"/>
+  <key id="peddlersBackCntText" value="Tempo restante para uso: {0}"/>
+  <key id="peddlersBackBtntext" value="Não escolha"/>
+  <key id="peddlersBuyTimesInfoText" value="Você quer me contratar de novo?"/>
+  <key id="peddlersBuyTimesbuyCellText" value="{0} dia(s)"/>
+  <key id="peddlersBuyTimesThankCellText" value="Não, obrigado."/>
+  <key id="peddlersChooseTitleText" value="O que você quer que eu procure?"/>
+  <key id="peddlersChooseBtnText" value="Iniciar busca"/>
+  <key id="peddlersRestInfoText" value="Zzz... Eu realmente preciso de um descanso"/>
+  <key id="peddlersRestTimeText" value="Tempo de reuso: {0}"/>
+  <key id="notFriend" value="Vocês não são amigos, envie o pedido de amizade agora!"/>
+  <key id="energyNotEnough" value="Sem Vida suficiente!"/>
+  <key id="cantThief" value="Eu não tenho muitos restantes, deixe-me um pouco, por favor!"/>
+  <key id="stateNot" value="As pessoas vêm com frequência pegar coisas minhas, eu não aguento mais!"/>
+  <key id="thiefLevel" value="Você só pode obter coisas quando alcançar Nv.{0}, então aprimore rapidamente!"/>
+  <key id="thiefTitle" value="Mensagem do jogador"/>
+  <key id="thiefItemTitle" value="Fazenda de {0}"/>
+  <key id="thiefItemBtnTF" value="Vá para a fazenda do amigo"/>
+  <key id="thiefItemTimeTF" value="Tempo tomado: {0}"/>
+  <key id="farmBeThief" value="Esta terra já foi colhida"/>
+  <key id="patureBeThief" value="Os animais foram colhidos"/>
+  <key id="subtext01" value="Enviar dúvida"/>
+  <key id="subtext02" value="Dicas: Descreva o problema resumidamente para corrigirmos. Obrigado!"/>
+  <key id="subtext03" value="Tipo de problema"/>
+  <key id="subtext04" value="Problema"/>
+  <key id="subtext05" value="E-mail"/>
+  <key id="subtext06" value="Enviar"/>
+  <key id="subtext07" value="Favor inserir sua descrição do problema aqui"/>
+  <key id="subtext09" value="O formato do e-mail é inválido"/>
+  .<key id="subtext10" value="Descrição do problema não pode estar vazia"/>
+  <key id="inviteFriendTitle" value="Convidar amigos"/>
+  <key id="inviteFriendinfo1" value="Convide os seus amigos para se juntarem a nós! Quanto mais amigos convidar, mais recompensas você pode ter!"/>
+  <key id="inviteFriendinfo2" value="Código de convite:"/>
+  <key id="inviteFriendinfo4" value="Você pode convidar os seus Amigos pelos seguintes meios"/>
+  <key id="friendRewardinfo1" value="Requisitos"/>
+  <key id="friendRewardinfo2" value="Convidador"/>
+  <key id="friendRewardinfo3" value="Convidado"/>
+  <key id="friendRewardinfo4" value="Convidados {0} amigos com sucesso"/>
+  <key id="friendRewardinfo5" value="Possui {0} amigo"/>
+  <key id="deleteFriendConfirm" value="Confirma excluir o amigo?"/>
+  <key id="cocAdInfo" value="O mundialmente famoso Dragon Empire está chegando hoje! Venha juntar-se a nós e lute pela honra de se tornar imperador! Esta será a sua glória! Entre no jogo e ganhe 10 joias de fazenda!"/>
+  <key id="rewardgain" value="Parabéns, você recebeu recompensas!"/>
+  <key id="StartRoll" value="Começar"/>
+  <key id="LotteryDrawAgain" value="Sortear novamente"/>
+  <key id="maintenance" value="O sistema está em manutenção, favor esperar..."/>
+  <key id="noChanceToGain" value="Você já usou todas as suas chances hoje, tente amanhã"/>
+  <key id="evaluateInfo" value="Bem-vindo ao Fazenda Feliz! Por favor, nos classifique, seu apoio será o nosso incentivo, muito obrigado!"/>
+  <key id="renameYourFarm" value="Nomeie sua fazenda"/>
+  <key id="unLockatlevel" value="Desbloqueia no Nv.{0}"/>
+  <key id="codeActTitle" value="Obter recompensas"/>
+  <key id="codeActinfo0" value="Insira o código de convite compartilhado pelos seus amigos e você irá obter"/>
+  <key id="codeActinfo1" value="Inserir código de convite:"/>
+  <key id="getReward" value="Obter"/>
+  <key id="textError" value="Formato de texto errado"/>
+  <key id="twiceToQuit" value="Clique no botão Voltar outra vez para sair"/>
+  <key id="Ale" value="Licor de malte"/>
+  <key id="Strawberry" value="Morangos"/>
+  <key id="CitruslimonTree" value="Limoeiro"/>
+  <key id="CitruslimonTree_desc" value="Coletar 3 vezes"/>
+  <key id="IceCreamMaker" value="Sorveteira"/>
+  <key id="IceCreamMaker_desc" value="Produz sorvete"/>
+  <key id="Citruslimon" value="Limão"/>
+  <key id="VanillaIceCream" value="Sorvete de baunilha"/>
+  <key id="LemonPopsicle" value="Picolé de limão"/>
+  <key id="StrawberryIceCream" value="Picolé de morango"/>
+  <key id="LavenderPerfume" value="Perfume de lavanda"/>
+  <key id="StrawberryCake" value="Bolo de morango"/>
+  <key id="RaspberryBread" value="Pão de framboesas"/>
+  <key id="BlackberryBread" value="Pão de amora"/>
+  <key id="feedshop1" value="Transmite a mensagem dos seus Bens à venda para seus amigos!"/>
+  <key id="feedshop2" value="Eu estou vendendo "/>
+  <key id="feedshop3" value=" nas barracas de estrada, venha comprar!"/>
+  <key id="invistFriendTitle" value="Convidar amigos"/>
+  <key id="invistFriend" value="Convidar"/>
+  <key id="InviteFriendTip" value="Cada vez que adicionar um novo amigo, você irá ter uma Joia como recompensa. Quanto mais amigos adicionar, mais joias você terá!Ganhe até 50 diamantes!"/>
+  <key id="FriendGameIDTip" value="ID de Jogo do Amigo"/>
+  <key id="MyGameIDTip" value="Meu ID de Jogo"/>
+  <key id="addFriendBtnText" value="Adicionar amigo"/>
+  <key id="copyGameIDBtnText" value="Copiar ID"/>
+  <key id="getRewardBtnText" value="Obter"/>
+  <key id="InviteMethodTip" value="Você pode adicionar amigos pelos seguintes métodos"/>
+  <key id="copyGameID" value="Estou jogando Fazenda Feliz e espero sinceramente que você participe e me ajude. Vamos jogar juntos! Meu ID de Jogo: {0}. Espero ficar seu amigo"/>
+  <key id="agreeAddFriendTip" value="Recompensas por adicionar amigos: Joias* {0}"/>
+  <key id="inputFriendUidTip" value="Favor inserir o ID de seu amigo corretamente"/>
+  <key id="giveRewardTip" value="Parabéns, o número de joias que você pode obter aumentam em 1"/>
+  <key id="FriendListFullTip" value="A sua lista de amigos está cheia"/>
+  <key id="OldFriendTip" value="Este jogador costumava ser seu amigo, então ele(a) não pode enviar mais joias"/>
+  <key id="BlackberryCake" value="Bolo de Amora"/>
+  <key id="visitingChest" value="Você também pode abrir caixas de tesouro nas fazendas de amigos"/>
+  <key id="DailyDeal" value="Promoção"/>
+  <key id="Offers" value="20% de desconto"/>
+  <key id="BuyAtimes" value="Permite 1 compra apenas"/>
+  <key id="Timeleft" value="Promoção acaba em"/>
+  <key id="msg0" value="Obrigado pelas sugestões ou comentários sobre o Fazenda Feliz. Nós iremos considerá-las em nosso desenvolvimento."/>
+  <key id="msg1" value="Os contatos do Fazenda Feliz são os seguintes:"/>
+  <key id="msg2" value="Página de Fãs do Facebook: https://www.facebook.com/pocketfarm.hd"/>
+  <key id="msg3" value="Serviço ao Consumidor: cs4happyfarm@gmail.com"/>
+  <key id="msg4" value="Recrutamento de Moderador: http://tiny.cc/aa5y4w"/>
+  <key id="type" value="Selecionar Tipo"/>
+  <key id="payment" value="Problemas de Pagamento"/>
+  <key id="report" value="Relatar BUG"/>
+  <key id="comment" value="Sugestões e Opiniões"/>
+  <key id="issues" value="Outras questões"/>
+  <key id="GotoVisitFri" value="Seu amigo já visitou sua fazenda, vá ver se ele fez algo de ruim!"/>
+  <key id="AllCropRipe" value="Todos os cultivos estão maduros, você pode colher agora ."/>
+  <key id="AllMachineProReady" value="Todas as suas máquinas terminaram a produção, vá e confira em sua fazenda."/>
+  <key id="AllGoogsSelled" value="Todas as suas coisas foram vendidas nas barracas de estrada, vá e pegue as moedas de ouro para sua fazenda."/>
+  <key id="ThreeDaysNoLogin" value="Sua fazenda está uma bagunça , vá limpá-la."/>
+  <key id="AnimalProAllReady" value="{0} estão todos produzidos, você pode colher agora."/>
+  <key id="callus" value="Envia pergunta"/>
+  <key id="contact" value="Contate-nos"/>
+  <key id="TrainScoreTitle" value="Lista de ranking de pontos"/>
+  <key id="TrainScoreFriR" value="Ranking de amigos"/>
+  <key id="TrainScoreSevR" value="Ranking Total"/>
+  <key id="TrainScoreInfo" value="Recompensas podem ser reivindicadas no domingo"/>
+  <key id="TrainScoreInfo2" value="Quanto melhor o ranking, melhor será a recompensa"/>
+  <key id="DogHouse" value="Canil"/>
+  <key id="DogHouse_desc" value="Capaz de criar 3 cães"/>
+  <key id="CatHouse" value="Casa de gato"/>
+  <key id="CatHouse_desc" value="Capaz de criar 3 gato"/>
+  <key id="Dog" value="Cão de caça"/>
+  <key id="Dog_desc" value="Pode coletar EXP"/>
+  <key id="Cat" value="Gato malhado"/>
+  <key id="Cat_desc" value="Pode coletar EXP"/>
+  <key id="TicketPopouTitle" value="Cupom"/>
+  <key id="TicketPopouInfo" value="Os cupons podem ser obtidos através da abertura de baús de tesouro e terminando encomendas especiais. Você pode trocar itens especiais utilizando cupons"/>
+  <key id="ticketNotEnough" value="Cupom insuficiente"/>
+  <key id="SwanHouse_desc" value="Capaz de criar 4 cisnes"/>
+  <key id="Swan_desc" value="Veludo/7 horas"/>
+  <key id="Well" value="Poço"/>
+  <key id="SaikaBank" value="Lenha"/>
+  <key id="SmallChair" value="Cadeira de beira de estrada"/>
+  <key id="Bonfire" value="Fogueira"/>
+  <key id="TelegraphPole" value="Polo elétrico"/>
+  <key id="RedBrick" value="Muro de tijolo vermelho"/>
+  <key id="RoundBed" value="Canteiro de flores redondo"/>
+  <key id="HopGarden" value="Tonéis de canteiro de flores"/>
+  <key id="WisteriaRoseFrame" value="Armação de glicínia para jardim"/>
+  <key id="CarrotJuice" value="Suco de cenoura"/>
+  <key id="AppleJuice" value="Suco de maçã"/>
+  <key id="CherryJuice" value="Suco da cereja"/>
+  <key id="TomatoJuice" value="Suco de tomate"/>
+  <key id="BerryJuice" value="Suco de amora"/>
+  <key id="GrapeJuice" value="Vinho"/>
+  <key id="GrapeLemonJuice" value="Perfume de uva-limão"/>
+  <key id="Grape" value="Uva"/>
+  <key id="GrapeTree" value="Videiras"/>
+  <key id="FruitJuice" value="Máquina de suco"/>
+  <key id="FruitJuice_desc" value="Fazer suco"/>
+  <key id="LoginAlready" value="Sua conta foi acessada de outro dispositivo. A conexão foi cortada. Você gostaria de acessar novamente?"/>
+  <key id="notFriendOfHe" value="Você não é amigo dele(a)!"/>
+  <key id="energNotEnough" value="Você não afastar o pequeno macaco para longe pois você não tem energia suficiente"/>
+  <key id="stealInfo" value="Durante o período offline, o pequeno macaco roubou {0}"/>
+  <key id="Banana" value="Banana"/>
+  <key id="CageMaker_desc" value="Fazer Jaulas"/>
+  <key id="Cage" value="Jaula"/>
+  <key id="CageMaker" value="Sala de Produção"/>
+  <key id="monkeyAimedTip" value="Você não pode operar enquanto o pequeno macaco está brincando aqui"/>
+  <key id="monkeyLeftTime" value="Tempo restante para escapar"/>
+  <key id="stealInfoOnline" value="O pequeno macaco fugiu após roubar 1 {0}"/>
+  <key id="Leaving" value="O pequeno macaco irá roubar suas coisas! Vá impedi-lo!"/>
+  <key id="Coming" value="O macaco travesso está chegando em sua fazenda!"/>
+  <key id="Mint" value="Hortelã"/>
+  <key id="Mintgrass" value="Folha de hortelã"/>
+  <key id="MintCream" value="Geleia de hortelã"/>
+  <key id="MintCandy" value="Doce de hortelã"/>
+  <key id="Cocktail" value="Coquetel"/>
+  <key id="Paycash" value="Você tem certeza em gastar {0} {points}?"/>
+  <key id="TryIt" value="Experimente"/>
+  <key id="AddProducts" value="Bens na prateleira"/>
+  <key id="refresh_data" value="Erro de dados, sistema irá iniciar o auto-reparo."/>
+  <key id="original" value="Preço original"/>
+  <key id="current" value="Preço atual"/>
+  <key id="SpecialOffer" value="Oferta especial"/>
+  <key id="discount" value="Compre agora para obter grandes descontos!"/>
+  <key id="BuyNow" value="Comprar agora"/>
+  <key id="facebook-DISCONNECT" value="Sair do Facebook"/>
+  <key id="Potato" value="Batata"/>
+  <key id="Coco" value="Cacau"/>
+  <key id="CocoTree" value="Cacaueiro"/>
+  <key id="Chocolate" value="Chocolate"/>
+  <key id="ChocCream" value="Sorvete de chocolate"/>
+  <key id="CheesePotato" value="Purê de batata com queijo"/>
+  <key id="PotatoPie" value="Torta de batata"/>
+  <key id="DuoShi" value="Torrada grossa"/>
+  <key id="HelpDisc" value="Confira aqui seus amigos que precisam de ajuda."/>
+  <key id="enlargelayer_title" value="Expandir sua fazenda"/>
+  <key id="enlargelayer_msg" value="Colecione os seguintes itens para expandir novas terras"/>
+  <key id="enlargelayer_confirm" value="Confirmar"/>
+  <key id="enlargelayer_errormsg" value="A terra não pode ser expandida no momento, favor esperar."/>
+  <key id="BeenSold" value="Este item foi vendido."/>
+  <key id="IDCopy" value="ID copiado"/>
+  <key id="MailSend" value="E-mail enviado. Obrigado pelo seu apoio!"/>
+  <key id="seedStorageLevelup" value="Celeiro aprimorado!"/>
+  <key id="materialStorageLevelup" value="Armazenamento aprimorado!"/>
+  <key id="followInfo" value="Você é agora parceiro dele. Para ser seu amigo, seu pedido de ID deve ser aceito antes!"/>
+  <key id="surequitGame" value="O progresso está sendo salvo, tem certeza em sair do jogo?"/>
+  <key id="LevelLow" value="Nv. 23 é necessário"/>
+  <key id="NotYet" value="Esta terra não pode ser aberta no momento."/>
+  <key id="ConnectText" value="Conecte"/>
+  <key id="ConnectedToFB" value="Conectado ao Facebook"/>
+  <key id="ResourceDisc" value="Os recursos são insuficientes"/>
+  <key id="WantNow" value="Eu quero agora"/>
+  <key id="Tip" value="Dicas:"/>
+  <key id="LoadingMsg1" value="Gatos precisam beber leite"/>
+  <key id="LoadingMsg2" value="Galinhas botam ovo rápido, não deixe a forragem acabar!"/>
+  <key id="LoadingMsg3" value="Esquilos comem morangos."/>
+  <key id="LoadingMsg4" value="Cachorros amam bacon."/>
+  <key id="LoadingMsg5" value="São necessários 2 Vidas para mandar o macaco embora."/>
+  <key id="LoadingMsg6" value="Você pode obter bananas se capturar o macaco."/>
+  <key id="LoadingMsg7" value="Você pode usar bananas para completar pedidos especiais."/>
+  <key id="LoadingMsg8" value="Cada galinheiro pode conter 6 galinhas."/>
+  <key id="LoadingMsg9" value="Trigo estará maduro em 1 minuto, não se esqueça de colher em tempo."/>
+  <key id="LoadingMsg10" value="Bombas e pá podem ser usadas para explorar minérios."/>
+  <key id="LoadingMsg11" value="Faça login todos os dias para sortear recompensas."/>
+  <key id="LoadingMsg12" value="Itens marcados com Venda estão com desconto! Não esqueça de conferir~"/>
+  <key id="LoadingMsg13" value="A Criatura Mítica mundialmente famosa, Alpaca, retornou!"/>
+  <key id="LoadingMsg14" value="Quando você adicionar seus amigos no Facebook, você também pode adicioná-los para sua lista de amigos no Happy Farm!"/>
+  <key id="LoadingMsg15" value="Pasto de animais estará pronto para acasalar quando o bolha rosa em formato de coração estourar sobre suas cabeças."/>
+  <key id="LoadingMsg16" value="Dois porcos amarelos do pasto podem dar a luz a um leitão negro no pasto!"/>
+  <key id="LoadingMsg17" value="HP será recuperado em 1 ponto a cada 2 horas"/>
+  <key id="LoadingMsg18" value="Isto irá custar 2 HP para cuidar de um animal por uma vez"/>
+  <key id="LoadingMsg19" value="Seus animais no pasto podem acasalar com os animais no pasto de seus amigos~"/>
+  <key id="LoadingMsg20" value="Vincule sua conta de Facebook e pare de se preocupar em perder seu progresso no jogo!"/>
+  <key id="LoadingMsg21" value="Use os mais novos e legais ornamentos para decorar sua fazenda!"/>
+  <key id="LoadingMsg22" value="Uma casa de porcos pode conter no máximo 6 animais de pasto."/>
+  <key id="LoadingMsg23" value="Clique na etiqueta em forma de coração na loja para comprar animais de pasto."/>
+  <key id="LoadingMsg24" value="Apenas quando o Valor de Cuidado estiver cheio, os animais do pasto podem começar a acasalar"/>
+  <key id="LoadingMsg25" value="Animais no pasto da mesma espécie podem acasalar entre eles para ter filhotes~"/>
+  <key id="LoadingMsg26" value="Você pode usar cercas para conter os animais do pasto dentro, então os impede de ficar correndo em volta~"/>
+  <key id="LoadingMsg27" value="Você pode comprar HP quando sua HP estiver abaixo de 2 pontos."/>
+  <key id="LoadingMsg28" value="Muito obrigado à Kat em nos ajudar muito a melhorar o jogo. Por isso, vamos chamar os novos gatos de Ms. Kat!"/>
+  <key id="network_error" value="Não foi possível conectar a internet, por favor verifique a sua conexão!"/>
+  <key id="compensate_msg" value="Queridos jogadores, para trazer uma melhor experiência de jogo, esta atualização trouxe uma modificação ao terreno, o terreno original será recuperado pelo sistema, você precisa re-armazenar o novo terreno para ser colocado dentro do cenário (as plantações do terreno original serão colocados na nova terra, e irão continuar a crescer). Enquanto isso, vamos dar 20 joias a todos os jogadores, para compensar o transtorno causado. Obrigado pelo seu apoio!"/>
+  <key id="enlargelayer_next" value="Em breve, favor esperar"/>
+  <key id="compensate_title" value="Aviso de Compensação"/>
+  <key id="NumbGuide3" value="Às vezes, eu e meu amigo vamos na sua Fazenda comprar umas coisas, por favo não seja mesquinho!"/>
+  <key id="NumbGuide4" value="Você pode utilizar a Barraca de Estrada para vender os seus produtos da Fazenda."/>
+  <key id="NumbGuide5" value="Você também pode acessar as Fazendas de outros jogadores pelos jornais para ver a Barraca de Estrada deles, e se gostar da Fazenda deles, adicione-os como seus vizinhos."/>
+  <key id="Plumtree" value="Ameixeira"/>
+  <key id="Walnuttree" value="Nogueira"/>
+  <key id="Datepalm" value="Coqueiro de tâmara"/>
+  <key id="Plum" value="Ameixa"/>
+  <key id="Dates" value="Tâmara"/>
+  <key id="Walnuts" value="Noz"/>
+  <key id="Datesplumtarts" value="Torta de ameixa"/>
+  <key id="Walnutcake" value="Bolo de nozes"/>
+  <key id="Nucleolusbread" value="Pão de noz"/>
+  <key id="Plumtree_desc" value="Pode coletar especialidades 3 vezes"/>
+  <key id="Walnuttree_desc" value="Pode coletar especialidades 3 vezes"/>
+  <key id="Datepalm_desc" value="Pode coletar especialidades 3 vezes"/>
+  <key id="peddlersBusyText" value="Tom está ajudando a encontrar seu item, favor esperar por ele pacientemente."/>
+  <key id="exit_game" value="Sair do jogo"/>
+  <key id="needNewVersions" value="A versão atual está desatualizada, favor atualizar o jogo"/>
+  <key id="TreeGuaid" value="A árvore apenas aparece na sua fazenda e seu fruto é exclusivo!"/>
+  <key id="YellowPig" value="Porco Yorkshire"/>
+  <key id="BlackPig" value="Porco Duroc"/>
+  <key id="MixPig" value="Porco Hampshire"/>
+  <key id="Whitealpaca" value="Alpaca Suri"/>
+  <key id="Blackalpaca" value="Alpaca Huacaya"/>
+  <key id="Brownalpaca" value="Alpaca Sulamericana"/>
+  <key id="freeRanAnifeed" value="Alimento universal de Animal"/>
+  <key id="Alpacafeed" value="Comida de Alpaca"/>
+  <key id="Pigpen" value="Tigela manchada"/>
+  <key id="Alpacapen" value="Manjedoura de alpaca"/>
+  <key id="Porksan" value="Sanduíche de presunto"/>
+  <key id="Roastedham" value="Presunto cozido"/>
+  <key id="Porkpie" value="Torta de presunto"/>
+  <key id="Alpacashawl" value="Xale de alpaca"/>
+  <key id="Snowboots" value="Carregadores da neve"/>
+  <key id="Handkerchief" value="Cachecol de Alpaca"/>
+  <key id="Marbledmeat" value="Carne de porco"/>
+  <key id="Ham" value="presunto"/>
+  <key id="Tenderloin" value="Lombo"/>
+  <key id="Whitealpacafibre" value="Fibra de Alpaca branca"/>
+  <key id="newanimal_sell" value="Reconhecimento de {0} ouro venda {1} isso?"/>
+  <key id="mate" value="Acasalamento"/>
+  <key id="newanimal_buyerror1" value=" quantidade limite {0} é atingido, você não pode comprar."/>
+  <key id="newanimal_buyerror2" value=" quantidade limite {0} é atingido, sem lugar para ter animais de amigos."/>
+  <key id="newanimal_breedMessage" value=" {0} de {1} sucesso {2} com seu companheiro, tem um {3}."/>
+  <key id="achievement19" value="Para o ponto de presunto"/>
+  <key id="achievement20" value="Não comer gordura ... Eu ouvi lombo"/>
+  <key id="achievement21" value="Eu sei que você não gosta de fazer a barba dele."/>
+  <key id="NewsTimeInfo" value="De acordo com um jornal: {0}"/>
+  <key id="RefreshNews" value="Comprar um novo jornal:"/>
+  <key id="FortumoPay" value="Comprado pelo celular"/>
+  <key id="FortumoPayCoinDesc" value="Você está comprando moedas de ouro"/>
+  <key id="FortumoPaySuccess" value="Compra feita com sucesso"/>
+  <key id="FortumoPayFail" value="Compra falhou, favor ter certeza que sua conta de celular pode realizar a compra."/>
+  <key id="fruitBeThief" value="Frutas foram coletados."/>
+  <key id="tutorial_15" value="Você terá uma exclusiva árvore frutífera na qual você pode completar pedidos distintos. Se você quiser ter frutas únicas, você pode obte-las visitando a barraca de estrada ou as fazendas de amigos."/>
+  <key id="nameOrPosswrodWrong" value="Usuário ou senha errado."/>
+  <key id="alreadyRegister" value="O nome de usuário já existe."/>
+  <key id="posswrodCheck" value="A senha não pode ser menor que 4 caracteres."/>
+  <key id="UIDLoginMessage" value="Aviso: A UID da conta que você fez login é {0}!"/>
+  <key id="NowUIDMessage" value="UID da conta atual:{0}"/>
+  <key id="AccountAssociation" value="Conexão de dados"/>
+  <key id="RegistrationNotes" value="Se você quiser usar estes dados atuais do game em outros aparelhos, você precisa vincular seus dados à uma nova conta, o que requer um nome de usuário e senha"/>
+  <key id="LoginEmail" value="Caixa de entrada"/>
+  <key id="LoginPossword" value="Senha"/>
+  <key id="CreateAccount" value="Criar uma conta"/>
+  <key id="LoginAccount" value="Fazer login de conta"/>
+  <key id="OtherMethods" value="Você pode vincular sua conta através do seguinte método:"/>
+  <key id="CreateSucces" value="Você criou uma conta. Agora você pode usar esta conta para jogar em outros aparelhos."/>
+  <key id="OldDevice" value="Este é um antigo aparelho"/>
+  <key id="NewDevice" value="Este é um novo aparelho"/>
+  <key id="loginRegistrationNotesLabel" value="Favor inserir a conta criada no antigo aparrelho"/>
+  <key id="outLogin" value="Sair."/>
+  <key id="SharpPickaxes" value="Picareta afiada"/>
+  <key id="Certificate" value="Certificado de Expansão"/>
+  <key id="seal" value="Selo de Permissão"/>
+  <key id="rate" value="Se você gosta de nosso jogo, por favor, nos avalie com 5 estrelas no Google Play. Seu apoio será muito apreciado!"/>
+  <key id="codeErrorTip" value="Código inválido"/>
+  <key id="loginGoogleLabel" value="Fazer login no Google+"/>
+  <key id="chooseTipsLabel" value="Se você quiser jogar games em 2 dispositivos ou transferir seus dados de jogo para um novo aparelho, você pode fazer a operação aqui."/>
+  <key id="clickOneLabel" value="Se você começar, clique em um:"/>
+  <key id="choosedeveicelabel" value="Selecione os dispositivos que deseja associar o tipo:"/>
+  <key id="androidDevicebtn" value="Associar dispositivo Android"/>
+  <key id="otherDevicebtn" value="Associar outro dispositivo"/>
+  <key id="googleLabel" value="Sincronizar com conta do Google"/>
+  <key id="googleTips" value="Para jogar em múltiplos dispositivos Android, você precisa verificar se já está registrado em sua conta do Google neste aparelho. Depois você pode registrar esta conta em outros dispositivos e seus dados de jogo serão sincronizados automaticamente."/>
+  <key id="notTurnOffLabel" value="Agora, favor não fechar esta página. Vá para o outro dispositivo e abra a página associada, clique no botão “Este é um novo dispositivo”."/>
+  <key id="newDeviceEnterLabel" value="Entre este código em seu novo dispositivo:"/>
+  <key id="timeTitleLabel" value="Código válido:"/>
+  <key id="warningLabel" value="Aviso: Não revele a ninguém a comprar!Este código é apenas para uso pessoal.Por favor, note que este link é um link permanente."/>
+  <key id="entercodeLabel" value="Digite o código do link aqui:"/>
+  <key id="entercodeTips" value="(Se você obter o código de associado: Em dispositivos mais antigos, vá até a tela associada, clique em “Este é o velho dispositivo” botão)"/>
+  <key id="linkFailureLabel" value="Código de Associação expirou"/>
+  <key id="linkFailureTipsLabel" value="Código de Associação expirou. Ele deve ser usado em um novo dispositivo dentro de 5 minutos. Você pode obter um novo código facilmente na página de Código de Associação no novo dispositivo."/>
+  <key id="noLogingoogleLabel" value="Google+ não está logado"/>
+  <key id="noLogingoogleTipsLabel" value="Faça login para realizar esse dispositivo associado Google+.Para fazer isso, clique no controle de login Google+ tela do dispositivo.Em seguida, tente novamente!"/>
+  <key id="timeLable" value="{0} Min {1} Seg"/>
+  <key id="newanimal_nobreedMessage" value="Não há animal disponível para acasalar"/>
+  <key id="newanimal_waitBreedMessage" value="Alguns animais estão acasalando, favor esperar"/>
+  <key id="achievement22" value="Onde está meu açúcar e vinagre?"/>
+  <key id="achievement23" value="Primavera está chegando"/>
+  <key id="achievement24" value="Meu senhor, por favor, não me deixe para trás!"/>
+  <key id="doSale_action" value="Vender animal x{1}"/>
+  <key id="doMate_action" value="Acasalou animais com sucesso por {1} vez(es)"/>
+  <key id="alpacafibre" value="Lã de alpaca"/>
+  <key id="newanimal_chooseTitle" value="Selecione um animal"/>
+  <key id="SpecialPigHouse_desc" value="Um lugar para criar carne de porco"/>
+  <key id="SpecialPigHouse" value="Mini chiqueiro"/>
+  <key id="AlpacaHouse_desc" value="Um lugar para criar alpacas"/>
+  <key id="AlpacaHouse" value="Casa da Alpaca"/>
+  <key id="YellowPig_desc" value="Presunto/1,5 hora"/>
+  <key id="BlackPig_desc" value="Presunto/1,5 hora"/>
+  <key id="MixPig_desc" value="Filé de porco/2 horas"/>
+  <key id="Whitealpaca_desc" value="Lã de Alpaca/2h"/>
+  <key id="Brownalpaca_desc" value="Lã de Alpaca Marrom/2.5 horas"/>
+  <key id="Blackalpaca_desc" value="Lã de Alpaca Preta/3 horas"/>
+  <key id="newanimal_inCaressCD" value="Seus animais precisam descansar"/>
+  <key id="firstRechargeInfo" value="De hoje até 31 de Dec, 2013, jogadores que recarregam pela primeira vez irão obter 50 Jóias como recompensa!"/>
+  <key id="firstRechargeBtn" value="Recarregar agora"/>
+  <key id="firstRechargeTitle" value="Recompensa de Recarga!"/>
+  <key id="loginAppleLabel" value="Faça login no Game Center"/>
+  <key id="appleDevicebtn" value="Associe um dispositivo IOS"/>
+  <key id="appleLabel" value="Sincronize com uma conta do Game Center"/>
+  <key id="appleTips" value="Para jogar este game em vários dispositivos IOS você precisa conferir se já está logado com sua conta de Game Center neste dispositivo. Assim você pode fazer o login com esta conta em outros aparelhos e seus dados de jogo serão sincronizados automaticamente."/>
+  <key id="noLoginappleLabel" value="Não está logado no Game Center"/>
+  <key id="noLoginappleTipsLabel" value="Favor fazer login no Game Center para conduzir a associação deste dispositivo. Você pode fazer o login no Game Center clicando no botão &quot;Fazer Login&quot; na tela, depois tentando fazer a associação novamente!"/>
+  <key id="friend_mating_msg" value="Isto irá lhe custar {0} HP e todo um novo valor de cuidados de seu animal. Certeza em continuar?"/>
+  <key id="newanimal_chooseMsg" value="Favor selecionar um animal para acasalar"/>
+  <key id="achievement25" value="Piuí-Piuí~~~"/>
+  <key id="achievement26" value="Capture o macaco perturbador"/>
+  <key id="achievement27" value="A armadura do Homem de Ferro?"/>
+  <key id="achievement28" value="Claro, sinta-se à vontade"/>
+  <key id="achievement29" value="Eu posso ter isso?"/>
+  <key id="achievement30" value="Nova terra"/>
+  <key id="loadAll_action" value="Complete {0} pedidos de Trem completamente"/>
+  <key id="catchMonkey_action" value="Capture {0} macacos perturbadores na fazenda"/>
+  <key id="oreOrder_action" value="Complete {0} pedidos de Minério"/>
+  <key id="stealFruit_action" value="Suas frutas foram roubado {0} vezes."/>
+  <key id="expand_action" value="Abrir {0} pedaços de novas terras"/>
+  <key id="newanimal_CareValueFull" value="Valor de Cuidados está cheio"/>
+  <key id="notBelongHere" value="Você pode colocar {0} em {1}"/>
+  <key id="buildingMaxNum" value="{0} alcançou a capacidade máxima"/>
+  <key id="localVersion" value="Versão atual"/>
+  <key id="newVersion" value="Última versão"/>
+  <key id="shop_nohouse" value="Não pode comprar; favor construir {0} antes."/>
+  <key id="newGuest" value="Minha nossa, parece que a fazenda ganhou um novo convidado..."/>
+  <key id="petInfo1" value="Animais podem também comprar na loja. Eles estarão prontos para acasalar quando crescerem, mas antes disso você deve cuidar deles o suficiente!"/>
+  <key id="petInfo2" value="Você também pode acasalar seu animal com o de seu amigo para obter um novo animal. O novo animal terá uma maior chance de obter uma cor diferente quando seus pais obterem cores diferentes."/>
+  <key id="petInfo3" value="Você também pode encontrar para seu animal um parceiro para acasalar na fazenda de seu amigo. Normalmente isto custa um pouco de HP, mas desta vez é grátis!"/>
+  <key id="petInfo4" value="Seus animais podem produzir produtos especiais usados para completar pedidos. Lembre-se de alimentá-los da próxima vez!"/>
+  <key id="Pig" value="Porco Doméstico"/>
+  <key id="SpecialPigHouse" value="Casa dos Leitões"/>
+  <key id="newspaper_levelOpen" value="O jornal irá abrir no Nv 5."/>
+  <key id="ach_mar_tra_levelOpen" value="{0} irá abrir no Nv {1}."/>
+  <key id="garbage_levelOpen" value="Você pode reivindicar terras no Nv 5."/>
+  <key id="order_levelOpen" value="Quadro de pedidos irá abrir no Nv 4."/>
+  <key id="mine_levelOpen" value="Você pode explorar metais preciosos e jóias no Nv 24."/>
+  <key id="farm_expand_levelOpen" value="Você pode expandir a fazenda no Nv. 18"/>
+  <key id="newspaperBox" value="Caixa de Correio"/>
+  <key id="roadsideShop" value="Mercado na estrada"/>
+  <key id="trianOrder" value="Trem e Ranking de Créditos de trem"/>
+  <key id="achievementsPop" value="Sistema de realizações"/>
+  <key id="loginFail" value="Falhou ao fazer login, favor tentar novamente mais tarde"/>
+  <key id="SheepDog" value="Cão Pastor Ancião"/>
+  <key id="ThanksgivingTable" value="Banquete de reunião"/>
+  <key id="StopServer" value="Atualizando o servidor. Mais funções  para você..."/>
+  <key id="EnvelopeTitle" value="Desculpe"/>
+  <key id="EnvelopeContent" value="Olá, caro {0},Para oferecê-lo  uma grande experiência de jogo, estamos atualizando o servidor e  adicionando mais funções. Pedimos sinceras desculpas pelo  inconveniente. Por favor, aceite estas jóias brilhantes como  compensação. Seu perdão e compreensão serão bem-vindo. Desejamos  muitas felicidades, sempre!"/>
+  <key id="EnvelopeRegard" value="Sinceramente seu"/>
+  <key id="GetReward" value="Receber recompensas"/>
+  <key id="SheepDog_desc" value="Pode coletar EXP"/>
+  <key id="animalMsg_hunger" value="Mistrzu... Zwierzątko jest głodne, nakarm je!"/>
+  <key id="animalMsg_careless" value="Nie zapominasz o czymś? Zwierzątka czekają na Twoją opiekę!"/>
+  <key id="animalMsg_energy" value="Energia odnowiona. Wróć na Farmę z nową siłą!"/>
+  <key id="notice_settingTitle" value="Ustawienia Powiadomień"/>
+  <key id="farmland_notice" value="Powiadomienia o Uprawach"/>
+  <key id="animal_notice" value="Powiadomienia o Zwierzętach"/>
+  <key id="market_notice" value="Powiadomienia o Przydrożnym Targu"/>
+  <key id="building_notice" value="Powiadomienia o Budynkach"/>
+  <key id="truckOrder_notice" value="Powiadomienia o Zamówieniach na Ciężarówki"/>
+  <key id="peddler_notice" value="Powiadomienia od Toma"/>
+  <key id="active_notice" value="Ustawienia Akcji"/>
+  <key id="trainOrder_notice" value="Powiadomienia o Zamówieniach na Kolei"/>
+  <key id="other_notice" value="Inne Powiadomienia"/>
+  <key id="noticeSettingInfo" value="Jeśli chcesz otrzymywać powiadomienia, wejdź w ustawieniach do centrum powiadomień i aktywuj Happy Farm."/>
+  <key id="enlarge_success" value="Parabéns! Terra expandida com sucesso!"/>
+  <key id="google-DISCONNECT" value="Sair do Google+"/>
+  <key id="google-CONNECT" value="Conectar ao Google+"/>
+  <key id="energyAdd_title" value="Reabastecer HPs"/>
+  <key id="energyAdd_info" value="Sem HPs suficiente? Reabasteça!"/>
+  <key id="countDown" value="{0} h {1} min"/>
+  <key id="TireSwing" value="Balanço de criança"/>
+  <key id="AutumnSwing" value="Balanço de outono"/>
+  <key id="BonFire" value="Fogueira"/>
+  <key id="Mole" value="Toupeira Mineira"/>
+  <key id="Frog" value="Pequeno Sapo"/>
+  <key id="WindBell" value="Sino"/>
+  <key id="FlowWater" value="Água Corrente"/>
+  <key id="GreenStack" value="Barreira Verde"/>
+  <key id="BrownRailings" value="Cerca Marrom"/>
+  <key id="WhiteRailings" value="Cerca Branca"/>
+  <key id="PigBall" value="Balão do Leitão"/>
+  <key id="SheepBall" value="Balão do Carneiro"/>
+  <key id="CowBall" value="Balão do Bezerro"/>
+  <key id="ChickBall" value="Balão da Galinha"/>
+  <key id="treeFeedTitle" value="Reviver a árvore frutífera"/>
+  <key id="treeFeedBody" value="Por favor, regue minha árvore frutífera com água!"/>
+  <key id="achievementUnlock" value="Novo Sucesso"/>
+  <key id="thanksletter" value="carta de agradecimento"/>
+  <key id="thanksletter_msg" value="Você enviou uma nota de agradecimento para seu amigo {0}"/>
+  <key id="thanksletter_littlebox" value="Caixa de Presente Misteriosa Pequena"/>
+  <key id="thanksletter_mediumbox" value="Caixa de Presente Misteriosa Média"/>
+  <key id="thanksletter_bigbox" value="Caixa de Presente Misteriosa Grande"/>
+  <key id="thanksletter_hugebox" value="Caixa de Presente Misteriosa Enorme"/>
+  <key id="thanksletter_exchagetip" value="Você quer gastar {0} {1} para trocar por {2}?"/>
+  <key id="thanksletter_contain" value="Conteúdo potencial:"/>
+  <key id="thanksletter_or" value="Ou"/>
+  <key id="thanksletter_content1" value="Muito obrigado. Você preencheu meu mundo com luz do sol!"/>
+  <key id="thanksletter_content2" value="Muito obrigado pela ajuda. Tenha um ótimo dia!"/>
+  <key id="thanksletter_content3" value="Que pessoa maravilhosa você é. Você é bem-vindo à nossa fazenda a qualquer hora."/>
+  <key id="thanksletter_content4" value="Aqui é a fazenda feliz, seja feliz."/>
+  <key id="thanksletter_content5" value="Próxima vez que vier, sirva-se com nossas frutas distintas."/>
+  <key id="thanksletter_content6" value="Sua generosidade deixou nosso dia tão maravilhoso."/>
+  <key id="thanksletter_collect" value="Coletar todos"/>
+  <key id="notice_intro" value="Para salvar seu progresso do jogo, favor registrar em {0}. Para jogar em diferentes dispositivos, favor conectar ao Facebook."/>
+  <key id="gameCenter-CONNECT" value="Conectar ao Game Center"/>
+  <key id="luckyTurnplate" value="Roda da fortuna"/>
+  <key id="tomUnlockLv" value="Tom estará ao seu dispor quando você alcançar Nv 14."/>
+  <key id="petFeedTitle" value="Tão bonitinho"/>
+  <key id="petFeedBody" value="Eu obtive um raro e fofo animal! Venha fazer carinho nele~"/>
+  <key id="IDFeedTitle" value="Eu quero ter vizinhos!"/>
+  <key id="IDFeedBody" value="Minha UID do Happy Farm é {0}, vamos adicionar outros como amigos!"/>
+  <key id="shareButton" value="compartilhar"/>
+  <key id="connectionHelp" value="Suporte de Associação"/>
+  <key id="connectionReward" value="Associe sua conta agora para obter 5 jóias como recompensa!"/>
+  <key id="JewelryFang" value="Oficina de Jóias"/>
+  <key id="JewelryFang_desc" value="Produz Jóias"/>
+  <key id="ButterflyBrooch" value="Broche de Borboleta"/>
+  <key id="RoseEarings" value="Brinco de Botão de Rosas"/>
+  <key id="DiamondNecklace" value="colar de Diamantes"/>
+  <key id="CloverBracelet" value="Colar de Trevo da Sorte"/>
+  <key id="BlackCat" value="Srta. Kat"/>
+  <key id="BlackCat_desc" value="Pode coletar EXP"/>
+  <key id="Pigballoon" value="Mini Balão Leitão"/>
+  <key id="Sheepballoon" value="Mini Balão Carneiro"/>
+  <key id="Cowballoon" value="Mini Balão Bezerro"/>
+  <key id="Cockballoon" value="Mini Balão Galinha"/>
+  <key id="freegift_selectFriend" value="Selecione amigos"/>
+  <key id="freegift_canSelect" value="Disponível:"/>
+  <key id="freegift_alreadySelect" value="Selecionado:"/>
+  <key id="freegift_inputName" value="Nome do Amigo"/>
+  <key id="freegift_selectAll" value="Todos"/>
+  <key id="freegift_askGift" value="Demanda"/>
+  <key id="freegift_sendGift" value="Enviar"/>
+  <key id="freegift_sendSuccess" value="Mensagem enviada!"/>
+  <key id="freegift_sendFailed" value="Envio de mensagem falhou."/>
+  <key id="freegift_giftMsg" value="Escolha os presentes que quer receber ou enviar"/>
+  <key id="freegift_sendDate" value="{0} dias atrás"/>
+  <key id="freegift_giftArrive" value="Presentes irão chegar em:"/>
+  <key id="freegift_giftTip" value="Você pode ter 50 caixas de presentes no máximo. Elas serão mantidas por 5 dias"/>
+  <key id="freegift_askTip" value="Cada amigo pode pedir 1 presente todo dia."/>
+  <key id="freegift_charm" value="Encanto"/>
+  <key id="freegift_comfirmCellMsg" value="Olá amigo. Eu preciso de {0}"/>
+  <key id="freegift_askFriend" value="Pedido do amigo"/>
+  <key id="freegift_comfirmTip" value="Pedidos de Presentes de amigos podem ser mantidos apenas por 3 dias."/>
+  <key id="freegift_send" value="Enviar"/>
+  <key id="freegift_getreward" value="Obter"/>
+  <key id="freegift_box" value="Caixa de presente"/>
+  <key id="freegift_sendTip" value="Quanto mais presentes enviar, mais presentes pode receber"/>
+  <key id="freegift_sendTitle " value="Enviar presente.Enviar presentes."/>
+  <key id="freegift_sendError" value="Você enviou presentes para todos os seus amigos hoje. Favor voltar amanhã"/>
+  <key id="freegift_sendCellMsg" value="Olá, amigos!Envie-lhe uma {0}!"/>
+  <key id="ExportTitle" value="Reembolso preferencial"/>
+  <key id="ExportLogin" value="Acumular login por vários dias pode oferecer presentes!"/>
+  <key id="ExportLevel" value="Aprimorar para certo nível pode dar presentes!"/>
+  <key id="Exporttime" value="De hoje até 31 de Dez, 2013"/>
+  <key id="bindingSuccess" value="Vinculou com sucesso"/>
+  <key id="getUpdate" value="Checar atualizações"/>
+  <key id="trianFeedTitle" value="O trem está chegando!"/>
+  <key id="trianFeedBody" value="Venha e me ajude a completar o Pedido de Trem!"/>
+  <key id="freegift_giftRequestMsg" value="Aqui está {0} para você."/>
+  <key id="freegift_giftRequestCoinMsg" value="Aqui há 100 moedas para você."/>
+  <key id="speTreeIntroTitle" value="Plantação de Árvore Frutífera Especial"/>
+  <key id="specialTree" value="Árvore frutífera mágica"/>
+  <key id="freegift_selectAllandSend" value="Selecionar Tudo e Enviar"/>
+  <key id="freegift_selectAllandAsk" value="Selecionar Tudo e Reivindicar"/>
+  <key id="introTip_bgIntro" value="Olá, eu sou Ana, bem-vindo ao Fazenda Feliz. Deixe-me mostrar em volta!"/>
+  <key id="npcTip_harvestIntro" value="Época da colheita chegou! Clique no Trigo para começar a colher."/>
+  <key id="npcTip_plantIntro" value="Agora arraste o trigo até as terras vazias para plantar as sementes."/>
+  <key id="npcTip_feedChick" value="As galinhas estão exaustas, dê a elas algo para comer."/>
+  <key id="npcTip_harvestChick" value="É hora de coletar ovos!"/>
+  <key id="introTip_truckSoonBack" value="Logo o caminhão irá voltar com o primeiro pagamento."/>
+  <key id="tutorial_displayTip1" value="1. Plantar um"/>
+  <key id="tutorial_displayTip2" value="2. Colher"/>
+  <key id="tutorial_displayTip3" value="3. Obter dois"/>
+  <key id="tomReady" value="Tom está pronto para a busca!"/>
+  <key id="getGifts" value="Você tem um novo presente!"/>
+  <key id="machineIsReady" value="{0} foi construído"/>
+  <key id="trainIsGoing" value="O trem parte em 3 horas"/>
+  <key id="friendHelped" value="Seu amigo espera que você possa ajudá-lo a reviver a árvore frutífera assim como completar o pedido do trem"/>
+  <key id="tradeReadyToCollect" value="Os negócios estão aquecidos! Vá e colete suas moedas de ouro!"/>
+  <key id="feedLevel" value="Para criar isto, favor alcançar Nv.{0} antes"/>
+  <key id="newUserPush1" value="Aprimore para uma vivenciar uma maravilhosa vida no campo e fazer amigos! Vamos!"/>
+  <key id="newUserPush2" value="Como um novo fazendeiro, você deve cuidar de sua fazenda regularmente. Volte!"/>
+  <key id="oldUserPush" value="Ei, favor voltar para cuidar de seus animais!"/>
+  <key id="activityPush" value="Fique na expectativa de mais atividades excelentes!"/>
+  <key id="SpecialTitle" value="Negócio Especial do Dia"/>
+  <key id="SpecialLbA" value="Cada pessoa pode comprar isto apenas uma vez!"/>
+  <key id="SpecialLbB" value="Participar de 5 negócios especiais pode dar recompensas extras!"/>
+  <key id="SpecialLbC" value="Participar de 10 negócios especiais pode dar recompensas extras!"/>
+  <key id="thanksletter_exist" value="Não pode trocar pois você já recebeu um pedido do correio."/>
+  <key id="Event_Title" value="Quadro de Eventos"/>
+  <key id="EventNo_Title" value="Não há Evento"/>
+  <key id="EventNo_Text" value="Não há evento disponível atualmente. Novos eventos estão chegando em breve, confira regularmente!"/>
+  <key id="EventNpc_Title" value="Bônus de Visitante"/>
+  <key id="EventNpc_Text" value="Ajude esta garota fofa! Durante o evento, ela irá pagar ouro duplo para comprar suas safras! Trabalhe duro para uma grande colheita!"/>
+  <key id="EventNpc_Award" value="Bônus!"/>
+  <key id="SpecialLbTime" value="Tempo restante:"/>
+  <key id="EventFriend_Title" value="Convidar amigos"/>
+  <key id="EventFriend_Text" value="Comemore com amigos! Durante o evento, você pode obter grandes recompensas ao convidar seus amigos do Facebook."/>
+  <key id="EventFriend_Request" value="Favor me adicionar como vizinho! Eu preciso de sua ajuda!"/>
+  <key id="EventFriend_Button" value="Participe agora"/>
+  <key id="EventFriend_Number" value="{0} amigos"/>
+  <key id="EventGlobal_Title" value="Objetivos do Evento Pessoal"/>
+  <key id="EventOver_Title" value="Evento Global anterior"/>
+  <key id="EventOver_Top" value="Maiores contribuidores"/>
+  <key id="AnimalHandbook" value="Almanaque de Animais"/>
+  <key id="collect1" value="Coleção (primeiro período)"/>
+  <key id="collect2" value="Coleção (segundo período)"/>
+  <key id="RewardHandbook" value="Recompensas"/>
+  <key id="PigHandbook" value="Leitão"/>
+  <key id="AlpacaHandbook" value="Alpaca"/>
+  <key id="SilveryPig" value="Estátua de Prata (Leitão)"/>
+  <key id="PigStatue" value="Estátua de Honra (Leitão)"/>
+  <key id="SilveryPig_desc" value="Decora sua fazenda"/>
+  <key id="PigStatue_desc" value="Decora sua fazenda"/>
+  <key id="GentlemanPig" value="Porco Privado"/>
+  <key id="ModernPig" value="Porco Landrace"/>
+  <key id="achievement31" value="Especialista de Amuleto"/>
+  <key id="charmExp_action" value="alcance Carisma{0}"/>
+  <key id="CrystalBall" value="Gingerbread house bola de cristal"/>
+  <key id="CrystalBall_desc" value="Decora sua fazenda"/>
+  <key id="ChrismasTree" value="Árvore de Natal"/>
+  <key id="ChrismasTree_desc" value="Decora sua fazenda"/>
+  <key id="ChristmasFlower" value="Poinsétia"/>
+  <key id="ChristmasFlower_desc" value="Decora sua fazenda"/>
+  <key id="Snowdrift" value="Pouco neve"/>
+  <key id="Snowdrift_desc" value="Decora sua fazenda"/>
+  <key id="SnowMan" value="Boneco de neve"/>
+  <key id="SnowMan_desc" value="Decora sua fazenda"/>
+  <key id="Sleigh" value="Trenó do Natal"/>
+  <key id="Sleigh_desc" value="Decora sua fazenda"/>
+  <key id="RedGiftBox" value="Caixa de presente vermelha"/>
+  <key id="RedGiftBox_desc" value="Decora sua fazenda"/>
+  <key id="ColorGiftBox" value="Presente pilha"/>
+  <key id="ColorGiftBox_desc" value="Decora sua fazenda"/>
+  <key id="IcePond" value="Lagoa congelada"/>
+  <key id="IcePond_desc" value="Decora sua fazenda"/>
+  <key id="ChristmasRailings" value="Cerca de Natal"/>
+  <key id="ChristmasRailings_desc" value="Decora sua fazenda"/>
+  <key id="ModernPig_desc" value="Ham / 1 hora"/>
+  <key id="Store_levelOpen" value="Necessidade de charme{0}"/>
+  <key id="SilveryAlpaca" value="Estátua de prata (alpaca)"/>
+  <key id="SilveryAlpaca_desc" value="Decora sua fazenda"/>
+  <key id="AlpacaStatue" value="Estátua Honor (alpaca)"/>
+  <key id="AlpacaStatue_desc" value="Decora sua fazenda"/>
+  <key id="fbNeedFriend" value="Precisa de {0} novos amigos para destravar!"/>
+  <key id="frequentuse" value="Usar a máquina frequentemente dá mais recompensas e estrelas"/>
+  <key id="upgradenow" value="Ganhe outra estrela agora mesmo"/>
+  <key id="allmaster" value="Competente"/>
+  <key id="upgradeconfirm" value="Quer comprar outra Estrela de Competência agora mesmo?"/>
+  <key id="level1" value="Usar o caminhão para transportar itens produzidos por {0} dá até 10% de bônus em moedas de ouro."/>
+  <key id="level2" value="Usar o caminhão para transportar itens produzidos por {0} dá até 10% de bônus em Exp."/>
+  <key id="level3" value="Tempo de produção de {0} reduzido em {1}%"/>
+  <key id="presentNoteTitle" value="Presente de Boas Vindas"/>
+  <key id="presentNoteBody" value="Obrigado por retornar à Fazenda!"/>
+  <key id="WindMill" value="Moinho de vento"/>
+  <key id="Winnower" value="Moinho de vento"/>
+  <key id="ShoeFlowerPot" value="Sapato Vaso"/>
+  <key id="SnowTree" value="Árvore Nevada"/>
+  <key id="WishingPond" value="Fonte do Desejo"/>
+  <key id="_forgetinfoLb" value="Entre em sua fazenda todos os dias para obter a recompensa final da caixa de presente!"/>
+  <key id="January" value="Janeiro"/>
+  <key id="February" value="Fevereiro"/>
+  <key id="March" value="Março"/>
+  <key id="April" value="Abril"/>
+  <key id="May" value="Maio"/>
+  <key id="June" value="Junho"/>
+  <key id="July" value="Julho"/>
+  <key id="August" value="Agosto"/>
+  <key id="September" value="Setembro"/>
+  <key id="October" value="Outubro"/>
+  <key id="November" value="Novembro"/>
+  <key id="December" value="Dezembro"/>
+  <key id="remedyLb" value="Você quer destravar este dia?"/>
+  <key id="fbShareTitle" value="Evento de Compartilhamento Global"/>
+  <key id="fbShareDetail" value="Caros Amigos, é hora de compartilhar e ajudar. Cada um irá receber Jóias além de uma recompensa;Pacotes de Presentes de Jóias estão disponíveis quando o evento alcança um total de 150.000 compartilhar."/>
+  <key id="G__TrainTitle" value="Pedido de urgência!"/>
+  <key id="G__Text" value="Nós precisamos de mais produtos para o festival! Evento Global: Favor completar o máximo possível de pedidos antes do prazo. Seus pedidos serão parte importante da quantia total de pedidos. Favor trabalhar junto com todos os fazendeiros ao redor do mundo para completar o objetivo do evento! Você será bem recompensado!"/>
+  <key id="G_Title" value="Objetivo do Evento Global"/>
+  <key id="G_Top" value="Maiores contribuidores"/>
+  <key id="G_NoTitle" value="PARTICIPAR"/>
+  <key id="G__NoText" value="COMPLETE MAIS OBJETIVOS DE EVENTOS PESSOAIS PARA PARTICIPAR DESTE EVENTO GLOBAL."/>
+  <key id="G_TopTitle" value="Evento Global anterior"/>
+  <key id="G_AwardText" value="Nós conseguimos!"/>
+  <key id="G_AwardTitle" value="As colheitas estão maravilhadas com sua velocidade!"/>
+  <key id="G_AwardGem" value="TODOS CONSEGUIRAM"/>
+  <key id="PineappleTree" value="Abacaxizeiro"/>
+  <key id="Pineapple" value="Abacaxi"/>
+  <key id="Pitaya" value="Pitaia"/>
+  <key id="PitayaTree" value="Cacto de Pitaia"/>
+  <key id="CoffeeTree" value="Pé de café"/>
+  <key id="CoffeeBeans" value="Grão de café"/>
+  <key id="PineappleSugar" value="Doce de abacaxi"/>
+  <key id="PitayaWine" value="Vinho de Pitaia"/>
+  <key id="CoffeeIcecream" value="Sorvete de café"/>
+  <key id="specialForest" value="Árvores maravilhosas"/>
+  <key id="SpecialForestPlant" value="Produzir árvores especiais"/>
+  <key id="Modernalpaca" value="Alpaca Aussie"/>
+  <key id="Mickeyalpaca" value="Alpaca Mickey"/>
+  <key id="Gentlemanalpaca" value="Arco-íris Alpaca"/>
+  <key id="Modernalpaca_desc" value="Lã de Alpaca/2h"/>
+  <key id="Gentlemanalpaca_desc" value="Lã de Alpaca/2h"/>
+  <key id="charmIntroTf" value="Para ganhar mais pontos de Encanto, você pode ajudar seus amigos com suas árvores frutíferas e pedidos de trem, acasalar seus animais com seus amigos e reivindicar presentes grátis. Vamos!"/>
+  <key id="trainOrderFinished" value="O pedido já está feito"/>
+  <key id="putInRightPlace" value="Sem espaço suficiente aqui!"/>
+  <key id="CanNotClickNow" value="Incapaz de clicar"/>
+  <key id="CanNotMoveNow" value="Incapaz de mover"/>
+  <key id="firstRechargeInfo2" value="Primeira recarga pode obter 50 diamantes livres"/>
+  <key id="worshipTitleLb" value="Bônus da Fazenda"/>
+  <key id="worshipInfoLb" value="Dedique suas jóias à fazenda e você irá obter mais jóias!"/>
+  <key id="worshipNeedLb" value="Você precisa dedicar"/>
+  <key id="worshipGetLb" value="Você irá obter"/>
+  <key id="worshipbtnLb" value="Dedicar"/>
+  <key id="orderLb" value="Chances remanescentes:"/>
+  <key id="warnLb" value="Bônus de hoje foi compartilhado, favor voltar amanhã"/>
+  <key id="warnLb2" value="Você é um cara rico! A fazenda quer ajudar outros jogadores que realmente necessitam! (Jogadores com menos de 200 jóias)"/>
+  <key id="TipsBuy" value="Comprar na loja"/>
+  <key id="TipsPair" value="Obter ao acasalar"/>
+  <key id="trainGuideFix" value="Agora você pode reparar o trem. Quando o trem for reparado haverão muitos pedidos."/>
+  <key id="trainGuideOrder" value="Parabéns! O trem foi reparado. Você pode agora começar a obter muitos pedidos de trem."/>
+  <key id="trainGuideScore" value="Este é o ranking de pontos do trem. Clique sobre ele para ver a sua performance e a de seus amigos."/>
+  <key id="RelaxRoom" value="Casa do Descanso"/>
+  <key id="RelaxRoom_desc" value="Faz drinks relaxantes"/>
+  <key id="RoseMilk" value="Chá de Leite de Rosa"/>
+  <key id="IcecreamMilk" value="Chá de Sorvete Cremoso"/>
+  <key id="Mocha" value="Mocha"/>
+  <key id="CaramelMacchiato" value="Macchiato de Caramelo"/>
+  <key id="TeaTree" value="Árvore de Chá"/>
+  <key id="train" value="Trem"/>
+  <key id="teaLeaf" value="Folhas de Chá"/>
+  <key id="taskTitleLb" value="Requerimentos:"/>
+  <key id="taskLb2" value="Completar Pedidos do Caminhão por {0} vezes"/>
+  <key id="taskLb3" value="Plantar {0} {1}"/>
+  <key id="taskLb4" value="Ajudar NPCs por {0} vezes"/>
+  <key id="taskLb5" value="Completar Pedido de Trem {0} vez"/>
+  <key id="taskLb6" value="Derrubar {0} Árvores"/>
+  <key id="taskLb7" value="Plante {1} {0} vezes"/>
+  <key id="taskLb8" value="Faça {1} {0} vezes"/>
+  <key id="taskLb9" value="Visitar {0} Amigos"/>
+  <key id="taskLb10" value="Vender {0} itens na Barrada de Estrada"/>
+  <key id="taskRewardsLb" value="Recompensas:"/>
+  <key id="nextTaskLb" value="Próxima Missão:"/>
+  <key id="orderCoinLb" value="Moedas de Ouro x2"/>
+  <key id="experienceLb" value="Exp x2"/>
+  <key id="machiningLb" value="Tempo de produção do Processador -15%"/>
+  <key id="tiemsMaxLb" value="Você já usou todas as missões de hoje; favor retornar amanhã."/>
+  <key id="cdKeyInput" value="Insira o Código de Ativação e ganhe uma
+recompensa!"/>
+  <key id="gemRewardLimited" value="Todos os presentes foram coletados hoje. Favor retornar amanhã."/>
+  <key id="ge_everyone_got" value="{0}, olá! Obrigado a todos por participar do Evento Global! Nós alcançamos um grande sucesso juntos! Por favor, aceite as recompensas, obrigado pela sua contribuição!"/>
+  <key id="ge_ranklist_award" value="{0}, Parabéns! No Evento Global sua posição é {1}. Por favor, aceite as recompensas e obrigado pela sua contribuição!"/>
+  <key id="ge_contribute_activity" value="Tortas de Maça são muito necessárias para o feriado. Use Forno de Maça para fazer quantas tortas puder e contribuir com elas antes do prazo final! Você irá obter grandes recompensas de volta!"/>
+  <key id="ge_contribute_btn" value="Contribuir"/>
+  <key id="newAniHouseTitle" value="Cabine Animais"/>
+  <key id="newAniHouseLevelup" value="Upgrade de cabine animal foi bem sucedida"/>
+  <key id="Mushroom" value="Cogumelos silvestres"/>
+  <key id="MushroomMeat" value="Cogumelos Grill"/>
+  <key id="PizzaTrue" value="Pizza"/>
+  <key id="Rabbithair" value="Coelho"/>
+  <key id="Rabbitshawl" value="Coelho xale de pele"/>
+  <key id="HuaPig" value="Mini porco"/>
+  <key id="HuaPig_desc" value="Presunto/1 hora"/>
+  <key id="WanDouPig" value="Pea Pig"/>
+  <key id="WanDouPig_desc" value="Presunto/1 hora"/>
+  <key id="AnglePig" value="Anjo Pig"/>
+  <key id="AnglePig_desc" value="Presunto/1 hora"/>
+  <key id="WhiteRabbit" value="Coelho Branco chinês"/>
+  <key id="WhiteRabbit_desc" value="Coelho / 2 horas"/>
+  <key id="GrayRabbit" value="Coelho Cinderela"/>
+  <key id="GrayRabbit_desc" value="Coelho / 2 horas"/>
+  <key id="AngoraRabbit" value="Coelho Angora"/>
+  <key id="AngoraRabbit_desc" value="Coelho / 2 horas"/>
+  <key id="BlackRabbit" value="Coelho Pérola Negra"/>
+  <key id="BlackRabbit_desc" value="Coelho / 2 horas"/>
+  <key id="PandaRabbit" value="Coelho Himalaia"/>
+  <key id="PandaRabbit_desc" value="Coelho / 2 horas"/>
+  <key id="ChuiErRabbit" value="Coelho Americano Fuzzy Lop"/>
+  <key id="YellowRabbit_desc" value="Coelho / 2 horas"/>
+  <key id="BaGeRabbit" value="Bugs Bunny"/>
+  <key id="BaGeRabbit_desc" value="Coelho / 2 horas"/>
+  <key id="MiniRabbit" value="Coelho Jailbreak"/>
+  <key id="MiniRabbit_desc" value="Coelho / 2 horas"/>
+  <key id="secondDayPush" value="Sua fazenda precisa de sua atenção, volte para olhar para ele."/>
+  <key id="waitTimevalue" value="Circus também precisam horas {0} {1} minutos para chegar a sua cidade."/>
+  <key id="showAniChestTip" value="Este é um animal mágico peito, o animal pode ocorrer, é claro, você precisa pagar."/>
+  <key id="timeShopping" value="Tempo limitado compra especial"/>
+  <key id="CircusArriving0" value="Circus chegou a sua fazenda"/>
+  <key id="CircusArriving" value="Circus, mais uma vez veio à sua fazenda, ir e vê-los trazer emocionante novo bar!"/>
+  <key id="cdKeyRewardFail" value="Desculpe, não conseguiu receber"/>
+  <key id="gemRewardDetail" value="Parabéns, você tem uma jóia presente hoje {0}"/>
+  <key id="firstBuyPackage" value="Pacotes de valor"/>
+  <key id="renwumingcheng1" value="Primeira carga"/>
+  <key id="renwumingcheng2" value="Mais amigos"/>
+  <key id="renwumingcheng3" value="Aterrissagem contínua"/>
+  <key id="renwumingcheng4" value="Atinge 10"/>
+  <key id="renwumingcheng5" value="Recarregue enviar presentes"/>
+  <key id="renwumingcheng6" value="Recarregue enviar ouro"/>
+  <key id="renwumingcheng7" value="Recarga diária"/>
+  <key id="renwumingcheng8" value="Amigos presentes"/>
+  <key id="tiaozhuan" value="Pulando"/>
+  <key id="clickHere" value="Eu estou pronto para dar-lhe um monte de pequenos presentes Oh, vamos levá-la ~"/>
+  <key id="addConcernTrade" value="1 log direto na página de fãs no Facebook feliz Farm acrescentou atenção"/>
+  <key id="clickPic" value="2 clique abaixo Like Concerned Happy Farm Fan Page"/>
+  <key id="addConInfo" value="Depois de adicionar a atenção que você pode obter o pagamento regular livre da página de fãs código prêmio redenção!Venha preocupado com isso!"/>
+  <key id="careInfo" value="Clique aqui para inserir o código de redenção, oh atenção para o caso"/>
+  <key id="concerntrate" value="Like"/>
+  <key id="recommend" value="Recomendar"/>
+  <key id="addRecommendFriend" value="Adicionar"/>
+  <key id="addRecommendAll" value="Adicionar Tudo"/>
+  <key id="OtherFriendListFullTip" value="Each other's friends list is full"/>
+  <key id="tutorial_GuideFinTip" value="Isso é tudo que temos para ensiná-lo por enquanto. Aproveite a sua vida aqui e veremos você em breve!"/>
+  <key id="circusOpenTip" value="O circo irá visitar a sua cidade quando você chegar no nível {0}."/>
+  <key id="circusNpcMessage" value="Olá, meu circo trouxe os animais mais fofos para a cidade. Venha dar uma olhada!"/>
+  <key id="ShepherdDogTitle" value="Chacoalhe seu celular e o Labrador Lobby estará a ser serviço!"/>
+  <key id="ShepherdDogInfo1" value="Eu irei ajudá-lo a encontrar todos os animais pequenos."/>
+  <key id="ShepherdDogInfo2" value="Eu também posso ajudá-lo a encontrar baús do tesouro escondidos na fazenda."/>
+  <key id="animalNature_1" value="Cheio de vida"/>
+  <key id="animalNature_2" value="Corajoso"/>
+  <key id="animalNature_3" value="Preguiçoso"/>
+  <key id="animalNature_4" value="Bobo"/>
+  <key id="animalNature_5" value="Tímido"/>
+  <key id="ShepherdDogMsg1" value="Ei, você tem que olhar isso!"/>
+  <key id="ShepherdDogMsg2" value="Hum, está travado..."/>
+  <key id="animalNatureDisc" value="{0} {1}"/>
+  <key id="ShepherdDogInfo3" value="Ow, desculpe! Nada foi encontrado..."/>
+  <key id="LoadingMsg29" value="Coelho bonitinho chegou na sua fazenda! Corra e leve para casa!"/>
+  <key id="LoadingMsg30" value="Você recupera 1 HP a cada 30 minutos~~"/>
+  <key id="LoadingMsg31" value="Preste atenção na nossa página do Facebook, você encontra as últimas informações de eventos lá!"/>
+  <key id="LoadingMsg32" value="Duplo clique na Cabana dos animais para convocar os animais de volta pra casa!"/>
+  <key id="LoadingMsg33" value="No Circo você pode comprar animais raros e especiais!"/>
+  <key id="LoadingMsg34" value="Ajudar amigos é um jeito rápido de aumentar Encanto!"/>
+  <key id="LoadingMsg35" value="Durante a colheita você pode encontrar animais menores. Persiga-os e você pode encontrar surpresas legais!"/>
+  <key id="LoadingMsg36" value="A primeira vez que você vincular sua conta de Facebook você irá obter 5 jóias como recompensa!"/>
+  <key id="LoadingMsg37" value="Faça login continuo por 1 mês para obter muitas jóias!"/>
+  <key id="LoadingMsg38" value="Todos os animais do pasto já estão vivendo na Cabana dos Animais~~"/>
+  <key id="LoadingMsg39" value="O Circo aparece a cada 6 horas!"/>
+  <key id="LoadingMsg40" value="Peça aos amigos para ajudar a remover cogumelos! Todos irão ganhar uma recompensa!"/>
+  <key id="LoadingMsg41" value="A mansão muda conforme seu nível!"/>
+  <key id="LoadingMsg42" value="Faça login todos os dias para obter um pequeno presente!"/>
+  <key id="LoadingMsg43" value="Preste atenção nos anúncios de eventos e procure por surpresas legais!"/>
+  <key id="LoadingMsg44" value="Você pode usar a Cabana dos Animais para vender animais de pasto!"/>
+  <key id="HeartBalloon" value="Balão dos Amantes"/>
+  <key id="SweetLamp" value="Lâmpada do Coração doce"/>
+  <key id="LovePool" value="Fonte do Amor"/>
+  <key id="FBbindtitle0" value="Vincular a Conta"/>
+  <key id="FBbindinfo0" value="Querido amigo, vincule a sua conta para ter melhor experiência de jogo!~"/>
+  <key id="FBbindtitle1" value="Jogar junto"/>
+  <key id="FBbindinfo1" value="Kcnock, kcnok! Quem está ai? Logue no jogo pelo Facebook e jogue com os seus amigos! Você pode obter Jóias também!~"/>
+  <key id="FBbindtitle2" value="Gems Grátis"/>
+  <key id="FBbindinfo2" value="Diamantes insuficientes? Use o Facebook para logar no jogo, mas hás Diamantes de graça para obter, e você ainda pode jogar com os seus amigos!~"/>
+  <key id="FBbindtitle3" value="Chamar Amigos"/>
+  <key id="FBbindinfo3" value="Um monte de amigos, o jogo mais suave! Adicionando o seu vizinho destinado a se tornar amigos e ajudar uns aos outros, junto com o jogo!"/>
+  <key id="FBbindforbid" value="Não mostrar novamente"/>
+  <key id="7DayDetail" value="Logue 7 dias em total, para que eu possa voltar para casa!"/>
+  <key id="7DayTitle" value="Surpresa!"/>
+  <key id="npcTip_buyChickHouse" value="Arraste coop para abrir espaço"/>
+  <key id="npcTip_buyChick" value="Arraste três filhotes na gaiola"/>
+  <key id="facebookLogin" value="Utilize conta no Facebook para registrar os jogos"/>
+  <key id="cdkey_error" value="Código de resgate digitou está incorreta, por favor, re-entrar.~"/>
+  <key id="freeGifttext01" value="Não há recursos suficiente pra completar a tarefa? Você pode pedir ajuda a um amigo! Ou use jóias para completar imediatamente.~"/>
+  <key id="freeGifttext02" value="Peça ajuda a um amigo"/>
+  <key id="circusText1" value="Hein? O que há lá fora?"/>
+  <key id="circusText2" value="Pare de puxar minhas orelhas~~~"/>
+  <key id="circusText3" value="Adivinhe quem Eu sou?"/>
+  <key id="circusText4" value="Nós podemos usar a barriga do Tio Bush como travesseiro~~~"/>
+  <key id="circusText5" value="Está tão escuro dentro. Estou com medo..."/>
+  <key id="circusText6" value="Você vai gostar da minha performance~~~"/>
+  <key id="circusText7" value="Eu tenho que andar muito todos os dias. É tão cansativo."/>
+  <key id="circusText8" value="Porco Anjo do vizinho é tão bonitinho~~~"/>
+  <key id="circusTitleLb" value="Eles são animais fofos que você pode querer levar pra casa."/>
+  <key id="circusOneLb" value="1.Confira a assinatura na caixa com cuidado. Cada animal possui sua própria caixa."/>
+  <key id="circusTwoLb" value="2.Clique no botão de atualizar para encontrar a caixa que deseja (Auto atualizar a cada 30 min)"/>
+  <key id="circusThreeLb" value="3.Compre 5 caixas, depois tenha uma chance livre de abrir o Baú do Tesouro."/>
+  <key id="seedTip" value="Amadurece em {0}"/>
+  <key id="foodTip" value="Coletado de {0}"/>
+  <key id="fruitTip" value="Coletado de {0}"/>
+  <key id="workShopTip" value="Produzido no(a) {0}"/>
+  <key id="seedUpgradeTip" value="Usado para aprimorar o Celeiro"/>
+  <key id="mateUpgradeTip" value="Usado para aprimorar o Armazém"/>
+  <key id="expendFarmTip" value="Usado para aprimorar a Fazenda"/>
+  <key id="100012_tip" value="Usado para explodir pedras pequenas"/>
+  <key id="100013_tip" value="Usado para explodir pedras grandes"/>
+  <key id="100016_tip" value="Usado para preencher um pântano"/>
+  <key id="100010_tip" value="Usado para cortar árvores pequenas"/>
+  <key id="100011_tip" value="Usado para cortar árvores grandes"/>
+  <key id="circusGuide1" value="Meu circo está aqui! Com todos estes animais bonitinhos. Mas eles não estão livres."/>
+  <key id="circusGuide2" value="Mas você é um cara de sorte, você ainda pode tentar a sorte de graça desta vez."/>
+  <key id="circusGuideButton1" value="Ir agora"/>
+  <key id="circusGuideButton2" value="ir mais tarde"/>
+  <key id="forFree" value="Grátis"/>
+  <key id="tutorial_donkeyGuideTip" value="Vê este burro fofo? É um bom ajudante para sua fazenda! Com a sua ajuda, você pode comprar o que quiser com o melhor preço!"/>
+  <key id="circusNpcTip" value="Olá, amigo! Eu e meu circo ficaremos com você por um tempo. Para mostrar minha gratidão, aqui está um pequeno presente para você."/>
+  <key id="mysteriousBoxInfo" value="Oh, pobrezinho. Acho que precisa de um tempo para adaptar. Por favor, cuide bem dele, ok?"/>
+  <key id="mysteriousGift" value="Um presente misterioso"/>
+  <key id="pigTitle" value="Leve-me para casa"/>
+  <key id="pigOne" value="Porcos agitam a fazenda. Tenha porcos grátis após a recarga! Complete os próximos passos e depois você pode me levar pra casa ^_^"/>
+  <key id="pigtwo" value="1. Conduzir Recarga de Joia uma vez"/>
+  <key id="pigthree" value="2. Clique no botão 【Leve-me para casa】"/>
+  <key id="pigInfo" value="O tempo irá acabar logo. Leve-me pra casa agora, meu senhor ^_^"/>
+  <key id="piggoHome" value="Leve-me para casa"/>
+  <key id="acceptAll" value="Aceitar todos"/>
+  <key id="giftMsg" value="Presentes"/>
+  <key id="giftSendMsg" value="Presentear amigos"/>
+  <key id="giftRequestMsg" value="Pedido de amigos"/>
+  <key id="ignore" value="Ignorar"/>
+  <key id="receiveAll" value="Reivindicar tudo"/>
+  <key id="toExchange" value="Trocar"/>
+  <key id="interactionMsg" value="Interações"/>
+  <key id="msg_visit" value="{0} veio visitar sua fazenda, passeou um pouco e foi embora."/>
+  <key id="msg_findChest" value="{0} encontrou uma caixa do tesouro na Fazenda!"/>
+  <key id="msg_mate" value="{0} encontrou um companheiro de acasalamento para seus animais ^_^"/>
+  <key id="msg_thief" value="{0} levou alguns {1} de sua fazenda"/>
+  <key id="visitBack" value="Faça uma visita"/>
+  <key id="reveiveAndSignAll" value="Registrar todos"/>
+  <key id="versionUpdateInfo" value="Há uma nova atualização para o jogo, baixar agora?"/>
+  <key id="BloodBMW" value="Cavalo Ferghana"/>
+  <key id="BloodBMW_desc" value="Crina do Cavalo/3Horas"/>
+  <key id="HipHopHorse" value="Cavalo HipHop"/>
+  <key id="HipHopHorse_desc" value="Crina do Cavalo/3Horas"/>
+  <key id="GypsysHorse" value="Cavalo Cigano"/>
+  <key id="GypsysHorse_desc" value="Crina do Cavalo/2.5Horas"/>
+  <key id="Hanoverian" value="Cavalo de Hanover"/>
+  <key id="Hanoverian_desc" value="Crina do Cavalo/2.5Horas"/>
+  <key id="SnowHorse" value="Cavalo Floco de Neve"/>
+  <key id="SnowHorse_desc" value="Crina do Cavalo/2Horas"/>
+  <key id="Shadowfax" value="Shadowfax"/>
+  <key id="SnowHorse_desc" value="Crina do Cavalo/3Horas"/>
+  <key id="Stallion" value="Garanhão Árabe"/>
+  <key id="SnowHorse_desc" value="Crina do Cavalo/3Horas"/>
+  <key id="HorseHair" value="Crina do Cavalo"/>
+  <key id="HorseHair_desc" value="Crina do Cavalo/2Horas"/>
+  <key id="HorseBag" value="Saco de Crina"/>
+  <key id="HorseBag_desc" value="Saco de Crina/2Horas"/>
+  <key id="DailyBuyInfo" value="Você tem uma chance de comprar de mim excelentes bens todos os dias."/>
+  <key id="giftTicket" value="Bilhete de Loteria"/>
+  <key id="lottery_start" value="Sorteio Rápido"/>
+  <key id="lottery_record" value="“{0}” tentou a sorte na loteria e ganhou {1}"/>
+  <key id="lottery_this_version" value="Melhores Prêmios desta Rodada"/>
+  <key id="lottery_this_time" value="Melhores Prêmios deste Sorteio"/>
+  <key id="congratulations" value="Parabéns"/>
+  <key id="GoldRabbit" value="Estátua de Honra (Coelho Dourado)"/>
+  <key id="SilverRabbit" value="Estátua de Honra (Coelho Prateado)"/>
+  <key id="SilverHorse" value="Estátua de Honra (Cavalo Prateado)"/>
+  <key id="GoldHorse" value="Estátua de Honra (Cavalo Dourado)"/>
+  <key id="RainbowHorse" value="Cavalo Arco-íris Sonhador"/>
+  <key id="RainbowHorse_desc" value="Moedas de Ouro &amp; Exp/ 8 Horas"/>
+  <key id="rainbowHorseAct0" value="O arco-íris brilha por sua causa"/>
+  <key id="rainbowHorseAct1" value="Convide 3 amigos e deixe o Cavalo Arco-íris brilhar novamente!"/>
+  <key id="rainbowHorseAct2" value="Um convite bem sucedido precisa que seus amigos insiram o ID de jogo "/>
+  <key id="rainbowHorseAct3" value="Favor inserir o ID de Jogo de seu anfitrião (válido apenas uma vez e antes de Nv.10), depois receba os seguintes presentes após a verificação."/>
+  <key id="rainbowHorseAct4" value="Mais tarde"/>
+  <key id="rainbowHorseAct6" value="Curar"/>
+  <key id="rainbowHorseAct7" value="Obrigado pelo seu tratamento! Em troca, eu decidi ficar e ajudá-lo a construir sua fazenda. Eu posso produzir Moedas de Ouro e Exp."/>
+  <key id="rainbowHorseAct8" value="O usuário não existe"/>
+  <key id="rainbowHorseAct9" value="Meu amigo, me ajude com minha fazenda. Tudo depende de você se eu quiser um cavalo arco-íris!"/>
+  <key id="discountIntroInfo" value="Todos os dias você tem a chance de comprar grandes presentes de mim"/>
+  <key id="discountIntroInfo2" value="Participar e ganhar grandes recompensas para cada {0} ofertas especiais."/>
+  <key id="discountNumInfo" value="Número de participantes:"/>
+  <key id="nextDiscountLb" value="Próxima oferta especial"/>
+  <key id="disCountboxTip" value="Você pode obter {0}-{1} Joias aleatoriamente ao abrir o baú do tesouro."/>
+  <key id="circusText9" value="Eu posso viajar bem rápido!"/>
+  <key id="circusText10" value="Dizem que eu tinha um irmão, um cavalo de grama e argila."/>
+  <key id="circusText11" value="Mamãe me disse que eu fui transformado em um dragão"/>
+  <key id="circusText12" value="Nós acabamos de começar uma nova banda!"/>
+  <key id="ge_contribute_activity_two" value="{0} é muito importante para este festival. Tente enviar o máximo de {0} possível antes do prazo! Cumpra seu objetivo pessoal e obtenha muitas recompensas!"/>
+  <key id="EventNpc_Text2" value="Seus produtos são muito populares! Durante o evento, cada vez que você completar um pedido de caminhão, você irá receber dupla Exp e Moedas de Ouro!"/>
+  <key id="ChildSwing" value="Balanço de criança"/>
+  <key id="Seesaw" value="Gangorra"/>
+  <key id="Slides" value="Escorregador"/>
+  <key id="exchangeSuccessful" value="Parabéns! Logo nosso correio entregará as recompensas para você!"/>
+  <key id="EventNpc_Text3" value="Dica: dupla característica Bush durante o evento com inválido."/>
+  <key id="EventNpc_Text4" value="Zamówienia Podwójne działania są w toku, nie może przejściowo kupić Bush funkcji yo!"/>
+  <key id="advertise_page1" value="Oferta especial de hoje:"/>
+  <key id="advertise_page2" value="Recompensas Top para esta rodada de sorteio:"/>
+  <key id="rainbowHorseAct10" value="Por favor, me ajude! Quando o tempo acabar, eu vou desaparecer para sempre e você nunca mais irá me ver!"/>
+  <key id="lottery_tip1" value="1. Melhores Prêmios desta Rodada: A melhor recompensa desta rodada deve aparecer na roda da fortuna toda vez que ela atualiza."/>
+  <key id="lottery_tip2" value="2. Melhores Prêmios deste Sorteio: As melhores recompensas exibidas na roda da fortuna atual."/>
+  <key id="lottery_tip3" value="3. Você pode aproveitar um sorteio grátis todos os dias, não se esqueça de conferir! Se você não possui Bilhetes de Loteria suficientes, pode gastar 2 joias para sortear."/>
+  <key id="lottery_tip4" value="4. Gire a roda da fortuna para iniciar o sorteio."/>
+  <key id="openbox" value="Abra o baú só tesouro para obter um dos seguintes tesouros:"/>
+  <key id="free" value="Grátis"/>
+  <key id="orderCarfirstOpen" value="Selecione um pedido à esquerda"/>
+  <key id="attentionText" value="Você tem certeza em não seguir?"/>
+  <key id="title_farmHarv" value="kk"/>
+  <key id="title_farmPla" value="Semear"/>
+  <key id="title_farmSche" value="Completar a colheita"/>
+  <key id="npcTip_caress" value="Toque no porco, arraste o coração até o porco para acariciá-lo."/>
+  <key id="introTip_mating" value="Porcos precisam de constante afago. Quando eles recebem, podem acasalar e criar filhotes."/>
+  <key id="npcTip_mating" value="Toque no porco novamente, depois toque no sinal do amor para selecionar um porco para acasalar."/>
+  <key id="introTip_nextFarmland" value="Agora vamos preparar um pouco de comida para o recém-nascido porquinho."/>
+  <key id="introTip_nextAnimal" value="Sementes precisam de tempo para crescer. Agora vamos aprender sobre os animais."/>
+  <key id="title_buyChick" value="Comprar uma galinha"/>
+  <key id="npcTip_buyChick2" value="Vamos comprar outra galinha"/>
+  <key id="npcTip_buyChick3" value="Que tal uma terceira galinha?"/>
+  <key id="title_feedChick" value="alimentar"/>
+  <key id="npcTip_speedChick1" value="Toque na galinha para acelerar a produção"/>
+  <key id="npcTip_speedChick2" value="Muito bem! Agora vamos tentar acelerar outra galinha."/>
+  <key id="npcTip_speedChick3" value="Agora acelere a terceira galinha"/>
+  <key id="title_harvestChick" value="Coletar ovos"/>
+  <key id="introTip_buyBakery" value="Esplêndido! Vamos transformar todo esse trigo em pão com a nova padaria!"/>
+  <key id="npcTip_buyBakery" value="Toque na loja no canto inferior esquerdo para comprar uma padaria"/>
+  <key id="npcTip_speedBakery" value="Espere a construção concluir, ou use joias para acelerar."/>
+  <key id="npcTip_toastBread" value="Toque na padaria e arraste o pão para a barra de produção"/>
+  <key id="npcTip_speedBread" value="Toque no botão de acelerar abaixo do Pão para assar imediatamente!"/>
+  <key id="introTip_buyFeedMill" value="Demais! Agora não deixe seus animais morrerem de fome - construa um processador de ração!"/>
+  <key id="npcTip_buyFeedMill" value="Toque na Loja para comprar um Processador de Ração"/>
+  <key id="npcTip_waitLevel4" value="Quando o nível subir, você pode comprar mais produtos e coletar mais Comida, Ovos e Pão!"/>
+  <key id="introTip_truckCome" value="O pequeno caminhão está ali~~ Complete os pedidos para obter Ouro e Exp! Esteja preparado para uma enxurrada de pedidos!"/>
+  <key id="npcTip_firstOrder" value="Toque no quadro de pedidos ou no pequeno caminhão para completar seu primeiro pedido!"/>
+  <key id="ORDER" value="Pedido"/>
+  <key id="introTip_secondOrder" value="Seu produto fresco não atende a demanda! Vamos completar outro pedido!"/>
+  <key id="introTip_continue" value="Você está ficando bom nisso! Continue plantando e obtendo pedidos!"/>
+  <key id="npcTip_whoIsHim" value="Quem é aquele cara?"/>
+  <key id="npcTip_neighber" value="Olá! Eu sou Bush, seu vizinho! Se você precisa de qualquer ferramenta ou produzir, me avise!"/>
+  <key id="introTip_goFriendHome" value="Nós podemos pedir a ele alguns recursos. Visite a fazenda de Bush!"/>
+  <key id="npcTip_clickFriBtn" value="Toque no botão Amigos no canto inferior direito"/>
+  <key id="introTip_welcome" value="Bem-vindo à minha fazenda! Não se esqueça de conferir a barraca de estrada. Eu tenho bons produtos para vender!"/>
+  <key id="npcTip_clickTradeShop" value="Toque na barraca de estrada Bush e veja o que ele tem para oferecer!"/>
+  <key id="introTip_welcomeComeAgain" value="Obrigado pela visita! Lembre-se, você pode me visitar ou a seus amigos qualquer hora que quiser!"/>
+  <key id="introTip_invistFriend" value="Uau! Bush é de grande ajuda! Você pode encontrar seus amigos na barra de amigos. Você pode também adicionar mais amigos como vizinhos no Game Center!"/>
+  <key id="orderCarfirstOpen" value="Selecione um pedido à esquerda"/>
+  <key id="title_care" value="Petting porco"/>
+  <key id="npcTip_goHome" value="Clique no canto inferior esquerdo para retornar à fazenda"/>
+  <key id="notifytip01" value="Caro amigo, seus animais estão com saudades de você!"/>
+  <key id="notifytip02" value="Estamina foi totalmente restaurada. Entregue sua energia ao feudo agora!"/>
+  <key id="notifytip03" value="O circo chegou à sua fazenda"/>
+  <key id="notifytip04" value="O circo está partindo. Aproveite a última chance para comprar mais animais."/>
+  <key id="notifytip05" value="O trem está partindo. Favor acelerar o processo de pedido!"/>
+  <key id="notifytip06" value="Todas as plantações podem ser coletadas!"/>
+  <key id="notifytip07" value="Todas as suas máquinas terminaram a produção, vá e confira em sua fazenda."/>
+  <key id="notifytip08" value="{0} pode ser colhido!"/>
+  <key id="notifytip09" value="Evento de tempo limitado com recompensas especiais começou!"/>
+  <key id="notifytip10" value="Sua barraca de estrada está vazia. Reponha os produtos agora!"/>
+  <key id="notifytip11" value="{0} está concluído. Vá e aproveite fazer produtos você mesmo! "/>
+  <key id="notifytip12" value="Tom está pronto para a busca!"/>
+  <key id="notifytip13" value="Seu amigo já visitou sua fazenda, vá ver se ele fez algo de ruim!"/>
+  <key id="notifytip14" value="Seu pedido de trem foi completado com a ajuda de {0}"/>
+  <key id="limitTitle" value="Venda Global Limitada"/>
+  <key id="limitInfo" value="Há super-homens na minha família agora! Mas apenas {0} pelo mundo. Vamos ver quem será o mais sortudo em pegar a gente!"/>
+  <key id="limitSold" value="Vendido:"/>
+  <key id="limitSurplus" value="Restante:"/>
+  <key id="limitPanicBuy" value="Venda"/>
+  <key id="limitSoldOut" value="Esgotado"/>
+  <key id="WishingTitle1" value="Reparar Fonte do Desejo"/>
+  <key id="WishingDesc1" value="O doce Unicórnio veio pra fazenda com uma Fonte do Desejo! Ela pode realizar seus desejos~A fonte está danificada. Colete os seguintes materiais para repará-la!"/>
+  <key id="WishingBtn1" value="Reparação Rápida"/>
+  <key id="WishingTitle2" value="Faça um desejo"/>
+  <key id="WishingTips1" value="Itens de Desejo"/>
+  <key id="WishingBtn2" value="Desejo"/>
+  <key id="WishingDesc2" value="Tempo de Desejo: {0} horas"/>
+  <key id="WishingDesc3" value="Arraste a lista de desejo para a bolha"/>
+  <key id="WishingTips2" value="Moedas de Ouro necessária:"/>
+  <key id="WishingDesc4" value="Introdução à Fonte do Desejo"/>
+  <key id="WishingDesc5" value="1. Arraste os itens de desejo para a bolha"/>
+  <key id="WishingDesc6" value="2. Gaste Moedas de Ouro para fazer um desejo. Ele irá se realizar depois de um tempo"/>
+  <key id="WishingDesc8" value="3. Fonte do Desejo pode ser aprimorada. Tempo de desejo reduz a cada nível de estrela ganho"/>
+  "<key id="ChocolateFountain" value="Fonte de Chocolate"/>
+  <key id="RaspberryPerfume" value="Perfume de Framboesa"/>
+  <key id="GrapeSugar" value="Geléia de Uva"/>
+  <key id="ChocolatePopcorn" value="Pipoca de Chocolate"/>
+  <key id="ChocolateApple" value="Maça com Chocolate"/>
+  <key id="ChocolateStrawBreey" value="Morango com Chocolate"/>
+  <key id="WishingDesc9" value="Quanto mais desejos você fizer, maior o nível de estrela você terá. Cada vez que o nível de estrela aumenta, o tempo do desejo será reduzido em 4 horas"/>
+  <key id="WishingDesc10" value="Desejo se torna realidade em: {0} horas"/>
+  <key id="levelInfo_trainRank" value="Quanto maior o Ranking de Pedido, mais rica as Recompensas!"/>
+  <key id="title_aniSche" value="Dica sobre a produção de porcos"/>
+  <key id="title_proBread" value="Produzir Pão"/>
+  <key id="levelInfo_orderCar" value="Pedido do Caminhão!"/>
+  <key id="levelInfo_achieve" value="Prédio Principal"/>
+  <key id="cdkeydlg0" value="Parabéns! Você obteve"/>
+  <key id="cdkeydlg1" value="Receber e Compartilhar"/>
+  <key id="cdkeydlg2" value="Eu abri o Pacote de Presente Misterioso na Fazenda Feliz! Venha abrir também!"/>
+  <key id="levelInfo_soltMachine" value="Loteria feliz! Uma chance grátis todos os dias! Obtenha bons produtos aqui!"/>
+  <key id="levelInfo_garbage" value="A fazenda está bombando! Nós precisamos de mais terra para expandir nossos negócios!"/>
+  <key id="levelInfo_market" value="Dinheiro! Faça mais dinheiro! Faça negócios com amigos e obtenha Moedas de Ouro!"/>
+  <key id="levelInfo_news" value="São tantos produtos que preciso! Que ajuda na hora certa!"/>
+  <key id="levelInfo_circus" value="O Circo guarda grandes surpresas para você. Você não quer abraçar um animal fofo?"/>
+  <key id="levelInfo_train" value="O trem traz muitos pedidos~ Conclua todos para obter Moedas de Ouro e boas surpresas!"/>
+  <key id="levelInfo_enlargeHome" value="A fazenda está bombando! Nós precisamos de mais terra para expandir nossos negócios!"/>
+  <key id="levelInfo_mine" value="Esta é nossa mina!Você pode cavar para obter ferro, prata e até ouro!"/>
+  <key id="levelInfo_peddler" value="Uau~~ Meu senhor! Eu posso ajudá-lo a encontrar o que você precisar!"/>
+  <key id="level_open" value="Destrava no Nv.{0}"/>
+  <key id="WishWell" value="Fonte do Desejo"/>
+  <key id="SuperPig" value="Super-porco"/>
+  <key id="ChocolateFountain_desc" value="Faça deliciosos produtos de chocolate"/>
+  <key id="animalBookInfo" value="Super-porco Limitado!"/>
+  <key id="Trampoline" value="Trampolim"/>
+  <key id="animal_rides_desc" value="Brinquedo de diversões para os animais (Pode ser incluído no Parque de Animais)"/>
+  <key id="advertise_page3" value="Instalações divertidas para animais!"/>
+  <key id="Recovery" value="Cheio de energia! Vá roubar colheitas de seus amigos ou acariciar seus animais~"/>
+  <key id="Login" value="Quer ter um negócio explosivo? Vá fazer amigos com outros fazendeiros e negociar com eles!"/>
+  <key id="Recovery1" value="Recuperar"/>
+  <key id="Recovery2" value="Ganha {1} HP após {0}"/>
+  <key id="Attention" value="Seguir agora"/>
+  <key id="Exchange_code" value="Favor inserir o código de redimir"/>
+  <key id="Upgrade" value="Aprimorar"/>
+  <key id="Diamonds_Upper_limit" value="Limite {50}"/>
+  <key id="Attention1" value="Participe da página de fãs no Facebook para obter uma Chave CD!"/>
+  <key id="exchangeSuccessful" value="Parabéns! Logo nosso correio entregará as recompensas para você!"/>
+  <key id="Fund_propaganda" value="Você pode comprar um Plano Financeiro do Novato apenas se estiver abaixo do Nv.20. Após a compra, alcance o nível requerido para obter recompensas em Diamante! Eu posso apenas vender este plano para jogadores até nível 20. Seus lucros irão aumentar em 600% - o que você está esperando?"/>
+  <key id="Fund_propaganda2" value="Você já comprou um Plano Financeiro do Novato. Alcance o nível desejado e colete suas recompensas."/>
+  <key id="Fund_title" value="Fundo de Crescimento do Novato"/>
+  <key id="Fund_lingqu" value="Coletar"/>
+  <key id="Fund_buy" value="Gastar $9,99 para comprar"/>
+  <key id="Wishcoin" value="{0}/{1}Moeda de ouro"/>
+  <key id="peddlerIntro_npc" value="Este adorável burro é seu ajudante na fazenda~~ Ele irá encontrar tudo que você precisar num piscar de olhos!"/>
+  <key id="peddlerIntro_donkey" value="Eu sou Tom! Eu posso encontrar todos os produtos que você precisar. Estarei esperando pelo seu comando na estrada."/>
+  <key id="peddlerIntro_title" value="Eu gosto disso"/>
+  <key id="npcTip_truckBackGetReward" value="Espere o caminhão retornar e toque nele para obter suas Recompensas"/>
+  <key id="title_buyChickHouse" value="Compre um Galinheiro"/>
+  <key id="farm_info" value="Informação"/>
+  <key id="farm_name" value="Nome"/>
+  <key id="choose_portrait" value="Selecionar"/>
+  <key id="rename" value="Alterar"/>
+  <key id="change_portraitAndName" value="Alterar o retrato e o nome"/>
+  <key id="WishWellOpen" value="Você pode destravar mais bolhas para fazer mais pedidos de uma vez!"/>
+  <key id="facebook_login" value="Login"/>
+  <key id="shop_houseFirst" value="Você deve comprar {0} antes de comprar {1}"/>
+  <key id="advertise_page4" value="Super-porco limitado à venda!"/>
+  <key id="HeartTree" value="Árvore em forma de coração"/>
+  <key id="Mischief" value="Presente de Travessura"/>
+  <key id="mating_tip1" value="O animal está acasalando e você não pode vende-lo agora~"/>
+  <key id="mating_tip2" value="O animal está jogando e você não pode vende-lo agora~"/>
+  <key id="capacityPercentLb" value="Capacidade de Armazenamento:"/>
+  <key id="tasktip1" value="Você obterá uma recompensa a cada 3 missões completas. Quanto mais Missões você completar, melhores as recompensas!"/>
+  <key id="tasktip2" value="Pontos do Brilho do Sol podem dobrar as suas ordens, aumentar os processos, e trocar por Decorações Especiais"/>
+  <key id="tasktip3" value="Missões lhe darão Pontos do Brilho do Sol, Jóias, Moedas de Ouro e Vida"/>
+  <key id="tasktip4" value="Missões que você não deseja fazer, podem ser removidas. E uma nova irá aparecer depois de um tempo."/>
+  <key id="task_complete" value="Missão Completa"/>
+  <key id="task_point" value="Pontos"/>
+  <key id="task_exp" value="Exp."/>
+  <key id="advertise_frontPage" value="A abertura de Caixa de Tesoure foi otimizada！"/>
+  <key id="activityLink" value="Entre na Competição de Jigsaw na nossa página de Fãs no Facebook! Compartilhe a foto da sua fazenda e colete Likes dos seus amigos para ganhar uma grande recompensa! Dê uma chance ao mundo inteiro para te conhecer!"/>
+  <key id="mushroomFeedTitle" value="Grande Eliminação"/>
+  <key id="mushroomFeedBody" value="Meus amigos, me ajuda a remover todos as gramas e cogumelos da minha fazenda!"/>
+  <key id="taskLb11" value="Visite o seu Amigo e level {0} itens"/>
+  <key id="taskLb12" value="Gire a Roda da Fortuna {0} vezes"/>
+  <key id="taskLb13" value="Abra {0} Baús de Tesouros"/>
+  <key id="taskLb14" value="Faça compras no Circus {0} vezes"/>
+  <key id="spePrice" value="Sale"/>
+  <key id="exchangeGift_sucTip" value="Troca bem sucedida! Sr. Canguru, nosso carteiro, logo irá entregar um pacote para você!"/>
+  <key id="taskLb15" value="Remover árvores ou cogumelos {0} vezes"/>
+  <key id="taskLb16" value="Traga seu animal para acasalar com o animal de seu amigo por {0} vezes"/>
+  <key id="taskLb17" value="Reviver a árvore frutífera do amigo por {0} vezes"/>
+  <key id="unLockcountatlevel" value="No. {1} will be unlocked at Lv.{0}"/>
+  <key id="HeartBrooch" value="Broche do Amor"/>
+  <key id="AngelNecklace" value="Colar do Anjo"/>
+  <key id="Diamondring" value="Anel de Diamante"/>
+  <key id="setting_voice" value="Som"/>
+  <key id="setting_music" value="Som de fundo"/>
+  <key id="setting_lang" value="Idioma"/>
+  <key id="setting_help" value="Ajuda"/>
+  <key id="changeOkTip" value="Modificado!"/>
+  <key id="vipCard" value="Cartão"/>
+  <key id="vipCard1" value="VIP Ouro"/>
+  <key id="vipCard2" value="VIP Diamante"/>
+  <key id="vipCard3" value="VIP Platina"/>
+  <key id="vipCard4" value="VIP Supremo"/>
+  <key id="vipCard5" value="Exp VIP"/>
+  <key id="vipCard6" value="Presentes VIP"/>
+  <key id="vipMyCard" value="Meu Cartão VIP"/>
+  <key id="vipCardOpen" value="Abrir"/>
+  <key id="vipCardReward" value="Aceitar o prêmio"/>
+  <key id="vipCardUp" value="Aprimorar VIP"/>
+  <key id="vipCardTask1" value="{0} grátis máquina de processamento de aceleração diária"/>
+  <key id="vipCardTask8" value="{0} aceleração diária de fonte do desejo grátis"/>
+  <key id="vipCardTask6" value="Ordem de treinamento de pedidos de ajuda +1"/>
+  <key id="vipCardTask5" value="Tempo de resfriamento dos Pedidos de Caminhão - 10 min"/>
+  <key id="vipCardTask3" value="Abrir {0} caixa de clube de segurança diária"/>
+  <key id="vipCardTask10" value="{0} atualização de circo grátis diária"/>
+  <key id="vipCardTask2" value="{0} Joias diárias grátis"/>
+  <key id="vipCardTask9" value="Preço do Tom - 50%, no máximo"/>
+  <key id="vipCardTaskmore" value="Mais privilégios estão chegando em breve! "/>
+  <key id="eastereggs_t1" value="Feliz Páscoa"/>
+  <key id="eastereggs_t2" value="Possibilidade de conseguir Ovos de Páscoa ao coletar ovos durante o evento Colete cinco tipos de ovos de Páscoa para um Coelho Malhado especial! Obtenha mais ovos de Páscoa para trocar por mais coisas!"/>
+  <key id="eastereggs_t3" value="Receber {0}"/>
+  <key id="eastereggs_t4" value="Dica: Os ovos de Páscoa irão embora após o evento."/>
+  <key id="TigerRabbit" value="Coelho Malhado"/>
+  <key id="vipCardTip" value="Você já é {0} e não precisa disso!"/>
+  <key id="fbinfo" value="Link para o Facebook"/>
+  <key id="diadetail" value="Detalhes"/>
+  <key id="gift" value="Enviar"/>
+  <key id="giftagain" value="Recompensar novamente\n{0}"/>
+  <key id="invitebtn" value="Convidar Amigos do Facebook"/>
+  <key id="invitedinfo" value="Convidar amigos:"/>
+  <key id="windupgrade" value="Aprimorar o Moinho de Vento"/>
+  <key id="comingsoon" value="Em Breve"/>
+  <key id="upinfo" value="Você pode coletar apenas {0} joias no máximo por dia. Favor aprimorar o Moinho de Vento para mais."/>
+  <key id="Received" value="Recebido"/>
+  <key id="OutTime" value="Expirado"/>
+  <key id="ArenaTime1" value="Tempo de Coleta:{0}"/>
+  <key id="mywind" value="Meu Moinho de Vento"/>
+  <key id="giftdetail2" value="Detalhes de Recompensa"/>
+  <key id="guideend" value="Take a walk and check new buildings!"/>
+  <key id="repaircont" value="Oh, No!Windmill damaged!"/>
+  <key id="repairtitle" value="Repairing windmills"/>
+  <key id="newAniCnt" value="Quantidade de Animais"/>
+  <key id="canMateAniCnt" value="Quantidade de Animais acasaláveis"/>
+  <key id="newItem" value="Novo"/>
+  <key id="UnLock" value="UnLock"/>
+  <key id="pia" value="Beijo"/>
+  <key id="AnnouncementTitle" value="Recomendação amigável"/>
+  <key id="AnnouncementDesc1" value="Caro donos de fazenda:\n\n"/>
+  <key id="AnnouncementDesc2" value="Adicionar amigos com joias foi alterado para o recurso do Moinho de Vento. Amigos podem ainda enviar joias uns aos outros. Confira!\n\n"/>
+  <key id="AnnouncementDesc3" value="E suas joias estarão prontas para serem coletadas. Vá obtê-las"/>
+  <key id="FreeGet" value="Obtenha grátis"/>
+  <key id="PutNow" value="Colocar agora"/>
+  <key id="InviteFr" value="Convidar amigos"/>
+  <key id="InviGift" value="Recompensa de convite"/>
+  <key id="InviInfo" value="Convidar amigos/aceitar amigos irá trazer você o Pacote de Presente de Convite! \nDigite o Id de Jogo do convidante (válido antes de nível 10) e grandes recompensas serão suas!"/>
+  <key id="GetInfo" value="Pode apenas receber uma vez!"/>
+  <key id="GetNow2" value="Obter agora"/>
+  <key id="SelectPush" value="Selecione os amigos que gostaria de convidar:"/>
+  <key id="All" value="Selecionar todos"/>
+  <key id="PushNote" value="Dicas: Cada vez você pode convidar 50 amigos ao máximo."/>
+  <key id="HeadBand" value="Tiara de Coelho"/>
+  <key id="Blanket" value="Cobertor de Coelho"/>
+  <key id="Bows" value="Vasilha"/>
+  <key id="Brush" value="Escova de Pelo"/>
+  <key id="FurMachine" value="Processador de Pelo"/>
+  <key id="GemGet" value="Olá, eu recebi presentes de joias de {0} e enviei algumas joias como presente em retorno. Obrigado!"/>
+  <key id="TimeLimit" value="Tempo de Envio de Joias: {0}"/>
+  <key id="RepairWind" value="Com o Moinho de Vento reparado, você e seus amigos do Facebook podem enviar presente grátis entre si todos os dias! Você pode receber mais presentes ao atualizar o moinho, com um pouco de desafio mas totalmente válido!"/>
+  <key id="mailbox_empty" value="Nenhuma mensagem. Visite seus amigos e você pode obter algo!"/>
+  <key id="rewardlost" value="The Gem you sent {0} days ago will expire, please collect it within 24 hours."/>
+  <key id="winnowerInfo4" value="This area displays your Facebook friends, invite your friends to see them here."/>
+  <key id="mailbox_thief" value="Roubado"/>
+  <key id="mailbox_sendGift" value="Pedido aceito"/>
+  <key id="mailbox_thanksLetter" value="carta de agradecimento"/>
+  <key id="mailbox_askForGift" value="Pedido de ajuda"/>
+  <key id="mailbox_breed" value="Acasalou com sucesso"/>
+  <key id="mailbox_GoToFriendHome" value="Visitar"/>
+  <key id="friendcare" value="{0}Torne-se seus fãs~"/>
+  <key id="send_time" value="{0} dias {1} horas atrás"/>
+  <key id="rechargeDis_confirTitle" value="Super desconto por tempo limitado!"/>
+  <key id="rechargeDis_chanceLb" value="Este é um desconto único, apenas!"/>
+  <key id="rechargeDis_disTip" value="40% de desconto"/>
+  <key id="rechargeDis_chanceLb2" value="Não perca a chance!"/>
+  <key id="rechargeDis_showLb" value="Você quer conferir o desconto novamente?"/>
+  <key id="rechargeDis_btnCan" value="Ignorar"/>
+  <key id="rechargeDis_btnOk" value="Conferir"/>
+  <key id="carnation_t1" value="Amor Despertando&#10;"/>
+  <key id="carnation_t2" value="Durante a atividade, você pode obter os cravos ao colher os cultivos. Colete todos as 5 cores diferentes de cravos para trocar por um Bouquet de Cravos. Pode coletar 5 Bouquets de Cravos para trocar por um Porco de Ballet!"/>
+  <key id="carnation_t3" value="Dica: Cravos irão desaparecer uma vez que a atividade acabar. Lembre-se de recarregar em tempo!"/>
+  <key id="carnation_t4" value="Eu sou um bonitinho Porco de Ballet. Deixe-me dançar para você!"/>
+  <key id="Carnation" value="Bouquet de Cravo"/>
+  <key id="BalletPig" value="Porco de Ballet"/>
+  <key id="wfriendSelectUITitle" value="Referencial"/>
+  <key id="wfriendSelectUIinfo1" value="Favor escolher seu referencial, suas recompensas são:"/>
+  <key id="wfriendSelectUIinfo2" value="Entrar ID do Jogo do referencial"/>
+  <key id="upgradeMaterialTip" value="Pode ser recolhido de baús, recompensas ao aprimorar e colheitas."/>
+  <key id="energy" value="HP"/>
+  <key id="vipCardTitle1" value="Comprar"/>
+  <key id="vipCardTitle2" value="Privilégio"/>
+  <key id="vipCardTitle3" value="Meu VIP"/>
+  <key id="vipCardTitle4" value="{0} dia(s)"/>
+  <key id="vipCardTitle5" value="Limitado"/>
+  <key id="vipCard8" value="{0}"/>
+  <key id="vipCardTask7" value="3 sorteios grátis diários"/>
+  <key id="vipCardTask30" value="Realizar {0} pedidos sem esperar todos os dias"/>
+  <key id="vipCardTitle6" value="Desejos se tornam realidade"/>
+  <key id="vipCardTitle7" value="Reduz {0} minutos"/>
+  <key id="vipCardTitle8" value="Gastar {0} Joias para ganhar um {1}-dia VIP?"/>
+  <key id="vipCardTitle10" value="Parabéns por tornar-se um membro VIP. Aproveite seus privilégios de{0} dias!"/>
+  <key id="levelInfo_wishWell" value="Trevi satisfazer você deseja ~"/>
+  <key id="levelInfo_vip" value="Mais exclusivo VIP privilégios e desfrutar! ~"/>
+  <key id="smallAniMateTip" value="Eu era menor de idade, Oh ~"/>
+  <key id="careAnotherTip" value="Você precisa acariciar o outro adulto {0} ~"/>
+  <key id="carComeFrom" value="De"/>
+  <key id="carNeighbor" value="Vizinhos"/>
+  <key id="carBank" value="Banco"/>
+  <key id="carCircus" value="Circo"/>
+  <key id="carSchool" value="Escola"/>
+  <key id="mateActivityIntro" value="Evento de temporada de reprodução de animais está em andamento, o consumo de HP ao acariciar animais reduz pela metade"/>
+  <key id="mateRandInfo" value="Ranking Global de Reproduzir Animais&#10;"/>
+  <key id="mateIntroInfo" value="Esta é a Temporada de Reprodução de Animais novamente. Acariciar seus animais durante este período, o consumo de HP será reduzido pela metade! Estamos realizando um Concurso de Criação de Animais Global. Por favor, não deixe de participar!"/>
+  <key id="mateBoardTitle" value="Temporada de Reprodução de Animais"/>
+  <key id="matePage" value="Encontre a outra metade para seu animal, eles irão reproduzir mais jovens animais!"/>
+  <key id="mateRewardInfo" value="Favor receber as recompensas em 48 horas após o evento!"/>
+  <key id="mateRewardInfo1" value="Faça login no jogo novamente para atualizar a lista de ranking!"/>
+  <key id="carSchool" value="Escola"/>
+  <key id="allFriends" value="Todos os Amigos"/>
+  <key id="mutualConcern" value="interesse mútuo"/>
+  <key id="myAttention" value="Fãs"/>
+  <key id="givemsg" value="Deixe uma mensagem"/>
+  <key id="comingsoon" value="Esse recurso não está ainda aberto, portanto, fique atento!"/>
+  <key id="mailbox_GoToFriendHome" value="Visitar"/>
+  <key id="mailboxMsg_thief" value="Fazenda {0} roubou!"/>
+  <key id="mailboxMsg_sendGift" value="{0} para ajudar a escolher!"/>
+  <key id="mailboxMsg_thanksLetter" value="{0} enviou uma nota de agradecimento para você ~"/>
+  <key id="mailboxMsg_breed" value="{0} animais acasalamento os teus amigos da fazenda ~"/>
+  <key id="friendcare" value="{0}Torne-se seus fãs~"/>
+  <key id="headImgSrc" value="Upload Photos"/>
+  <key id="takePhotoTip" value="fotografia"/>
+  <key id="choosePhotoTip" value="Álbum de fotos de celular"/>
+  <key id="delete" value="Excluir"/>
+  <key id="setAsHeadImg" value="Definir como avatar"/>
+  <key id="Hive" value="Colmeia"/>
+  <key id="Hive_desc" value="Produz mel"/>
+  <key id="StapleMaker" value="Processador de comida do Estábulo"/>
+  <key id="StapleMaker_desc" value="Produz comida do Estábulo"/>
+  <key id="SweetMaker" value="Processador de Sobremesa"/>
+  <key id="SweetMaker_desc" value="Produz Sobremesa"/>
+  <key id="Honey_Lavender" value="Mel Lavanda"/>
+  <key id="Honey_Rose" value="Mel de Rosa"/>
+  <key id="Honey_Mix" value="Mel Lavanda com Rosa"/>
+  <key id="Paste" value="Pasta"/>
+  <key id="Fiber_Bread" value="Pão Integral"/>
+  <key id="Scones_Apple" value="Bolinho de Maça"/>
+  <key id="Pie_Mix" value="Torta de Abóbora de Mel com Rosa"/>
+  <key id="Cake_Lowfat" value="Bolo de Fruta diet"/>
+  <key id="Biscuit_RoseMilk" value="Cookie de Leite de Rosa"/>
+  <key id="Biscuit_Chocolate" value="Cookie de Chocolate"/>
+  <key id="IceCream_Honey" value="Sorvete de Mel com Lavanda"/>
+  <key id="Jelly_Raspberry" value="Geleia de Framboesa"/>
+  <key id="Cupcakes_Fruitmilk" value="Cupcake de Leite com Fruta"/>
+  <key id="Yogurt_Raspberry" value="Yogurt de Framboesa"/>
+  <key id="Sugar_Switzerland" value="Doce de Leite Suíço com Abacaxi"/>
+  <key id="Cake_Rainbow" value="Torta Arco-íris"/>
+  <key id="Quiche_Carrot" value="Delicioso Quiche de Cenoura"/>
+  <key id="Tart_Grapes" value="Pastel de Belém"/>
+  <key id="friendcare" value="{0} tornou-se um fã"/>
+  <key id="nearby" value="Nas redondezas"/>
+  <key id="comingsoon" value="Este recurso não está ativado, fique ligado!"/>
+  <key id="headImgSrc" value="Upload da Foto do Perfil"/>
+  <key id="takePhotoTip" value="Câmera"/>
+  <key id="choosePhotoTip" value="Álbum"/>
+  <key id="delete" value="Deletar"/>
+  <key id="setAsHeadImg" value="Definir como foto do perfil"/>
+  <key id="infoTitle" value="Informação Pessoal"/>
+  <key id="cancelfollow" value="Não seguir"/>
+  <key id="pintutitle1" value="Proficiência"/>
+  <key id="pintutitle2" value="Informação do Animal"/>
+  <key id="pintutitle3" value="Nome"/>
+  <key id="pintutitle4" value="Raridade"/>
+  <key id="pintutitle5" value="Rank-Estrela"/>
+  <key id="pintubook1" value="Certeza em gastar {0} Joias para ativar esta seção?"/>
+  <key id="pintubook2" value="Você tem certeza que quer gastar {0} Joias para obter animal: {1}?"/>
+  <key id="pintubook3" value="Toque , gaste Moedas de Ouro para mover"/>
+  <key id="pintuinfo1" value="Toque , gastar Joias para ativar"/>
+  <key id="allFriends" value="Todos Amigos"/>
+  <key id="mutualConcern" value="Seguindo mutualmente"/>
+  <key id="myAttention" value="Fãs"/>
+  <key id="farm_info" value="Visão Geral"/>
+  <key id="allFriends" value="Todos Amigos"/>
+  <key id="mutualConcern" value="Seguindo mutualmente"/>
+  <key id="GemsConfirm1" value="Você tem certeza em gastar {0} Joias?"/>
+  <key id="GemsConfirm2" value="Dicas"/>
+  <key id="Animal_house_tip" value="Oi ~ queridos amigos, olha! Aqui é mais interessante do que nunca"/>
+  <key id="Animal_house_tip1" value="1. que este animal é um ilustrações do livro grosso;"/>
+  <key id="Animal_house_tip2" value="2. obter novos animais terão automaticamente o troféu correspondente, com espécies mais troféus será mais bonitas;"/>
+  <key id="Animal_house_tip3" value="3. usado para acasalamento de animais possível, terá mais sucesso;"/>
+  <key id="Animal_house_tip4" value="4. os animais irá tornar-se suja, lembre-se de lavar o seu animal de estimação, clique em lagoa grande, banho animal; Note: não podem ser acasalados animais sujos;"/>
+  <key id="Animal_house_tip5" value="5. Selecione um animal colocado no jardim do amor, e ele pode ser usado por seus amigos e para que você possa ganhar experiência e charme; alguns pequenos animais próprios em um jardim de amor! Animais têm sido usados 5 vezes no jardim irá tornar-se suja, lembre-se de mudá-lo, tomar um banho;"/>
+  <key id="Animal_house_tip6" value="6. clique sobre esse belo portão pode ligá-lo ligado ou desligado, aberto, que os animais se esgotarão em si próprio;"/>
+  <key id="Animal_house_tip7" value="7. entrada parque animal ali é uma &quot;coleção de sinos&quot;, clique em fazê-lo tremer, os animais ouviram a campainha e você saberá que o senhor está chamando-los em casa;"/>
+  <key id="Animal_house_tip8" value="8. construção temporariamente não oferece suporte móvel no parque de animais, por favor, perdoe-me;"/>
+  <key id="Animal_mating_confirm1" value="Outros animais estão sujos, se demora 5 diamantes para seus animais banho e acasalamento."/>
+  <key id="Animal_mating_confirm2" value="Seu animal é sujo, por favor dar um banho nele antes de acasalamento."/>
+  <key id="Animal_mating_button1" value="Foi para sua casa"/>
+  <key id="Animal_mating_name" value="Minha fazenda"/>
+  <key id="Animal_mating_tip1" value="1. os animais após o acasalamento, acariciar valores chutaria."/>
+  <key id="Animal_mating_tip2" value="2. amigos dos animais quando sujo, pode pagar as brocas ajudaram-o tomar banho, ou diga a seu amigo para ducha grátis ao vivo."/>
+  <key id="Animal_mating_tip3" value="3. seus animais quando sujo, por favor, ajudá-lo a banhar-se no acasalamento."/>
+  <key id="Animal_mating_tip4" value="4. e amigos de acasalamento de animais, animais jogam nos amigos por um tempo."/>
+  <key id="Animal_house_buy" value="Gastar {0} Joias, então você pode ter essa bela decoração"/>
+  <key id="Animal_house_animal_tip" value="Eu sou {1} de {0}, duplo clique em mim para ir a minha fazenda e jogar!"/>
+  <key id="Animal_house_swiming" value="Desculpe, apenas 10 animais podem banhar-se juntos ao mesmo tempo"/>
+  <key id="mating_error_tip" value="Não há animais de acasalamento atuais ou animais que não cresceram tomar um banho ou um trampolim."/>
+  <key id="noOneLeaveMsgTip" value="Nenhuma mensagem ainda~"/>
+  <key id="delConfirmTip" value="Você tem certeza que quer deletar essa mensagem?"/>
+  <key id="privateSend" value="Enviar mensagem privada"/>
+  <key id="whisper" value="Sussurrar"/>
+  <key id="pintu001" value="Plenitude"/>
+  <key id="Animal_sell_error" value="Animals can not now sell (bathing, mating, playing trampoline)"/>
+  <key id="resourceNotEnoughIN" value="{0} mais Moedas de Ouro necessárias! Você pode usar joias para trocar por mais recursos."/>
+  <key id="OpenPosition" value="Abrir GPS"/>
+  <key id="ClosePosition" value="Fechar GPS"/>
+  <key id="Seek" value="Buscando..."/>
+  <key id="mailbox_ignore" value="Ignorar"/>
+  <key id="shareSend" value="Compartilhou com sucesso!"/>
+  <key id="pintutext004" value="Custa {0} Ouro toda a vez que você move"/>
+  <key id="cashconfirm3" value="Toque novamente para confirmar"/>
+  <key id="cashconfirm2" value="Duplo toque para confirmar"/>
+  <key id="cashconfirm1" value="Use joias para confirmar"/>
+  <key id="FootballStatue" value="Estátua de Futebol"/>
+  <key id="FootballPigs" value="Futebol de Porco"/>
+  <key id="FootballField" value="Campo de Futebol"/>
+  <key id="World_Cup_Guide_1" value="Sentindo-se negligenciado durante a Copa do Mundo?"/>
+  <key id="World_Cup_Guide_2" value="Você é o juiz agora, expulse todos os jogadores para que eles não possam assistir a Copa do Mundo!"/>
+  <key id="World_Cup_Guide_3" value="A mania de futebol está prestes a começar..."/>
+  <key id="Red_Carded_Title" value="Expulsar"/>
+  <key id="Red_carded_Text" value="As pessoas o ignoram para o jogo de futebol? Então expulse todos os jogadores, aha!"/>
+  <key id="Tick_Out" value="Expulso"/>
+  <key id="World_Cup_Activity_Help_Text1" value="Cartão Vermelho: Utilizado para expulsar os jogadores, você pode ter esta chance quando realizar a colheita"/>
+  <key id="World_Cup_Activity_Help_Text2" value="Jogador: pode receber cartões vermelhos. Você pode obter uma recompensa cada vez que você conseguir expulsar 8 jogadores"/>
+  <key id="World_Cup_Activity_Help_Text3" value="Prêmios: 4 tipos de recompensas para você escolher ^_^"/>
+  <key id="Fuleco" value="Fortuna do Irmão"/>
+  <key id="Week_CharmRank_Title" value="Ranking de Encanto Semanal"/>
+  <key id="CharmRank_Title" value="Ranking de Encanto Total"/>
+  <key id="Week_Charm" value="Encanto Semanal"/>
+  <key id="Last_WeekChampion_Reward_Text" value="Recompensas para o Campeão {0} da semana passada: {1}!"/>
+  <key id="Balance_Time" value="As contas serão equilibradas em {0} dias"/>
+  <key id="World_Cup" value="2014FIFA WORLD CUP"/>
+  <key id="con_gift0" value="Enviar presentes"/>
+  <key id="con_gift1" value="Selecionar presente"/>
+  <key id="con_gift2" value="Boutique"/>
+  <key id="con_gift3" value="Enviar este presente para obter {0}"/>
+  <key id="con_gift4" value="{0} para você, espero que goste ^^"/>
+  <key id="con_gift5" value="Enviado com sucesso!"/>
+  <key id="con_gift6" value="O presente foi enviado para a caixa de correio de seu amigo~"/>
+  <key id="con_gift7" value="{0} enviou um presente"/>
+  <key id="SpeBirdNest" value="Ninho Feliz"/>
+  <key id="SpeBirdNest_desc" value="A Família de Pássaros"/>
+  <key id="SpeFireWorks" value="Fogos de Artifício românticos"/>
+  <key id="SpeFireWorks_desc" value="Decorar o Céu"/>
+  <key id="infotip1" value="Encanto Atual {0}"/>
+  <key id="infotip2" value="Ajude seus amigos e acasale os animais para aumentar o Encanto"/>
+  <key id="infotip3" value="Nível de EXP: {0}"/>
+  <key id="infotip4" value="Necessário {0} para aprimorar o próximo nível"/>
+  <key id="infotip5" value="Construir novos edifícios e completar ordens para aumentar EXP"/>
+  <key id="reward_hint" value="TOP100 no Ranking Global Semanal obtém:"/>
+  <key id="reward_rank" value="Nº.{0}: &#10;"/>
+  <key id="unNeartip" value="Não há pessoas ao redor"/>
+  <key id="unlikeTip" value="Você não segue a ele/ela"/>
+  <key id="cannotSendNullContext" value="Mensagem não pode ficar em branco"/>
+  <key id="genderchoose" value="A seleção de sexo"/>
+  <key id="wsNotConstructed" value="{0} não terminou"/>
+  <key id="wsNeedConstruct" value="Favor construir {0} primeiro"/>
+  <key id="wsNotUnlocked" value="{0} ainda está travado"/>
+  <key id="exceedTip" value="As palavras inseridas não podem exceder {0} caracteres"/>
+  <key id="get_pre_reward" value="Você deve obter a recompensa anterior"/>
+  <key id="YellowPig_info" value="Redondo, corpo amarelo e bochechas rosas"/>
+  <key id="BlackPig_info" value="Pele negra, sobrancelhas grossas, delicados brincos - esse cara tem estilo único."/>
+  <key id="MixPig_info" value="Sua arma s?o os dentes, a coroa simboliza seu status. Muitas vezes, ele maliciosamente joga fora."/>
+  <key id="ModernPig_info" value="Ele é conhecido por seu cabelo encaracolado. Basta olhar! é t?o longo que cobre seus olhos!"/>
+  <key id="GentlemanPig_info" value="&quot;Eu sou um soldado!&quot; Mas mesmo um chapéu militar e um colete à prova de balas n?o conseguem esconder sua fofura.~~"/>
+  <key id="HuaPig_info" value="Um rosto t?o bonito e muito! Este bonitinho está sempre à procura de uma decora??o única."/>
+  <key id="WanDouPig_info" value="Estranho! Esse cara verde vestindo chapéu de trabalhador tem uma express?o t?o boba!"/>
+  <key id="AnglePig_info" value="Ela é uma garota adorável com pequenas asas que a permite voar!"/>
+  <key id="SuperPig_info" value="Vestida com uma capa de Super-Homem, ele é o campe?o da justi?a e defensor da paz mundial."/>
+  <key id="BalletPig_info" value="Eu n?o posso acreditar que dan?a ballet! Sua saia atada é t?o bonita, e ela usa uma tiara de princesinha."/>
+  <key id="FootballPigs_info" value="Este jogador de cabelos encaracolados e bonito tem grande técnica e sabe como fazer malabarismos com bolas!"/>
+  <key id="WhiteRabbit_info" value="Um pequeno Coelho Branco com orelhas felpudas. Seus olhos vermelhos s?o t?o doces!"/>
+  <key id="GrayRabbit_info" value="Quem disse que Cinderela n?o é bonita? Olhe para o nosso belo coelho Cinderela!"/>
+  <key id="AngoraRabbit_info" value="Seus olhos est?o completamente escondidos atrás de cabelos longos."/>
+  <key id="BlackRabbit_info" value="Mas que belo corpo, é como uma pérola preciosa."/>
+  <key id="PandaRabbit_info" value="Parece um panda, com essa pele especial. Seus olhos s?o t?o brilhantes!"/>
+  <key id="ChuiErRabbit_info" value="Orelhas caídas grandes e cauda torcida curta s?o indescritivelmente bonitas!"/>
+  <key id="BaGeRabbit_info" value="Roger Rabbit e Pernalonga devem ser relacionado - eles parecem t?o iguais!"/>
+  <key id="MiniRabbit_info" value="Esse cara bonito e impertinente está vestindo algumas roupas inusitadas! Olha, suas orelhas est?o amarradas!"/>
+  <key id="TigerRabbit_info" value="é que um tigre ou um coelho? Esse cara bonito está simplesmente vestindo uma pele de tigre."/>
+  <key id="BloodBMW_info" value="O cavalo vigoroso com uma mancha branca em sua cabe?a é um rápido corredor."/>
+  <key id="HipHopHorse_info" value="Você gosta de rock ou hip-hop? Este cavalo certamente gosta! Nunca sai sem fones de ouvido!"/>
+  <key id="GypsysHorse_info" value="Corpo rosa e de longa juba que parece gracioso e bonito."/>
+  <key id="Hanoverian_info" value="Robusto, criatura marrom escura."/>
+  <key id="SnowHorse_info" value="Com pétalas brancas decorando seu corpo, ela se parece com uma fada na neve."/>
+  <key id="Shadowfax_info" value="Listras preta e branca? Esta deve ser uma zebra!"/>
+  <key id="Stallion_info" value="Esse cara branco puro deve ser o próprio príncipe encantado!"/>
+  <key id="RainbowHorse_info" value="Corpo azul, tão fantástico, a juba e a cauda são como arco-íris, bem bonito."/>
+  <key id="Whitealpaca_info" value="Este corpo branco, garoto de olhar bobo realmente gosta de mastigar grama ..."/>
+  <key id="Brownalpaca_info" value="Olhos grandes, bochechas vermelhas, cauda como um pirulito... e um nariz de cenoura!"/>
+  <key id="Blackalpaca_info" value="Este é t?o romantico! Corte de cabelo bonito e uma rosa em sua boca!"/>
+  <key id="Modernalpaca_info" value="Distintamente colorido, pessoa de tipo especial que fuma pipe e usa chapéu."/>
+  <key id="Gentlemanalpaca_info" value="Você já viu o cachecol arco-íris? Alpaca tem uma, assim como meias de arco-íris e cauda!"/>
+  <key id="Colorfulalpaca_info" value="O algod?o doce colorido é muito tentador, com um par de pequenas asas em suas costas e uma auréola sobre a cabe?a."/>
+  <key id="Mickeyalpaca_info" value="Se você gosta da Disney, você deve gostar de Mickey Mouse também! Suas orelhas grandes e um nariz redondo parece t?o travesso!"/>
+  <key id="Barbiealpaca_info" value="Princesa Barbie bonita está vestindo uma coroa. Seus grandes olhos brilhantes s?o t?o lindos, assim como o rabo florido."/>
+  <key id="Clownalpaca_info" value="Chapéu do palha?o charmoso, nariz vermelho e roupas bonitas certamente ir?o animá-lo!"/>
+  <key id="Beach_chair" value="Cadeira de Praia"/>
+  <key id="The_water_slides" value="Tobog? d'água"/>
+  <key id="Building_the_manor" value="Construir uma Vila"/>
+  <key id="Building_the_manor_tip" value="Você quer gastar {0} Joias para construir esta decora??o?&#10;"/>
+  <key id="The_statue_info1" value="Obter 4 tipos para destravar a Estátua"/>
+  <key id="The_statue_info2" value="Obter 8 tipos para destravar a Estátua"/>
+  <key id="Barbiealpaca" value="Alpaca Barbie"/>
+  <key id="Rockalpaca" value="Alpaca Elvis"/>
+  <key id="Clownalpaca" value="Alpaca Palhaço"/>
+  <key id="helpTip" value="Seus serviços de localização estão desabilitados: Certifique-se de ativar os serviços de localização em seu telefone celular em [Definições] -&gt; [Pessoal] -&gt; [Serviço de Localização], e permitir que &quot;Happy Farm&quot; use os serviços de localização."/>
+  <key id="MagicScarecrowW" value="Espantalho Mágica (Masculino)"/>
+  <key id="MagicScarecrowM" value="Espantalho Mágica (Feminino)"/>
+  <key id="DealsSend" value="Super Desconto"/>
+  <key id="DealsSendTest" value="Compre o pacote de super presenta para obter Alpaca Sonhadora"/>
+  <key id="DealsSendTips" value="Após comprar, não se esqueça de reivindicar sua Alpaca Sonhadora!"/>
+  <key id="had_send_msg" value="Foi enviado para o quadro de mensagens dele"/>
+  <key id="last_week" value="Última semana"/>
+  <key id="current_week" value="Esta semana"/>
+  <key id="newAddFriendSuccessMsg" value="Você e seus amigos se tornaram Amigos agora."/>
+  <key id="newAddCareSuccessMsg" value="Você se tornou seu/sua fã."/>
+  <key id="newFullFriendListMsg" value="A sua lista de amigos está cheia. (o limite máximo é 50)"/>
+  <key id="boy" value="Garoto"/>
+  <key id="girl" value="Garota"/>
+  <key id="allPeople" value="Tudo"/>
+  <key id="football_popcorn" value="Pipoca"/>
+  <key id="brazil_beer" value="Cerveja Brasileira"/>
+  <key id="football_fan_head" value="Chapéu de bola"/>
+  <key id="football_jersey" value="Uniforme de Futebol"/>
+  <key id="brazil_barbecue" value="Churrasco"/>
+  <key id="rio_fort_glory" value="Sandubola"/>
+  <key id="hot_brazil_drink" value="Caipirinha"/>
+  <key id="worldCup_cake" value="Torta Copa do Mundo"/>
+  <key id="football_ball" value="Balão de Futebol"/>
+  <key id="football_rail" value="Caminho de Futebol"/>
+  <key id="color_football_lamp" value="Abajur Futebol"/>
+  <key id="hot_brazil_flag" value="Bandeira"/>
+  <key id="football_flower" value="Flor de Bola"/>
+  <key id="from_worldCup" value="Da Copa do Mundo"/>
+  <key id="fooball_baby_tip" value="O que é mais importante? Não a Copa do Mundo, mas comer e se divertir!"/>
+  <key id="football_transfer" value="Bola divertida, rodar!"/>
+  <key id="worldCup_2_hint" value="Complete os Pedidos de Copa do Mundo para obter Bola divertida, que pode ser trocada por itens maravilhosos~"/>
+  <key id="go_to_order" value="Conferir"/>
+  <key id="server_error2" value="A conexão expirou. Por favor, tente mais uma vez."/>
+  <key id="server_error3" value="Estamos tentando, mas parece que sua rede está mal."/>
+  <key id="workshopStar_0" value="Você pode pedir {0} amigos às engrenagens diário."/>
+  <key id="workshopStar_1" value="Você pode dar as engrenagens para {0} amigos diário."/>
+  <key id="workshopStar_2" value="5% de chance de dobrar a produção de uma peça"/>
+  <key id="workshopStar_3" value="Parabéns, máquina de atualizar sucesso!"/>
+  <key id="workshopStar_4" value="Enviar Up vezes {0} solicitações diárias!"/>
+  <key id="gear" value="Engrenagem"/>
+  <key id="pintu004" value="Jogar de novo."/>
+  <key id="pintu005" value="Fique atento."/>
+  <key id="pintu006" value="Terminou o quebra-cabeça com sucesso e ganhou {0}, tem certeza de usar {1} diamante e reinicia-lo？"/>
+  <key id="Flag_br" value="Bandeira Brasileira."/>
+  <key id="Flag_mx" value="Bandeira Mexicana."/>
+  <key id="Flag_cl" value="Bandeira Chilena."/>
+  <key id="Flag_nl" value="Bandeira Holandesa."/>
+  <key id="Flag_co" value="Bandeira Colombiana."/>
+  <key id="Flag_gr" value="Bandeira Grega."/>
+  <key id="Flag_uy" value="Bandeira de Uruguai."/>
+  <key id="Flag_cr" value="Bandeira Costa Rica."/>
+  <key id="Flag_fr" value="Bandeira Francesa."/>
+  <key id="Flag_ch" value="Bandeira Suíça."/>
+  <key id="Flag_ng" value="Bandeira Nigéria."/>
+  <key id="Flag_ar" value="Bandeira Argentina."/>
+  <key id="Flag_de" value="Bandeira alemã."/>
+  <key id="Flag_dz" value="Bandeira de Argélia."/>
+  <key id="Flag_be" value="Bandeira Bélgica."/>
+  <key id="Flag_en" value="Bandeira Americana."/>
+  <key id="news_flag" value="Suporte seu time favorito!"/>
+  <key id="workshopGearInfo" value="Olá, nós atualizamos o modo de elevar-estrela das máquinas. Agora você pode elevar estrela com Engrenagem! Você pode pedir Engrenagens a amigos. Enviar Engrenagens é grátis."/>
+  <key id="Rockalpaca_info" value="O Elvis é seu ídolo e rock é sua alma, dançando ao ritmo é tudo que ele deseja para viver!"/>
+  <key id="Farmeralpaca_info" value="Vestindo um chapéu de palha e bigode, não é o mais diligente entre a família da Alpaca?"/>
+  <key id="limittip" value="Cada animal possui apenas {0} a venda todos os dias, durando por {1} dias. Seja rápido!"/>
+  <key id="limittip1" value="Fazendeiros são os mais bonitos do mundo&quot;"/>
+  <key id="limittip2" value="Vamos nos divertir com a música!"/>
+  <key id="limitSoldOutIn" value="Esgotado"/>
+  <key id="diaoyuinfo1" value="Fishing will be available very soon, stay tuned!"/>
+  <key id="Decoration_Interaction_tip" value="Dica: esta é uma instalação para animais"/>
+  <key id="Corsair" value="Navio Pirata"/>
+  <key id="Sandpile" value="Castelo de Areia"/>
+  <key id="Shakes" value="Gangorra de Mola"/>
+  <key id="Farmeralpaca" value="Alpaca Fazendeira"/>
+  <key id="Colorfulalpaca" value="Alpaca Sonhadora"/>
+  <key id="sunLimitTip" value="The sun value limit is 100."/>
+  <key id="diaoyu1" value="Ótimo, você obtém {0}!"/>
+  <key id="diaoyu2" value="Quanta sorte! você obtém uma chance de comprar raro {0}, não perca!"/>
+  <key id="diaoyu3" value="Pescando"/>
+  <key id="diaoyu4" value="Parabéns"/>
+  <key id="diaoyu5" value="Vara de Pesca"/>
+  <key id="diaoyu_fish1" value="Garoupa"/>
+  <key id="diaoyu_fish2" value="Peixe-balão"/>
+  <key id="diaoyu_fish3" value="Peixe-mantega"/>
+  <key id="diaoyu_fish4" value="Peixe-banana"/>
+  <key id="diaoyu_fish5" value="Garoupa Cinctus"/>
+  <key id="diaoyu_fish6" value="Bagre"/>
+  <key id="diaoyuinfo1" value="Pesca estará disponível em breve, fique_ligado!"/>
+  <key id="Fish_library" value="Armazém de Peixe"/>
+  <key id="Red_lure" value="Isca Vermelha"/>
+  <key id="Green_lure" value="Isca Verde"/>
+  <key id="Blue_lure" value="Isca Azul"/>
+  <key id="Yellow_lure" value="Isca Amarela"/>
+  <key id="Purple_lure" value="Isca Roxa"/>
+  <key id="Bait_machine" value="Processador de Isca"/>
+  <key id="Pearl" value="Pérola"/>
+  <key id="BarbedWire" value="Arame Farpado"/>
+  <key id="Float" value="Bóia"/>
+  <key id="Rope" value="Corda"/>
+  <key id="Fisheries1" value="Águas Rasas"/>
+  <key id="Fisheries2" value="Zona Reeds"/>
+  <key id="Fisheries3" value="Águas profundas"/>
+  <key id="Fisheries4" value="Tanque de Lótus"/>
+  <key id="Fisheriesinfo1" value="Destravar Tanque de Pesca"/>
+  <key id="Fisheriesinfo2" value="Peixes charmosos recém-chegados estão a sua espera no tanque."/>
+  <key id="diaoyunpcinfo1" value="Como pescar?"/>
+  <key id="diaoyu6" value="{0} é necessário para este pedido. Você pode comprá-lo com algumas jóias."/>
+  <key id="diaoyuinfo3" value="Processador de Isca foi construído! Agora faça uma Isca Vermelha"/>
+  <key id="diaoyuinfo4" value="Ótimo! Você tem um Garoupa e pode completar um pedido de caminhão!"/>
+  <key id="diaoyuinfo5" value="Você precisa de iscas para pescar. Agora construa uma Processador de Isca"/>
+  <key id="diaoyuinfo2" value="Parabéns! Você tem Garoupa. Agora você precisa de um Peixe de Cor para completar uma nova ordem, vá pescar agora!"/>
+  <key id="rechagrgeNewInfo" value="Recarregue $4.99 para obter 110 joias!"/>
+  <key id="rechargeNewTitle" value="Desconto de recarga"/>
+  <key id="diaoyuifish_tip" value="Pescaria no tanque"/>
+  <key id="diaoyuifish_tip1" value="Usado para atualizar o seu {0}"/>
+  <key id="Pearl_tip" value="Usado para fazer {0}"/>
+  <key id="levelInfo_fishpond" value="Existem alguns peixes preciosos. Vá pegá-los e complete pedidos para obter pérolas"/>
+  <key id="levelInfo_fishpond1" value="Os peixes devem ser mantidos na peixaria."/>
+  <key id="levelInfo_fishpond2" value="Abundância de peixes no Álbum para sua coleção."/>
+  <key id="levelInfo_fishpond280001" value="Resgatar para a isca aqui"/>
+  <key id="diaoyu_fish3" value="Peixe-Safira"/>
+  <key id="diaoyu_fish5" value="Peixe de Cor"/>
+  <key id="diaoyu_fish6" value="Peixe Verde Gigante"/>
+  <key id="windguideinfo" value="A atividade de enviar joias a amigos terminará em {0} dias, mas você pode enviar presentes uns aos outros em vez disso!"/>
+  <key id="winnowertips" value="Não foi possível enviar presente graças a versão desatualizada do amigo. Avise-o para baixar a última versão~"/>
+  <key id="windguide" value="Parabéns! Você tem um novo edifício - Moinho de Vento! Você pode coletar brindes aqui todos os dias! Decore sua fazenda com eles!"/>
+  <key id="repaircont2" value="Algo está errado com o moinho de vento, por favor conectar-se no Facebook para consertá-lo! Ao aprimorar o moinho de vento, você pode obter mais brindes todos os dias!"/>
+  <key id="diano" value="Presentes não coletados hoje: "/>
+  <key id="giftedinfo" value="Presentes coletados hoje: {0}"/>
+  <key id="giftdetail" value="Os presentes de hoje vem de:"/>
+  <key id="inviteinfo" value="Hey! Eu estou jogando um jogo incrível - Fazenda Feliz! Vem brincar comigo! Podemos enviar brindes entre nós!"/>
+  <key id="UpInfo" value="Moinho de Vento Nv. {0} pode conceder-lhe não mais que {1} presentes todos os dias!"/>
+  <key id="UpInfo2" value="Aprimore o moinho de vento para obter até {0} presentes todos os dias!"/>
+  <key id="FreeInfo" value="Nota: A atividade de envio de joias aos amigos acabou, mas você pode enviar Engrenagens uns aos outros em vez disso! \n Mais presentes maravilhosos estão a caminho!"/>
+  <key id="winnowerInfo2" value="Presentes enviados para você {0} dias atrás expirou"/>
+  <key id="winnowerInfo3" value="acabou de enviá-lo um presente. Você pode também enviar presentes em troca~"/>
+  <key id="levelInfo_winnower" value="Envie presentes aos seus amigos através do Moinho de Vento~~"/>
+  <key id="Guard_Content" value="Alimente-me, eu posso proteger sua fazenda e ninguém vai roubar de você!"/>
+  <key id="Guard_Hint" value="Agite o seu dispositivo, vou começar a procurar os Baús do Tesouro~"/>
+  <key id="No_Steal_Hint" value="Au au~Não é educado tirar as coisas quando o dono não está em casa!"/>
+  <key id="News_Guard_Hint" value="Akita apresenta-lhe a nova função surpreendente!"/>
+  <key id="Guarding_State" value="Eu ainda estou no dever de guarda. Eu vou descansar quando o turno mudar!"/>
+  <key id="mateHouse_Name" value="Árvore do Amor"/>
+  <key id="mateHouse_Choose" value="Selecione um animal"/>
+  <key id="mateHouse_dragAnimal" value="Arraste o animal para Árvore do Amor para acasalar"/>
+  <key id="mateHouse_Gain" value="Obter"/>
+  <key id="mateHouse_domate" value="Acasalamento"/>
+  <key id="mateHouse_dospeedup" value="Resposta em breve"/>
+  <key id="mateHouse_speeduptip" value="Que tipo de {0} filhote irá produzir seu {0}?"/>
+  <key id="mateHouse_nothanks" value="Abandonar"/>
+  <key id="mateHouse_productCount" value="Produção"/>
+  <key id="mateHouse_one" value="Único"/>
+  <key id="mateHouse_two" value="Gêmeos"/>
+  <key id="mateHouse_petratehigh" value="Muito provável"/>
+  <key id="mateHouse_petratemiddle" value="Provável"/>
+  <key id="mateHouse_petratelow" value="Não provável"/>
+  <key id="mateHouse_petaddrate" value="Aumentar"/>
+  <key id="animaltype_pig" value="Porco"/>
+  <key id="animaltype_rabbit" value="Coelho"/>
+  <key id="animaltype_horse" value="Cavalo"/>
+  <key id="animaltype_alpaca" value="Alpaca"/>
+  <key id="animaltype_chick" value="Frango"/>
+  <key id="holystone" value="Cupid's heart"/>
+  <key id="holystone_tip" value="The treasure box can get"/>
+  <key id="petAddTopError" value="The probability is very high."/>
+  <key id="Data_Loading_Desc" value="Data synchronization, Please Wait ..."/>
+  <key id="pintuinfo2" value="Quando chega 50% o completamento você poderia ver os nomes de animais "/>
+  <key id="pintuinfo3" value="Clique na Mover, um passo precisa de 45 minutos para restaurar"/>
+  <key id="pintutips1" value="Você tem certeza que vai gastar {0} diamante para mover um passo？ "/>
+  <key id="pintubtn" value="Ganhar direto "/>
+  <key id="pintuname" value="Nome：？50% visível "/>
+  <key id="pintuinfo4" value="Ao chega 100% o proficiência pode abrir a parte cinza gratuita "/>
+  <key id="pintuwalk" value="Etapas removíveis: "/>
+  <key id="gemsmachine" value="Banco vai comprar produtos com joias"/>
+  <key id="buyPet_action" value="Trocar {0} gatos ou cachorros com cupom "/>
+  <key id="pintu002" value="Resgate o porco bobo"/>
+  <key id="pintutips3" value="Resgate o porco bobo e te daria animais últimos!  "/>
+  <key id="newbox_9" value="Caixa Mágica"/>
+  <key id="newbox_10" value="Derrote o macaco e ganhe presentes super! Seja o cara mais sortudo!"/>
+  <key id="marketAdd" value="Anúncio"/>
+  <key id="newCircusBox" value="Peito Animais"/>
+  <key id="gotoLb" value="Confira"/>
+  <key id="Exchange1" value="Medalhas de câmbio"/>
+  <key id="newbox_0" value="Adivinha o que está nas caixas? Vamos dar uma aposta! Você pode encontrar uma grande surpresa na última caixa! Se você me vencer, o prêmio vai ser seu! Venha experimentar ~  "/>
+  <key id="newbox_1" value="Hmm, companheiros corajosos! Agora ouçam as regras: 1. Se você encontrar algo bom, poderá mantê-lo. 2. Mas se você encontrar um de nossos membros de macaco, tudo que você encontrou será minha!  "/>
+  <key id="newbox_2" value="Ops! Má sorte! Não fique triste! Yee-haw! "/>
+  <key id="newbox_3" value="Ótimo! Você obter os seguintes itens:  "/>
+  <key id="newbox_4" value="Abrir Agora&#10; "/>
+  <key id="newbox_5" value="Abrir Tudo&#10;"/>
+  <key id="newbox_6" value="Levar prêmios atuais&#10;"/>
+  <key id="newbox_8" value="Manter 1 prêmio aleatório&#10;"/>
+  <key id="babyAni" value="Bebê"/>
+  <key id="baby_intro" value="Precisa de alimento e cuidados"/>
+  <key id="canmate_title" value="Ele cresceu!"/>
+  <key id="canmate_intro_" value="Acasalando, você pode obter novos animais!"/>
+  <key id="adultAni" value="Maduro"/>
+  <key id="adult_intro" value="Acasalável"/>
+  <key id="seniorAni" value="Avançado"/>
+  <key id="senior_intro" value="Disponível"/>
+  <key id="canExchange_title" value="Seu cuidado faz um animal ser avançado"/>
+  <key id="canExchange_intro" value="Dizem que o velho companheiro de Circus está disposto a aceitar animais avançados e conceder alguns raros. Vá e dê uma olhada!"/>
+  <key id="seniorAniTip" value="Avançado {0}&#10;"/>
+  <key id="toSeniorTip" value="Alimentar {0} vezes para aprimorar"/>
+  <key id="noSeniorTip" value="Você não tem nenhum animal avançado~"/>
+  <key id="aniHouseFullTip" value="Cabana do animal atingiu capacidade máxima. Por favor, aprimore antes de liberar os animais!"/>
+  <key id="seniorHouseFullTip" value="Armazém atingiu capacidade máxima. Por favor, aprimore antes de depositar animais!"/>
+  <key id="seniorHouse" value="Armazém "/>
+  <key id="deposit" value="Depósito"/>
+  <key id="myEx" value="Minha Troca"/>
+  <key id="getExCoin" value="Obter Troca de Moeda"/>
+  <key id="mySeniorAni" value="Meu animal avançado"/>
+  <key id="mySeniorAni_des" value="Vender animais avançados garante Troca de Moedas."/>
+  <key id="exNewAni" value="Trocar"/>
+  <key id="exNewAni_des" value="Troca de Moedas pode trocar por animais avançados!"/>
+  <key id="noThisSeniorAni" value="Você não tem animal avançado!"/>
+  <key id="getInstant" value="Obter agora"/>
+  <key id="exAniConfirmTip" value="É necessário gastar moedas para trocar este animal, deseja confirmar a troca?"/>
+  <key id="aniSellConfirmTip" value="Este animal é bem raro, deseja confirmar sua venda?"/>
+  <key id="cannotBuyTip" value="O animal não permite compras directas!"/>
+  <key id="ScoutPig" value="Porco Escoteiro"/>
+  <key id="ScoutPig_info" value="Saudáveis porquinhos amantes de aventuras no campo e esportes aquáticos."/>
+  <key id="NativePig_info" value="Seja dono dos porquinhos mágicos com altos sentidos de visão e olfato."/>
+  <key id="LionsPig" value="Porco Leão"/>
+  <key id="LionsPig_info" value="Supere vida, morte, amor e dever nos diversos teste do rei da coragem."/>
+  <key id="PunkPig" value="Porco Punk"/>
+  <key id="PunkPig_info" value="Debaixo de uma aparência rebelde há um coração puro."/>
+  <key id="RaccoonsPig" value="Porco Guaxinim"/>
+  <key id="RaccoonsPig_info" value="Um porquinho com lindo couro que ama muito limpeza."/>
+  <key id="ZombiePig" value="Porco Zumbi"/>
+  <key id="ZombiePig_info" value="Um porquinho antigo e misterioso vindo da China."/>
+  <key id="CowsPig" value="Porco Vaca"/>
+  <key id="CowsPig_info" value="Ele não pode dar leite, mas traz para as pessoas mais doçura que leite."/>
+  <key id="HalloweenPig" value="Porco Halloween"/>
+  <key id="HalloweenPig_info" value="Por gostar de Halloween, o porquinho dedicado resoleu se vestir e não tirar mais."/>
+  <key id="ExNewAniNew" value="A novíssima função de troca e o Circo estão esperando por você!"/>
+  <key id="openfishtitle" value="Abrir os tanques de peixes"/>
+  <key id="openfishinfo1" value="Recolha os seguintes itens para restaurar a pesca! Vamos pescar juntos!"/>
+  <key id="getfish" value="Ótimo! Ganhou o {1} de {0} quilos!"/>
+  <key id="fishing" value="Continuar"/>
+  <key id="errorfish" value="Que pena. Um {1} de {0} quilos fugiu! Tente outra vez com uma chance de {2}%!"/>
+  <key id="againfish" value="Tente Novamente"/>
+  <key id="errorfish2" value="Infelizmente, este peixe é muito astuto e fugiu ~"/>
+  <key id="fishorder" value="De negociantes de peixe"/>
+  <key id="FishingZone" value="Zona de Pesca:{0}"/>
+  <key id="fishRewarded" value="Receber Recompensas: {0}"/>
+  <key id="HighestRecord" value="O Maior Registro: {0} quilos"/>
+  <key id="WeightChart" value="Top Geral de Peso"/>
+
+  <key id="diaoyuinfo11" value="Vamos fazer algum trabalho de preparação! "/>
+  <key id="openfishfinish" value="A pesca é pronto! Vá pescar agora!"/>
+  <key id="diaoyuinfo7" value="Clique no tanque de pesca para começar a pescar"/>
+  <key id="Boss_lure" value="Isca para Rei de Peixe&#10;"/>
+  <key id="Boss_fish1" value="Rei de peixe de Água Rasa"/>
+  <key id="Boss_fish2" value="Rei de peixe de Reed"/>
+  <key id="Boss_fish3" value="Rei de peixe de Água Profunda"/>
+  <key id="Boss_fish4" value="Rei de peixe de Lotus "/>
+  <key id="lbsfish" value="{0} quilos"/>
+  <key id="achievement32" value="Mestre de Pesca"/>
+  <key id="fish_action" value="Ganhar {0} peixes totais com iscas "/>
+  <key id="achievement33" value="Exterminador de Peixe Grande; "/>
+  <key id="updateFishWeight_action" value="Ganhar peixe de {0} quilos"/>
+  <key id="achievement34" value="Cais de Pescadores"/>
+  <key id="expfish_action" value="Expandir o área de pesca {0} vezes"/>
+  <key id="achievement35" value="O Melhor Pescador "/>
+  <key id="updateFishDay_action" value="Pescar por {0} dias"/>
+  <key id="achievement36" value="Exterminador de Chefe Peixe "/>
+  <key id="updateBossFish_action" value="Ganhar {0} chefe peixes com iscas "/>
+  <key id="sorry" value="Infelizmente!"/>
+  <key id="opennewfish" value="Última área de pesca está para abrir"/>
+  <key id="oldmantips1" value="Quando o flutuador sacode violentamente na água, é hora de puxar a vara de pesca"/>
+  <key id="oldmantips2" value="Quanto mais tarde você puxar a vareta, mais pesado o peixe vai ser!"/>
+  <key id="oldmantips3" value="Chances de pesca são limitadas, não se esqueça de checar~"/>
+  <key id="oldmantips4" value="Quantos Reis Peixes você obteve?"/>
+  <key id="oldmantips5" value="Alguém obteve um peixe de 50 libras!"/>
+  <key id="diaoyu_fishing3" value="Seu porão de peixe está cheio, vá atualizar-lo agora! "/>
+  <key id="aniExTip" value="Animal Avançado\n Uma vez alimentado {0} vezes, animais vão aprimorar para Animais Avançados.\nArmazém\nToque &quot;Depósito&quot; para colocar o animal avançado no armazém.\nAnimais Avançados armazenados não tomarão espaço da Cabana do Animal."/>
+  <key id="NativePig" value="Porco Vermelho"/>
+  <key id="alreadySatisfied" value="Foram cumpridas as condições atuais"/>
+  <key id="NoChart" value="Não listado"/>
+  <key id="fishMachine" value="Máquina para Processamento de Pescados"/>
+  <key id="makeNumKey" value="Produzir {0}"/>
+  <key id="make" value="Produzir"/>
+  <key id="CannedFish" value="Peixe enlatado"/>
+  <key id="Sashimi" value="Carne de peixe"/>
+  <key id="fishMachineNum" value="Máquina para Processamento de Pescados já chega à quantidade máxima de produtos"/>
+  <key id="fishMachineLess" value="Não tem mais peixes para processar, vai pescar mais!"/>
+  <key id="BarbecueFish" value="Peixe assado"/>
+  <key id="FriedFish" value="Filé de Peixe"/>
+  <key id="FishboneFishbone" value="Colar de espinha de peixe"/>
+  <key id="FishSoup" value="Soupa de Peixe"/>
+  <key id="FishPlatter" value="Bandeja de Peixe"/>
+  <key id="FishboneBracelet" value="Bracelete Espinha de Peixe"/>
+  <key id="ChangeFishRodTips5" value="Clique aqui para trocar a vara de pesca!"/>
+  <key id="ChangeFishRodTips6" value="Pode usar {0} pela última vez~"/>
+  <key id="ChangeFishRodTitle" value="Substitua a vara"/>
+  <key id="FishingLine" value="Linha de pesca"/>
+  <key id="Reel" value="Carretel"/>
+  <key id="fish_line_Tips" value="Melhorar a taxa de sucesso de captura de peixe:"/>
+  <key id="fish_rod_Tips" value="Aumentar o peso do peixe capturado:"/>
+  <key id="fish_reel_Tips" value="Melhora o tempo de pesca:"/>
+  <key id="ChangeFishRodTips4" value="Chances de Uso:"/>
+  <key id="FishingLine1" value="Linha trançada"/>
+  <key id="FishingLine2" value="Linha de carbono"/>
+  <key id="FishingLine3" value="Linha sintética"/>
+  <key id="FishingLine4" value="Linha de nylon"/>
+  <key id="FishingLine5" value="Fio de aço"/>
+  <key id="FishingLine6" value="Linha de cerâmica"/>
+  <key id="Reel1" value="Carretel normal"/>
+  <key id="Reel2" value="EVA Carretel Ambiental"/>
+  <key id="Reel3" value="Carretel de lata"/>
+  <key id="Reel4" value="Tambor de Cilindro de Aço"/>
+  <key id="Reel5" value="Tambor de Cilindro de Metal"/>
+  <key id="Reel6" value="Tambor de Cilindro de Liga"/>
+  <key id="FishingRod1" value="Vara de Bambú"/>
+  <key id="FishingRod2" value="Vara de Vidro"/>
+  <key id="FishingRod3" value="Vara de Carbono"/>
+  <key id="FishingRod4" value="Vara de Fibra"/>
+  <key id="FishingRod5" value="Vara de Nano"/>
+  <key id="FishingRod6" value="Vara de Titânio"/>
+  <key id="SaleInfo" value="Os melhores descontos e ofertas! Só tem a última chance para comprar!"/>
+  <key id="TotalConsumerTitle" value="Temporada de Compras"/>
+  <key id="TotalConsumerTime" value="Contagem Regressiva:"/>
+  <key id="TotalConsumerDesc1" value="Gaste um certo número de joias para obter brindes:"/>
+  <key id="TotalConsumerDesc2" value="Prêmio por gastar {0} joias"/>
+  <key id="setting_push" value="Tom Pronto"/>
+  <key id="setting_more" value="Mais"/>
+  <key id="setting_Advanced" value="Avançado"/>
+  <key id="setting_push1" value="Notificaçãoes de fazenda"/>
+  <key id="setting_push1_1" value="Notificaçãoes de colheitas"/>
+  <key id="setting_push1_2" value="Notificaçãoes de animais"/>
+  <key id="setting_push1_3" value="Notificaçãoes de barraca de estrada"/>
+  <key id="setting_push1_4" value="Notificaçãoes de máquinas"/>
+  <key id="setting_push1_5" value="Notificaçãoes de pedido de trem"/>
+  <key id="setting_push1_6" value="Notificaçãoes de eventos"/>
+  <key id="setting_push1_7" value="Notificaçãoes de Tom"/>
+  <key id="setting_push1_8" value="Notificaçãoes de amigos"/>
+  <key id="setting_push1_9" value="Notificaçãoes de circo"/>
+  <key id="setting_push1_10" value="Notificaçãoes de outros"/>
+  <key id="setting_push2" value="Notificaçãoes de Pesca"/>
+  <key id="setting_push2_1" value="Notificaçãoes de pescando"/>
+  <key id="setting_pushdesc2_1" value="Você pode pescar em seu tanque agora!"/>
+  <key id="setting_pushdesc2_2" value="Alguém quebrou o seu recorde! Confira quem fez isso!"/>
+  <key id="Cactus" value="Cacto"/>
+  <key id="Hammocks" value="Rede"/>
+  <key id="Stove" value="Fogão"/>
+  <key id="Clothesline" value="Varal de roupa"/>
+  <key id="StoneRoad" value="Estrada de pedra"/>
+  <key id="CactusJelly" value="Geléia de cacto"/>
+  <key id="CactusWine" value="Álcool de cacto"/>
+  <key id="CactusJuice" value="Caldo de cacto"/>
+  <key id="ChocolateCactus" value="Cacto de chocolate"/>
+  <key id="Rice" value="Arroz"/>
+  <key id="ProcessorMaker" value="Máquina que processa pêlo "/>
+  <key id="TrainInfo" value="Para o bem-estar da maioria dos jogadores, vamos otimizar as regras para levar recompensas de Top Trem recentemente. Os jogadores que ainda não tiveram levado as recompensas atuais precisam de levá-las mais rápidinho. "/>
+  <key id="TrainInfo_1" value="1. Os lugares de recompensas para Top do Mundo são adicionados até os  primeiros 1000."/>
+  <key id="TrainInfo_2" value="2. A recompensa de participação de Top do Mundo é cancelado."/>
+  <key id="TrainInfo_3" value="3. As recompensas específicas são os seguintes:"/>
+  <key id="TrainInfo_4" value="{0} Lugar：{1} diamantes"/>
+  <key id="setting_tipsIOS" value="Se quiser receber os avisos, precisa de ir à Configuração->Central de Notificações e ative Happy Farm"/>
+  <key id="setting_tipsAndroid" value="Desde o Android v2.5.9, se quiser receber os avisos, precisa de ativar esta função：Configuração->Apps-&gt;Happy Farm->Visualização de Notificações"/>
+  <key id="Sunflower" value="Girassol"/>
+  <key id="SunflowerBiscuits" value="Biscoitos de girassol"/>
+  <key id="SunflowerPerfume" value="Perfume girassol"/>
+  <key id="SunflowerOil" value="Óleo de girassol"/>
+  <key id="_forgetinfoLb_Text" value="Parabéns! Você ganhou o prêmio melhor de login contínua!"/>
+  <key id="Fans_title" value="Fã clube"/>
+  <key id="Fans_desc" value="Saiba a última atividade:"/>
+  <key id="Newcomers_title" value="Ajuda-o a crescer"/>
+  <key id="Newcomers_desc" value="Durante o evento, jogadores podem reivindicar prêmios em Nv.{0}, {1} e {2}!"/>
+  <key id="Newcomers_packs" value="Pacote de Presente Nv.{0}"/>
+  <key id="Treasure_title" value="Caça ao Tesouro com Amigos"/>
+  <key id="Treasure_info1" value="{0} está convidando você para caçar tesouro!&#10;"/>
+  <key id="Treasure_btn2" value="Concordo"/>
+  <key id="Treasure_info2" value="{0} está convidando você para caçar tesouro! Você gostaria?"/>
+  <key id="Treasure_desc2" value="Complete o pedido para obter Mapa do Tesouro!"/>
+  <key id="Treasure_btn3" value="Comece a Caçar"/>
+  <key id="Treasure_reconfirmed2" value="Recurso insuficiente para completar o pedido? Gaste Joias para completar de uma vez!"/>
+  <key id="Treasure_reconfirmed3" value="Trocar amigos irá limpar seu cálculo de pedido, continuar?"/>
+  <key id="Treasure_tips1" value="Precisa de {0}"/>
+  <key id="Treasure_details1" value="Complete Pedidos para obter Fragmentos do Mapa do Tesouro"/>
+  <key id="Treasure_details2" value="Complete o Mapa do Tesouro para obter baús do tesouro"/>
+  <key id="Treasure_details3" value="Convide amigos para caçar tesouro"/>
+  <key id="Treasure_details4" value="Convidou com sucesso seus amigos e obteve prêmios extras"/>
+  <key id="Treasure_haveFriends" value="Este amigo encontrou um parceiro de caça ao tesouro! Tente outro~"/>
+  <key id="Treasure_NoFriends" value="Sem amigos disponíveis para escolher. Inicie a jornada por si mesmo e você pode encontrar um amigo no caminho!"/>
+  <key id="WeekPaiHang" value="1, o aumento da Global Rankings semanas classificação de trem.\n2, por semana, um total de ordens de trem ranking mundial integrante do topo do ranking 1000 pode receber recompensas.\n3, durante a semana lista, basta preencher um segundo ordens de trem, você pode receber semanalmente prêmio participação gráfico cinco broca.\n4, semana lista terminando esta semana, e começar a emitir pontos de recompensa esvaziados.\n5, um prêmio e não o tempo de uma semana, que, esta semana, na semana passada emitiu uma recompensa, e assim o ciclo.\n6, os principais mil prêmios foram os seguintes: \no primeiro: 100 Diamond \n Capítulo 2: 80 diamante \n Seção 3: 60 diamante \n Capítulo 4-6: 50 diamante \n 7-18 10: 40 diamante \n Seção 11-50: 30 diamante \n Seção 51-100: 20 diamante \n Seção 101-1000 Nome: 10 diamantes"/>
+  <key id="had_invite_friend" value="O evento de caça ao tesouro começou, não é possível mais convites!"/>
+  <key id="Fans_desc2" value="Obter um código de presente grátis:"/>
+  <key id="Scallop" value="Vieira"/>
+  <key id="Clams" value="Molusculo"/>
+  <key id="Bangzhu" value="Pérolas de mexilhão"/>
+  <key id="Tortoise" value="Tartaruga"/>
+  <key id="Crayfish" value="Lagosta"/>
+  <key id="Crab" value="Caranguejo"/>
+  <key id="SpicyLobster" value="Lagosta Apimentada"/>
+  <key id="SteamedCrabs" value="Caranguejo Cozido"/>
+  <key id="SteamingClams" value="Ovo cozido com molusculos"/>
+  <key id="SteamedScallops" value="Vieira Cozida"/>
+  <key id="TurtleSoup" value="Sopa de Tartaruga"/>
+  <key id="PearlNecklace" value="Colar de Pérolas"/>
+  <key id="LittleNets" value="Rede de Pesca Pequena"/>
+  <key id="OrdinaryNets" value="Rede de Pesca Normal"/>
+  <key id="LuxuryNets" value="Rede de Pesca Luxuosa&#10;"/>
+  <key id="NetProcessingMachine" value="Máquina de Rede de Pesca"/>
+  <key id="SeafoodProcessingMachines" value="Processador de Frutos do Mar"/>
+  <key id="CatchOn" value="Ótimo, você pescou:"/>
+  <key id="WaitTime" value="Tempo de Espera:"/>
+  <key id="HoneyFish" value="Peixe-Mel"/>
+  <key id="FriedFishRow" value="Filé de Peixe"/>
+  <key id="SeafoodNoodles" value="Pasta de Frutos do Mar"/>
+  <key id="FishSoup" value="Sopa de Peixe"/>
+  <key id="FishTacos" value="Tacos de Peixe"/>
+  <key id="FishBurger" value="Hamburguer de Peixe"/>
+  <key id="SteamedFish" value="Peixe Assado"/>
+  <key id="CannedFish" value="Peixe Enlatado"/>
+  <key id="Sushi" value="Sushi"/>
+  <key id="Ceviche" value="Ceviche"/>
+  <key id="FishScaleCollagenCapsules" value="Cápsula de óleo de Peixe"/>
+  <key id="RetroScaleBracelet" value="Bracelete de Escamas Retrô"/>
+  <key id="NobleScaleShoes" value="Salto de Escamas Clássico"/>
+  <key id="ToothBoneNecklace" value="Colar de Dentes"/>
+  <key id="WSJ_Rules" value="Durante o evento, você poderá receber Doces de Halloween vindos da plantação;\n 2. Doces do Halloween e aboboras podem ser trocados por Poções de Exorcismo;\n 3. Poções de Exorcismo  podem matar Zumbis, quanto maior o nível do Zumbi, mais Poção será necessária;\n 4. Mate Zumbis para pegar Recompensas  ou Cristais Mágicos;\n 5. Cristais mágicos podem ser trocados por Decorações;\n 6. Colete as 3 primeiras decorações para pegar a 4a de graça;\n 7. Você pode pegar a 4a decoração apenas uma vez. Não há limites  nas 3 primeiras decorações;\n 8. Doces do Halloween, Poções de Exorcismo ou Cristais Mágicos não podem ser comercializados."/>
+  <key id="WSJ_Candy" value="Doce de Halloween"/>
+  <key id="WSJ_Potion" value="Porção de Exorcismo"/>
+  <key id="WSJ_Spar" value="Cristal Mágico"/>
+  <key id="WSJ_CZombie" value="Zumbi Junior"/>
+  <key id="WSJ_ZZombie" value="Zumbi"/>
+  <key id="WSJ_GZombie" value="Zumbi Esperto  "/>
+  <key id="WSJ_Story" value="Os mortos aparecerão perto do Halloween! Os zumbis estão se reunindo para invadir a sua fazenda!"/>
+  <key id="WSJ_Theme" value="Banir Zumbis"/>
+  <key id="WSJ_Pumpkins1" value="Jack o lanterna"/>
+  <key id="WSJ_Pumpkins2" value="Jack o lanterna engraçado"/>
+  <key id="WSJ_Ghost" value="Árvore fantasma"/>
+  <key id="WSJ_Witch" value="Bruxa do mal"/>
+  <key id="levelInfo_fishpond280002" value="Você pode processar frutos do mar aqui."/>
+  <key id="levelInfo_fishpond280003" value="Você pode fazer rede de pesca aqui. "/>
+  <key id="OpenMachine" value="Destrava {0} "/>
+  <key id="BuildingMachineCoin" value="Você quer gastar {0} Ouro para destravar este processador? "/>
+  <key id="WSJ_Buy" value="Poção de Exorcismo comprada com sucesso!"/>
+  <key id="WSJ_DuiHuan" value="Troca bem sucedida! "/>
+  <key id="WSJ_NoBuy" value="Você não conduzir a poção mágica!"/>
+  <key id="CaptureNumber" value="Pesca: {0} peixe"/>
+  <key id="NumberRankings" value="Ranking de Quantidade"/>
+  <key id="Number" value="{0} peixe"/>
+  <key id="Ghost" value="Balão Fantasma"/>
+  <key id="Monster" value="Arbusto Monstro"/>
+  <key id="DYFishing" value="Hey! Parceiro! Vamos comprar e pescar a partir de agora! Quanto mais pesado, melhor! Eu posso garantir a você que os preços vão subir muito no inverno. Complete o Evento Global com Fazendeiros de todo o mundo e ganhe recompensas frutíferas. Joias esperam por você!"/>
+  <key id="Sandcastle" value="Castelo de Areia"/>
+  
+  <key id="ChristmasRepairTitle" value="Consertar Trenó"/>
+  <key id="ChristmasRepairDesc1" value="Meu trenó está quebrado! Por favor, me ajude a consertá-lo! Eu lhe darei um presente de Natal!"/>
+  <key id="ChristmasRepairBtn1" value="Consertar"/>
+  <key id="ChristmasRepairDesc3" value="Você pode obter cortando árvores frutíferas."/>
+  <key id="ChristmasRepairDesc4" value="Você pode obter ao colher safras."/>
+  <key id="ChristmasRepairDesc5" value="Você pode obter ao recolher de aves."/>
+  <key id="ChristmasRepairDesc6" value="Você pode obter ao consertar o trenó com materiais."/>
+  <key id="ChristmasRepairDesc7" value="Você pode obter um de graça após ganhar as primeiras três recompensas."/>
+  
+  <key id="ChristmasPig" value="Porco Natalino"/>
+  <key id="ElkAlpaca" value="Rena Alpaca"/>
+  <key id="ChristmasColorfulTree" value="Árvore de Natal Colorida "/>
+  <key id="ChristmasSnowMan" value="Boneco de Neve Cavalheiro"/>
+  <key id="ChristmasSnowWoman" value="Senhora Boneco de Neve"/>
+  <key id="Snowmobile" value="Ilusionismo Natalino"/>
+  <key id="ChristmasSantaClaus" value="Papai Noel"/>
+  <key id="IcePool" value="Piscina de Gelo"/>
+  <key id="ChristmasFence" value="Cerca de Natal"/>
+  <key id="SnowBall" value="Bola de Neve"/>
+  <key id="MistletoeTree" value="Visco"/>
+  <key id="LittleCandyTree" value="Árvore Doce"/>
+  <key id="BigCandyTree" value="Árvore Mágica Doce"/>
+  <key id="ChristmasStockingSpree" value="Pacote de Meias de Presentes de Natal "/>
+  
+  <key id="ChristmasGiftExchange" value="Trocar por presentes de Natal"/>
+  <key id="ChristmasRepairDesc2" value="Você pode obter coletando produtos das máquinas;"/>
+  <key id="ChristmasRepairTips" value="Não pode consertar, sem materiais suficientes"/>
+  <key id="ChristmasBells" value="Sino de Natal"/>
+  
+  <key id="ElkAlpaca_info" value="Um item exclusivo para o Natal de 2014, um animal muito raro. Você tem que tê-lo!"/>
+  <key id="Pay_Xmasalpaca_1" value="Recarregue Recompensas"/>
+  <key id="Pay_Xmasalpaca_4" value="Recarregue $9.99 e ganhe de graça! "/>
+  <key id="Pay_Xmasalpaca_5" value="Me leve para Casa após Recarregar"/>
+  <key id="2ChristmasCard1" value="Uma bela {Árvore Doce Mágica} pra você, feliz Natal!"/>
+  <key id="2ChristmasCard2" value="Da Happy Farm"/>
+  <key id="2ChristmasSnowflake" value="Você ganhou: "/>
+  <key id="2ChristmasTitle" value="Árvore de Natal Decorada"/>
+  <key id="2ChristmasSnowmanTip1" value="Receba tarefas do Papai Noel e ganhe Meias de Natal. Use-as para decorar a árvore de natal e ganhar recompensas."/>
+  <key id="2ChristmasSnowmanTip2" value="Complete minhas tarefas para ganhar Meias de Natal."/>
+  <key id="2ChristmasBtn1" value="Tome uma tarefa"/>
+  <key id="2ChristmasTitle2" value="Introdução de Evento"/>
+  <key id="2ChristmasDesc1" value="Meia de Natal: Consiga completando as tarefas do Papai Noel"/>
+  <key id="2ChristmasDesc2" value="Materiais de Decoração: Pegue Meias de Natal o suficiente para decorar a Árvore de Natal"/>
+  <key id="2ChristmasDesc3" value="Pacote de Presente: Consiga um decorando a Árvore de Natal"/>
+  <key id="2ChristmasDesc4" value="Árvore de Natal: Decore todas para ganhar uma Árvore de Natal Colorida"/>
+  <key id="2ChristmasTree" value="Colete a sua Árvore de Natal:"/>
+  
+  <key id="ChristmasHorse" value="Pônei de Natal"/>
+  <key id="ChristmasHorse_info" value="Você vai ficar estonteante caminhando na neve com esta capa e meias vermelhas! "/>
+  <key id="ChristmasColorfulTree1" value="Árvore de Natal"/>
+  <key id="ChristmasColorfulTree2" value="Grata Árvore de Natal"/>
+  
+  <key id="2ChristmasOrder1" value="Dizem que a sua fazenda é bem rica, pode me ajudar a fazer alguns presentes?"/>
+  <key id="2ChristmasOrder2" value="Tempo: {0} horas"/>
+  <key id="2ChristmasOrder3" value="O Papai Noel está enviando os presentes "/>
+  <key id="2ChristmasOrder4" value="O Papai Noel está descansando"/>
+  <key id="2ChristmasOrder5" value="O Papai Noel voltará em: {0}h {1}min"/>
+  <key id="2ChristmasOrder6" value="Papai Noel voltará logo"/>
+  
+  <key id="2ChristmasOrder8" value="Eu quero preparar alguns presentes"/>
+  <key id="2ChristmasOrder9" value="Os top 5.000 obtém:"/>
+
+  <key id="TwoYearTitle1" value="Nós temos 2 anos de idade!"/>
+  <key id="TwoYearDesc1" value="Muito obrigado para passar momentos divertidos juntos. Desejamos-lhe um tempo agradável no segundo aniversário de Fazenda Feliz! Que a celebração comece!"/>
+  <key id="TwoYearBtn1" value="Reivindicar presente de aniversário."/>
+  <key id="TwoYearBtn2" value="Abrir e misteriosa Caixa do Tesouro"/>
+  <key id="TwoYearBtn3" value="Souvenirs com metade de desconto"/>
+  <key id="TwoYearDesc2_1" value="Durante o segundo aniversário, Fazenda Feliz irá enviar-lhe um Animal bebê mistério. Ele está no passeio de trem agora. Envie uma carta para apressá-lo!"/>
+  <key id="TwoYearDesc2_2" value="Nota: receba cartas na Oficina"/>
+  <key id="TwoYearDesc3" value="{0} dias{1} horas&#10;"/>
+  <key id="TwoYearDesc4" value="Podemos acelerar {0} horas para cada letra utilizada"/>
+  <key id="TwoYearBtn4" value="Insistir"/>
+  <key id="TwoYearDesc5" value="Há mais mistério Caixas de Tesouro misteriosas enviadas, mas elas precisam de chaves para ser abertas. Chaves estão escondidas em árvores frutíferas ou sob cogumelos. Corte-as! Você também pode obter ao ajudar os amigos."/>
+  <key id="TwoYearDesc6" value="Nota: Você deve esperar {0} horas depois de abrir a caixa do tesouro misteriosa antes de abrir outro."/>
+  <key id="TwoYearDesc7" value="Completado"/>
+  
+  <key id="Envelope" value="Envelope"/>
+  <key id="Feather_Turkey" value="Pena"/>
+  <key id="Mask" value="Máscara de Pena"/>
+  <key id="Fan" value="Abanador de Pena"/>
+  <key id="Shakes_Dolphin" value="Golfinho vacilante"/>
+  <key id="Shakes_Aircraft" value="Avião vacilante"/>
+  <key id="Turkey_White" value="Peru Bronze"/>
+  <key id="Turkey_Gray" value="Peru Nigla"/>
+  <key id="Turkey_Black" value="Peru Betina"/>
+  <key id="Turkey_Red" value="Peru Bopeng"/>
+  <key id="Turkey_Color" value="Peru Nalegensy "/>
+  <key id="SilveryTurkey" value="Estátua Prata (Peru)"/>
+  <key id="TurkeyStatue" value="Estátua Honra (Peru)"/>
+  <key id="SilveryTurkey_desc" value="Decora sua fazenda"/>
+  <key id="TurkeyStatue_desc" value="Decora sua fazenda"/>
+  <key id="Turkey_White_info" value="Cor da pele bronze, olhando de longe, parece uma estátua!"/>
+  <key id="Turkey_Gray_info" value="Penas que são brancas como a neve, tem uma cauda grande, como um grande abanador~"/>
+  <key id="Turkey_Black_info" value="Deus deu-lhe um corpo negro, a alma negra, mas os usa para procurar a luz..."/>
+  <key id="Turkey_Red_info" value="Todas essas cores festivas olhando para ele nos faz sentir como se fosse Ano Novo!"/>
+  <key id="Turkey_Color_info" value="É um arco-íris? Nem mesmo um arco-íris pode descrever essas cores! É tão bonito, tão bonito!"/>
+  
+  <key id="diaoyuinfo6" value="Nós temos 2 anos de idade!"/>
+</module>
+</root>

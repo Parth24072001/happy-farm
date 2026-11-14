@@ -1,0 +1,12 @@
+
+Effect_Light.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Light
+  rotate: false
+  xy: 2, 2
+  size: 14, 36
+  orig: 20, 42
+  offset: 3, 5
+  index: -1

@@ -1,0 +1,243 @@
+
+CandyMaker.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+CandyMakerPng/Bu1
+  rotate: true
+  xy: 523, 53
+  size: 12, 18
+  orig: 14, 19
+  offset: 2, 0
+  index: -1
+CandyMakerPng/Bu2
+  rotate: false
+  xy: 574, 8
+  size: 17, 18
+  orig: 17, 18
+  offset: 0, 0
+  index: -1
+CandyMakerPng/Bu4
+  rotate: true
+  xy: 586, 28
+  size: 16, 21
+  orig: 16, 21
+  offset: 0, 0
+  index: -1
+CandyMakerPng/Bu5
+  rotate: false
+  xy: 587, 46
+  size: 25, 17
+  orig: 25, 17
+  offset: 0, 0
+  index: -1
+CandyMakerPng/Bu8
+  rotate: true
+  xy: 480, 53
+  size: 10, 18
+  orig: 10, 18
+  offset: 0, 0
+  index: -1
+CandyMakerPng/Crown
+  rotate: false
+  xy: 211, 2
+  size: 34, 35
+  orig: 34, 39
+  offset: 0, 0
+  index: -1
+CandyMakerPng/Di
+  rotate: false
+  xy: 268, 46
+  size: 135, 77
+  orig: 136, 77
+  offset: 1, 0
+  index: -1
+CandyMakerPng/DouH
+  rotate: true
+  xy: 466, 65
+  size: 58, 27
+  orig: 58, 27
+  offset: 0, 0
+  index: -1
+CandyMakerPng/DouQ
+  rotate: false
+  xy: 291, 2
+  size: 58, 42
+  orig: 58, 42
+  offset: 0, 0
+  index: -1
+CandyMakerPng/Guan1
+  rotate: true
+  xy: 554, 98
+  size: 25, 53
+  orig: 25, 53
+  offset: 0, 0
+  index: -1
+CandyMakerPng/GuanZ
+  rotate: true
+  xy: 419, 3
+  size: 47, 63
+  orig: 47, 63
+  offset: 0, 0
+  index: -1
+CandyMakerPng/Ji
+  rotate: true
+  xy: 2, 4
+  size: 119, 130
+  orig: 119, 130
+  offset: 0, 0
+  index: -1
+CandyMakerPng/Ji2
+  rotate: true
+  xy: 351, 3
+  size: 41, 66
+  orig: 41, 66
+  offset: 0, 0
+  index: -1
+CandyMakerPng/Jiang1
+  rotate: false
+  xy: 558, 53
+  size: 27, 14
+  orig: 27, 14
+  offset: 0, 0
+  index: -1
+CandyMakerPng/Jiang2
+  rotate: true
+  xy: 554, 69
+  size: 27, 16
+  orig: 27, 16
+  offset: 0, 0
+  index: -1
+CandyMakerPng/Kou
+  rotate: true
+  xy: 587, 65
+  size: 31, 25
+  orig: 31, 25
+  offset: 0, 0
+  index: -1
+CandyMakerPng/Kuang
+  rotate: false
+  xy: 405, 52
+  size: 59, 71
+  orig: 59, 71
+  offset: 0, 0
+  index: -1
+CandyMakerPng/Niu
+  rotate: true
+  xy: 500, 53
+  size: 12, 21
+  orig: 12, 21
+  offset: 0, 0
+  index: -1
+CandyMakerPng/PenH
+  rotate: true
+  xy: 526, 68
+  size: 55, 26
+  orig: 55, 26
+  offset: 0, 0
+  index: -1
+CandyMakerPng/PenQ
+  rotate: true
+  xy: 495, 67
+  size: 56, 29
+  orig: 56, 29
+  offset: 0, 0
+  index: -1
+CandyMakerPng/Peng
+  rotate: true
+  xy: 134, 11
+  size: 112, 75
+  orig: 112, 75
+  offset: 0, 0
+  index: -1
+CandyMakerPng/Qi
+  rotate: false
+  xy: 574, 41
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+CandyMakerPng/Shua
+  rotate: true
+  xy: 516, 6
+  size: 45, 23
+  orig: 52, 23
+  offset: 4, 0
+  index: -1
+CandyMakerPng/Tang
+  rotate: false
+  xy: 211, 39
+  size: 55, 84
+  orig: 55, 84
+  offset: 0, 0
+  index: -1
+CandyMakerPng/TangD1
+  rotate: false
+  xy: 572, 69
+  size: 10, 17
+  orig: 10, 17
+  offset: 0, 0
+  index: -1
+CandyMakerPng/TangF
+  rotate: false
+  xy: 188, 3
+  size: 10, 6
+  orig: 10, 6
+  offset: 0, 0
+  index: -1
+CandyMakerPng/TangG
+  rotate: true
+  xy: 484, 5
+  size: 46, 30
+  orig: 46, 30
+  offset: 0, 0
+  index: -1
+CandyMakerPng/TangG1
+  rotate: false
+  xy: 543, 53
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+CandyMakerPng/TangG2
+  rotate: true
+  xy: 572, 88
+  size: 8, 12
+  orig: 8, 12
+  offset: 0, 0
+  index: -1
+CandyMakerPng/TangG3
+  rotate: true
+  xy: 466, 52
+  size: 11, 12
+  orig: 11, 12
+  offset: 0, 0
+  index: -1
+CandyMakerPng/Tong
+  rotate: false
+  xy: 541, 11
+  size: 31, 40
+  orig: 31, 40
+  offset: 0, 0
+  index: -1
+CandyMakerPng/Tong2
+  rotate: true
+  xy: 247, 6
+  size: 31, 42
+  orig: 31, 42
+  offset: 0, 0
+  index: -1
+CandyMakerPng/WDJ
+  rotate: true
+  xy: 134, 2
+  size: 7, 38
+  orig: 7, 38
+  offset: 0, 0
+  index: -1
+CandyMakerPng/Ye
+  rotate: true
+  xy: 174, 3
+  size: 6, 12
+  orig: 6, 12
+  offset: 0, 0
+  index: -1

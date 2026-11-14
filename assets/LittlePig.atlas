@@ -1,0 +1,54 @@
+
+LittlePig.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+LittlePigPng/Body
+  rotate: false
+  xy: 69, 27
+  size: 33, 56
+  orig: 33, 56
+  offset: 0, 0
+  index: -1
+LittlePigPng/EarL
+  rotate: false
+  xy: 104, 49
+  size: 19, 34
+  orig: 19, 34
+  offset: 0, 0
+  index: -1
+LittlePigPng/EarR
+  rotate: true
+  xy: 69, 3
+  size: 22, 31
+  orig: 22, 31
+  offset: 0, 0
+  index: -1
+LittlePigPng/Head
+  rotate: true
+  xy: 2, 16
+  size: 67, 65
+  orig: 69, 68
+  offset: 2, 0
+  index: -1
+LittlePigPng/Hoof
+  rotate: false
+  xy: 17, 6
+  size: 5, 8
+  orig: 5, 8
+  offset: 0, 0
+  index: -1
+LittlePigPng/LLeg
+  rotate: false
+  xy: 2, 2
+  size: 13, 12
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+LittlePigPng/ULeg
+  rotate: true
+  xy: 104, 16
+  size: 31, 16
+  orig: 31, 16
+  offset: 0, 0
+  index: -1

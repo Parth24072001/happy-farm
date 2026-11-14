@@ -1,0 +1,222 @@
+
+CropHarvest.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+CropHarvestPNG/4_harvest
+  rotate: false
+  xy: 398, 29
+  size: 28, 22
+  orig: 30, 33
+  offset: 2, 7
+  index: -1
+CropHarvestPNG/5_harvest
+  rotate: true
+  xy: 173, 72
+  size: 54, 113
+  orig: 58, 116
+  offset: 0, 2
+  index: -1
+CropHarvestPNG/6_harvest
+  rotate: false
+  xy: 111, 2
+  size: 4, 8
+  orig: 10, 12
+  offset: 3, 2
+  index: -1
+CropHarvestPNG/Cactus
+  rotate: true
+  xy: 399, 73
+  size: 53, 100
+  orig: 53, 100
+  offset: 0, 0
+  index: -1
+CropHarvestPNG/Cactus_1
+  rotate: false
+  xy: 967, 90
+  size: 47, 36
+  orig: 47, 36
+  offset: 0, 0
+  index: -1
+CropHarvestPNG/Cactus_2
+  rotate: false
+  xy: 701, 76
+  size: 93, 50
+  orig: 93, 50
+  offset: 0, 0
+  index: -1
+CropHarvestPNG/Cane
+  rotate: true
+  xy: 796, 78
+  size: 14, 66
+  orig: 14, 66
+  offset: 0, 0
+  index: -1
+CropHarvestPNG/CaneG
+  rotate: true
+  xy: 288, 80
+  size: 46, 109
+  orig: 62, 114
+  offset: 10, 3
+  index: -1
+CropHarvestPNG/Capsicum
+  rotate: true
+  xy: 450, 53
+  size: 18, 42
+  orig: 20, 46
+  offset: 1, 2
+  index: -1
+CropHarvestPNG/Carrots
+  rotate: true
+  xy: 173, 46
+  size: 24, 70
+  orig: 32, 75
+  offset: 5, 3
+  index: -1
+CropHarvestPNG/Corn
+  rotate: true
+  xy: 245, 44
+  size: 26, 45
+  orig: 29, 47
+  offset: 1, 0
+  index: -1
+CropHarvestPNG/Gen1
+  rotate: true
+  xy: 428, 36
+  size: 15, 24
+  orig: 19, 25
+  offset: 2, 1
+  index: -1
+CropHarvestPNG/Gen2
+  rotate: true
+  xy: 972, 54
+  size: 9, 18
+  orig: 11, 19
+  offset: 1, 1
+  index: -1
+CropHarvestPNG/Gen3
+  rotate: true
+  xy: 454, 38
+  size: 13, 24
+  orig: 19, 25
+  offset: 3, 1
+  index: -1
+CropHarvestPNG/Gen4
+  rotate: true
+  xy: 85, 3
+  size: 7, 24
+  orig: 19, 25
+  offset: 6, 1
+  index: -1
+CropHarvestPNG/LanH
+  rotate: false
+  xy: 602, 71
+  size: 97, 55
+  orig: 101, 57
+  offset: 1, 2
+  index: -1
+CropHarvestPNG/LanQ
+  rotate: false
+  xy: 501, 69
+  size: 99, 57
+  orig: 100, 59
+  offset: 1, 0
+  index: -1
+CropHarvestPNG/Lavender
+  rotate: true
+  xy: 398, 53
+  size: 18, 50
+  orig: 18, 50
+  offset: 0, 0
+  index: -1
+CropHarvestPNG/LavenderG
+  rotate: true
+  xy: 796, 94
+  size: 32, 94
+  orig: 36, 94
+  offset: 1, 0
+  index: -1
+CropHarvestPNG/Lupulus
+  rotate: false
+  xy: 864, 54
+  size: 26, 38
+  orig: 32, 42
+  offset: 4, 0
+  index: -1
+CropHarvestPNG/Mintgrass
+  rotate: true
+  xy: 892, 86
+  size: 40, 73
+  orig: 48, 88
+  offset: 5, 5
+  index: -1
+CropHarvestPNG/Potato
+  rotate: false
+  xy: 972, 65
+  size: 29, 23
+  orig: 35, 33
+  offset: 2, 5
+  index: -1
+CropHarvestPNG/Pumpkin
+  rotate: false
+  xy: 85, 39
+  size: 86, 87
+  orig: 90, 95
+  offset: 3, 4
+  index: -1
+CropHarvestPNG/Rose
+  rotate: false
+  xy: 292, 42
+  size: 41, 36
+  orig: 47, 43
+  offset: 3, 4
+  index: -1
+CropHarvestPNG/Soybean
+  rotate: true
+  xy: 892, 56
+  size: 28, 38
+  orig: 39, 46
+  offset: 4, 2
+  index: -1
+CropHarvestPNG/Strawberry
+  rotate: true
+  xy: 932, 57
+  size: 27, 38
+  orig: 47, 47
+  offset: 11, 4
+  index: -1
+CropHarvestPNG/Sunflower
+  rotate: false
+  xy: 2, 2
+  size: 81, 124
+  orig: 82, 125
+  offset: 1, 0
+  index: -1
+CropHarvestPNG/Tomato
+  rotate: false
+  xy: 335, 42
+  size: 39, 36
+  orig: 52, 48
+  offset: 8, 6
+  index: -1
+CropHarvestPNG/Tu
+  rotate: true
+  xy: 376, 41
+  size: 37, 20
+  orig: 45, 26
+  offset: 4, 4
+  index: -1
+CropHarvestPNG/Tu1
+  rotate: true
+  xy: 1003, 65
+  size: 23, 14
+  orig: 23, 15
+  offset: 0, 0
+  index: -1
+CropHarvestPNG/Wheat
+  rotate: true
+  xy: 85, 12
+  size: 25, 83
+  orig: 32, 83
+  offset: 3, 0
+  index: -1

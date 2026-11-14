@@ -1,0 +1,47 @@
+
+color_football_lamp.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Png/Dengzuo1
+  rotate: false
+  xy: 2, 6
+  size: 36, 124
+  orig: 36, 125
+  offset: 0, 0
+  index: -1
+Png/Dengzuo2
+  rotate: false
+  xy: 40, 2
+  size: 17, 23
+  orig: 17, 24
+  offset: 0, 0
+  index: -1
+Png/Dengzuo3
+  rotate: false
+  xy: 40, 27
+  size: 18, 25
+  orig: 18, 25
+  offset: 0, 0
+  index: -1
+Png/Football
+  rotate: false
+  xy: 40, 54
+  size: 31, 31
+  orig: 31, 31
+  offset: 0, 0
+  index: -1
+Png/LightB2
+  rotate: false
+  xy: 40, 87
+  size: 43, 43
+  orig: 44, 43
+  offset: 1, 0
+  index: -1
+Png/Yingzi
+  rotate: true
+  xy: 73, 73
+  size: 12, 7
+  orig: 12, 9
+  offset: 0, 1
+  index: -1

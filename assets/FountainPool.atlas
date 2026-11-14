@@ -1,0 +1,61 @@
+
+FountainPool.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+funtain1
+  rotate: true
+  xy: 2, 12
+  size: 99, 143
+  orig: 99, 143
+  offset: 0, 0
+  index: -1
+lsdh1
+  rotate: false
+  xy: 212, 2
+  size: 62, 109
+  orig: 62, 109
+  offset: 0, 0
+  index: -1
+lsdh2
+  rotate: false
+  xy: 147, 3
+  size: 63, 108
+  orig: 63, 108
+  offset: 0, 0
+  index: -1
+s-light-wb-01
+  rotate: false
+  xy: 353, 91
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+scdh1
+  rotate: true
+  xy: 311, 8
+  size: 52, 30
+  orig: 52, 30
+  offset: 0, 0
+  index: -1
+scdh2
+  rotate: true
+  xy: 343, 14
+  size: 46, 31
+  orig: 46, 31
+  offset: 0, 0
+  index: -1
+sl
+  rotate: false
+  xy: 276, 2
+  size: 33, 58
+  orig: 33, 58
+  offset: 0, 0
+  index: -1
+wind_oura_01_inver
+  rotate: false
+  xy: 276, 62
+  size: 75, 49
+  orig: 75, 49
+  offset: 0, 0
+  index: -1

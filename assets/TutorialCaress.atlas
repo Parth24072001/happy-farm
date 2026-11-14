@@ -1,0 +1,47 @@
+
+TutorialCaress.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Png/Arrow
+  rotate: true
+  xy: 177, 2
+  size: 41, 49
+  orig: 41, 49
+  offset: 0, 0
+  index: -1
+Png/Hand
+  rotate: true
+  xy: 348, 11
+  size: 73, 68
+  orig: 73, 68
+  offset: 0, 0
+  index: -1
+Png/Love
+  rotate: false
+  xy: 348, 86
+  size: 89, 78
+  orig: 89, 78
+  offset: 0, 0
+  index: -1
+Png/Love0
+  rotate: false
+  xy: 348, 166
+  size: 89, 78
+  orig: 89, 78
+  offset: 0, 0
+  index: -1
+Png/Panel
+  rotate: true
+  xy: 177, 45
+  size: 199, 169
+  orig: 199, 169
+  offset: 0, 0
+  index: -1
+Png/Pig
+  rotate: true
+  xy: 2, 27
+  size: 217, 173
+  orig: 217, 173
+  offset: 0, 0
+  index: -1

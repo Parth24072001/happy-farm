@@ -1,0 +1,26 @@
+
+FishPondEffect-1.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tu/di
+  rotate: true
+  xy: 2, 26
+  size: 110, 55
+  orig: 110, 55
+  offset: 0, 0
+  index: -1
+tu/guang
+  rotate: false
+  xy: 2, 2
+  size: 19, 22
+  orig: 19, 22
+  offset: 0, 0
+  index: -1
+tu/shang
+  rotate: true
+  xy: 59, 33
+  size: 103, 50
+  orig: 110, 55
+  offset: 4, 3
+  index: -1

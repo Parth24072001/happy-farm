@@ -1,0 +1,33 @@
+
+RaspberryTree.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tu/RaspberryTree
+  rotate: false
+  xy: 257, 73
+  size: 65, 64
+  orig: 65, 65
+  offset: 0, 0
+  index: -1
+tu/RaspberryTree1
+  rotate: false
+  xy: 151, 34
+  size: 104, 103
+  orig: 110, 105
+  offset: 4, 0
+  index: -1
+tu/RaspberryTree2
+  rotate: true
+  xy: 2, 2
+  size: 135, 147
+  orig: 142, 147
+  offset: 6, 0
+  index: -1
+tu/RaspberryTree3
+  rotate: false
+  xy: 151, 2
+  size: 35, 30
+  orig: 35, 31
+  offset: 0, 1
+  index: -1

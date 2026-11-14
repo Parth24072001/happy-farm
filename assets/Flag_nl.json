@@ -1,0 +1,83 @@
+{
+"bones": [
+	{ "name": "root" },
+	{ "name": "Qigan", "parent": "root", "x": -0.59, "y": 18.89 },
+	{ "name": "Yingzi", "parent": "root", "x": 1.02, "y": 18.05 },
+	{ "name": "Qizhi", "parent": "Qigan", "x": 2.26, "y": 128.24 }
+],
+"slots": [
+	{ "name": "Shadow", "bone": "Yingzi", "attachment": "Png/Shadow" },
+	{ "name": "Flagpole1", "bone": "Qigan", "attachment": "Png/Flagpole1" },
+	{ "name": "Flagpole2", "bone": "Qigan", "attachment": "Png/Flagpole2" },
+	{ "name": "Flag1", "bone": "Qizhi", "attachment": "Png/Flag6" }
+],
+"skins": {
+	"default": {
+		"Flag1": {
+			"Png/Flag1": { "x": 40.43, "y": -2.14, "width": 81, "height": 59 },
+			"Png/Flag2": { "x": 37.46, "y": -3.74, "width": 78, "height": 61 },
+			"Png/Flag3": { "x": 36.24, "y": -8.55, "width": 73, "height": 64 },
+			"Png/Flag4": { "x": 34.43, "y": -2, "width": 72, "height": 61 },
+			"Png/Flag5": { "x": 36.51, "y": 0.13, "width": 76, "height": 59 },
+			"Png/Flag6": { "x": 36.24, "y": 0.4, "width": 75, "height": 53 }
+		},
+		"Flagpole1": {
+			"Png/Flagpole1": { "width": 34, "height": 27 }
+		},
+		"Flagpole2": {
+			"Png/Flagpole2": { "x": -1.79, "y": 87.55, "width": 15, "height": 163 }
+		},
+		"Shadow": {
+			"Png/Shadow": { "scaleX": 4, "scaleY": 4, "width": 14, "height": 11 }
+		}
+	}
+},
+"animations": {
+	"Flag_nl": {
+		"bones": {
+			"Yingzi": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qigan": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Qizhi": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			}
+		},
+		"slots": {
+			"Flag1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Flag1" },
+					{ "time": 0.1333, "name": "Png/Flag2" },
+					{ "time": 0.2666, "name": "Png/Flag3" },
+					{ "time": 0.4, "name": "Png/Flag4" },
+					{ "time": 0.5333, "name": "Png/Flag5" },
+					{ "time": 0.6666, "name": "Png/Flag6" }
+				]
+			},
+			"Flagpole1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Flagpole1" }
+				]
+			},
+			"Flagpole2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Flagpole2" }
+				]
+			},
+			"Shadow": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Shadow" }
+				]
+			}
+		}
+	}
+}
+}

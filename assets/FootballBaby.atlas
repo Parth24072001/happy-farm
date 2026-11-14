@@ -1,0 +1,264 @@
+
+FootballBaby.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+PNG/Body1
+  rotate: true
+  xy: 153, 79
+  size: 20, 11
+  orig: 24, 15
+  offset: 2, 2
+  index: -1
+PNG/Body2
+  rotate: true
+  xy: 2, 4
+  size: 31, 34
+  orig: 35, 38
+  offset: 2, 2
+  index: -1
+PNG/Body3
+  rotate: false
+  xy: 140, 118
+  size: 30, 21
+  orig: 34, 25
+  offset: 2, 2
+  index: -1
+PNG/EarL
+  rotate: false
+  xy: 166, 90
+  size: 4, 9
+  orig: 8, 13
+  offset: 2, 2
+  index: -1
+PNG/EarR
+  rotate: false
+  xy: 107, 5
+  size: 10, 13
+  orig: 14, 17
+  offset: 2, 2
+  index: -1
+PNG/Eye
+  rotate: false
+  xy: 141, 10
+  size: 8, 8
+  orig: 12, 12
+  offset: 2, 2
+  index: -1
+PNG/EyeballL
+  rotate: false
+  xy: 143, 45
+  size: 12, 11
+  orig: 16, 15
+  offset: 2, 2
+  index: -1
+PNG/EyeballR
+  rotate: false
+  xy: 78, 2
+  size: 15, 15
+  orig: 19, 19
+  offset: 2, 2
+  index: -1
+PNG/EyebrowL
+  rotate: false
+  xy: 151, 59
+  size: 10, 5
+  orig: 14, 9
+  offset: 2, 2
+  index: -1
+PNG/EyebrowR
+  rotate: true
+  xy: 143, 58
+  size: 15, 6
+  orig: 19, 10
+  offset: 2, 2
+  index: -1
+PNG/EyelidL1
+  rotate: true
+  xy: 139, 20
+  size: 9, 8
+  orig: 13, 12
+  offset: 2, 2
+  index: -1
+PNG/EyelidL2
+  rotate: false
+  xy: 127, 20
+  size: 10, 9
+  orig: 14, 13
+  offset: 2, 2
+  index: -1
+PNG/EyelidR1
+  rotate: true
+  xy: 129, 7
+  size: 11, 10
+  orig: 15, 14
+  offset: 2, 2
+  index: -1
+PNG/EyelidR2
+  rotate: false
+  xy: 153, 66
+  size: 11, 11
+  orig: 15, 15
+  offset: 2, 2
+  index: -1
+PNG/FootL
+  rotate: false
+  xy: 125, 31
+  size: 13, 13
+  orig: 17, 17
+  offset: 2, 2
+  index: -1
+PNG/FootR
+  rotate: false
+  xy: 95, 2
+  size: 10, 15
+  orig: 14, 19
+  offset: 2, 2
+  index: -1
+PNG/Hair1
+  rotate: false
+  xy: 2, 70
+  size: 68, 69
+  orig: 72, 73
+  offset: 2, 2
+  index: -1
+PNG/Hair2
+  rotate: false
+  xy: 72, 84
+  size: 28, 55
+  orig: 32, 59
+  offset: 2, 2
+  index: -1
+PNG/Hair3
+  rotate: true
+  xy: 2, 37
+  size: 31, 68
+  orig: 35, 72
+  offset: 2, 2
+  index: -1
+PNG/Hair4
+  rotate: false
+  xy: 72, 43
+  size: 25, 39
+  orig: 29, 43
+  offset: 2, 2
+  index: -1
+PNG/Hand
+  rotate: false
+  xy: 154, 32
+  size: 8, 11
+  orig: 8, 11
+  offset: 0, 0
+  index: -1
+PNG/HandL
+  rotate: false
+  xy: 149, 21
+  size: 10, 9
+  orig: 14, 13
+  offset: 2, 2
+  index: -1
+PNG/HandR
+  rotate: false
+  xy: 140, 32
+  size: 12, 11
+  orig: 16, 15
+  offset: 2, 2
+  index: -1
+PNG/Head
+  rotate: false
+  xy: 102, 92
+  size: 36, 47
+  orig: 40, 51
+  offset: 2, 2
+  index: -1
+PNG/LArmL
+  rotate: false
+  xy: 117, 28
+  size: 6, 18
+  orig: 10, 22
+  offset: 2, 2
+  index: -1
+PNG/LArmR
+  rotate: false
+  xy: 127, 46
+  size: 14, 25
+  orig: 18, 29
+  offset: 2, 2
+  index: -1
+PNG/LLegL
+  rotate: true
+  xy: 38, 2
+  size: 13, 38
+  orig: 17, 42
+  offset: 2, 2
+  index: -1
+PNG/Mouth
+  rotate: true
+  xy: 119, 6
+  size: 12, 8
+  orig: 12, 8
+  offset: 0, 0
+  index: -1
+PNG/Mouth1
+  rotate: true
+  xy: 163, 54
+  size: 10, 7
+  orig: 14, 11
+  offset: 2, 2
+  index: -1
+PNG/Nose
+  rotate: true
+  xy: 117, 20
+  size: 6, 8
+  orig: 10, 12
+  offset: 2, 2
+  index: -1
+PNG/QunL
+  rotate: false
+  xy: 75, 19
+  size: 22, 22
+  orig: 26, 26
+  offset: 2, 2
+  index: -1
+PNG/QunR
+  rotate: false
+  xy: 99, 48
+  size: 26, 23
+  orig: 30, 27
+  offset: 2, 2
+  index: -1
+PNG/Shadow
+  rotate: false
+  xy: 102, 73
+  size: 37, 17
+  orig: 37, 17
+  offset: 0, 0
+  index: -1
+PNG/UArmL
+  rotate: false
+  xy: 141, 75
+  size: 10, 24
+  orig: 14, 28
+  offset: 2, 2
+  index: -1
+PNG/UArmR
+  rotate: false
+  xy: 99, 20
+  size: 16, 26
+  orig: 20, 30
+  offset: 2, 2
+  index: -1
+PNG/ULegL
+  rotate: true
+  xy: 140, 101
+  size: 15, 30
+  orig: 19, 34
+  offset: 2, 2
+  index: -1
+PNG/ULegR
+  rotate: true
+  xy: 38, 17
+  size: 18, 35
+  orig: 22, 39
+  offset: 2, 2
+  index: -1

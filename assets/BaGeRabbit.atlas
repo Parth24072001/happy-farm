@@ -1,0 +1,215 @@
+
+BaGeRabbit.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+RabbitPng/Body1
+  rotate: false
+  xy: 94, 17
+  size: 22, 27
+  orig: 22, 27
+  offset: 0, 0
+  index: -1
+RabbitPng/Body2
+  rotate: false
+  xy: 2, 3
+  size: 28, 31
+  orig: 28, 31
+  offset: 0, 0
+  index: -1
+RabbitPng/Body3
+  rotate: false
+  xy: 32, 4
+  size: 30, 30
+  orig: 30, 31
+  offset: 0, 0
+  index: -1
+RabbitPng/ClawB
+  rotate: false
+  xy: 156, 29
+  size: 14, 10
+  orig: 16, 11
+  offset: 0, 0
+  index: -1
+RabbitPng/ClawF
+  rotate: false
+  xy: 118, 17
+  size: 15, 10
+  orig: 17, 10
+  offset: 1, 0
+  index: -1
+RabbitPng/EarL
+  rotate: false
+  xy: 43, 40
+  size: 26, 36
+  orig: 26, 36
+  offset: 0, 0
+  index: -1
+RabbitPng/EarR
+  rotate: true
+  xy: 64, 3
+  size: 35, 28
+  orig: 35, 28
+  offset: 0, 0
+  index: -1
+RabbitPng/EyeR
+  rotate: false
+  xy: 144, 18
+  size: 6, 9
+  orig: 9, 10
+  offset: 2, 0
+  index: -1
+RabbitPng/EyeballL
+  rotate: true
+  xy: 118, 41
+  size: 9, 17
+  orig: 9, 17
+  offset: 0, 0
+  index: -1
+RabbitPng/EyeballR
+  rotate: true
+  xy: 117, 2
+  size: 13, 19
+  orig: 18, 19
+  offset: 3, 0
+  index: -1
+RabbitPng/EyelidR1
+  rotate: true
+  xy: 138, 3
+  size: 13, 7
+  orig: 16, 7
+  offset: 1, 0
+  index: -1
+RabbitPng/EyelidR2
+  rotate: false
+  xy: 123, 65
+  size: 13, 11
+  orig: 16, 11
+  offset: 1, 0
+  index: -1
+RabbitPng/EyelidR3
+  rotate: true
+  xy: 138, 63
+  size: 13, 19
+  orig: 18, 19
+  offset: 3, 0
+  index: -1
+RabbitPng/FaceL
+  rotate: true
+  xy: 159, 53
+  size: 10, 11
+  orig: 13, 15
+  offset: 2, 2
+  index: -1
+RabbitPng/FaceR
+  rotate: false
+  xy: 94, 2
+  size: 21, 13
+  orig: 21, 15
+  offset: 0, 1
+  index: -1
+RabbitPng/Hair
+  rotate: false
+  xy: 138, 45
+  size: 18, 16
+  orig: 18, 16
+  offset: 0, 0
+  index: -1
+RabbitPng/Head
+  rotate: false
+  xy: 2, 36
+  size: 39, 40
+  orig: 43, 42
+  offset: 2, 0
+  index: -1
+RabbitPng/LLegB
+  rotate: false
+  xy: 158, 41
+  size: 12, 10
+  orig: 13, 10
+  offset: 0, 0
+  index: -1
+RabbitPng/LLegF
+  rotate: true
+  xy: 147, 5
+  size: 11, 8
+  orig: 12, 8
+  offset: 0, 0
+  index: -1
+RabbitPng/MLegB
+  rotate: false
+  xy: 159, 65
+  size: 11, 11
+  orig: 11, 11
+  offset: 0, 0
+  index: -1
+RabbitPng/Mouth
+  rotate: false
+  xy: 118, 29
+  size: 11, 10
+  orig: 11, 10
+  offset: 0, 0
+  index: -1
+RabbitPng/MouthL
+  rotate: false
+  xy: 152, 18
+  size: 6, 9
+  orig: 7, 10
+  offset: 0, 0
+  index: -1
+RabbitPng/MouthR
+  rotate: true
+  xy: 135, 18
+  size: 9, 7
+  orig: 13, 10
+  offset: 3, 1
+  index: -1
+RabbitPng/Neck
+  rotate: false
+  xy: 71, 46
+  size: 28, 30
+  orig: 32, 30
+  offset: 2, 0
+  index: -1
+RabbitPng/Nose
+  rotate: false
+  xy: 160, 21
+  size: 9, 6
+  orig: 10, 8
+  offset: 0, 2
+  index: -1
+RabbitPng/Shadow
+  rotate: false
+  xy: 71, 41
+  size: 7, 3
+  orig: 9, 5
+  offset: 1, 1
+  index: -1
+RabbitPng/Sleep
+  rotate: false
+  xy: 160, 11
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+RabbitPng/Tail
+  rotate: true
+  xy: 138, 29
+  size: 14, 16
+  orig: 14, 17
+  offset: 0, 0
+  index: -1
+RabbitPng/ULegB
+  rotate: false
+  xy: 101, 52
+  size: 20, 24
+  orig: 22, 24
+  offset: 1, 0
+  index: -1
+RabbitPng/ULegF
+  rotate: false
+  xy: 123, 52
+  size: 13, 11
+  orig: 13, 11
+  offset: 0, 0
+  index: -1

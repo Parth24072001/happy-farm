@@ -1,0 +1,374 @@
+{
+"bones": [
+	{ "name": "shu" },
+	{ "name": "bone1", "parent": "shu", "length": 40.47, "x": 0.3, "y": -9.1, "rotation": 90 },
+	{ "name": "bone2", "parent": "shu", "x": 141.46, "y": 35.55 },
+	{ "name": "huaguo", "parent": "bone2", "x": -180.64, "y": 15.79, "scaleX": 0.963, "scaleY": 0.963, "rotation": -111.92 },
+	{ "name": "huaguo-copy", "parent": "bone2", "x": -136.09, "y": -5.14, "scaleX": 0.865, "scaleY": 0.865, "rotation": -1.24 },
+	{ "name": "huaguo-copy2", "parent": "bone2", "x": -148.69, "y": 34.69, "scaleX": 0.981, "scaleY": 0.981, "rotation": -99.75 },
+	{ "name": "huaguo-copy3", "parent": "bone2", "x": -101.89, "y": 16, "scaleX": 1.031, "scaleY": 1.031, "rotation": -1.24 },
+	{ "name": "huaguo-copy4", "parent": "bone2", "x": -117.64, "y": 59.44, "scaleX": 0.848, "scaleY": 0.848, "rotation": 127.49 },
+	{ "name": "huaguo-copy5", "parent": "bone2", "x": -167.14, "y": 55.84, "scaleX": 0.872, "scaleY": 0.872, "rotation": -19.65 }
+],
+"slots": [
+	{ "name": "apple-1", "bone": "bone1" },
+	{ "name": "apple6", "bone": "huaguo" },
+	{ "name": "apple6-copy2", "bone": "huaguo-copy2" },
+	{ "name": "apple6-copy22", "bone": "huaguo-copy4" },
+	{ "name": "apple6-copy222", "bone": "huaguo-copy5" },
+	{ "name": "apple6-copy", "bone": "huaguo-copy" },
+	{ "name": "apple6-copy3", "bone": "huaguo-copy3" }
+],
+"skins": {
+	"default": {
+		"apple-1": {
+			"tu/RaspberryTree": { "x": 28.55, "y": 1.84, "rotation": -90, "width": 65, "height": 65 },
+			"tu/RaspberryTree1": { "x": 45.7, "rotation": -90, "width": 110, "height": 105 },
+			"tu/RaspberryTree2": { "x": 60.84, "y": 2.27, "rotation": -90, "width": 142, "height": 147 }
+		},
+		"apple6": {
+			"tu/RaspberryTree3": { "rotation": 19.65, "width": 35, "height": 31 }
+		},
+		"apple6-copy": {
+			"tu/RaspberryTree3": { "rotation": 19.65, "width": 35, "height": 31 }
+		},
+		"apple6-copy2": {
+			"tu/RaspberryTree3": { "rotation": 19.65, "width": 35, "height": 31 }
+		},
+		"apple6-copy22": {
+			"tu/RaspberryTree3": { "rotation": 19.65, "width": 35, "height": 31 }
+		},
+		"apple6-copy222": {
+			"tu/RaspberryTree3": { "rotation": 19.65, "width": 35, "height": 31 }
+		},
+		"apple6-copy3": {
+			"tu/RaspberryTree3": { "rotation": 19.65, "width": 35, "height": 31 }
+		}
+	}
+},
+"animations": {
+	"RaspberryTree_1": {
+		"slots": {
+			"apple6": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu/RaspberryTree" }
+				]
+			},
+			"apple6-copy": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy22": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy222": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			}
+		}
+	},
+	"RaspberryTree_2": {
+		"slots": {
+			"apple6": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu/RaspberryTree1" }
+				]
+			},
+			"apple6-copy": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy22": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy222": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			}
+		}
+	},
+	"RaspberryTree_3": {
+		"slots": {
+			"apple6": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu/RaspberryTree2" }
+				]
+			},
+			"apple6-copy": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy22": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy222": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			}
+		}
+	},
+	"RaspberryTree_1HALF": {
+		"bones": {
+			"huaguo": {
+				"translate": [
+					{ "time": 0, "x": 24.53, "y": -28.09 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.626, "y": 0.626 }
+				]
+			},
+			"huaguo-copy": {
+				"rotate": [
+					{ "time": 0, "angle": 162.27 }
+				],
+				"translate": [
+					{ "time": 0, "x": -9.45, "y": -11.67 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.961, "y": 0.961 }
+				]
+			},
+			"huaguo-copy3": {
+				"rotate": [
+					{ "time": 0, "angle": -27.1 }
+				],
+				"translate": [
+					{ "time": 0, "x": -27.52, "y": -28.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.66, "y": 0.66 }
+				]
+			},
+			"huaguo-copy2": {
+				"translate": [
+					{ "time": 0, "x": -8.18, "y": -25.29 }
+				]
+			},
+			"huaguo-copy4": {
+				"rotate": [
+					{ "time": 0, "angle": -73.44 }
+				],
+				"translate": [
+					{ "time": 0, "x": -11.24, "y": -79.64 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.829, "y": 0.829 }
+				]
+			}
+		},
+		"slots": {
+			"apple6": {
+				"attachment": [
+					{ "time": 0, "name": "tu/RaspberryTree3" }
+				]
+			},
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu/RaspberryTree" }
+				]
+			},
+			"apple6-copy": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy3": {
+				"attachment": [
+					{ "time": 0, "name": "tu/RaspberryTree3" }
+				]
+			},
+			"apple6-copy22": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy222": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			}
+		}
+	},
+	"RaspberryTree_2HALF": {
+		"bones": {
+			"huaguo": {
+				"translate": [
+					{ "time": 0, "x": -113.59, "y": 62.35 }
+				]
+			},
+			"huaguo-copy5": {
+				"translate": [
+					{ "time": 0, "x": 7.94, "y": -32.57 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.077, "y": 1.077 }
+				]
+			},
+			"huaguo-copy2": {
+				"translate": [
+					{ "time": 0, "x": -11.69, "y": 26.1 }
+				]
+			},
+			"huaguo-copy4": {
+				"translate": [
+					{ "time": 0, "x": -16.51, "y": -29.8 }
+				]
+			},
+			"huaguo-copy3": {
+				"translate": [
+					{ "time": 0, "x": -17.87, "y": -7.31 }
+				]
+			},
+			"huaguo-copy": {
+				"rotate": [
+					{ "time": 0, "angle": -41.71 }
+				],
+				"translate": [
+					{ "time": 0, "x": -21.28, "y": -6.84 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.902, "y": 0.902 }
+				]
+			}
+		},
+		"slots": {
+			"apple6": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu/RaspberryTree1" }
+				]
+			},
+			"apple6-copy": {
+				"attachment": [
+					{ "time": 0, "name": "tu/RaspberryTree3" }
+				]
+			},
+			"apple6-copy2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy3": {
+				"attachment": [
+					{ "time": 0, "name": "tu/RaspberryTree3" }
+				]
+			},
+			"apple6-copy22": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy222": {
+				"attachment": [
+					{ "time": 0, "name": "tu/RaspberryTree3" }
+				]
+			}
+		}
+	},
+	"RaspberryTree_3HALF": {
+		"slots": {
+			"apple6": {
+				"attachment": [
+					{ "time": 0, "name": "tu/RaspberryTree3" }
+				]
+			},
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu/RaspberryTree2" }
+				]
+			},
+			"apple6-copy": {
+				"attachment": [
+					{ "time": 0, "name": "tu/RaspberryTree3" }
+				]
+			},
+			"apple6-copy2": {
+				"attachment": [
+					{ "time": 0, "name": "tu/RaspberryTree3" }
+				]
+			},
+			"apple6-copy3": {
+				"attachment": [
+					{ "time": 0, "name": "tu/RaspberryTree3" }
+				]
+			},
+			"apple6-copy22": {
+				"attachment": [
+					{ "time": 0, "name": "tu/RaspberryTree3" }
+				]
+			},
+			"apple6-copy222": {
+				"attachment": [
+					{ "time": 0, "name": "tu/RaspberryTree3" }
+				]
+			}
+		}
+	}
+}
+}

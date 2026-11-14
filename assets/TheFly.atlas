@@ -1,0 +1,89 @@
+
+TheFly.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tu/11
+  rotate: false
+  xy: 2, 13
+  size: 192, 126
+  orig: 192, 140
+  offset: 0, 0
+  index: -1
+tu/Yan0001
+  rotate: false
+  xy: 196, 31
+  size: 5, 22
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+tu/Yan0002
+  rotate: true
+  xy: 93, 6
+  size: 5, 28
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+tu/Yan0003
+  rotate: false
+  xy: 203, 86
+  size: 5, 32
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+tu/Yan0004
+  rotate: false
+  xy: 196, 55
+  size: 5, 37
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+tu/Yan0005
+  rotate: true
+  xy: 52, 6
+  size: 5, 39
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+tu/Yan0006
+  rotate: false
+  xy: 196, 94
+  size: 5, 45
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+tu/Yan0007
+  rotate: true
+  xy: 2, 6
+  size: 5, 48
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+tu/Yan0008
+  rotate: false
+  xy: 203, 65
+  size: 5, 19
+  orig: 5, 48
+  offset: 0, 0
+  index: -1
+tu/cangying_01
+  rotate: false
+  xy: 203, 120
+  size: 14, 19
+  orig: 14, 19
+  offset: 0, 0
+  index: -1
+tu/cangying_02
+  rotate: false
+  xy: 123, 2
+  size: 13, 9
+  orig: 13, 9
+  offset: 0, 0
+  index: -1
+tu/cangying_03
+  rotate: true
+  xy: 210, 110
+  size: 8, 7
+  orig: 8, 7
+  offset: 0, 0
+  index: -1

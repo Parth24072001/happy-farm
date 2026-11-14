@@ -1,0 +1,122 @@
+{
+"bones": [
+	{ "name": "root", "x": -0.22, "y": -0.23, "scaleX": 0.255, "scaleY": 0.255, "rotation": 0.23 },
+	{ "name": "bone1", "parent": "root", "x": 1.07, "y": 57.7 },
+	{ "name": "bone2", "parent": "root", "x": -8.07, "y": 55.48 },
+	{ "name": "bone3", "parent": "root", "x": 1.27, "y": 64.36, "scaleX": 0.426, "scaleY": 1.173 },
+	{ "name": "bone5", "parent": "root", "x": -0.13, "y": 67.25 }
+],
+"slots": [
+	{ "name": "sj", "bone": "bone1", "attachment": "sj" },
+	{ "name": "2", "bone": "bone3", "attachment": "SwanWater0002" },
+	{ "name": "3", "bone": "bone3", "attachment": "SwanWater0003" },
+	{ "name": "4", "bone": "bone3", "attachment": "SwanWater0004" },
+	{ "name": "1", "bone": "bone3", "attachment": "SwanWater0001" },
+	{ "name": "sjb", "bone": "bone2", "attachment": "sjb" },
+	{ "name": "flower", "bone": "bone5", "attachment": "flower" }
+],
+"skins": {
+	"default": {
+		"1": {
+			"SwanWater0001": { "path": "SwanWater0001", "x": -2.12, "y": -0.85, "rotation": -0.23, "width": 152, "height": 25 }
+		},
+		"2": {
+			"SwanWater0002": { "x": -0.27, "y": 0.57, "width": 152, "height": 25 }
+		},
+		"3": {
+			"SwanWater0003": { "x": -0.26, "y": 0.01, "width": 152, "height": 25 }
+		},
+		"4": {
+			"SwanWater0004": { "x": -0.26, "y": 0.01, "width": 152, "height": 25 }
+		},
+		"flower": {
+			"flower": { "path": "flower", "x": 0.4, "y": -1.66, "width": 24, "height": 13 }
+		},
+		"sj": {
+			"sj": { "path": "sj", "x": -8.91, "y": 0.24, "width": 161, "height": 147 }
+		},
+		"sjb": {
+			"sjb": { "path": "sjb", "x": -0.4, "y": 3.47, "width": 161, "height": 147 }
+		}
+	}
+},
+"animations": {
+	"Well": {
+		"bones": {
+			"bone3": {
+				"scale": [
+					{ "time": 0, "x": 0.989, "y": 0.881 }
+				]
+			},
+			"bone5": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2666, "angle": 357.76 },
+					{ "time": 0.8, "angle": 1.76 },
+					{ "time": 1.0666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2666, "x": 0, "y": 0.83 },
+					{ "time": 0.8, "x": 0, "y": -0.55 },
+					{ "time": 1.0666, "x": 0, "y": 0 }
+				]
+			}
+		},
+		"slots": {
+			"1": {
+				"attachment": [
+					{ "time": 0, "name": "SwanWater0001" },
+					{ "time": 0.1333, "name": null },
+					{ "time": 0.2666, "name": null },
+					{ "time": 0.4, "name": null },
+					{ "time": 0.5333, "name": "SwanWater0001" },
+					{ "time": 0.6666, "name": null },
+					{ "time": 0.8, "name": null },
+					{ "time": 0.9333, "name": null },
+					{ "time": 1.0666, "name": "SwanWater0001" }
+				]
+			},
+			"2": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.1333, "name": "SwanWater0002" },
+					{ "time": 0.2666, "name": null },
+					{ "time": 0.4, "name": null },
+					{ "time": 0.5333, "name": null },
+					{ "time": 0.6666, "name": "SwanWater0002" },
+					{ "time": 0.8, "name": null },
+					{ "time": 0.9333, "name": null },
+					{ "time": 1.0666, "name": null }
+				]
+			},
+			"3": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.1333, "name": null },
+					{ "time": 0.2666, "name": "SwanWater0003" },
+					{ "time": 0.4, "name": null },
+					{ "time": 0.5333, "name": null },
+					{ "time": 0.6666, "name": null },
+					{ "time": 0.8, "name": "SwanWater0003" },
+					{ "time": 0.9333, "name": null },
+					{ "time": 1.0666, "name": null }
+				]
+			},
+			"4": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.1333, "name": null },
+					{ "time": 0.2666, "name": null },
+					{ "time": 0.4, "name": "SwanWater0004" },
+					{ "time": 0.5333, "name": null },
+					{ "time": 0.6666, "name": null },
+					{ "time": 0.8, "name": null },
+					{ "time": 0.9333, "name": "SwanWater0004" },
+					{ "time": 1.0666, "name": "SwanWater0004" }
+				]
+			}
+		}
+	}
+}
+}

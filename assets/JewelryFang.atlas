@@ -1,0 +1,159 @@
+
+JewelryFang.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tu/BaoXiang
+  rotate: false
+  xy: 793, 79
+  size: 67, 60
+  orig: 67, 61
+  offset: 0, 0
+  index: -1
+tu/BaoXiang1
+  rotate: false
+  xy: 515, 2
+  size: 67, 55
+  orig: 67, 55
+  offset: 0, 0
+  index: -1
+tu/Crown
+  rotate: false
+  xy: 407, 2
+  size: 39, 50
+  orig: 40, 55
+  offset: 1, 0
+  index: -1
+tu/DI
+  rotate: true
+  xy: 343, 29
+  size: 110, 62
+  orig: 110, 62
+  offset: 0, 0
+  index: -1
+tu/Ding
+  rotate: false
+  xy: 451, 59
+  size: 281, 80
+  orig: 281, 80
+  offset: 0, 0
+  index: -1
+tu/Guang
+  rotate: true
+  xy: 584, 17
+  size: 40, 37
+  orig: 40, 37
+  offset: 0, 0
+  index: -1
+tu/Huo
+  rotate: false
+  xy: 323, 2
+  size: 5, 5
+  orig: 5, 5
+  offset: 0, 0
+  index: -1
+tu/Huo0
+  rotate: true
+  xy: 196, 27
+  size: 112, 145
+  orig: 112, 145
+  offset: 0, 0
+  index: -1
+tu/Huo1
+  rotate: true
+  xy: 448, 11
+  size: 41, 65
+  orig: 41, 65
+  offset: 0, 0
+  index: -1
+tu/Huo2
+  rotate: false
+  xy: 623, 17
+  size: 31, 40
+  orig: 31, 40
+  offset: 0, 0
+  index: -1
+tu/Qi
+  rotate: false
+  xy: 351, 17
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+tu/Qiang
+  rotate: true
+  xy: 2, 4
+  size: 135, 106
+  orig: 135, 106
+  offset: 0, 0
+  index: -1
+tu/Qiang1
+  rotate: true
+  xy: 656, 29
+  size: 28, 151
+  orig: 28, 151
+  offset: 0, 0
+  index: -1
+tu/QieGe
+  rotate: true
+  xy: 809, 16
+  size: 61, 26
+  orig: 61, 26
+  offset: 0, 0
+  index: -1
+tu/QieGe1
+  rotate: true
+  xy: 196, 2
+  size: 23, 25
+  orig: 23, 25
+  offset: 0, 0
+  index: -1
+tu/QieGe2
+  rotate: false
+  xy: 223, 3
+  size: 48, 22
+  orig: 48, 23
+  offset: 0, 1
+  index: -1
+tu/QieGe3
+  rotate: false
+  xy: 273, 3
+  size: 48, 22
+  orig: 54, 26
+  offset: 2, 2
+  index: -1
+tu/SuiShi
+  rotate: true
+  xy: 337, 10
+  size: 15, 12
+  orig: 15, 12
+  offset: 0, 0
+  index: -1
+tu/SuiShi1
+  rotate: true
+  xy: 323, 9
+  size: 16, 12
+  orig: 16, 12
+  offset: 0, 0
+  index: -1
+tu/YanCong
+  rotate: false
+  xy: 734, 60
+  size: 57, 79
+  orig: 57, 80
+  offset: 0, 1
+  index: -1
+tu/ZuoZi
+  rotate: true
+  xy: 110, 5
+  size: 134, 84
+  orig: 134, 84
+  offset: 0, 0
+  index: -1
+tu/ZuoZi1
+  rotate: false
+  xy: 407, 54
+  size: 42, 85
+  orig: 42, 85
+  offset: 0, 0
+  index: -1

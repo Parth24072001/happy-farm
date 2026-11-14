@@ -1,0 +1,173 @@
+
+TutorialChickFeed.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Png/Arrow
+  rotate: false
+  xy: 312, 328
+  size: 41, 49
+  orig: 41, 49
+  offset: 0, 0
+  index: -1
+Png/Bar
+  rotate: false
+  xy: 282, 201
+  size: 42, 25
+  orig: 42, 25
+  offset: 0, 0
+  index: -1
+Png/Chicken1_1
+  rotate: true
+  xy: 326, 208
+  size: 18, 45
+  orig: 18, 45
+  offset: 0, 0
+  index: -1
+Png/Chicken1_2
+  rotate: false
+  xy: 355, 357
+  size: 17, 20
+  orig: 17, 20
+  offset: 0, 0
+  index: -1
+Png/Chicken1_3
+  rotate: false
+  xy: 348, 273
+  size: 19, 24
+  orig: 19, 24
+  offset: 0, 0
+  index: -1
+Png/Chicken1_4
+  rotate: true
+  xy: 283, 2
+  size: 10, 13
+  orig: 10, 13
+  offset: 0, 0
+  index: -1
+Png/Chicken1_5
+  rotate: true
+  xy: 329, 183
+  size: 23, 15
+  orig: 24, 15
+  offset: 0, 0
+  index: -1
+Png/Chicken2_1
+  rotate: false
+  xy: 348, 229
+  size: 18, 42
+  orig: 18, 42
+  offset: 0, 0
+  index: -1
+Png/Chicken2_2
+  rotate: false
+  xy: 312, 299
+  size: 39, 27
+  orig: 39, 27
+  offset: 0, 0
+  index: -1
+Png/Chicken2_3
+  rotate: false
+  xy: 169, 183
+  size: 30, 15
+  orig: 30, 15
+  offset: 0, 0
+  index: -1
+Png/Food
+  rotate: false
+  xy: 169, 200
+  size: 111, 87
+  orig: 111, 87
+  offset: 0, 0
+  index: -1
+Png/Hand
+  rotate: false
+  xy: 283, 14
+  size: 73, 68
+  orig: 73, 68
+  offset: 0, 0
+  index: -1
+Png/House1
+  rotate: false
+  xy: 203, 9
+  size: 78, 73
+  orig: 78, 78
+  offset: 0, 0
+  index: -1
+Png/House2
+  rotate: false
+  xy: 282, 228
+  size: 64, 59
+  orig: 66, 59
+  offset: 0, 0
+  index: -1
+Png/House3
+  rotate: false
+  xy: 267, 84
+  size: 60, 114
+  orig: 60, 114
+  offset: 0, 0
+  index: -1
+Png/House4
+  rotate: true
+  xy: 169, 334
+  size: 43, 141
+  orig: 43, 142
+  offset: 0, 0
+  index: -1
+Png/House5
+  rotate: false
+  xy: 2, 175
+  size: 165, 202
+  orig: 165, 202
+  offset: 0, 0
+  index: -1
+Png/House6
+  rotate: true
+  xy: 169, 289
+  size: 43, 141
+  orig: 43, 141
+  offset: 0, 0
+  index: -1
+Png/House7
+  rotate: false
+  xy: 203, 84
+  size: 62, 114
+  orig: 62, 114
+  offset: 0, 0
+  index: -1
+Png/Panel
+  rotate: false
+  xy: 2, 4
+  size: 199, 169
+  orig: 199, 169
+  offset: 0, 0
+  index: -1
+Png/s0
+  rotate: false
+  xy: 353, 302
+  size: 15, 24
+  orig: 25, 41
+  offset: 3, 8
+  index: -1
+Png/s1
+  rotate: false
+  xy: 329, 158
+  size: 13, 23
+  orig: 25, 41
+  offset: 4, 9
+  index: -1
+Png/s2
+  rotate: false
+  xy: 329, 133
+  size: 13, 23
+  orig: 25, 41
+  offset: 4, 9
+  index: -1
+Png/s3
+  rotate: false
+  xy: 355, 331
+  size: 13, 24
+  orig: 25, 41
+  offset: 4, 8
+  index: -1

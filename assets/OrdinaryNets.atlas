@@ -1,0 +1,96 @@
+
+OrdinaryNets-1.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/Shui3
+  rotate: false
+  xy: 86, 36
+  size: 7, 9
+  orig: 7, 9
+  offset: 0, 0
+  index: -1
+images/beike_1
+  rotate: true
+  xy: 2, 16
+  size: 15, 20
+  orig: 15, 20
+  offset: 0, 0
+  index: -1
+images/beike_2
+  rotate: false
+  xy: 2, 2
+  size: 17, 12
+  orig: 17, 12
+  offset: 0, 0
+  index: -1
+images/guang
+  rotate: true
+  xy: 24, 5
+  size: 15, 18
+  orig: 15, 18
+  offset: 0, 0
+  index: -1
+images/sheng_1
+  rotate: true
+  xy: 62, 47
+  size: 6, 32
+  orig: 6, 32
+  offset: 0, 0
+  index: -1
+images/sheng_2
+  rotate: false
+  xy: 24, 22
+  size: 28, 9
+  orig: 28, 9
+  offset: 0, 0
+  index: -1
+images/sheng_3
+  rotate: true
+  xy: 44, 2
+  size: 7, 24
+  orig: 7, 24
+  offset: 0, 0
+  index: -1
+images/sheng_4
+  rotate: false
+  xy: 44, 11
+  size: 27, 9
+  orig: 28, 9
+  offset: 1, 0
+  index: -1
+images/wangdou_4
+  rotate: false
+  xy: 96, 26
+  size: 22, 27
+  orig: 22, 27
+  offset: 0, 0
+  index: -1
+images/xia_1
+  rotate: false
+  xy: 86, 3
+  size: 28, 21
+  orig: 30, 25
+  offset: 2, 2
+  index: -1
+images/xia_2
+  rotate: true
+  xy: 62, 22
+  size: 23, 22
+  orig: 24, 23
+  offset: 1, 1
+  index: -1
+images/yuwang_1
+  rotate: true
+  xy: 62, 55
+  size: 83, 61
+  orig: 83, 63
+  offset: 0, 0
+  index: -1
+images/yuwang_2
+  rotate: true
+  xy: 2, 33
+  size: 105, 58
+  orig: 105, 59
+  offset: 0, 0
+  index: -1

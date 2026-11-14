@@ -1,0 +1,75 @@
+{
+"bones": [
+	{ "name": "shu" },
+	{ "name": "bone1", "parent": "shu", "length": 40.47, "x": 0.3, "y": 0.59, "rotation": 90 }
+],
+"slots": [
+	{ "name": "apple-1", "bone": "bone1" }
+],
+"skins": {
+	"default": {
+		"apple-1": {
+			"tu1/TeaTree1": { "x": 31.34, "rotation": -90, "width": 77, "height": 89 },
+			"tu1/TeaTree2": { "x": 42.74, "rotation": -90, "width": 115, "height": 109 },
+			"tu1/TeaTree3": { "x": 56.52, "rotation": -90, "width": 144, "height": 138 },
+			"tu1/TeaTree4": { "x": 57.59, "rotation": -90, "width": 145, "height": 137 }
+		}
+	}
+},
+"animations": {
+	"TeaTree_1HALF": {
+		"slots": {
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu1/TeaTree1" }
+				]
+			}
+		}
+	},
+	"TeaTree_2HALF": {
+		"slots": {
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu1/TeaTree2" }
+				]
+			}
+		}
+	},
+	"TeaTree_3HALF": {
+		"slots": {
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu1/TeaTree4" }
+				]
+			}
+		}
+	},
+	"TeaTree_1": {
+		"slots": {
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu1/TeaTree1" }
+				]
+			}
+		}
+	},
+	"TeaTree_2": {
+		"slots": {
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu1/TeaTree2" }
+				]
+			}
+		}
+	},
+	"TeaTree_3": {
+		"slots": {
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu1/TeaTree3" }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,2526 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root locale="text_th" revision="1">
+<module name="All">
+  <key id="gameName" value="เกมส์ฟาร์มมหาสนุก"/>
+  <key id="workshopIsFull" value="คิวผลิตเต็ม"/>
+  <key id="workshopRipeFull" value="ผลิตภัณฑ์เต็มแล้ว กรุณาเก็บเกี่ยวก่อน"/>
+  <key id="energyTooltip" value="{0}/{1}"/>
+  <key id="levelTooltip" value="{0}/{1}"/>
+  <key id="coinTooltip" value="เหรียญทอง:{0}"/>
+  <key id="essenceTooltip" value="อาหาร:{0}"/>
+  <key id="zoomInTooltip" value="ขยายใหญ่"/>
+  <key id="zoomOutTooltip" value="ย่อลง"/>
+  <key id="fullscreenTooltip" value="เต็มหน้าจอ"/>
+  <key id="settingsTooltip" value="ตั้งค่า"/>
+  <key id="musicTooltip" value="เพลง"/>
+  <key id="soundTooltip" value="ออดิโอ"/>
+  <key id="populationText" value="{0}/{1}"/>
+  <key id="points" value="เพชร"/>
+  <key id="coin" value="เหรียญทอง"/>
+  <key id="Farm" value="แปลงเกษตร"/>
+  <key id="CowHouse" value="คอกวัว"/>
+  <key id="ChickHouse" value="เล้าไก่"/>
+  <key id="PigHouse" value="คอกหมู"/>
+  <key id="SheepHouse" value="คอกแกะ"/>
+  <key id="GoatHouse" value="คอกแพะ"/>
+  <key id="SwanHouse" value="บึงหงษ์"/>
+  <key id="FeedMill" value="เครื่องผลิตอาหารสัตว์"/>
+  <key id="Bakery" value="เครื่องทำขนมปัง"/>
+  <key id="Dairy" value="โรงแปรรูปนม"/>
+  <key id="SugarMill" value="เครื่องแปรรูน้ำตาล"/>
+  <key id="PopcornPot" value="เครื่องทำป๊อปคอร์น"/>
+  <key id="BBQGrill" value="เตาย่างบาร์บีคิว"/>
+  <key id="PieOven" value="เครื่องแปรรูปพาย"/>
+  <key id="Loom" value="เครื่องทอผ้า"/>
+  <key id="Ore" value="เหมือง"/>
+  <key id="CakeOven" value="เครื่องอบเค้ก"/>
+  <key id="PerfumeMaker" value="เครื่องทำน้ำหอม"/>
+  <key id="Smelter" value="เครื่องผลิตแร่"/>
+  <key id="BeerMaker" value="เครื่องหมักเบียร์"/>
+  <key id="CandyMaker" value="เครื่องผลิตลูกอม"/>
+  <key id="GreenHaystack" value="กองฟางสีเขียว"/>
+  <key id="Box" value="กล่อง"/>
+  <key id="YellowHaystack" value="กองฟางสีเหลือง"/>
+  <key id="Garden" value="แปลงดอกไม้"/>
+  <key id="Scarecrow" value="หุ่นไล่กา"/>
+  <key id="Bucket" value="ถังเหล้า"/>
+  <key id="StoreRoad" value="ถนนปูหิน"/>
+  <key id="Wheelbarrow" value="รถเข็น"/>
+  <key id="Cactus" value="ตะบองเพชร"/>
+  <key id="StoreWall" value="กำแพงหิน"/>
+  <key id="StoreWallRight" value="กำแพงหิน"/>
+  <key id="StreetLamp" value="ไฟถนน"/>
+  <key id="FountainPool" value="บ่อน้ำพุ"/>
+  <key id="FlowerPot" value="กระถางต้นไม้"/>
+  <key id="BambooFence" value="รั้วไม้ไผ่"/>
+  <key id="BambooFenceRight" value="รั้วไม้ไผ่"/>
+  <key id="FreshHay" value="ฟางสด"/>
+  <key id="Pavilion" value="ศาลา"/>
+  <key id="Bench" value="ม้านั่งยาว"/>
+  <key id="Sunflower" value="ดอกทานตะวัน"/>
+  <key id="Streetlight" value="โคมระย้าโบราณ"/>
+  <key id="BirdNest" value="รังนก"/>
+  <key id="WheelbarrowFlower" value="รถดอกไม้"/>
+  <key id="Cow" value="วัวนม"/>
+  <key id="Chick" value="แม่ไก่"/>
+  <key id="Pig" value="หมู"/>
+  <key id="Sheep" value="แกะ"/>
+  <key id="Goat" value="แพะ"/>
+  <key id="Swan" value="หงษ์"/>
+  <key id="cowfood" value="อาหารวัว"/>
+  <key id="chickfood" value="อาหารไก่"/>
+  <key id="pigfood" value="อาหารหมู"/>
+  <key id="sheepfood" value="อาหารแกะ"/>
+  <key id="goatfood" value="อาหารแพะ"/>
+  <key id="swanfood" value="อาหารหงษ์"/>
+  <key id="egg" value="ไข่ไก่"/>
+  <key id="milk" value="น้ำนม"/>
+  <key id="GoatMilk" value="นมแพะ"/>
+  <key id="feather" value="ขนหงษ์"/>
+  <key id="bacon" value="เบคอน"/>
+  <key id="wool" value="ขนแกะ"/>
+  <key id="Bread" value="ขนมปัง"/>
+  <key id="Cream" value="เนย"/>
+  <key id="Tortillas" value="ขนมปังข้าวโพด"/>
+  <key id="Cookies" value="คุ๊กกี้"/>
+  <key id="BrownSugar" value="น้ำตาลแดง"/>
+  <key id="WhiteSugar" value="น้ำตาลทราย"/>
+  <key id="Syrup" value="น้ำเชื่อม"/>
+  <key id="CarrotPie" value="พายแครอท"/>
+  <key id="PumpkinPie" value="พายฟักทอง"/>
+  <key id="BaconPie" value="เบคอนพาย"/>
+  <key id="ApplePie" value="พายแอปเปิ้ล"/>
+  <key id="GoatPie" value="พายชีสนมแพะ"/>
+  <key id="Hamburger" value="แฮมเบอร์เกอร์"/>
+  <key id="Pizza" value="แพนเค้ก"/>
+  <key id="BaconEgg" value="ไข่เบคอน"/>
+  <key id="Popcorn" value="ป๊อปคอร์น"/>
+  <key id="ButterPopcorn" value="ป็อปคอร์นเนย"/>
+  <key id="Butter" value="เนย"/>
+  <key id="Cheese" value="ชีส"/>
+  <key id="GoatCheese" value="ชีสนมแพะ"/>
+  <key id="Sweater" value="เสื้อไหมพรมสีขาว"/>
+  <key id="BlueWoollyHat" value="หมวกไหมพรมสีฟ้า"/>
+  <key id="BlueSweater" value="เสื้อไหมพรมสีฟ้า"/>
+  <key id="Gloves" value="ถุงมือ"/>
+  <key id="Scarf" value="ผ้าพันคอ"/>
+  <key id="CarrotCake" value="เค้กแครอท"/>
+  <key id="CreamCake" value="บัตเตอร์เค้ก"/>
+  <key id="CherryCake" value="เค้กเชอรี่"/>
+  <key id="CheeseCake" value="ชีสเค้ก"/>
+  <key id="RosePerfume" value="น้ำหอมดอกกุหลาบ"/>
+  <key id="SilverBar" value="เงินแท่ง"/>
+  <key id="GoldBar" value="ทองแท่ง"/>
+  <key id="PlatinumBar" value="แท่งแพลตินั่ม"/>
+  <key id="SilverOre" value="แร่เงิน"/>
+  <key id="GoldOre" value="แร่ทองคำ"/>
+  <key id="PlatinumOre" value="แร่แพลตินัม"/>
+  <key id="Beer" value="เบียร์"/>
+  <key id="BakedTomato" value="มะเขือเทศย่าง"/>
+  <key id="ChilliPopcorn" value="ป๊อปคอร์นรสเผ็ด"/>
+  <key id="Caramel" value="ลูกอมนม"/>
+  <key id="Sugus" value="ลูกอมสวิส"/>
+  <key id="RainbowCandy" value="ลูกอมสายรุ้ง"/>
+  <key id="Wheat" value="ข้าวสาลี"/>
+  <key id="Corn" value="ข้าวโพด"/>
+  <key id="Carrot" value="แครอท"/>
+  <key id="Soybean" value="ถั่วเขียว"/>
+  <key id="Cane" value="อ้อย"/>
+  <key id="Lavender" value="ลาเวนเดอร์"/>
+  <key id="Pumpkin" value="ฟักทอง"/>
+  <key id="Rose" value="ดอกกุหลาบ"/>
+  <key id="Lupulus" value="ดอกฮอพส์"/>
+  <key id="Capsicum" value="พริก"/>
+  <key id="Tomato" value="มะเขือเทศ"/>
+  <key id="Apple" value="แอปเปิ้ล"/>
+  <key id="Raspberry" value="พุ่มเบอร์รี่"/>
+  <key id="Cherry" value="ต้นเชอร์รี่"/>
+  <key id="Blackberry" value="แบล็คเบอร์รี่"/>
+  <key id="AppleTree" value="ต้นแอปเปิ้ล"/>
+  <key id="RaspberryTree" value="พุ่มราสเบอร์รี่"/>
+  <key id="CherryTree" value="ต้นเชอร์รี่"/>
+  <key id="BlackberryTree" value="พุ่มแบล็คเบอร์รี่"/>
+  <key id="CocoaTree" value="ต้นโกโก้"/>
+  <key id="Farm_desc" value="ปลูกพืช"/>
+  <key id="CowHouse_desc" value="สามารถเลี้ยงวัวนม 5 ตัว"/>
+  <key id="ChickHouse_desc" value="สามารถเลี้ยงไก่ 6 ตัว"/>
+  <key id="PigHouse_desc" value="สามารถเลี้ยงหมู 5 ตัว"/>
+  <key id="SheepHouse_desc" value="สามารถเลี้ยงแกะ 5 ตัว"/>
+  <key id="GoatHouse_desc" value="สามารถเลี้ยงแพะได้ 4 ตัว"/>
+  <key id="cowfood_desc" value="เลี้ยงวัวนม"/>
+  <key id="chickfood_desc" value="เลี้ยงแม่ไก่"/>
+  <key id="FeedMill_desc" value="ผลิตอาหารสัตว์"/>
+  <key id="Bakery_desc" value="อบสินค้า"/>
+  <key id="Dairy_desc" value="ผลิตผลิตภัณฑ์นม"/>
+  <key id="SugarMill_desc" value="ผลิตน้ำตาล"/>
+  <key id="PopcornPot_desc" value="ผลิตป๊อปคอร์น"/>
+  <key id="BBQGrill_desc" value="อาหารปิ้งย่าง"/>
+  <key id="PieOven_desc" value="พายอบ"/>
+  <key id="Loom_desc" value="เสื้อถัก"/>
+  <key id="CakeOven_desc" value="อบเค้ก"/>
+  <key id="PerfumeMaker_desc" value="ผลิตน้ำหอม"/>
+  <key id="Smelter_desc" value="ผลิตแร่"/>
+  <key id="BeerMaker_desc" value="ผลิตเบียร์"/>
+  <key id="CandyMaker_desc" value="ผลิตลูกอม"/>
+  <key id="Bench_desc" value="ตกแต่งฟาร์มของคุณ"/>
+  <key id="Cow_desc" value="นมวัว/1 ชั่วโมง"/>
+  <key id="Chick_desc" value="ไข่ไก่/20 นาที"/>
+  <key id="Pig_desc" value="เบคอน/4 ชั่วโมง"/>
+  <key id="Sheep_desc" value="ขนแกะ/6 ชั่วโมง"/>
+  <key id="Goat_desc" value="นมแพะ/8 ชั่วโมง"/>
+  <key id="Bread_desc" value="สามารถขายได้"/>
+  <key id="Cream_desc" value="สามารถขายได้"/>
+  <key id="AppleTree_desc" value="สามารถเก็บเกี่ยวได้ 3 ครั้ง"/>
+  <key id="GrapeTree_desc" value="สามารถเก็บเกี่ยวได้ 3 ครั้ง"/>
+  <key id="RaspberryTree_desc" value="สามารถเก็บเกี่ยวได้ 3 ครั้ง"/>
+  <key id="CherryTree_desc" value="สามารถเก็บเกี่ยวได้ 3 ครั้ง"/>
+  <key id="BlackberryTree_desc" value="สามารถเก็บเกี่ยวได้ 3 ครั้ง"/>
+  <key id="CocoaTree_desc" value="สามารถเก็บเกี่ยวได้ 3 ครั้ง"/>
+  <key id="nail" value="หมุด"/>
+  <key id="screw" value="สกรู"/>
+  <key id="plank" value="ไม้กระดาน"/>
+  <key id="wood" value="ไม้ซุง"/>
+  <key id="bolt" value="น็อตตัวใหญ่"/>
+  <key id="tape" value="สก๊อตเทป"/>
+  <key id="axe" value="ขวาน"/>
+  <key id="saw" value="เลื่อย"/>
+  <key id="explosive" value="ระเบิด"/>
+  <key id="bomb" value="ลูกระเบิด"/>
+  <key id="shovel" value="พลั่ว"/>
+  <key id="SeedStorage" value="ยุ้งฉาง"/>
+  <key id="MaterialStorage" value="โกดัง"/>
+  <key id="crop" value="ผลผลิต"/>
+  <key id="facebook-CONNECT" value="เชื่อมต่อกับFacebook"/>
+  <key id="CHANGE FARM NAME" value="เปลี่ยนชื่อฟาร์ม"/>
+  <key id="HELP AND FEEDBACK" value="ช่วยเหลือและแนะนำติชม"/>
+  <key id="setting" value="ตั้งค่า"/>
+  <key id="About" value="เกี่ยวกับพวกเรา"/>
+  <key id="Language" value="เลือกภาษา"/>
+  <key id="AboutContent" value="ลิขสิทธิ์ของ ELEX\nพัฒนาโดยทีม Higame"/>
+  <key id="friends" value="เพื่อน"/>
+  <key id="follows" value="สหาย"/>
+  <key id="Follow Count" value="จำนวนสหาย"/>
+  <key id="Here you will find people following you!" value="ที่นี่คุณจะพบคนที่ร่วมเดินทางไปกับคุณ!"/>
+  <key id="marketPopupCreateTip" value="เพิ่มสินค้าใหม่"/>
+  <key id="marketPopupPriceTip" value="ราคา"/>
+  <key id="marketPopupNewsButton" value="เพิ่ม"/>
+  <key id="marketPopupAd" value="โฆษณา:3 ชั่วโมง"/>
+  <key id="marketPopupAdCool" value="โฆษณาจะเริ่มใน:"/>
+  <key id="marketPopupNewsTip" value="ลงโฆษณาในหนังสือพิมพ์"/>
+  <key id="marketTradeInfoTitle" value="แก้ไข"/>
+  <key id="Sold" value="ขาย"/>
+  <key id="levelNotEnough" value="ต้องการเลเวล{0}"/>
+  <key id="openLevel" value="เปิดใช้เมื่อมีเลเวล{0}"/>
+  <key id="exp" value="XP"/>
+  <key id="levelUp" value="อัพเกรด"/>
+  <key id="levelUpInfo" value="ยินดีด้วย คุณมีเลเวล{0}"/>
+  <key id="levelUpUnlock" value="ได้รับรางวัลดังนี้"/>
+  <key id="comingSoon" value="เปิดใช้เร็วๆ นี้"/>
+  <key id="energyall" value="เติมเต็มพลังงาน"/>
+  <key id="achievement1" value="ฉันชอบกินไข่ไก่"/>
+  <key id="achievement2" value="ฉันชอบดื่มนมวัว"/>
+  <key id="achievement3" value="ผู้เชี่ยวชาญคำสั่ง"/>
+  <key id="achievement4" value="ฉันชอบเลี้ยงไก่"/>
+  <key id="achievement5" value="ฉันชอบวัว"/>
+  <key id="achievement6" value="ฉันคือผู้เชี่ยวชาญข้าวสาลี"/>
+  <key id="achievement7" value="ระเบิดข้าวโพด"/>
+  <key id="achievement8" value="ฉันมีหัวไชเท้า"/>
+  <key id="achievement9" value="น่าจะมีขนมปัง"/>
+  <key id="achievement10" value="เนยแสนอร่อย"/>
+  <key id="achievement11" value="ฟาร์มทั้งหมด"/>
+  <key id="achievement12" value="ชาวนาผู้มีรัก"/>
+  <key id="achievement13" value="พ่อค้า"/>
+  <key id="achievement14" value="มิตรภาพของเพื่อนเกษตรกร"/>
+  <key id="achievement15" value="ไข่ไก่เยอะๆ"/>
+  <key id="achievement16" value="น้ำนมเยอะๆ"/>
+  <key id="achievement17" value="เบคอนเยอะๆ"/>
+  <key id="achievement18" value="ผลผลิตเยอะๆ"/>
+  <key id="collect_action" value="เก็บ{0} {1}ชิ้น"/>
+  <key id="make_action" value="ผลิต{0} {1}ชิ้น"/>
+  <key id="steal_action" value="เก็บ{0} {1}ชิ้น"/>
+  <key id="order_action" value="ทำคำสั่งสำเร็จ{0}ครั้ง"/>
+  <key id="buyMachine_action" value="สร้างเครื่องจักร {0} เครื่อง"/>
+  <key id="deal_action" value="ทำรายการกับ NPC ที่มาหาสำเร็จ {0} ครั้ง"/>
+  <key id="earn_action" value="รับ{0}เหรียญทองจากแผงขายสินค้า"/>
+  <key id="own_action" value="มี{0} {1} ชิ้น"/>
+  <key id="completed" value="เสร็จแล้ว: "/>
+  <key id="farm_score" value="แต้มความสำเร็จ: "/>
+  <key id="get_reward" value="รับรางวัล"/>
+  <key id="canReward" value="ยินดีด้วย คุณสามารถรับรางวัลเป้าหมาย"/>
+  <key id="building_click_collect" value="เก็บ"/>
+  <key id="building_click_finish" value="เสร็จทันที"/>
+  <key id="building_click_move" value="ย้าย"/>
+  <key id="building_click_upgrade" value="อัพเกรด"/>
+  <key id="skillBuySkillButton" value="ซื้อ"/>
+  <key id="levelUpButton" value="ขยายความจุ"/>
+  <key id="guiBuildButton" value="ซื้อ/สร้าง"/>
+  <key id="guiInviteFriendButton" value="เชิญเพื่อน"/>
+  <key id="guiReturnhomeButton" value="กลับบ้าน"/>
+  <key id="guiBagButton" value="กระเป๋า"/>
+  <key id="guiHandleButton" value="ดำเนินการ"/>
+  <key id="guiCancelButton" value="ยกเลิก"/>
+  <key id="stopWorkButton" value="หยุดทำงาน"/>
+  <key id="askForhelpButton" value="ขอความช่วยเหลือ"/>
+  <key id="finishButton" value="ต้องการ{0}"/>
+  <key id="govermentUseMoneyButton" value="ใช้ {0}"/>
+  <key id="govermentShareReminderButton" value="เตือนเพื่อน"/>
+  <key id="dontStopWorkButton" value="อย่าหยุด"/>
+  <key id="StopBuildingWorkButton" value="หยุดการผลิต"/>
+  <key id="finishConstructButton" value="ทำเสร็จทันที"/>
+  <key id="visitFriendButton" value="เยี่ยมเยียน"/>
+  <key id="collectButton" value="เก็บ"/>
+  <key id="need_resource" value="ต้องการวัตถุดิบเพิ่มขึ้น"/>
+  <key id="need_resource_explain" value="ขอจากเพื่อนหรือซื้อด้วยตัวเอง"/>
+  <key id="need_resource_dynic" value="ส่งให้เพื่อน"/>
+  <key id="need_resource_buy" value="ใช้{0}"/>
+  <key id="total" value="ทั้งหมด"/>
+  <key id="buyEnergyBtn" value="ซื้อ{energy}"/>
+  <key id="pillageBuff" value="เพิ่มผลผลิตจากอาคารอีก{0}%"/>
+  <key id="chooseCardWin" value="คุณมีโอกาสเลือกไพ่ 1 ครั้ง"/>
+  <key id="chooseCardLose" value="คุณมีโอกาสหยิบการ์ด 0 ครั้ง"/>
+  <key id="clickToCollectTip" value="คลิกเก็บเกี่ยว{0} {1}"/>
+  <key id="clickToMoveTip" value="คลิกเพื่อย้าย"/>
+  <key id="clickToDestroyTip" value="คลิกทำลาย"/>
+  <key id="clickToPlantTip" value="คลิกปลูกพืช"/>
+  <key id="clickToEsTip" value="คลิกผลิต{essence}"/>
+  <key id="clickToWoodTip" value="คลิกเริ่มตัดไม้"/>
+  <key id="clickToGemTip" value="คลิกผลิตแร่"/>
+  <key id="clickToRepairTip" value="คลิกซ่อม"/>
+  <key id="clickToSpeedupTip" value="คลิกเร่งความเร็ว"/>
+  <key id="clickToCleanupTip" value="คลิกจัดการพืชที่เหี่ยวเฉา"/>
+  <key id="clickToSellTip" value="คลิกเลือกสินค้าเพื่อเริ่มขาย"/>
+  <key id="clickToCleanTip" value="คลิกจัดการขยะบนพื้น"/>
+  <key id="clickToStartProtectTip" value="คลิกเริ่มหรือยืดเวลาปกป้องออกไปอีก"/>
+  <key id="moveOnfriendinvadeiconTip" value="ขอความช่วยเหลือ"/>
+  <key id="gohomeTip" value="กลับบ้าน"/>
+  <key id="buildingNotReadyToClick" value="กำลังก่อสร้าง"/>
+  <key id="industryBuildingTips" value="คลิกเพื่อดูเพิ่มเติม"/>
+  <key id="clickToHelpbuildTip" value="คลิกช่วยสร้าง"/>
+  <key id="clickToHelpSpeedupTip" value="คลิกอธิบายการเร่งความเร็ว"/>
+  <key id="clickToHelpCollectTip" value="คลิกช่วยเก็บเกี่ยว"/>
+  <key id="clickToHelpReviveTip" value="คลิกช่วยฟื้นฟู"/>
+  <key id="clickToHelpCleanTip" value="คลิกช่วยจัดการขยะบนพื้น"/>
+  <key id="marketPopupForSale" value="ขาย"/>
+  <key id="marketPopupForBuy" value="รถเข็นชอปปิ้ง"/>
+  <key id="marketPopupRemove" value="กำจัด"/>
+  <key id="marketPopupQuantity" value="จำนวน"/>
+  <key id="marketPopupAddAll" value="เพิ่มทั้งหมด"/>
+  <key id="marketPopupConfirm" value="ยืนยัน"/>
+  <key id="marketPopupTotalCost" value="ราคารวม"/>
+  <key id="marketPopupMyItems" value="สินค้าของฉัน"/>
+  <key id="marketPopupSelectItem" value="เลือกสินค้า 1 อย่าง"/>
+  <key id="mymarket" value="ของฉัน"/>
+  <key id="friendmarket" value="ของเพื่อน"/>
+  <key id="marketPopupTitle" value=" แผงขายสินค้า"/>
+  <key id="newShopPopupTitle" value="ร้านค้า"/>
+  <key id="marketPopupSelectedButton" value="เลือก"/>
+  <key id="govermentPopupUnfinishTitle" value="จ้างคนงานสร้างอาคาร"/>
+  <key id="expasionPopupBond" value="ต้องการเลเวล{0}"/>
+  <key id="PvePopupProgress" value="{0}/{1}"/>
+  <key id="buyAllUseMoney" value="ซื้อทั้งหมด{0}"/>
+  <key id="close" value="ปิด"/>
+  <key id="finished" value="เสร็จสิ้น"/>
+  <key id="accept" value="ยอมรับ"/>
+  <key id="islandDetail" value="รายละเอียด"/>
+  <key id="continue" value="ต่อไป"/>
+  <key id="move" value="ย้าย"/>
+  <key id="clear" value="กำจัด"/>
+  <key id="cancel" value="ยกเลิก"/>
+  <key id="ok" value="ยืนยัน"/>
+  <key id="and" value="และ"/>
+  <key id="requireExitGame" value="ต้องการออกจากเกม?"/>
+  <key id="next" value="ถัดไป"/>
+  <key id="select" value="เลือก"/>
+  <key id="invite" value="เชิญชวน"/>
+  <key id="inviteTooltip" value="เชิญเพื่อน"/>
+  <key id="friend" value="เพื่อน"/>
+  <key id="back" value="ย้อนกลับ"/>
+  <key id="ask_help" value="เพื่อนช่วย"/>
+  <key id="buy" value="ร้านค้า"/>
+  <key id="packTitle" value="กระเป๋า"/>
+  <key id="not_placeable" value="ไม่สามารถวางได้"/>
+  <key id="loading" value="กรุณารอสักครู่,กำลังโหลดข้อมูล"/>
+  <key id="access_waring" value="ผู้ใช้เต็มแล้ว!!!!"/>
+  <key id="defensingHours" value="+6ชั่วโมง"/>
+  <key id="canNotHelpToday" value="วันนี้ไม่สามารถช่วยเหลือได้แล้ว"/>
+  <key id="buildingStatusGetting" value="กำลังหยิบ"/>
+  <key id="buildingStatusHarvesting" value="กำลังเก็บเกี่ยว"/>
+  <key id="buildingStatusClearing" value="กำลังทำงาน"/>
+  <key id="buildingStatusPouring" value="กำลังก่อสร้าง"/>
+  <key id="buildingStatusFinishing" value="กำลังจบการก่อสร้าง"/>
+  <key id="buildingStatusProducting" value="พร้อม"/>
+  <key id="helpStatusbuild" value="กำลังก่อสร้าง"/>
+  <key id="helpStatusspeedup" value="กำลังเร่งความเร็ว"/>
+  <key id="helpStatusharvest" value="กำลังเก็บเกี่ยว"/>
+  <key id="helpStatusrevive" value="กำลังรดน้ำ"/>
+  <key id="helpStatusclean" value="กำลังจัดการ"/>
+  <key id="friendPanelVisitText" value="คลิกเยี่ยม"/>
+  <key id="produce" value="ผลิต"/>
+  <key id="produceing" value="กำลังผลิต"/>
+  <key id="producePannelProduceTime" value="เวลาผลิต"/>
+  <key id="petProducePannelResource" value="ใช้วัตถุดิบ"/>
+  <key id="industryProducePannelResource" value="ใส่ใน"/>
+  <key id="industryProducePannelProduce" value="รายรับ"/>
+  <key id="timeSencond" value="วินาที"/>
+  <key id="timeMinute" value="นาที"/>
+  <key id="timeHour" value="ชั่วโมง"/>
+  <key id="timeDay" value="วัน"/>
+  <key id="default" value="เริ่มต้น"/>
+  <key id="reward" value="รางวัล"/>
+  <key id="server_error" value="ขออภัย, มีความพลาดกับอินเทอร์เน็ต, กรุณารีเฟรชเกมใหม่"/>
+  <key id="needNewVersions" value="คุณต้องทำการอัพเกรดเป็นเวอร์ชันใหม่"/>
+  <key id="refresh_game" value="กรุณารีเฟรชเกม"/>
+  <key id="getfromfriend" value="ขอจากเพื่อน"/>
+  <key id="buyformoney" value="ใช้"/>
+  <key id="extendButton" value="ขยาย"/>
+  <key id="buyforresource" value="ซื้อ"/>
+  <key id="unLockformoney" value="ปลดล็อคจ่าย"/>
+  <key id="requires" value="ต้องการ"/>
+  <key id="population" value="ประชากร"/>
+  <key id="requiresLevel" value="เลเวลที่ต้องการ"/>
+  <key id="ownCount" value="มี:"/>
+  <key id="discardConfirm" value="คุณตัดสินใจทิ้ง{0}หรือไม่? ไม่สามารถเอาคืนได้แล้วนะ"/>
+  <key id="discard" value="ละทิ้ง"/>
+  <key id="buyMineConfirm" value="สามารถใช้ระเบิด,ลูกระเบิดและจอบเพื่อหาแร่ที่เหมือง! ใช้ 26,000 เหรียญทองเปิดใช้เหมือง!"/>
+  <key id="unlockTrainConfirm" value="รถไฟสามารถทำกำไรให้คุณได้มากมาย ไปจัดการซ่อมมันสิ! ต้องใช้ 16,000 ทอง"/>
+  <key id="giveUpTrainOrder" value="คุณตัดสินใจที่จะยอมแพ้กับคำสั่งของรถไฟรอบนี้หรือไม่?"/>
+  <key id="needToRepairTrain" value="คุณต้องทำการซ่อมรถไฟให้เรียบร้อยก่อน จึงจะสามารถใช้สถานีได้!"/>
+  <key id="nextTrainOrder" value="คำสั่งของรถไฟขบวนถัดไป"/>
+  <key id="TrainLeave" value="รถไฟออกเดินทาง"/>
+  <key id="TrainRepair" value="ซ่อมแซม"/>
+  <key id="AskForHelp" value="ขอความช่วยเหลือ"/>
+  <key id="GetNow" value="รับทันที"/>
+  <key id="LoadCargo" value="บรรจุสินค้า"/>
+  <key id="CompleteOrder" value="รางวัลความสำเร็จ"/>
+  <key id="startGrub" value="เปิดใช้เหมือง"/>
+  <key id="requiresBuildingLevel" value="ต้องการ{0}เลเวล{1}"/>
+  <key id="maxLevelError" value="มีเลเวลสูงสุดแล้ว"/>
+  <key id="hasBeenBuilded" value="สร้างแล้ว"/>
+  <key id="requiresOwn" value="คุณต้องมี"/>
+  <key id="place" value="วาง"/>
+  <key id="allalreayplaced" value="วางหมดแล้ว"/>
+  <key id="mei" value="ทุกๆ"/>
+  <key id="needmore" value="ต้องการ$$เพิ่ม"/>
+  <key id="require_explain" value="หากคุณต้องการ$$เพิ่มขึ้น, สามารถขอจากเพื่อน หรือซื้อได้โดยผ่านการซื้อ{points}"/>
+  <key id="askforfriend" value="ขอจากเพื่อน"/>
+  <key id="requesttofriend" value="เพื่อนช่วย"/>
+  <key id="buyForSomeMoney" value="{0}"/>
+  <key id="buySomeResource" value="ซื้อ{0}{1}"/>
+  <key id="moneyNotEnoughTips" value="{points}ของคุณไม่พอ, กรุณาคลิกซื้อ{points}"/>
+  <key id="finishedQuest" value="ทำเป้าหมายให้สำเร็จ!"/>
+  <key id="addPet" value="ใหม่"/>
+  <key id="max_energy_tips" value="มากกว่าขีดสูงสุด{energy}แล้ว"/>
+  <key id="build" value="ร้านค้า"/>
+  <key id="orderBuild" value="คำสั่ง"/>
+  <key id="achievements" value="ความสำเร็จ"/>
+  <key id="friendReq" value="เชิญเพื่อน"/>
+  <key id="myGameUid" value="ID เกมของคุณ:{0}"/>
+  <key id="friendUid" value="ID เกมของเพื่อน"/>
+  <key id="friAlready" value="คุณเป็นเพื่อนกับเขา/เธอแล้ว"/>
+  <key id="agree" value="ยอมรับ"/>
+  <key id="refuse" value="ปฏิเสธ"/>
+  <key id="addFriendSuccess" value="ส่งคำเชิญให้เพื่อนสำเร็จ"/>
+  <key id="addFriendfail" value="ไม่มีเพื่อน ID นี้"/>
+  <key id="addFriend" value="เพิ่มเพื่อน"/>
+  <key id="MyFarm" value="ฟาร์มของฉัน"/>
+  <key id="noAdvertisement" value="ไม่อัพเดท กรุณาตรวจสอบ"/>
+  <key id="buildSheetText_0" value="แปลงปลูก/คอกสัตว์"/>
+  <key id="buildSheetText_1" value="เมล็ดพันธุ์/สัตว์เลี้ยง"/>
+  <key id="buildSheetText_2" value="โกดัง/เครื่องแปรรูป"/>
+  <key id="buildSheetText_3" value="ไม้ผล"/>
+  <key id="buildSheetText_4" value="ของตกแต่ง"/>
+  <key id="bagsheet_1" value="สิ่งก่อสร้าง"/>
+  <key id="bagsheet_2" value="ของตกแต่ง"/>
+  <key id="bagsheet_6" value="แร่"/>
+  <key id="bagsheet_7" value="วัตถุดิบ"/>
+  <key id="bagsheet_8" value="กระเป๋า"/>
+  <key id="bonusCoinText" value="รางวัล:+{0}{coin}!"/>
+  <key id="cleanupText" value="ขุด{0}ทิ้งได้รับ{1}{coin}แล้ว"/>
+  <key id="buycash" value="ขออภัย, คุณเหลือ{points}ไม่พอสำหรับการซื้อครั้งนี้, คุณต้องการเติมเงินหรือไม่?"/>
+  <key id="friendGiftTitle" value="ของขวัญ"/>
+  <key id="friendGiftInfo" value="คุณได้รับรางวัลดังนี้"/>
+  <key id="quest_remind" value="ก้าวหน้าไม่เลวเลยนะ"/>
+  <key id="quest_get" value="มีภารกิจใหม่"/>
+  <key id="expansion_info" value="คลิกขยาย"/>
+  <key id="battleMapInition" value="กำลังเตรียม"/>
+  <key id="gohome" value="กลับบ้าน"/>
+  <key id="Paycash" value="จ่าย{0}{points}"/>
+  <key id="Paycash1" value="เติมวัตถุดิบจ่าย{0}"/>
+  <key id="ArenaTime" value="เวลารับ"/>
+  <key id="TheArenaRewards" value="รางวัลลำดับที่"/>
+  <key id="CurrentRank" value="ลำดับที่ขณะนี้"/>
+  <key id="ArenaTop" value="อันดับ"/>
+  <key id="Level" value="เลเวล"/>
+  <key id="ArenaStart" value="ท้าทาย"/>
+  <key id="UnitConfiguration_1" value="บันทึกการตั้งค่า"/>
+  <key id="ArenaStart2" value="โอกาสมากขึ้น"/>
+  <key id="ArenaStart3" value="ย่นระยะเวลา"/>
+  <key id="Name" value="ชื่อผู้เล่น"/>
+  <key id="Receive" value="รับ"/>
+  <key id="Received" value="ได้รับแล้ว"/>
+  <key id="Page up" value="หน้าที่แล้ว"/>
+  <key id="Next page" value="หน้าต่อไป"/>
+  <key id="exchange" value="แลก"/>
+  <key id="TOPlevel" value="20 ลำดับแรก"/>
+  <key id="logindays" value="วันที่{0}"/>
+  <key id="upgradeToLevel" value="บรรลุระดับ {0}"/>
+  <key id="ReceiveSuc" value="รับสำเร็จ"/>
+  <key id="ActivityPay3" value="{0}{points}"/>
+  <key id="errorCode1201" value="เลเวลของคุณไม่พอ"/>
+  <key id="errorCode1202" value="{coin} ไม่พอ"/>
+  <key id="errorCode1203" value="{points} ไม่พอ"/>
+  <key id="errorCode1204" value="{energy} ไม่พอ"/>
+  <key id="errorCode1205" value="{essence} ไม่พอ"/>
+  <key id="errorCode1210" value="วันนี้รับไปแล้ว"/>
+  <key id="errorCode1301" value="เงื่อนไขการปลดล็อคยังไม่สมบูรณ์"/>
+  <key id="errorCode1302" value="อาคารชนิดนี้มีจำนวนสูงสุดแล้ว"/>
+  <key id="errorCode1303" value="อาคารไม่มีอยู่"/>
+  <key id="errorCode1304" value="อาคารไม่มีอยู่"/>
+  <key id="errorCode1308" value="ยังไม่ถึงเวลาเก็บเกี่ยว"/>
+  <key id="errorCode1309" value="กำลังผลิต"/>
+  <key id="errorCode1311" value="ผลิตภัณฑ์ไม่มีอยู่"/>
+  <key id="sell" value="ขาย"/>
+  <key id="sell_confirm" value="ตกลงขาย"/>
+  <key id="sell_coin" value="ได้รับ"/>
+  <key id="recharge" value="เติมเงิน"/>
+  <key id="jinxu" value="เท่านั้น"/>
+  <key id="xinshoutitle" value="กล่องของขวัญสำหรับมือใหม่"/>
+  <key id="shouchongtitle" value="ของขวัญเติมเงินครั้งแรก"/>
+  <key id="seedStorageFullInfo" value="ยุ้งฉางเต็มแล้ว อัพเกรดเพื่อเพิ่มความจุ"/>
+  <key id="materialStorageFullInfo" value="โกดังเต็มแล้ว อัพเกรดเพื่อเพิ่มความจุ"/>
+  <key id="seedStorageMaxInfo" value="ยุ้งฉางเต็มแล้ว กรุณาเคลียร์ให้มีพื้นที่ว่างก่อนเก็บเกี่ยว"/>
+  <key id="materialStorageMaxInfo" value="โกดังเต็มแล้ว กรุณาเคลียร์ให้มีพื้นที่ว่างก่อนเก็บเกี่ยว"/>
+  <key id="seedStorageFullToClick" value="ยุ้งฉางเต็มแล้ว"/>
+  <key id="materialStorageFullToClick" value="โกดังเต็มแล้ว"/>
+  <key id="FoodNotEnoughTip" value="อาหารสัตว์ไม่พอที่จะเลี้ยง"/>
+  <key id="hungry" value="หิวโหย"/>
+  <key id="ready to collect" value="เตรียมตัวเก็บเกี่ยว"/>
+  <key id="need expanded" value="ต้องขยายพื้นที่"/>
+  <key id="clickToPlantTip" value="ลากเพื่อปลูก"/>
+  <key id="empty" value="ว่างงาน"/>
+  <key id="waiting" value="รอ..."/>
+  <key id="speedtext" value="เพิ่มความเร็ว"/>
+  <key id="cowfood" value="อาหารวัว"/>
+  <key id="days" value="วัน"/>
+  <key id="hours" value="ชั่วโมง"/>
+  <key id="minutes" value="นาที"/>
+  <key id="secondes" value="วินาที"/>
+  <key id="coinNotEnough" value="เหรียญทองไม่พอ"/>
+  <key id="moneyNotEnough" value="อัญมณีไม่พอ"/>
+  <key id="resourceNotEnough" value="วัตถุดิบไม่พอ คุณสามารถซื้อเพื่อดำเนินการให้สำเร็จได้"/>
+  <key id="resourceIsLast" value="เหลือผลผลิตอยู่เพียงชิ้นเดียว ยืนยันที่จะผลิต?"/>
+  <key id="startAction" value="ลงมือ"/>
+  <key id="warn" value="การเตือน"/>
+  <key id="resource not enough" value="{0}ไม่พอ"/>
+  <key id="not enough storage" value="เหลือที่ว่างไม่เพียงพอ"/>
+  <key id="storageCapacity" value="ความจุโกดัง:{0}/{1}"/>
+  <key id="increase_storage_to" value="เพิ่มความจุเป็น{0}"/>
+  <key id="cashChestAction" value="เปิดหีบสมบัติ"/>
+  <key id="locked" value="ล็อคแล้ว!"/>
+  <key id="lockedAction" value="หีบปริศนาล็อคอยู่ คุณสามารถใช้อัญมณีเพื่อเปิดมันได้"/>
+  <key id="onStartPay" value="กำลังชำระเงิน..."/>
+  <key id="onCheckingPay" value="ตรวจสอบการชำระเงิน..."/>
+  <key id="recharge_title_coin" value="แลกเหรียญทอง"/>
+  <key id="recharge_coin0" value="เหรียญทอง 1 กอง"/>
+  <key id="recharge_coin1" value="เหรียญทอง 1 ห่อ"/>
+  <key id="recharge_coin2" value="เหรียญทอง 1 ถุง"/>
+  <key id="recharge_coin3" value="เหรียญทอง 1 กล่อง"/>
+  <key id="recharge_coin4" value="เหรียญทอง 1 ตู้"/>
+  <key id="recharge_coin5" value="เหรียญทอง 1 หีบ"/>
+  <key id="recharge_title_cash" value="เติมอัญมณี"/>
+  <key id="recharge_cash0" value="อัญมณี 1 กอง"/>
+  <key id="recharge_cash1" value="อัญมณี 1 ห่อ"/>
+  <key id="recharge_cash2" value="อัญมณี 1 ถุง"/>
+  <key id="recharge_cash3" value="อัญมณี 1 กล่อง"/>
+  <key id="recharge_cash4" value="อัญมณี 1 ตู้"/>
+  <key id="recharge_cash5" value="อัญมณี 1 หีบ"/>
+  <key id="order_waitTime" value="รอสักครู่..."/>
+  <key id="order_waitInfo" value="คำสั่งนี้ไม่สามารถใช้ได้ชั่วคราว กรุณารอหรือเร่งความเร็ว!"/>
+  <key id="g_order_title" value="ฉันอยากซื้อวัตถุดิบ"/>
+  <key id="g_order_info" value="คุณมี:"/>
+  <key id="g_order_yes" value="ตกลง, ให้คุณก็แล้วกัน"/>
+  <key id="g_order_no" value="ขออภัย"/>
+  <key id="g_order_wait" value="กรุณารอสักครู่"/>
+  <key id="peddlersBeginInfoText" value="ฮาวดี้ นี่ทอม ฉันจะหาทุกอย่างที่คุณต้องการด้วยราคาที่ถูกที่สุดในเวลาที่"/>
+  <key id="peddlersBeginBtnText" value="ตกลง ฉันจะลองดู"/>
+  <key id="peddlersBackInfoText" value="ตรวจสอบสิ่งที่เจอ อันไหนเป็นสิ่งที่คุ"/>
+  <key id="peddlersBackCntText" value="เหลือเวลาใช้:{0}"/>
+  <key id="peddlersBackBtntext" value="ไม่เลือก"/>
+  <key id="peddlersBuyTimesInfoText" value="อยากจ้างฉันอีกรึเปล่าล่ะ?"/>
+  <key id="peddlersBuyTimesbuyCellText" value="{0}วัน"/>
+  <key id="peddlersBuyTimesThankCellText" value="ไม่เป็นไร ขอบคุณมาก"/>
+  <key id="peddlersChooseTitleText" value="คุณอยากให้ฉันหาอะไร?"/>
+  <key id="peddlersChooseBtnText" value="เริ่มมองมา"/>
+  <key id="peddlersRestInfoText" value="Zzz...ฉันคงจะต้องพักจริงๆ แล้วล่ะ"/>
+  <key id="peddlersRestTimeText" value="เวลาใช้อีกครั้ง:{0}"/>
+  <key id="notFriend" value="พวกคุณยังไม่ได้เป็นเพื่อนกันนี่ รีบเพิ่มเป็นเพื่อนสิ!"/>
+  <key id="energyNotEnough" value="พลังงานไม่พอ!"/>
+  <key id="cantThief" value="ฉันไม่มีเหลืออยู่เลย แบ่งให้ฉันหน่อยสิ!"/>
+  <key id="stateNot" value="ฉันถูกเอาไปหลายครั้งแล้ว ไม่สามารถเอาไปอีกได้แล้ว!"/>
+  <key id="thiefLevel" value="ต้องมีเลเวล {0} ก่อนจึงจะสามารถรับเจ้านี่ไปได้นะ รีบๆ เพิ่มเลเวลสิ!"/>
+  <key id="thiefTitle" value="ข่าวสารผู้เล่น"/>
+  <key id="thiefItemTitle" value="ฟาร์มของ{0}"/>
+  <key id="thiefItemBtnTF" value="ไปยังฟาร์มของเพื่อน"/>
+  <key id="thiefItemTimeTF" value="เวลารับ:{0}"/>
+  <key id="farmBeThief" value="แปลงเกษตรถูกเก็บเกี่ยวแล้ว"/>
+  <key id="patureBeThief" value="สัตว์ถูกเก็บเกี่ยวแล้ว"/>
+  <key id="subtext01" value="ส่งปัญหา"/>
+  <key id="subtext02" value="แนะนำ:กรุณาอธิบายง่ายๆ ว่าได้ดำเนินการอะไรในขณะที่เกิดปัญหา เพื่อให้พวกเราได้ตรวจสอบปัญหา, ขอบคุณ!"/>
+  <key id="subtext03" value="ชนิดปัญหา"/>
+  <key id="subtext04" value="อธิบายปัญหาของเกม"/>
+  <key id="subtext05" value="กล่องข้อความ"/>
+  <key id="subtext06" value="ยื่นเสนอ"/>
+  <key id="subtext07" value="กรุณากรอกปัญหาของคุณที่นี่"/>
+  <key id="subtext09" value="รูปแบบอีเมล์ไม่ถูกต้อง"/>
+  <key id="subtext10" value="ช่องอธิบายปัญหาไม่สามารถเว้นว่าง"/>
+  <key id="inviteFriendTitle" value="เชิญเพื่อน"/>
+  <key id="inviteFriendinfo1" value="รีบชวนเพื่อนๆ ของคุณเข้ามาเล่นด้วยกันสิ! ยิ่งเข้ามามากเท่าไหร่, รางวัลที่คุณจะได้รับก็ยิ่งมากขึ้นด้วยนะ!"/>
+  <key id="inviteFriendinfo2" value="รหัสเชิญของคุณ:"/>
+  <key id="inviteFriendinfo4" value="สามารถเชิญเพื่อนได้โดยวิธีดังต่อไปนี้"/>
+  <key id="friendRewardinfo1" value="ข้อกำหนด"/>
+  <key id="friendRewardinfo2" value="ผู้เชิญ"/>
+  <key id="friendRewardinfo3" value="ผู้รับเชิญ"/>
+  <key id="friendRewardinfo4" value="ชวนเพื่อนสำเร็จ {0} คน"/>
+  <key id="friendRewardinfo5" value="มีเพื่อน {0} คน"/>
+  <key id="deleteFriendConfirm" value="ยืนยันที่จะลบเพื่อน?"/>
+  <key id="cocAdInfo" value="อาณาจักรมังกร เกมที่ฮิตไปทั่วโลกเปิดให้เล่นแล้ว! ที่นั่นกำลังรอคุณไปเป็นเจ้าเมืองผู้มีเกียรติอยู่! แค่เข้าเล่นเกมก็รับไปเลย 10 เพรชฟาร์ม!"/>
+  <key id="rewardgain" value="ยินดีด้วย คุณรับรางวัลสำเร็จแล้ว!"/>
+  <key id="StartRoll" value="เริ่ม"/>
+  <key id="LotteryDrawAgain" value="จับรางวัลอีกครั้ง"/>
+  <key id="maintenance" value="กำลังทำการปรับปรุงเซิร์ฟเวอร์, กรุณารอสักครู่..."/>
+  <key id="noChanceToGain" value="คุณใช้โอกาสของวันนี้หมดแล้ว กรุณาลองใหม่พรุ่งนี้"/>
+  <key id="evaluateInfo" value="ยินดีต้อนรับเข้าสู่เกมส์ฟาร์มมหาสนุก กรุณาให้คะแนนพวกเรา กำลังใจจากทุกท่านเป็นสิ่งที่ล้ำค่าสำหรับพวกเราที่สุด, ขอบคุณมาก!"/>
+  <key id="renameYourFarm" value="ตั้งชื่อฟาร์ม"/>
+  <key id="unLockatlevel" value="ปลดล็อคที่เลเวล{0}"/>
+  <key id="codeActTitle" value="รับรางวัล"/>
+  <key id="codeActinfo0" value="กรอกรหัสเชิญชวนที่เพื่อนคุณแบ่งปันมาให้ แล้วคุณจะได้รับ:"/>
+  <key id="codeActinfo1" value="กรอกรหัสเชิญ:"/>
+  <key id="getReward" value="รับ"/>
+  <key id="textError" value="รูปแบบตัวอักษรไม่ถูกต้อง"/>
+  <key id="twiceToQuit" value="คลิกปุ่มกลับอีกครั้งเพื่อออก"/>
+  <key id="Ale" value="เหล้ามอลท์"/>
+  <key id="Strawberry" value="สตรอเบอร์รี่"/>
+  <key id="CitruslimonTree" value="ต้นเลมอน"/>
+  <key id="CitruslimonTree_desc" value="เก็บ 3 ครั้ง"/>
+  <key id="IceCreamMaker" value="เครื่องทำไอศกรีม"/>
+  <key id="IceCreamMaker_desc" value="ผลิตไอศกรีม"/>
+  <key id="Citruslimon" value="มะนาว"/>
+  <key id="VanillaIceCream" value="ไอศกรีมวานิลลา"/>
+  <key id="LemonPopsicle" value="ไอศกรีมมะนาว"/>
+  <key id="StrawberryIceCream" value="ไอศกรีมสตอเบอร์รี่"/>
+  <key id="LavenderPerfume" value="น้ำหอมลาเวนเดอร์"/>
+  <key id="StrawberryCake" value="เค้กสตอเบอร์รี่"/>
+  <key id="RaspberryBread" value="ขนมปังราสเบอร์รี่"/>
+  <key id="BlackberryBread" value="ขนมปังแบล็คเบอรรี่"/>
+  <key id="feedshop1" value="นำข่าวการขายสินค้าไปบอกเพื่อนของคุณ!"/>
+  <key id="feedshop2" value="ฉันกำลังขาย!"/>
+  <key id="feedshop3" value="อยู่ที่แผงขายสินค้าในเกมฟาร์มมหาสนุกนะ รีบๆ มาซื้อสิ!"/>
+  <key id="invistFriendTitle" value="เชิญเพื่อน"/>
+  <key id="invistFriend" value="เชิญชวน"/>
+  <key id="InviteFriendTip" value="เพิ่มเพื่อนเกษตรกรเป็นเพื่อนสำเร็จแล้ว 1 คน และได้รับเพชร*1 ยิ่งเชิญมากเพชรยิ่งมากขึ้นตามไปด้วย!รับถึง 50 เพชร!"/>
+  <key id="FriendGameIDTip" value="Game ID เพื่อน"/>
+  <key id="MyGameIDTip" value="Game ID ของฉัน"/>
+  <key id="addFriendBtnText" value="เพิ่มเพื่อน"/>
+  <key id="copyGameIDBtnText" value="คัดลอก ID"/>
+  <key id="getRewardBtnText" value="รับ"/>
+  <key id="InviteMethodTip" value="สามารถเชิญเพื่อนได้จากวิธีดังต่อไปนี้"/>
+  <key id="copyGameID" value="ตอนนี้ฉันกำลังเล่นเกมฟาร์มมหาสนุกอยู่ ขอเชิญเพื่อนๆ เกษตรกรทุกคนมาร่วมด้วยช่วยกัน ร่วมเล่นเกมด้วยกันพัฒนาไปพร้อมๆ กัน GameID ของฉันคือ: {0} ฉันกำลังเฝ้ารอที่จะได้เป็นเพื่อนกับคุณนะ"/>
+  <key id="agreeAddFriendTip" value="เพิ่มเพื่อนสำเร็จรับรางวัล:เพชร*{0}"/>
+  <key id="inputFriendUidTip" value="กรุณากรอก ID ของเพื่อนให้ถูกต้อง"/>
+  <key id="giveRewardTip" value="ยินดีด้วยนะสหาย, สามารถรับอัญมณีเพิ่มได้อีก 1"/>
+  <key id="FriendListFullTip" value="แถบเพื่อนของคุณเต็มแล้ว"/>
+  <key id="OldFriendTip" value="เขาเป็นเพื่อนของคุณอยู่แล้ว ไม่สามารถส่งอัญมณีให้กับคุณอีก"/>
+  <key id="BlackberryCake" value="เค้กแบล็คเบอร์รี่"/>
+  <key id="visitingChest" value="คุณสามารถเปิดหีบสมบัติที่ฟาร์มของเพื่อนได้เช่นกัน"/>
+  <key id="DailyDeal" value="ราคาพิเศษ"/>
+  <key id="Offers" value="ลด-20%"/>
+  <key id="BuyAtimes" value="อนุญาตให้ซื้อ 1 ครั้งเท่านั้น"/>
+  <key id="Timeleft" value="การลดราคาจะจบลงใน"/>
+  <key id="msg0" value="พวกเรายินดีเป็นอย่างยิ่งที่จะรับฟังคำแนะนำ หรือความคิดเห็นจากคุณที่มีต่อเกมฟาร์มมหาสนุก พวกเราจะทำการไตร่ตรองความเห็นเหล่านั้นเป็นอย่างดี"/>
+  <key id="msg1" value="ช่องทางการติดต่อของเกมฟาร์มมหาสนุก:"/>
+  <key id="msg2" value="3 Facebook แฟนเพจ:https://www.facebook.com/pocketfarm.hd"/>
+  <key id="msg3" value="อีเมล์รับเรื่องร้องเรียน:cs4happyfarm@gmail.com"/>
+  <key id="msg4" value="รับสมัครผู้ดูแล: http://tiny.cc/aa5y4w"/>
+  <key id="type" value="เลือกชนิด"/>
+  <key id="payment" value="ปัญหาการชำระเงิน"/>
+  <key id="report" value="รายงาน BUG"/>
+  <key id="comment" value="ข้อเสนอแนะ"/>
+  <key id="issues" value="ปัญหาอื่นๆ"/>
+  <key id="GotoVisitFri" value="มีเพื่อนแวะมาที่ฟาร์มของคุณ ลองไปดูสิว่าเค้าทำอะไรไม่ดีไว้รึเปล่า?"/>
+  <key id="AllCropRipe" value="พืชทั้งหมดโตเต็มที่แล้ว สามารถเก็บเกี่ยวได้"/>
+  <key id="AllMachineProReady" value="เครื่องจักรทุกเครื่องทำงานเรียบร้อยหมดแล้ว รีบไปยังฟาร์มของคุณเพื่อตรวจดูสิ"/>
+  <key id="AllGoogsSelled" value="ของที่แผงขายสินค้าขายหมดแล้ว ไปรับเงินที่ฟาร์มของคุณสิ"/>
+  <key id="ThreeDaysNoLogin" value="ฟาร์มของคุณรกไปหมดเลย ไปทำความสะอาดหน่อยสิ"/>
+  <key id="AnimalProAllReady" value="{0}ผลิตเสร็จเรียบร้อยหมดแล้ว คุณสามารถไปเก็บเกี่ยวได้ทันที"/>
+  <key id="callus" value="ส่งปัญหา"/>
+  <key id="contact" value="ติดต่อเรา"/>
+  <key id="TrainScoreTitle" value="ลำดับคะแนน"/>
+  <key id="TrainScoreFriR" value="ลำดับของเพื่อน"/>
+  <key id="TrainScoreSevR" value="ลำดับรวม"/>
+  <key id="TrainScoreInfo" value="สามารถรับรางวัลได้ในวันอาทิตย์"/>
+  <key id="TrainScoreInfo2" value="ลำดับยิ่งดี รางวัลก็ยิ่งดีเช่นกัน"/>
+  <key id="DogHouse" value="บ้านสุนัข"/>
+  <key id="DogHouse_desc" value="สามารถเลี้ยงสุนัข 3 ตัว"/>
+  <key id="CatHouse" value="บ้านแมว"/>
+  <key id="CatHouse_desc" value="สามารถเลี้ยงแมว 3 ตัว"/>
+  <key id="Dog" value="สุนัขล่าสัตว์"/>
+  <key id="Dog_desc" value="สามารถเก็บเกี่ยว XP"/>
+  <key id="Cat" value="แมวลายเสือ"/>
+  <key id="Cat_desc" value="สามารถเก็บเกี่ยว XP"/>
+  <key id="TicketPopouTitle" value="ตั๋วแลกเปลี่ยน"/>
+  <key id="TicketPopouInfo" value="สามารถรวบรวมตั๋วแลกเปลี่ยนได้จากการทำคำสั่งสำเร็จหรือการเปิดกล่องสมบัติ, โดยตั๋วแลกเปลี่ยนสามารถนำไปแลกไอเทมพิเศษได้"/>
+  <key id="ticketNotEnough" value="ตั๋วแลกเปลี่ยนไม่พอ"/>
+  <key id="SwanHouse_desc" value="สามารถเลี้ยงหงษ์ 4 ตัว"/>
+  <key id="Swan_desc" value="กำมะหยี่/7 ชั่วโมง"/>
+  <key id="Well" value="บ่อน้ำ"/>
+  <key id="SaikaBank" value="กองถ่านไม้"/>
+  <key id="SmallChair" value="เก้าอี้ริมทาง"/>
+  <key id="Bonfire" value="แคมป์ไฟ"/>
+  <key id="TelegraphPole" value="เสาไฟ"/>
+  <key id="RedBrick" value="กำแพงอิฐมอญ"/>
+  <key id="RoundBed" value="แปลงดอกไม้ทรงกลม"/>
+  <key id="HopGarden" value="แปลงดอกไม้ถังเบียร์"/>
+  <key id="WisteriaRoseFrame" value="ซุ้มดอกม่วงระย้า"/>
+  <key id="CarrotJuice" value="น้ำแครอท"/>
+  <key id="AppleJuice" value="น้ำแอปเปิ้ล"/>
+  <key id="CherryJuice" value="น้ำเชอร์รี่"/>
+  <key id="TomatoJuice" value="น้ำมะเขือเทศ"/>
+  <key id="BerryJuice" value="น้ำเบอร์รี่"/>
+  <key id="GrapeJuice" value="ไวน์องุ่น"/>
+  <key id="GrapeLemonJuice" value="น้ำหอมองุ่นมะนาว"/>
+  <key id="Grape" value="องุ่น"/>
+  <key id="GrapeTree" value="เถาองุ่น"/>
+  <key id="FruitJuice" value="เครื่องผลิตน้ำผลไม้"/>
+  <key id="FruitJuice_desc" value="ผลิตน้ำผลไม้"/>
+  <key id="LoginAlready" value="บัญชีของคุณล็อคอินจากอุปกรณ์อื่น, คุณถูกบังคับให้ตัดการเชื่อมต่อ ต้องการเชื่อมต่ใหม่หรือไม่?"/>
+  <key id="notFriendOfHe" value="คุณไม่ใช่เพื่อนของอีกฝ่ายหนึ่งนะ!"/>
+  <key id="energNotEnough" value="พลังงานของคุณไม่พอ ไม่สามารถไล่ลิงน้อยไปได้"/>
+  <key id="stealInfo" value="ขณะที่คุณไม่ได้เล่นเกมอยู่นั้น ลิงน้อยได้ขโมย{0}ไปแล้ว 1 ชิ้น"/>
+  <key id="Banana" value="กล้วย"/>
+  <key id="CageMaker_desc" value="สร้างกรง"/>
+  <key id="Cage" value="กรง"/>
+  <key id="CageMaker" value="กำลังสร้าง"/>
+  <key id="monkeyAimedTip" value="ไม่สามารถดำเนินการได้ในขณะที่ลิงน้อยกำลังเล่นอยู่ที่นี่"/>
+  <key id="monkeyLeftTime" value="เวลาหนีที่เหลือ"/>
+  <key id="stealInfoOnline" value="หลังจากลิงน้อยขโมย{0}ไปหนึ่งชิ้นก็หนีไป"/>
+  <key id="Leaving" value="เจ้าลิงน้อยจะขโมยของของคุณ! รีบไปจับมัน!"/>
+  <key id="Coming" value="ลิงน้อยแสนสนกำลังจะมาเยือนยังฟาร์มของคุณแล้ว!"/>
+  <key id="Mint" value="มินท์"/>
+  <key id="Mintgrass" value="ใบมินท์"/>
+  <key id="MintCream" value="เยลลี่มินท์"/>
+  <key id="MintCandy" value="ลูกอมมินท์"/>
+  <key id="Cocktail" value="ค็อกเทล"/>
+  <key id="Paycash" value="ตัดสินใจจ่าย {0} {points}หรือไม่?"/>
+  <key id="TryIt" value="ลองไปดูสิ"/>
+  <key id="AddProducts" value="ชั้นวางสินค้า"/>
+  <key id="refresh_data" value="ข้อมูลที่บันทึกเกิดความผิดพลาด,ระบบจะทำการซ่อมแซมให้โดยอัตโนมัติ"/>
+  <key id="original" value="ราคาเดิม"/>
+  <key id="current" value="ราคาปัจจุบัน"/>
+  <key id="SpecialOffer" value="ข้อเสนอพิเศษ"/>
+  <key id="discount" value="ซื้อตอนนี้แล้วรับข้อเสนอสุดพิเศษไปได้เลย!"/>
+  <key id="BuyNow" value="ซื้อทันที"/>
+  <key id="facebook-DISCONNECT" value="ออกจากระบบ Facebook"/>
+  <key id="Potato" value="มันฝรั่ง"/>
+  <key id="Coco" value="โกโก้"/>
+  <key id="CocoTree" value="ต้นโกโก้"/>
+  <key id="Chocolate" value="ช็อคโกแลต"/>
+  <key id="ChocCream" value="ไอศกรีมช็อคโกแลต"/>
+  <key id="CheesePotato" value="มันบดอบ"/>
+  <key id="PotatoPie" value="พายมันฝรั่ง"/>
+  <key id="DuoShi" value="ขนมปังปอ้ง"/>
+  <key id="HelpDisc" value="คุณสามารถตรวจสอบเพื่อนที่กำลังต้องการความช่วยเหลือได้ที่นี่"/>
+  <key id="enlargelayer_title" value="ขยายฟาร์มของคุณ"/>
+  <key id="enlargelayer_msg" value="รวบรวมไอเทมด้านล่างเรียบร้อยการขยายพื้นที่ใหม่ก็จะสำเร็จ"/>
+  <key id="enlargelayer_confirm" value="ยืนยัน"/>
+  <key id="enlargelayer_errormsg" value="ที่ผืนนี้ยังไม่ผ่านเงื่อนไขการขยายพื้นที่ กรุ"/>
+  <key id="BeenSold" value="ไอเทมนี้ขายเรียบร้อยแล้ว"/>
+  <key id="IDCopy" value="คัดลอก ID สำเร็จ"/>
+  <key id="MailSend" value="ส่งอีเมล์เรียบร้อยแล้ว ขอบคุณในการสนับสนุนของคุณมาก"/>
+  <key id="seedStorageLevelup" value="อัพเกรดยุ้งฉางเรียบร้อยแล้ว"/>
+  <key id="materialStorageLevelup" value="อัพเกรดโกดังสำเร็จ"/>
+  <key id="followInfo" value="คุณเป็นสหายกับเขาเรียบร้อยแล้ว ต้องส่งคำขอ ID จึงจะเป็นเพ"/>
+  <key id="surequitGame" value="กำลังบันทึกข้อมูล, ยืนยันที่จะออกจากเกม?"/>
+  <key id="LevelLow" value="ต้องมีเลเวล 23"/>
+  <key id="NotYet" value="ที่ดินผืนนี้ยังไม่สามารถเปิดใช้"/>
+  <key id="ConnectText" value="เชื่อมต่อ"/>
+  <key id="ConnectedToFB" value="เชื่อมต่อกับ Facebook แล้ว"/>
+  <key id="ResourceDisc" value="ทรัพยากรไม่พอ"/>
+  <key id="WantNow" value="ตอนนี้ฉันต้องการ"/>
+  <key id="Tip" value="แนะนำ:"/>
+  <key id="LoadingMsg1" value="แมวต้องดื่มน้ำนม"/>
+  <key id="LoadingMsg2" value="เวลาในการให้ผลผลิตของไก่นั้นเร็วมาก ต้องเตรียมอาหารไก่ไว้ให้พร้อมนะ"/>
+  <key id="LoadingMsg3" value="อาหารของกระรอกก็คือสตรอเบอร์รี่"/>
+  <key id="LoadingMsg4" value="สุนัขชอบกินเบคอน"/>
+  <key id="LoadingMsg5" value="ไล่ลิงต้องใช้พลังงาน 2 แต้ม"/>
+  <key id="LoadingMsg6" value="มีโอกาสได้รับกล้วยจากการจับลิง"/>
+  <key id="LoadingMsg7" value="กล้วยสามารถใช้เพื่อทำคำสั่งพิเศษให้สำเร็จ"/>
+  <key id="LoadingMsg8" value="เล้าไก่แต่ละแห่งสามารถเลี้ยงไก่ได้ 6 ตัว"/>
+  <key id="LoadingMsg9" value="ข้าวสาลีใช้เวลานาทีเดียวก็โตเต็มที่แล้ว อย่าลืมเก็บเกี่ยวล่ะ"/>
+  <key id="LoadingMsg10" value="ลูกระเบิดและจอบสามารถใช้เพื่อขุดแร่ได้"/>
+  <key id="LoadingMsg11" value="อย่าลืมเข้าเล่นเกมสุ่มรับรางวัลทุกวันล่ะ"/>
+  <key id="LoadingMsg12" value="ไอเทมที่มีสัญลักษณ์ Sale ติดอยู่นั้นกำลังลดราคา! อย่าลืมไปดูล่ะ~"/>
+  <key id="LoadingMsg13" value="สิ่งมีชีวิตในตำนานที่โด่งดังที่สุดในโลก อัลปาก้า มาแล้ว!"/>
+  <key id="LoadingMsg14" value="เมื่อคุณเพิ่มเพื่อนบน Facebook คุณก็สามารถเพิ่มพวกเขาไปยังรายชื่อเพื่อนของคุณใน Happy Farm ได้เช่นกัน!"/>
+  <key id="LoadingMsg15" value="สัตว์เลี้ยงไล่ทุ่งจะพร้อมผสมพันธุ์เมื่อมีลูกโป่งรูปหัวใจปรากฏขึ้นเหนือศีรษะของพวกมัน"/>
+  <key id="LoadingMsg16" value="หมูทุ่งสีเหลือง 2 ตัวมีโอกาสให้กำเนิดหมูทุ่งสีดำ!"/>
+  <key id="LoadingMsg17" value="พลังงานจะฟื้นฟู 1 หน่วยทุก 2 ชั่วโมง"/>
+  <key id="LoadingMsg18" value="ต้องใช้พลังงาน 2 หน่วยในการดูแลสัตว์ 1 ครั้ง"/>
+  <key id="LoadingMsg19" value="สัตว์เลี้ยงไล่ทุ่งของคุณสามารถผสมพันธุ์กับสัตว์เลี้ยงไล่ทุ่งของเพื่อนได้~"/>
+  <key id="LoadingMsg20" value="เชื่อมต่อกับ Facebook ของคุณแล้วลืมเรื่องที่จะต้องกังวลกับการเล่นแล้วความคืบหน้าหายไปได้เลย!"/>
+  <key id="LoadingMsg21" value="ใช้อุปกรณ์ตกแต่งที่ใหม่ที่สุด และเยี่ยมที่สุดมาตกแต่งฟาร์มของคุณสิ!"/>
+  <key id="LoadingMsg22" value="บ้านของลูกหมู 1 แห่ง สามารถเลี้ยงไล่ทุ่งได้สูงสุด 6 ตัว"/>
+  <key id="LoadingMsg23" value="คลิกรูปหัวใจในร้านค้าเพื่อซื้อสัตว์เลี้ยงไล่ทุ่ง"/>
+  <key id="LoadingMsg24" value="สัตว์เลี้ยงไล่ทุ่งจะเริ่มผสมพันธุ์ได้ต่อเมื่อค่าการดูแลเต็มแล้วเท่านั้น"/>
+  <key id="LoadingMsg25" value="สัตว์เลี้ยงไล่ทุ่งชนิดเดียวกันสามารถผสมพันธุ์กันเพื่อขยายพันธุ์ได้~"/>
+  <key id="LoadingMsg26" value="คุณสามารถกั้นรั้วเพื่อควบคุมบริเวณสัตว์เลี้ยงไล่ทุ่งไม่ให้วิ่งเตลิดไปทั่วได้~"/>
+  <key id="LoadingMsg27" value="คุณสามารถซื้อพลังงานได้เมื่อคุณมีพลังงานต่ำกว่า 2 หน่วย"/>
+  <key id="LoadingMsg28" value="ต้องขอบคุณ Kat มากๆ ที่ช่วยเราพัฒนาเกม ดังนั้นเราจึงขอตั้งชื่อแมวตัวใหม่ว่า Ms. Kat!"/>
+  <key id="network_error" value="อินเตอร์เน็ทใช้งานไม่ได้ โปรดตรวจสอบการเชื่อมต่"/>
+  <key id="compensate_msg" value="ผู้เล่นที่รักทุกท่าน, เพื่อมอบประสบการณ์ในการเล่นเกมที่ดีขึ้นให้กับคุณ หลังจากการอัพเดทครั้งนี้ขนาดของที่ดินจะมีการเปลี่ยนแปลง โดยที่ดินที่มีอยู่จะถูกระบบดึงคืน คุณต้องไปยังร้านค้าเพื่อนำที่ดินมาวางในฉากใหม่อีกครั้ง (ผลผลิตที่มีอยู่เดิมจะเติบโตต่อเมื่อคุณได้วางที่ดินใหม่อีกครั้ง) ขณะเดียวกันพวกเราจะทำการชดเชยให้กับผู้เล่นเป็นจำนวน 20 เพชรสำหรับความไม่สะดวกที่เกิดขึ้นในครั้งนี้ ขอบคุณทุกท่านที่เข้าใจและสนับสนุนพวกเรามาโดยตลอด!"/>
+  <key id="enlargelayer_next" value="เร็วๆ นี้, กรุณาติดตามให้ดี"/>
+  <key id="compensate_title" value="ประกาศชดเชย"/>
+  <key id="NumbGuide3" value="ถ้ามีโอกาสฉันและเพื่อนก็จะแวะไปซื้อของที่ฟาร์มของคุณ ดังนั้นอย่าขี้เหนียวนักเลย!"/>
+  <key id="NumbGuide4" value="คุณสามารถขายสินค้าของคุณได้ที่แผงขายสินค้า เป็นที่ต้องการมาก"/>
+  <key id="NumbGuide5" value="และยังสามารถไปเยี่ยมฟาร์มใกล้เคียงได้ผ่านทางหนังสือพิมพ์ ดูของที่แผงขายสินค้า แล้วถ้าชอบฟาร์มของเขาแล้วล่ะก็ อย่าลืมเพิ่มเป็นเพื่อนล"/>
+  <key id="Plumtree" value="ต้นพลัม"/>
+  <key id="Walnuttree" value="ต้นวอลนัท"/>
+  <key id="Datepalm" value="ต้นอินทผาลัม"/>
+  <key id="Plum" value="ลูกพลัม"/>
+  <key id="Dates" value="อินทผาลัม"/>
+  <key id="Walnuts" value="วอลนัท"/>
+  <key id="Datesplumtarts" value="ทาร์ตอินทผาลัม"/>
+  <key id="Walnutcake" value="เค๊กวอลนัท-อินทผาลัม"/>
+  <key id="Nucleolusbread" value="ขนมปังวอลนัท"/>
+  <key id="Plumtree_desc" value="ของพิเศษสามารถเก็บเกี่ยวได้3ครั้ง"/>
+  <key id="Walnuttree_desc" value="ของพิเศษสามารถเก็บเกี่ยวได้3ครั้ง"/>
+  <key id="Datepalm_desc" value="ของพิเศษสามารถเก็บเกี่ยวได้3ครั้ง"/>
+  <key id="peddlersBusyText" value="ทอมจะช่วยหาไอเทมของคุณ,กรุณารอเขาอย่างใจเย็น"/>
+  <key id="exit_game" value="ออกจากเกม"/>
+  <key id="needNewVersions" value="เวอร์ชันท์ของเกมเก่าเกินไป,กรุณาอัพเดท"/>
+  <key id="TreeGuaid" value="ต้นไม้นี้ปรากฎขึ้นในฟาร์มของคุณเท่านั้นและผลของมันก็วิเ"/>
+  <key id="YellowPig" value="หมูยอร์คไ"/>
+  <key id="BlackPig" value="หมูดูร"/>
+  <key id="MixPig" value="หมูแฮมไช"/>
+  <key id="Whitealpaca" value="อัลปาก้าซัลลี่"/>
+  <key id="Blackalpaca" value="อัลปาก้าฮวากาย่า"/>
+  <key id="Brownalpaca" value="อัลปาก้าอเมริกาใต้"/>
+  <key id="freeRanAnifeed" value="อาหารหมูดอกไม้"/>
+  <key id="Alpacafeed" value="ฟีด Alpaca"/>
+  <key id="Pigpen" value="ชามเห็น"/>
+  <key id="Alpacapen" value="รางหญ้า Alpaca"/>
+  <key id="Porksan" value="แซนวิชหมู"/>
+  <key id="Roastedham" value="แฮมอบ"/>
+  <key id="Porkpie" value="พายหมู"/>
+  <key id="Alpacashawl" value="ผ้าคลุมไหล่ Alpaca"/>
+  <key id="Snowboots" value="รองเท้าหิมะ"/>
+  <key id="Handkerchief" value="ผ้าพันคอ Alpaca"/>
+  <key id="Marbledmeat" value="เนื้อหมู"/>
+  <key id="Ham" value="แฮม"/>
+  <key id="Tenderloin" value="เนื้อสันใน"/>
+  <key id="Whitealpacafibre" value="อูฐราศีเมษ"/>
+  <key id="newanimal_sell" value="การรับรู้ของการขายทอง {0} {1} หรือไม่"/>
+  <key id="mate" value="ผสมพันธุ์"/>
+  <key id="newanimal_buyerror1" value=" ขีด จำกัด ปริมาณ {0} ถึงคุณไม่สามารถซื้อ"/>
+  <key id="newanimal_buyerror2" value=" ขีด จำกัด ปริมาณ {0} ถึงสถานที่ที่จะมีชีวิตอยู่เพื่อนสัตว์ทารกไม่มี"/>
+  <key id="newanimal_breedMessage" value=" {0} ของความสำเร็จ {1} {2} กับคู่ของคุณได้ {3}"/>
+  <key id="achievement19" value="ไปยังจุดแฮม"/>
+  <key id="achievement20" value="กินไม่อ้วน ... ผมได้ยินเนื้อซี่โครง"/>
+  <key id="achievement21" value="ฉันรู้ว่าคุณไม่ชอบที่จะโกนมัน"/>
+  <key id="NewsTimeInfo" value="ภายใต้หนังสือพิมพ์: {0}"/>
+  <key id="RefreshNews" value="ซื้อตอนนี้ใหม่หนังสือพิม"/>
+  <key id="FortumoPay" value="ซื้อผ่านโทรศัพท์มือถือ"/>
+  <key id="FortumoPayCoinDesc" value="คุณกำลังซื้อ  เหรียญทอง"/>
+  <key id="FortumoPaySuccess" value="ซื้อสำเร็จ!"/>
+  <key id="FortumoPayFail" value="ซื้อไม่สำเร็จ กรุณาตรวจสอบให้ดีว่าบัญชีโทรศัพท์มือถือของคุณสามารถจ่ายค่าสินค้าในครั้งนี้ได้"/>
+  <key id="fruitBeThief" value="ผลไม้ถูกเก็บแล้ว"/>
+  <key id="tutorial_15" value="คุณจะมีผลไม้พิเศษหนึ่งชนิดที่จะช่วยให้คุณทำภารกิจพิเศษสำเร็จ ถ้าหากคุณอยากได้ผลไม้พิเศษชนิดอื่น คุณสามารถหาได้จากแผงขายสินค้าข้างทางหรือที่ฟาร์มของเพื่อนคุณ"/>
+  <key id="nameOrPosswrodWrong" value="ชื่อผู้ใช้และรหัสผ่านผิดพลาด"/>
+  <key id="alreadyRegister" value="มีชื่อผู้ใช้นี้แล้ว"/>
+  <key id="posswrodCheck" value="รหัสผ่านไม่สามารถน้อยกว่า 4 ตัวอักษร"/>
+  <key id="UIDLoginMessage" value="เตือน:UID ของบัญชีคุณกำลังล็อคอินเข้าสู่ {0}!"/>
+  <key id="NowUIDMessage" value="UID ของบัญชีปัจจุบัน: {0}"/>
+  <key id="AccountAssociation" value="เชื่อมต่อบัญชี"/>
+  <key id="RegistrationNotes" value="ถ้าหากคุณต้องการใช้อุปกรณ์อื่นล็อคอินบัญชีเข้าสู่เกม คุณต้องสร้างชื่อผู้ใช้และรหัสผ่านให้กับบัญชีปัจจุบันของคุณ"/>
+  <key id="LoginEmail" value="กล่องข้อความ"/>
+  <key id="LoginPossword" value="รหัสผ่าน"/>
+  <key id="CreateAccount" value="สร้างบัญชี"/>
+  <key id="LoginAccount" value="เข้าสู่บัญชี"/>
+  <key id="OtherMethods" value="คุณสามารถทำการผูกบัญชีได้ด้วยวิธีดังนี้:"/>
+  <key id="CreateSucces" value="สร้างบัญชีสำเร็จ ตอนนี้คุณสามารถใช้ชื่อบัญชีนี้ในการล็อคอินจากอุปกรณ์อื่นได้"/>
+  <key id="OldDevice" value="นี่เป็นอุปกรณ์เก่า"/>
+  <key id="NewDevice" value="นี่เป็นอุปกรณ์ใ"/>
+  <key id="loginRegistrationNotesLabel" value="กรุณากรอกบัญชีที่คุณสร้างขึ้นที่อุปกรณ์เดิม"/>
+  <key id="outLogin" value="ถอยออก"/>
+  <key id="SharpPickaxes" value="อีเต้อ"/>
+  <key id="Certificate" value="ใบอนุญาติขยายพื้นที่"/>
+  <key id="seal" value="ตราอนุญาติ"/>
+  <key id="rate" value="ถ้าหากคุณชอบเกมของพวกเรา กรุณาให้คะแนน 5-ดาวกับพวกเราบน Google Play ขอบคุณเป็นอย่างมากสำหรับการสนับสน"/>
+  <key id="codeErrorTip" value="รหัสผิดพลาด"/>
+  <key id="loginGoogleLabel" value="ลงชื่อเข้าใช้ Google+"/>
+  <key id="chooseTipsLabel" value="หากคุณต้องการเล่นเกมบนอุปกรณ์ 2 ชิ้น หรือต้องการย้ายข้อมูลของคุณไปยังอุปกรณ์ชิ้นใหม่ คุณสามารถดำเนินการได้ที่นี่"/>
+  <key id="clickOneLabel" value="หากคุณเริ่มต้นให้คลิกที่หนึ่ง:"/>
+  <key id="choosedeveicelabel" value="เลือกอุปกรณ์ที่คุณต้องการเชื่อมโยงประเภท:"/>
+  <key id="androidDevicebtn" value="เชื่อมต่อกับอุปกรณ์แอนดรอยด์"/>
+  <key id="otherDevicebtn" value="เชื่อมต่อกับอุปกรณ์อื่นๆ"/>
+  <key id="googleLabel" value="เชื่อมต่อกับบัญชี Google"/>
+  <key id="googleTips" value="เพื่อที่จะเล่นเกมนี้บนอุปกรณ์แอนดรอยด์หลายชิ้น คุณต้องมั่นใจว่าคุณได้ทำการลงชื่อเข้าใช้ด้วยบัญชี Google ของคุณบนอุปกรณ์ชิ้นนี้ หลังจากนั้นเมื่อคุณลงชื่อเข้าใช้ด้วยบัญชีนี้บนอุปกรณ์อื่น ข้อมูลเกมของคุณก็จะได้รับการเชื่อมต่อโดยอัตโนมัติ"/>
+  <key id="notTurnOffLabel" value="ตอนนี้กรุณาอย่าปิดหน้านี้ ไปยังอุปกรณ์อื่นเพื่อเปิดหน้าเชื่อมต่อ คลิกปุ่ม “นี่เป็นอุปกรณ์ใหม่”"/>
+  <key id="newDeviceEnterLabel" value="ใส่รหัสนี้บนอุปกรณ์ใหม่ของคุณ:"/>
+  <key id="timeTitleLabel" value="รหัสที่ถูกต้อง:"/>
+  <key id="warningLabel" value="คำเตือน: อย่าเปิดเผยให้กับบุคคลที่จะซื้อใด ๆรหัสนี้มีไว้สำหรับใช้ส่วนบุคคลเท่านั้นโปรดทราบว่าการเชื่อมโยงนี้เป็นลิงค์ถาวร"/>
+  <key id="entercodeLabel" value="ใส่รหัสการเชื่อมโยงที่นี่:"/>
+  <key id="entercodeTips" value="(ถ้าคุณได้รับรหัสที่เกี่ยวข้อง: ในอุปกรณ์รุ่นเก่าให้ไปที่หน้าจอที่เกี่ยวข้องให้คลิกที่ “นี้เป็นอุปกรณ์เก่า” ปุ่ม)"/>
+  <key id="linkFailureLabel" value="รหัสเชื่อมต่อหมดอายุ"/>
+  <key id="linkFailureTipsLabel" value="รหัสเชื่อมต่อหมดอายุ รหัสจะต้องถูกกรอกลงในอุปกรณ์ใหม่ภายใน 5 นาที คุณสามารถรับรหัสเชื่อมต่อใหม่ได้ง่ายๆ ที่หน้ารหัสเชื่อมต่อของอุปกรณ์ใหม่"/>
+  <key id="noLogingoogleLabel" value="ไม่ได้ลงชื่อเข้าใช้ Google+"/>
+  <key id="noLogingoogleTipsLabel" value="กรุณาเข้าสู่ระบบเพื่อดำเนินการนี​​้อุปกรณ์ที่เชื่อมโยง Google+ แล้วเมื่อต้องการทำเช่นนี้ให้คลิกบนอุปกรณ์หน้าจอควบคุม Google+ แล้วเข้าสู่ระบบแล้วลองอีกครั้ง!"/>
+  <key id="timeLable" value="{0} นาที {1} วินาที"/>
+  <key id="newanimal_nobreedMessage" value="ไม่มีสัตว์พร้อมสำหรับการผสมพันธุ์"/>
+  <key id="newanimal_waitBreedMessage" value="สัตว์บางตัวกำลังผสมพันธุ์ กรุณารอสักครู่"/>
+  <key id="achievement22" value="น้ำตาลและน้ำส้มสายชูของฉันอยู่ที่ไหน?"/>
+  <key id="achievement23" value="ฤดูใบไม้ผลิกำลังจะมาถึงแล้ว"/>
+  <key id="achievement24" value="เจ้านาย, อย่าปล่อยฉันไว้เลยนะ!"/>
+  <key id="doSale_action" value="ขายสัตว์ x{1}"/>
+  <key id="doMate_action" value="ผสมพันธุ์สัตว์สำเร็จ {1} ครั้ง"/>
+  <key id="alpacafibre" value="ขนอัลปาก้า"/>
+  <key id="newanimal_chooseTitle" value="เลือกสัตว์"/>
+  <key id="SpecialPigHouse_desc" value="สถานที่เลี้ยงหมูน้อย"/>
+  <key id="SpecialPigHouse" value="เล้าหมูน้อย"/>
+  <key id="AlpacaHouse_desc" value="สถานที่เลี้ยงอัลปาก้า"/>
+  <key id="AlpacaHouse" value="บ้านอัลปาก้า"/>
+  <key id="YellowPig_desc" value="แฮม/1.5 ชั่วโมง"/>
+  <key id="BlackPig_desc" value="แฮม/1.5 ชั่วโมง"/>
+  <key id="MixPig_desc" value="เนื้อหมู/2 ชั่วโมง"/>
+  <key id="Whitealpaca_desc" value="ขนอัลปาก้าสีขาว/2 ชั่วโมง"/>
+  <key id="Brownalpaca_desc" value="ขนอัลปาก้าสีน้ำตาล/2.5 ชั่วโมง"/>
+  <key id="Blackalpaca_desc" value="ขนอัลปาก้าสีดำ/3 ชั่วโมง"/>
+  <key id="newanimal_inCaressCD" value="สัตว์ของคุณต้องการการพักผ่อน"/>
+  <key id="firstRechargeInfo" value="ตั้งแต่วันนี้จนถึง 31 ธันวาคม 2013, ผู้เล่นที่ชาร์จประจุใหม่เป็นครั้งแรกที่จะได้รับ 50 อัญมณีเป็นรางวัล!"/>
+  <key id="firstRechargeBtn" value="เติมเงินทันที"/>
+  <key id="firstRechargeTitle" value="รางวัลเติมเงิน!"/>
+  <key id="loginAppleLabel" value="ลงชื่อเข้าใช้ Game Center"/>
+  <key id="appleDevicebtn" value="เชื่อมต่อกับอุปกรณ์ IOS"/>
+  <key id="appleLabel" value="เชื่อมต่อกับบัญชี Game Center"/>
+  <key id="appleTips" value="ในการเล่นเกมนี้บนอุปกรณ์ IOS หลายชิ้น คุณต้องทำการลงชื่อเข้าใช้บัญชี Game Center ของคุณบนอุปกรณ์ชิ้นนี้ หลังจากนั้นเมื่อคุณลงชื่อเข้าใช้ด้วยบัญชีของคุณบนอุปกรณ์ชิ้นอื่น ข้อมูลเกมของคุณจะถูกเชื่อมต่อให้โดยอัตโนมัติ"/>
+  <key id="noLoginappleLabel" value="ยังไม่ได้ลงชื่อเข้าใช้ Game Center"/>
+  <key id="noLoginappleTipsLabel" value="กรุณาลงชื่อเข้าใช้ Game Center เพื่อดำเนินการเชื่อมต่ออุปกรณ์นี้ คุณสามารถทำการลงชื่อเข้าใช้ Game Center ได้ด้วยการคลิกปุ่ม ;ลงชื่อเข้าใช้&quot; บนหน้าจอ หลังจากนั้นทดลองทำการเชื่อมต่ออีกครั้ง!"/>
+  <key id="friend_mating_msg" value="คุณต้องใช้ {0} พลังงานและมูลค่าการดูแลทั้งหมดของสัตว์ของคุณ แน่ใจที่จะดำเนินการต่อ?"/>
+  <key id="newanimal_chooseMsg" value="กรุณาเลือกสัตว์ที่จะผสมพันธุ์"/>
+  <key id="achievement25" value="ปู๊น-ปู๊น~~"/>
+  <key id="achievement26" value="จับลิงเจ้าปัญหา"/>
+  <key id="achievement27" value="เกราะของไอออนแมน?"/>
+  <key id="achievement28" value="แน่นอน ช่วยเหลือตัวเองสิ"/>
+  <key id="achievement29" value="ฉันขอมันได้ไหม?"/>
+  <key id="achievement30" value="พื้นที่ใหม่"/>
+  <key id="loadAll_action" value="สำเร็จ {0} คำสั่งรถไฟ"/>
+  <key id="catchMonkey_action" value="จับ {0} ลิงเจ้าปัญหาในฟาร์ม"/>
+  <key id="oreOrder_action" value="สำเร็จ {0} คำสั่งแร่"/>
+  <key id="stealFruit_action" value="ถูกเพื่อนเก็บผลไม้ไป{0}ครั้ง"/>
+  <key id="expand_action" value="เปิด {0} ที่ดินผืนใหม่"/>
+  <key id="newanimal_CareValueFull" value="ค่าการดูแลเต็ม"/>
+  <key id="notBelongHere" value="คุณไม่สามารถใส่ {0} ใน {1} ได้"/>
+  <key id="buildingMaxNum" value="{0} มีความจุถึงขีดสุดแล้ว"/>
+  <key id="localVersion" value="เวอร์ชันปัจจุบัน"/>
+  <key id="newVersion" value="เวอร์ชันล่าสุด"/>
+  <key id="shop_nohouse" value="ไม่สามารถซื้อ; กรุณาสร้าง {0} ก่อ"/>
+  <key id="newGuest" value="ชิส์ ดูเหมือนว่าจะมีแขกไม่ได้รับเชิญมาที่ฟาร์มแล้วล่ะ..."/>
+  <key id="petInfo1" value="สัตว์เลี้ยงสามารถซื้อจากร้านค้าได้เช่นกัน มันจะพร้อมผสมพันธุ์เมื่อมันโตเต็มที่ แต่ก่อนหน้านั้นคุณต้องดูแลมันให้ดีพอ!"/>
+  <key id="petInfo2" value="คุณยังสามารถผสมพันธุ์สัตว์เลี้ยงของคุณกับสัตว์เลี้ยงของเพื่อนคุณเพื่อรับสัตว์เลี้ยงตัวใหม่ได้ด้วย สัตว์เลี้ยงตัวใหม่มีโอกาสที่จะมีสีแตกต่างออกไปได้มากขึ้นเมื่อพ่อและแม่มีสีที่ไม่เหมือนกัน"/>
+  <key id="petInfo3" value="คุณสามารถหาคู่ให้กับสัตว์เลี้ยงของคุณจากฟาร์มของเพื่อนได้ โดยปกติแล้วมันจะต้องใช้พลังงานด้วย แต่ว่าครั้งนี้ฟรี!"/>
+  <key id="petInfo4" value="สัตว์เลี้ยงของคุณสามารถให้ผลผลิตพิเศษที่ใช้เพื่อทำคำสั่งให้สำเร็จได้ อย่าลืมให้อาหารมันล่ะ!"/>
+  <key id="Pig" value="หมูท้องถิ่น"/>
+  <key id="SpecialPigHouse" value="บ้านของหมูน้อย"/>
+  <key id="newspaper_levelOpen" value="จะเริ่มได้รับหนังสือพิมพ์เมื่อมี Lv 5"/>
+  <key id="ach_mar_tra_levelOpen" value="{0}จะเปิดให้ใช้เมื่อมี Lv {1}"/>
+  <key id="garbage_levelOpen" value="คุณสามารถรับพื้นที่คืนได้เมื่อมี Lv5"/>
+  <key id="order_levelOpen" value="กระดานคำสั่งจะใช้ได้เมื่อมี Lv 4"/>
+  <key id="mine_levelOpen" value="เมื่อคุณมี Lv 24 จะสามารถขุดแร่ล้ำค่าและเพชรได้"/>
+  <key id="farm_expand_levelOpen" value="ฟาร์มสามารถขยายได้เมื่อมี Lv18"/>
+  <key id="newspaperBox" value="กล่องจดหมาย"/>
+  <key id="roadsideShop" value="แผงขายสินค้า"/>
+  <key id="trianOrder" value="รถไฟ และลำดับของเครดิตรถไฟ"/>
+  <key id="achievementsPop" value="ระบบความสำเร็จ"/>
+  <key id="loginFail" value="ลงชื่อเข้าใช้ไม่สำเร็จ กรุณาลอง'"/>
+  <key id="SheepDog" value="สุนัขเชฟเฟิร์ดโบราณ"/>
+  <key id="ThanksgivingTable" value="งานเลี้ยงอาหารค่ำ"/>
+  <key id="StopServer" value="กำลังอัพเกรดเซิร์ฟเวอร์, เนื้อหาเพิ่มขึ้น, กรุณาติดตามให้ดี......"/>
+  <key id="EnvelopeTitle" value="ขออภัย"/>
+  <key id="EnvelopeContent" value="สวัสดี {0}ที่รักเพื่อเป็นการมอบประสบการณ์ที่ดีขึ้นให้กับคุณ  พวกเราจึงได้ทำการอัพเกรดเซิร์ฟเวอร์เพื่อเพิ่มเติมเนื้อหาอีก และด้วยเหตุนี้จึงทพให้ผู้เล่นไม่สามารถเข้าไปจัดการฟาร์มของ ตนเองได้ พวกเราขออภัยเป็นอย่างสูง! กรุณารับเพชรที่มีประกายวับวาวสวยงามนี้ไว้แทนคำขอโทษด้วย หวังว่าคุณจะเข้าใจ พวกเรา, ขอให้คุณมีความสุขในทุกวัน!"/>
+  <key id="EnvelopeRegard" value="ขอแสดงความนับถือ"/>
+  <key id="GetReward" value="รับรางวัล"/>
+  <key id="SheepDog_desc" value="สามารถเก็บเกี่ยว XP"/>
+  <key id="animalMsg_hunger" value="ท่านผู้รู้... สัตว์เลี้ยงของคุณหิวแล้ว ไปให้อาหารพวกมันสิ!"/>
+  <key id="animalMsg_careless" value="คุณลืมอะไรไปรึเปล่า? สัตว์เลี้ยงของคุณกำลังรอการดูแลจากคุณอยู่นะ!"/>
+  <key id="animalMsg_energy" value="พลังงานของคุณได้รับการฟื้นฟูแล้ว กลับไปยังฟาร์มพร้อมพลังงานที่เต็มเปี่ยม"/>
+  <key id="notice_settingTitle" value="ตั้งค่าการเตือน"/>
+  <key id="farmland_notice" value="การเตือนผลผลิต"/>
+  <key id="animal_notice" value="การเตือนสัตว์"/>
+  <key id="market_notice" value="การเตือนแผงสินค้า"/>
+  <key id="building_notice" value="การเตือนสิ่งก่อสร้าง"/>
+  <key id="truckOrder_notice" value="การเตือนคำสั่งรถบรรทุก"/>
+  <key id="peddler_notice" value="การเตือนจากทอม"/>
+  <key id="active_notice" value="การตั้งค่ากิจกรรม"/>
+  <key id="trainOrder_notice" value="การเตือนคำสั่งรถไฟ"/>
+  <key id="other_notice" value="การเตือนอื่นๆ"/>
+  <key id="noticeSettingInfo" value="ถ้าคุณต้องการรับการแจ้งเตือน กรุณาไปยังศูนย์การแจ้งเตือนในการตั้งค่า หลังจากนั้นเปิดใช้สำหรับเกมฟาร์มมหาสนุก"/>
+  <key id="enlarge_success" value="ยินดีด้วย! ขยายพื้นที่เรียบร้อยแล้ว!"/>
+  <key id="google-DISCONNECT" value="ออกจาก Google+"/>
+  <key id="google-CONNECT" value="เชื่อมต่อกับ Google+"/>
+  <key id="energyAdd_title" value="เติมพลังงาน"/>
+  <key id="energyAdd_info" value="พลังงานไม่พอเหรอ? รีบมาเติมพลังสักหน่อยสิ!"/>
+  <key id="countDown" value="{0} h {1} min"/>
+  <key id="TireSwing" value="ชิงช้าวัยเยาว์"/>
+  <key id="AutumnSwing" value="ชิงช้าใบไม้ร่วง"/>
+  <key id="BonFire" value="แคมป์ไฟ"/>
+  <key id="Mole" value="ตัวตุ่นจอมขุด"/>
+  <key id="Frog" value="กบน้อย"/>
+  <key id="WindBell" value="กระดิ่งลม"/>
+  <key id="FlowWater" value="สายน้ำไหล"/>
+  <key id="GreenStack" value="กำแพงพุ่มไม้สีเขียว"/>
+  <key id="BrownRailings" value="รั้วสีน้ำตาล"/>
+  <key id="WhiteRailings" value="รั้วสีขาว"/>
+  <key id="PigBall" value="บอลลูนหมูน้อย"/>
+  <key id="SheepBall" value="บอลลูนแกะน้อย"/>
+  <key id="CowBall" value="บอลลูนวัวน้อย"/>
+  <key id="ChickBall" value="บอลลูนไก่น้อย"/>
+  <key id="treeFeedTitle" value="คืนชีพไม้ผลของฉัน"/>
+  <key id="treeFeedBody" value="ช่วยรดน้ำต้นไม้ผลของฉันที"/>
+  <key id="achievementUnlock" value="เป้าหมายใหม่"/>
+  <key id="thanksletter" value="ข้อความขอบคุณ"/>
+  <key id="thanksletter_msg" value="คุณได้ส่งข้อความขอบคุณไปยังเพื่อนของคุณ {0}"/>
+  <key id="thanksletter_littlebox" value="กล่องของขวัญปริศนาขนาดเล็ก"/>
+  <key id="thanksletter_mediumbox" value="กล่องของขวัญปริศนาขนาดกลาง"/>
+  <key id="thanksletter_bigbox" value="กล่องของขวัญปริศนาขนาดใหญ่"/>
+  <key id="thanksletter_hugebox" value="กล่องของขวัญปริศนาขนาดยักษ์"/>
+  <key id="thanksletter_exchagetip" value="คุณต้องการที่จะจ่าย {0} {1} เพื่อแลกเป็น {2} หรือไม่?"/>
+  <key id="thanksletter_contain" value="ข้อมูลที่มีประโยชน์:"/>
+  <key id="thanksletter_or" value="หรือ"/>
+  <key id="thanksletter_content1" value="ขอบคุณมาก คุณทำให้โลกของฉันสดใสขึ้นอีกครั้ง!"/>
+  <key id="thanksletter_content2" value="ขอบคุณสำหรับความช่วยเหลือ มีความสุขมากๆนะ!"/>
+  <key id="thanksletter_content3" value="ทำไมคุณช่างเป็นคนดีอย่างนี้นะ ฟาร์มของฉันพร้อมต้อนรับคุณทุกเมื่อเลย"/>
+  <key id="thanksletter_content4" value="ที่นี่คือเกมฟาร์มมหาสนุก เรามาสนุกกันดีกว่า"/>
+  <key id="thanksletter_content5" value="ถ้าหากคุณแวะมาอีกในครั้งหน้าก็เชิญเก็บผลไม้พิเศษของฉันตามสบายเลยนะ"/>
+  <key id="thanksletter_content6" value="ความมีน้ำใจของคุณทำให้ทุกวันล้วนเป็นวันพิเศษ"/>
+  <key id="thanksletter_collect" value="เก็บทั้งหมด"/>
+  <key id="notice_intro" value="เพื่อที่จะบันทึกความคืบหน้าของเกม กรุณาลงชื่อเข้าใช้ {0} หากต้องการเล่นเกมในอุปกรณ์หลายชิ้น กรุณาเชื่อมต่อกับ Facebook"/>
+  <key id="gameCenter-CONNECT" value="เชื่อมต่อกับ Game Center"/>
+  <key id="luckyTurnplate" value="เสี่ยงโชค"/>
+  <key id="tomUnlockLv" value="ทอมจะมาให้บริการคุณเมื่อคุณมีเลเวล 14"/>
+  <key id="petFeedTitle" value="น่ารักจัง"/>
+  <key id="petFeedBody" value="ฉันมีสัตว์เลี้ยงน่ารักที่หายากสุดๆ! ลองมาสัมผัสมันสิ~"/>
+  <key id="IDFeedTitle" value="ฉันอยากจะมีเพื่อนบ้าน!"/>
+  <key id="IDFeedBody" value="UID ในเกมฟาร์มมหาสนุกของฉันคือ {0}, เรามาเป็นเพื่อนกันเถอะ!"/>
+  <key id="shareButton" value="แบ่งปัน"/>
+  <key id="connectionHelp" value="สนับสนุนการเชื่อมต่อ"/>
+  <key id="connectionReward" value="เชื่อมต่อบัญชีของคุณเพื่อรับ 5 อัญมณีเป็นรางวัล!"/>
+  <key id="JewelryFang" value="ร้านอัญมณี"/>
+  <key id="JewelryFang_desc" value="สร้างอัญมณี"/>
+  <key id="ButterflyBrooch" value="เข็มกลัดผีเสื้อ"/>
+  <key id="RoseEarings" value="ตุ้มหูกุหลาบ"/>
+  <key id="DiamondNecklace" value="สร้อยเพชร"/>
+  <key id="CloverBracelet" value="สร้อยโคลเวอร์นำโชค"/>
+  <key id="BlackCat" value="Ms. Kat"/>
+  <key id="BlackCat_desc" value="สามารถเก็บเกี่ยว XP"/>
+  <key id="Pigballoon" value="บอลลูนหมูจิ๋ว"/>
+  <key id="Sheepballoon" value="บอลลูนแกะจิ๋ว"/>
+  <key id="Cowballoon" value="บอลลูนวัวจิ๋ว"/>
+  <key id="Cockballoon" value="บอลลูนไก่จิ๋ว"/>
+  <key id="freegift_selectFriend" value="เลือกเพื่อน"/>
+  <key id="freegift_canSelect" value="มีอยู่:"/>
+  <key id="freegift_alreadySelect" value="เลือก:"/>
+  <key id="freegift_inputName" value="ชื่อเพื่อน"/>
+  <key id="freegift_selectAll" value="เลือกทั้งหมด"/>
+  <key id="freegift_askGift" value="รับ"/>
+  <key id="freegift_sendGift" value="ส่งมอบ"/>
+  <key id="freegift_sendSuccess" value="ข้อความส่งแล้ว!"/>
+  <key id="freegift_sendFailed" value="ส่งข้อความไม่สำเร็จ"/>
+  <key id="freegift_giftMsg" value="เลือกของขวัญที่คุณต้องการรับหรือส่ง"/>
+  <key id="freegift_sendDate" value="{0} วันที่ผ่านมา"/>
+  <key id="freegift_giftArrive" value="ของขวัญจะมาถึงใน:"/>
+  <key id="freegift_giftTip" value="คุณสามารถมีของขวัญสูงสุด 50 กล่อง มันจะถูกเก็บไว้ 5 วัน"/>
+  <key id="freegift_askTip" value="เพื่อนสามารถรับของขวัญได้คนละ 1 ชิ้นต่อวัน"/>
+  <key id="freegift_charm" value="เสน่ห์"/>
+  <key id="freegift_comfirmCellMsg" value="สวัสดีเพื่อน ฉันต้องการ {0}"/>
+  <key id="freegift_askFriend" value="คำขอของเพื่อน"/>
+  <key id="freegift_comfirmTip" value="คำขอขอขวัญจากเพื่อนมีอายุเพียง 3 วัน"/>
+  <key id="freegift_send" value="ส่ง"/>
+  <key id="freegift_getreward" value="รับ"/>
+  <key id="freegift_box" value="กล่องของขวัญ"/>
+  <key id="freegift_sendTip" value="ยิ่งคุณส่งของขวัญมาก ก็ยิ่งรับของขวัญได้มาก"/>
+  <key id="freegift_sendTitle " value="ส่งของขวัญ"/>
+  <key id="freegift_sendError" value="วันนี้คุณได้ส่งของขวัญให้กับเพื่อนทุกคนแล้ว กรุณากลับมาใหม"/>
+  <key id="freegift_sendCellMsg" value="สวัสดีเพื่อนส่ง {0}!"/>
+  <key id="ExportTitle" value="ของตอบแทนพิเศษ"/>
+  <key id="ExportLogin" value="ล็อคอินสะสมจำนวนวันถึงตามที่กำหนดไว้ด้านล่างก็รับรางวัลไปได้เลย!"/>
+  <key id="ExportLevel" value="มีเลเวลถึงตามที่กำหนดไว้ด้านล่างก็รับรางวัลไปได้เลย!"/>
+  <key id="Exporttime" value="ตั้งแต่วันนี้จนถึงวันที่ 31 ธันวาคม 2013"/>
+  <key id="bindingSuccess" value="เชื่อมต่อสำเ"/>
+  <key id="getUpdate" value="ตรวจสอบการอัพเดท"/>
+  <key id="trianFeedTitle" value="รถไฟกำลังมาแล้ว!"/>
+  <key id="trianFeedBody" value="มาช่วยฉันทำคำสั่งของรถไฟให้สำเร็จ!"/>
+  <key id="freegift_giftRequestMsg" value="นี่คือ{0}สำหรับคุณ"/>
+  <key id="freegift_giftRequestCoinMsg" value="นี่ 100 เหรียญสำหรับคุณ"/>
+  <key id="speTreeIntroTitle" value="ปลูกไม้ผลพิเศษ"/>
+  <key id="specialTree" value="ต้นผลไม้เวทมนต์"/>
+  <key id="freegift_selectAllandSend" value="เลือกทั้งหมดและส่ง"/>
+  <key id="freegift_selectAllandAsk" value="เลือกทั้งหมดและรั"/>
+  <key id="introTip_bgIntro" value="สวัสดี ฉันชื่อ Annie ยินดีต้อนรับเข้าสู่ Happy Farm ให้ฉันได้พาคุณไปทำความคุ้นเคยกับสิ่งแวดล้อมแถวนี้ดีกว่า!"/>
+  <key id="npcTip_harvestIntro" value="ตอนนี้ได้เวลาเก็บเกี่ยวพอดีเลย คลิกข้าวสาลีเพื่อทำการเก็บเกี่ยวสิ"/>
+  <key id="npcTip_plantIntro" value="ตอนนี้ไปยังที่ดินว่างเพื่อปลูกข้าวสาลีสิ"/>
+  <key id="npcTip_feedChick" value="ลำบากเจ้าไก่น้อยทั้งหลายแล้ว ตอนนี้ได้เวลาให้อาหารพวกมันแล้วล่ะ"/>
+  <key id="npcTip_harvestChick" value="ตอนนี้สามารถเก็บไข่ไก่ได้แล้ว"/>
+  <key id="introTip_truckSoonBack" value="รถบรรทุกจะนำรายได้มาให้เราอย่างรวดเร็ว"/>
+  <key id="tutorial_displayTip1" value="1.ปลูกหนึ่งส่วน"/>
+  <key id="tutorial_displayTip2" value="2.เก็บเกี่ยว"/>
+  <key id="tutorial_displayTip3" value="3.รับสองส่วน"/>
+  <key id="tomReady" value="Tom พร้อมที่จะค้นหา!"/>
+  <key id="getGifts" value="คุณมีของขวัญใหม่!"/>
+  <key id="machineIsReady" value="{0}ถูกสร้างแล้ว"/>
+  <key id="trainIsGoing" value="รถไฟจะออกจากชานชาลาใน 3 ชั่วโมง"/>
+  <key id="friendHelped" value="เพื่อนคุณหวังว่าคุณจะสามารถช่วยชุบชีวิตต้นไม้ผลเพื่อสำเร็จคำสั่งรถไฟ"/>
+  <key id="tradeReadyToCollect" value="ค้าขายรุ่งเรืองสุดๆ! ไปเก็บเหรียญทองของคุณสิ!"/>
+  <key id="feedLevel" value="เพื่อที่จะเลี้ยงมัน ก่อนอื่นต้องมี Lv{0}ก่อน"/>
+  <key id="newUserPush1" value="อัพเกรดเพื่อรับประสบการณ์ชีวิตในฟาร์มที่หลากหลายยิ่งขึ้น และรู้จักเพื่อนมากขึ้น! มาสิ!"/>
+  <key id="newUserPush2" value="ในฐานะที่เป็นเกษตรกรใหม่ คุณควรจะมาดูแลฟาร์มของคุณให้สม่ำเสมอนะ มาสิ!"/>
+  <key id="oldUserPush" value="เฮ้ กลับมาดูแลสัตว์เลี้ยงของคุณหน่อ"/>
+  <key id="activityPush" value="กิจกรรมดีๆ จะมีขึ้นอีก"/>
+  <key id="SpecialTitle" value="โปรโมชันพิเศษรายวัน"/>
+  <key id="SpecialLbA" value="ผู้เล่นแต่ละคนสามารถซื้อได้เพียงคนละหนึ่งครั้งเท่านั้น"/>
+  <key id="SpecialLbB" value="ร่วมซื้อโปรโมชันพิเศษครบ 5 ครั้งจะได้รับรางวัลใหญ่!"/>
+  <key id="SpecialLbC" value="ร่วมซื้อโปรโมชันพิเศษครบ 10 ครั้งจะได้รับรางวัลใหญ่!"/>
+  <key id="thanksletter_exist" value="คุณมีจดหมายคำสั่งอยู่แล้ว 1 ฉบับ ตอนนี้ไม่สามารถเปลี่ยนได้"/>
+  <key id="Event_Title" value="กระดานกิจกรรม"/>
+  <key id="EventNo_Title" value="ไม่มีกิจกรรม"/>
+  <key id="EventNo_Text" value="ขณะนี้ไม่มีกิจกรรมใดๆ กิจกรรมใหม่จะมาในเร็วๆ นี้ อย่าลืมมาตรวจสอบเรื่อยๆ ล่ะ!"/>
+  <key id="EventNpc_Title" value="โบนัสผู้เยี่ยมชม"/>
+  <key id="EventNpc_Text" value="ช่วยสาวน้อยน่ารัก! ในช่วงกิจกรรมนี้เธอยินดีจะจ่ายเหรียญทองให้คุณ 2 เท่าสำหรับสินค้าเกษตรของคุณเลยนะ! ขยันทำงานเข้าล่ะ!"/>
+  <key id="EventNpc_Award" value="โบนัส!"/>
+  <key id="SpecialLbTime" value="เวลาที่เหลือ:"/>
+  <key id="EventFriend_Title" value="เชิญเพื่อน"/>
+  <key id="EventFriend_Text" value="แบ่งปันความสุขกับเพื่อน! ในช่วงเวลากิจกรรมชวนเพื่อนใน Facebook มาเป็นเพื่อนบ้านของคุณก็มีรางวัลที่คุณคาดไม่ถึงรออยู่แล้ว!"/>
+  <key id="EventFriend_Request" value="เพิ่มฉันเป็นเพื่อนที! เป็นเพื่อนบ้านกับฉันสิ! ฉันต้องการความช่วยเหลือจากพวกนายนะสหาย!"/>
+  <key id="EventFriend_Button" value="เข้าร่วมทันที"/>
+  <key id="EventFriend_Number" value="เพื่อน {0} คน"/>
+  <key id="EventGlobal_Title" value="เป้าหมายกิจกรรมส่วนตัว"/>
+  <key id="EventOver_Title" value="กิจกรรมสากลก่อนหน้า"/>
+  <key id="EventOver_Top" value="ผู้บริจาคสูงสุด"/>
+  <key id="AnimalHandbook" value="สมุดภาพสัตว์"/>
+  <key id="collect1" value="ชุดสะสมส่วนที่ 1"/>
+  <key id="collect2" value="ชุดสะสมส่วนที่ 2"/>
+  <key id="RewardHandbook" value="รางวัล"/>
+  <key id="PigHandbook" value="สมุดภาพหมูน้อย"/>
+  <key id="AlpacaHandbook" value="สมุดภาพอัลปาก้า"/>
+  <key id="SilveryPig" value="รูปปั้นสีเงิน (หมู)"/>
+  <key id="PigStatue" value="รูปปั้นเกียรติยศ (หมู)"/>
+  <key id="SilveryPig_desc" value="ตกแต่งฟาร์มของคุณ"/>
+  <key id="PigStatue_desc" value="ตกแต่งฟาร์มของคุณ"/>
+  <key id="GentlemanPig" value="หมูส่วน"/>
+  <key id="ModernPig" value="หมูแลนเดร"/>
+  <key id="achievement31" value="เจ้าเสน่ห์"/>
+  <key id="charmExp_action" value="การเข้าถึงความสามารถพิเศษ{0}"/>
+  <key id="CrystalBall" value="คริสตัลลูกบ้านขนมปังขิง"/>
+  <key id="CrystalBall_desc" value="ตกแต่งฟาร์มของคุณ"/>
+  <key id="ChrismasTree" value="ต้นคริสต์มาส"/>
+  <key id="ChrismasTree_desc" value="ตกแต่งฟาร์มของคุณ"/>
+  <key id="ChristmasFlower" value="เซ็ท"/>
+  <key id="ChristmasFlower_desc" value="ตกแต่งฟาร์มของคุณ"/>
+  <key id="Snowdrift" value="หิมะน้อย"/>
+  <key id="Snowdrift_desc" value="ตกแต่งฟาร์มของคุณ"/>
+  <key id="SnowMan" value="มนุษย์หิมะ"/>
+  <key id="SnowMan_desc" value="ตกแต่งฟาร์มของคุณ"/>
+  <key id="Sleigh" value="คริสมาสต์เลื่อน"/>
+  <key id="Sleigh_desc" value="ตกแต่งฟาร์มของคุณ"/>
+  <key id="RedGiftBox" value="กล่องของขวัญสีแดง"/>
+  <key id="RedGiftBox_desc" value="ตกแต่งฟาร์มของคุณ"/>
+  <key id="ColorGiftBox" value="กองของขวัญ"/>
+  <key id="ColorGiftBox_desc" value="ตกแต่งฟาร์มของคุณ"/>
+  <key id="IcePond" value="บ่อแช่แข็ง"/>
+  <key id="IcePond_desc" value="ตกแต่งฟาร์มของคุณ"/>
+  <key id="ChristmasRailings" value="รั้วคริสต์มาส"/>
+  <key id="ChristmasRailings_desc" value="ตกแต่งฟาร์มของคุณ"/>
+  <key id="ModernPig_desc" value="แฮม / 1 ชั่วโมง"/>
+  <key id="Store_levelOpen" value="จำเป็นที่จะต้องมีเสน่ห์{0}"/>
+  <key id="SilveryAlpaca" value="รูปปั้นเงิน (alpaca)"/>
+  <key id="SilveryAlpaca_desc" value="ตกแต่งฟาร์มของคุณ"/>
+  <key id="AlpacaStatue" value="รูปปั้นเพื่อเป็นเกียรติแก่ (alpaca)"/>
+  <key id="AlpacaStatue_desc" value="ตกแต่งฟาร์มของคุณ"/>
+  <key id="fbNeedFriend" value="ต้องการ {0} เพื่อนเพื่อปลดล็อค"/>
+  <key id="frequentuse" value="ใช้เครื่องจักรเครื่องนี้บ่อยๆ ก็จะสามารถรับดาวและรางวัลได้มากขึ้น"/>
+  <key id="upgradenow" value="ได้รับอีก 1 ดาวทันที"/>
+  <key id="allmaster" value="เชี่ยวชาญทั้งหมด"/>
+  <key id="upgradeconfirm" value="คุณต้องการซื้อดาวเชี่ยวชาญระดับถัดไปตอนนี้เลยหรือไม่?"/>
+  <key id="level1" value="ผลผลิตของ{0}ทั้งหมดที่ขายผ่านทางรถบรรทุกจะได้รับเหรียญทองเพิ่มขึ้น 10%"/>
+  <key id="level2" value="ผลผลิตของ{0}ทั้งหมดที่ขายผ่านทางรถบรรทุกจะได้รับ EXP เพิ่มขึ้น 10%"/>
+  <key id="level3" value="เวลาในการผลิตของ{0}ทั้งหมดจะลดลง {1}%"/>
+  <key id="presentNoteTitle" value="ของขวัญต้อนรับการกลับมา"/>
+  <key id="presentNoteBody" value="แทนคำขอบคุณที่คุณกลับมายังฟาร์ม!"/>
+  <key id="WindMill" value="กังหันลม"/>
+  <key id="Winnower" value="กังหันลม"/>
+  <key id="ShoeFlowerPot" value="กระถางต้นไม้รองเท้าหนัง"/>
+  <key id="SnowTree" value="ต้นไม้ที่หิมะทับอยู่"/>
+  <key id="WishingPond" value="น้ำพุอฐิษฐาน"/>
+  <key id="_forgetinfoLb" value="ล็อคอินเข้าสู่ฟาร์มของคุณทุกวันเพื่อรับรางวัลสุดท้ายในกล่องของขวัญของคุณ!"/>
+  <key id="January" value="มกราคม"/>
+  <key id="February" value="กุมภาพันธ์"/>
+  <key id="March" value="มีนาคม"/>
+  <key id="April" value="เมษายน"/>
+  <key id="May" value="พฤษภาคม"/>
+  <key id="June" value="มิถุนายน"/>
+  <key id="July" value="กรกฎาคม"/>
+  <key id="August" value="สิงหาคม"/>
+  <key id="September" value="กันยายน"/>
+  <key id="October" value="ตุลาคม"/>
+  <key id="November" value="พฤษจิกายน"/>
+  <key id="December" value="ธันวาคม"/>
+  <key id="remedyLb" value="คุณต้องการที่จะปลดล็อควันนี้หรือไม่?"/>
+  <key id="fbShareTitle" value="กิจกรรมแบ่งปันระดับโลก"/>
+  <key id="fbShareDetail" value="เพื่อนเกษตรกรที่รักทุกคน ตอนนี้แค่คลิกถูกใจกับแบ่งปัน คุณก็จะได้รับเพชรรางวัล!เมื่อเพื่อนเกษตรกรทั้งหมดทำการแบ่งปันถึง 150000 ครั้ง ยังจะได้รับกล่องของขวัญเพชรอีกด้วย"/>
+  <key id="G__TrainTitle" value="คำสั่งซื้อเร่งด่วน!"/>
+  <key id="G__Text" value="หน้าเทศกาลกำลังใกล้เข้ามาแล้ว สินค้าก็ต้องกักตุนไว้ให้พร้อม! กิจกรรมทั่วโลกครั้งนี้:ก่อนที่เวลาจะหมดลง พยายามทำคำสั่งของรถไฟให้สำเร็จมากครั้งที่สุด จำนวนครั้งที่คุณทำสำเร็จจะไปรวมกับจำนวนครั้งที่ทำสำเร็จของเพื่อนเกษตรกรทั่วโลก ร่วมมือกับเพื่อนเกษตรการทั่วโลกเพื่อทำเป้าหมายให้สำเร็จสิ! คุณจะได้รับรางวัลตอบแทนที่มากมายแน่นอน!"/>
+  <key id="G_Title" value="เป้าหมายของกิจกรรมทั่วโลก"/>
+  <key id="G_Top" value="ผู้บริจาคสูงสุด"/>
+  <key id="G_NoTitle" value="เข้าร่วม"/>
+  <key id="G__NoText" value="ทำกิจกรรมเป้าหมายส่วนตัวให้เสร็จมากขึ้นเพื่อเข้าร่วมกิจกรรมระดับโลก"/>
+  <key id="G_TopTitle" value="กิจกรรมสากลก่อนหน้า"/>
+  <key id="G_AwardText" value="พวกเราทำได้แล้ว!"/>
+  <key id="G_AwardTitle" value="การรวบรวมจากพ่อค้าทำให้สินค้ารวมของพวกเราเพิ่มขึ้นอย่างรวดเร็วจนน่าตกใจเลย!"/>
+  <key id="G_AwardGem" value="ทุกคนได้รับ"/>
+  <key id="PineappleTree" value="พุ่มสัปปะรด"/>
+  <key id="Pineapple" value="สัปปะรด"/>
+  <key id="Pitaya" value="แก้วมังกร"/>
+  <key id="PitayaTree" value="พุ่มแก้วมังกร"/>
+  <key id="CoffeeTree" value="ต้นกาแฟ"/>
+  <key id="CoffeeBeans" value="เมล็ดกาแฟ"/>
+  <key id="PineappleSugar" value="น้ำตาลสัปปะรด"/>
+  <key id="PitayaWine" value="น้ำแก้วมังกร"/>
+  <key id="CoffeeIcecream" value="ไอศกรีมกาแฟ"/>
+  <key id="specialForest" value="พุ่มไม้มหัศจรรย์"/>
+  <key id="SpecialForestPlant" value="ปลูกพุ่มไม้พิเศษ"/>
+  <key id="Modernalpaca" value="อัลปาก้าออสเตรเลีย"/>
+  <key id="Mickeyalpaca" value="อัลปาก้ามิกกี้"/>
+  <key id="Gentlemanalpaca" value="อัลปาก้าสายรุ้ง"/>
+  <key id="Modernalpaca_desc" value="ขนอัลปาก้า/2 ชั่วโมง"/>
+  <key id="Gentlemanalpaca_desc" value="ขนอัลปาก้า/2 ชั่วโมง"/>
+  <key id="charmIntroTf" value="ช่วยเพื่อนชุบชีวิตไม้ผล, นำสัตว์เลี้ยงไปผสมพันธุ์กับสัตว์เลี้ยงของเพื่อน, รับของขวัญฟรีรวมถึงช่วยเพื่อนทำคำสั่งรถไฟให้สำเร็จล้วนสามารถรับแต้มเสน่ห์ไปได้เลย!"/>
+  <key id="trainOrderFinished" value="คำสั่งนี้เสร็จเรียบร้อยแล้ว"/>
+  <key id="putInRightPlace" value="กรุณาวางในตำแหน่งที่ถูกต้อง"/>
+  <key id="CanNotClickNow" value="ตอนนี้ยังไม่สามารถคลิกได้"/>
+  <key id="CanNotMoveNow" value="ตอนนี้ยังไม่สามารถย้ายได้"/>
+  <key id="firstRechargeInfo2" value="เติมเงินครั้งแรกจะได้รับ 50 เพชรฟรี"/>
+  <key id="worshipTitleLb" value="โบนัสจากฟาร์ม"/>
+  <key id="worshipInfoLb" value="มอบเพชรกับฟาร์มของคุณ แล้วคุณจะได้รับเพชรเพิ่ม!"/>
+  <key id="worshipNeedLb" value="คุณต้องมอบให้"/>
+  <key id="worshipGetLb" value="คุณจะได้รับ"/>
+  <key id="worshipbtnLb" value="มอบให้"/>
+  <key id="orderLb" value="เหลือโอกาส:"/>
+  <key id="warnLb" value="โบนัสวันนี้ถูกแบ่งปันไปหมดแล้ว กรุณากลับมาใหม่พรุ่งนี้"/>
+  <key id="warnLb2" value="คุณป็นเศรษฐีนะ! ฟาร์มต้องการที่จะช่วยเหลือผู้เล่นที่ยากไร้จริงๆ! (ผู้เล่นที่มีเพชรน้อยกว่า 200)"/>
+  <key id="TipsBuy" value="ซื้อได้จากร้านค้า"/>
+  <key id="TipsPair" value="ได้รับจากการผสมพันธุ์"/>
+  <key id="trainGuideFix" value="ตอนนี้คุณสามารถซ่อมรถไฟได้แล้ว หลังจากที่ซ่อมเสร็จเรียบร้อยรถไฟก็จะนำคำสั่งซื้อมาให้คุณได้มากมาย"/>
+  <key id="trainGuideOrder" value="ยินดีด้วย รถไฟซ่อมเสร็จแล้ว ตอนนี้คุณสามารถทำคำสั่งรถไฟให้สำเร็จได้แล้ว!"/>
+  <key id="trainGuideScore" value="นี่คือลำดับคะแนนของรถไฟ คลิกเพื่อดูรายละเอียดของคุณแล"/>
+  <key id="train" value="รถไฟ"/>
+  <key id="teaLeaf" value="ใบชา"/>
+  <key id="RelaxRoom" value="ศาลาพัก"/>
+  <key id="RelaxRoom_desc" value="เครื่องดื่มแก้กระหาย"/>
+  <key id="RoseMilk" value="ชากุหลาบ"/>
+  <key id="IcecreamMilk" value="ไอศกรีมนมรสชาเขียว"/>
+  <key id="Mocha" value="มอคค่า"/>
+  <key id="CaramelMacchiato" value="คาราเมลมัคคิอาโต"/>
+  <key id="TeaTree" value="ต้นชา"/>
+  <key id="taskTitleLb" value="เงื่อนไขภารกิจ:"/>
+  <key id="taskLb2" value="สำเร็จคำสั่งรถบรรทุก {0} ครั้ง"/>
+  <key id="taskLb3" value="ปลูก {0} {1}"/>
+  <key id="taskLb4" value="ช่วย NPC {0} ครั้ง"/>
+  <key id="taskLb5" value="สำเร็จคำสั่งรถไฟ {0} ครั้ง"/>
+  <key id="taskLb6" value="โค่น {0} ต้นไม้ผล"/>
+  <key id="taskLb7" value="ปลูกพืช {1} {0} ครั้ง"/>
+  <key id="taskLb8" value="ผลิต {1} {0} ครั้ง"/>
+  <key id="taskLb9" value="ไปเยี่ยมเพื่อน {0} คน"/>
+  <key id="taskLb10" value="ขายของที่แผงสินค้า {0} ชิ้น"/>
+  <key id="taskRewardsLb" value="รางวัลภารกิจ:"/>
+  <key id="nextTaskLb" value="ภารกิจถัดไป:"/>
+  <key id="orderCoinLb" value="คำสั่งเหรียญทอง*2"/>
+  <key id="experienceLb" value="คำสั่ง XP*2"/>
+  <key id="machiningLb" value="เวลาผลิตของเครื่องแปรรูป -15%"/>
+  <key id="tiemsMaxLb" value="จำนวนครั้งในการทำภารกิจของวันนี้ใช้หมดงแล้ว พรุ่งนี้จึงจะรีเฟรชใหม่ กรุณารอสักหน่อย"/>
+  <key id="cdKeyInput" value="กรอกรหัสเชิญเพื่อรับรางวัล!"/>
+  <key id="gemRewardLimited" value="ของขวัญจำนวนจำกัดถูกรับไปหมดแล้ว พรุ่งนี้ค่อยมารับใหม่"/>
+  <key id="ge_everyone_got" value="สวัสดี{0}! ขอขขอบคุณทุกท่านที่เข้าร่วมในกิจกรรมทั่วโลกครั้งนี้! พวกเราร่วมมือกันจนสำเร็จลงไปได้ด้วยดี! กรุณารับของรางวัลชิ้นนี้เพื่อเป็นการตอบแทนในการบริจาคของคุณด้วย!"/>
+  <key id="ge_ranklist_award" value="ยินดีด้วย{0}! ในกิจกรรมทั่วโลกครั้งที่ผ่านมา คุณมีลำดับ{1} กรุณารับของรางวัลชิ้นนี้เพื่อเป็นการตอบแทนในการบริจาคของคุณด้วย!"/>
+  <key id="ge_contribute_activity" value="พายแอปเปิลนั้นเป็นไอเทมสำคัญที่ขาดไม่ได้ของเทศกาล ใช้เครื่องอบพายเพื่อผลิตพาย และพยายามบริจาคพายให้ได้มากที่สุดก่อนที่กิจกรรมจะจบลง! ทำเป้าหมายให้สำเร็จแล้วรอรับรางวัลมากมายไปได้เลย!"/>
+  <key id="ge_contribute_btn" value="บริจาค"/>
+  <key id="newAniHouseTitle" value="สัตว์เก๋ง"/>
+  <key id="newAniHouseLevelup" value="อัพเกรดห้องโดยสารสัตว์ที่ประสบความสำเร็จ"/>
+  <key id="Mushroom" value="เห็ดป่า"/>
+  <key id="MushroomMeat" value="เห็ดย่าง"/>
+  <key id="PizzaTrue" value="พิซซ่า"/>
+  <key id="Rabbithair" value="กระต่าย"/>
+  <key id="Rabbitshawl" value="กระต่ายผ้าคลุมไหล่ขนสัตว์"/>
+  <key id="HuaPig" value="หมูม"/>
+  <key id="HuaPig_desc" value="แฮม/1 ชั่วโมง"/>
+  <key id="WanDouPig" value="หมูถั่ว"/>
+  <key id="WanDouPig_desc" value="แฮม/1 ชั่วโมง"/>
+  <key id="AnglePig" value="เทวดาหมู"/>
+  <key id="AnglePig_desc" value="แฮม/1 ชั่วโมง"/>
+  <key id="WhiteRabbit" value="กระต่ายขาวจ"/>
+  <key id="WhiteRabbit_desc" value="แรบบิท / 2 ชั่วโมง"/>
+  <key id="GrayRabbit" value="กระต่ายซินเดอเร"/>
+  <key id="GrayRabbit_desc" value="แรบบิท / 2 ชั่วโมง"/>
+  <key id="AngoraRabbit" value="กระต่ายแองโก"/>
+  <key id="AngoraRabbit_desc" value="แรบบิท / 2 ชั่วโมง"/>
+  <key id="BlackRabbit" value="กระต่ายมุก"/>
+  <key id="BlackRabbit_desc" value="แรบบิท / 2 ชั่วโมง"/>
+  <key id="PandaRabbit" value="กระต่ายหิมาละ"/>
+  <key id="PandaRabbit_desc" value="แรบบิท / 2 ชั่วโมง"/>
+  <key id="ChuiErRabbit" value="กระต่ายถ้วยฟูอเ"/>
+  <key id="YellowRabbit_desc" value="แรบบิท / 2 ชั่วโมง"/>
+  <key id="BaGeRabbit" value="บักส์บันนี"/>
+  <key id="BaGeRabbit_desc" value="แรบบิท / 2 ชั่วโมง"/>
+  <key id="MiniRabbit" value="Jailbreak กระต่าย"/>
+  <key id="MiniRabbit_desc" value="แรบบิท / 2 ชั่วโมง"/>
+  <key id="secondDayPush" value="ฟาร์มของคุณต้องการการดูแลของคุณกลับไปมองมัน"/>
+  <key id="waitTimevalue" value="ละครยังต้องชั่วโมง {0} {1} นาทีที่จะมาเมืองของคุณ"/>
+  <key id="showAniChestTip" value="นี้เป็นหน้าอกสัตว์วิเศษสัตว์สิ่งที่มีแนวโน้มแน่นอนคุณต้องจ่าย"/>
+  <key id="timeShopping" value="เวลาที่ จำกัด การซื้อพิเศษ"/>
+  <key id="CircusArriving0" value="ละครที่มีมาในฟาร์มของคุณ"/>
+  <key id="CircusArriving" value="ละครอีกครั้งมาถึงฟาร์มของคุณไปและเห็นพวกเขานำบาร์ใหม่ที่น่าตื่นเต้น"/>
+  <key id="cdKeyRewardFail" value="ขออภัยล้มเหลวที่จะได้รับ"/>
+  <key id="gemRewardDetail" value="ขอแสดงความยินดีที่คุณได้รับของขวัญวันนี้อัญมณี {0}"/>
+  <key id="firstBuyPackage" value="แพ็คค่า"/>
+  <key id="renwumingcheng1" value="ค่าใช้จ่ายครั้งแรก"/>
+  <key id="renwumingcheng2" value="เพื่อน ๆ"/>
+  <key id="renwumingcheng3" value="เชื่อมโยงไปถึงอย่างต่อเนื่อง"/>
+  <key id="renwumingcheng4" value="ถึง 10"/>
+  <key id="renwumingcheng5" value="ชาร์จส่งของขวัญ"/>
+  <key id="renwumingcheng6" value="เติมเงินส่งทอง"/>
+  <key id="renwumingcheng7" value="เติมทุกวัน"/>
+  <key id="renwumingcheng8" value="ของขวัญเพื่อน"/>
+  <key id="tiaozhuan" value="กระโดด"/>
+  <key id="clickHere" value="ผมพร้อมที่จะให้คุณเป็นจำนวนมากของของขวัญเล็ก ๆ โอ้มานำมัน ~"/>
+  <key id="addConcernTrade" value="1 บันทึกตรงในหน้าพัดลมฟาร์มมีความสุขเพิ่มความสนใจ"/>
+  <key id="clickPic" value="2 ด้านล่างคลิก Like ที่เกี่ยวข้องมีความสุขฟาร์ม Fan Page"/>
+  <key id="addConInfo" value="หลังจากเพิ่มความสนใจของคุณจะได้รับการชำระเงินประจำฟรีของรางวัลแลกรหัสหน้าแฟนมากังวลเกี่ยวกับมัน"/>
+  <key id="careInfo" value="คลิกที่นี่เพื่อป้อนรหัสการไถ่ถอนความสนใจโอ้กับกรณี"/>
+  <key id="concerntrate" value="Like"/>
+  <key id="recommend" value="คำแนะนำ"/>
+  <key id="addRecommendFriend" value="เพิ่ม"/>
+  <key id="addRecommendAll" value="เพิ่มทั้งหมด"/>
+  <key id="OtherFriendListFullTip" value="Each other's friends list is full"/>
+  <key id="tutorial_GuideFinTip" value="นั่นคือทั้งหมดที่จะสอนคุณในตอนนี้ สนุกกับการใช้ชีวิตที่นี่ เจอกันเร็วๆนี้!"/>
+  <key id="circusOpenTip" value="คณะละครสัตว์จะมาเยี่ยมเมืองของคุณหลังจากที่คุณถึงเลเวล {0}"/>
+  <key id="circusNpcMessage" value="เฮ้ คณะละครสัตว์ของเราได้นำสัตว์น่ารักๆมาที่เมืองคุณ มาชมกันเยอะๆนะ!"/>
+  <key id="ShepherdDogTitle" value="เขย่าโทรศัพท์ของคุณ แล้วสุนัขไล่แกะบ๊อบบี้จะออ"/>
+  <key id="ShepherdDogInfo1" value="ฉันจะช่วยคุณหาเหล่าสัตว์"/>
+  <key id="ShepherdDogInfo2" value="ฉันจะช่วยคุณหาหีบสมบัติที่ซ่อนอยู่ใน"/>
+  <key id="animalNature_1" value="สดใส"/>
+  <key id="animalNature_2" value="ดุดัน"/>
+  <key id="animalNature_3" value="ขี้เกียจ"/>
+  <key id="animalNature_4" value="โง่เขลา"/>
+  <key id="animalNature_5" value="ขี้ขลาด"/>
+  <key id="ShepherdDogMsg1" value="เฮ้ คุณจะได้เห็นนี่!"/>
+  <key id="ShepherdDogMsg2" value="ฮืม มันถูกล็อก.."/>
+  <key id="animalNatureDisc" value="{0}{1}"/>
+  <key id="ShepherdDogInfo3" value="เจ้านาย ขออภัย ฉันหาอะไรก็ไม่เจอ..."/>
+  <key id="LoadingMsg29" value="กระต่ายน้อยน่ารักได้มาถึงฟาร์มแล้ว รีบมาพามันกลับไปเร็ว!"/>
+  <key id="LoadingMsg30" value="ทุก 30 นาที พลังงานจะฟื้นฟู 1 หน่วย~"/>
+  <key id="LoadingMsg31" value="ติดตามหน้าหลักบนเฟซบุ๊คพวกเรา คุณจะได้รับข่าวสารกิจกรรมใหม่ที่สุด!"/>
+  <key id="LoadingMsg32" value="ดับเบิลคลิกที่บ้านสัตว์ เป็นการเรียกสัตว์เลี้ยงทั้งหมดกลับบ้าน!"/>
+  <key id="LoadingMsg33" value="ที่คณะละครสัตว์ คุณสามารถซื้อสัตว์เลี้ยงที่หายากเป็นพิเศษได้!"/>
+  <key id="LoadingMsg34" value="ช่วยเพื่อนเป็นวิธีเพิ่มเสน่ห์ได้อย่างรวดเร็ว!"/>
+  <key id="LoadingMsg35" value="ตอนเก็บเกี่ยวจะปรากฎสัตว์ตัวน้อย ไล่พวกมันไปมีเซอร์ไพรส์ด้วยล่ะ~"/>
+  <key id="LoadingMsg36" value="ครั้งแรกที่ล็อคบัญชีเฟซบุ๊ค จะได้รับรางวัล 5  เพชร!"/>
+  <key id="LoadingMsg37" value="ล็อคอินต่อเนื่อง 1 เดือน จะได้รับเพชรมากมาย!"/>
+  <key id="LoadingMsg38" value="สัตว์เลี้ยงไล่ทุ่งทั้งหมดรวมตัวกันอยู่ที่บ้านสัตว์แล้ว~"/>
+  <key id="LoadingMsg39" value="ทุก 6 ชม. คณะละครสัตว์จะปรากฎตัว 1 ครั้ง!"/>
+  <key id="LoadingMsg40" value="ขอให้เพื่อนช่วยคุณกำจัดเห็ดสิ คุณและเพื่อนจะได้รับรางวัลนะ!"/>
+  <key id="LoadingMsg41" value="คฤหาสน์จะเปลี่ยนไปตามเลเวลที่คุณอัพเกรดขึ้น!"/>
+  <key id="LoadingMsg42" value="ทุกวันเข้ามาล็อคอิน จะได้รับของขวัญ 1 ชิ้น!"/>
+  <key id="LoadingMsg43" value="โปรดติดตามประกาศกิจกรรมจะมีเซอร์ไพรส์!"/>
+  <key id="LoadingMsg44" value="จากบ้านสัตว์ คุณสามารถขายสัตว์เลี้ยงไล่ทุ่งออกไปได้!"/>
+  <key id="HeartBalloon" value="ลูกโป่งคู่รัก"/>
+  <key id="SweetLamp" value="โคมไฟหัวใจแสนหวาน"/>
+  <key id="LovePool" value="น้ำพุแห่งความรัก"/>
+  <key id="FBbindtitle0" value="ใช้ร่วมบัญชี"/>
+  <key id="FBbindinfo0" value="ถึงเพื่อนๆ ใช้ร่วมบัญชีของคุณเพื่อประสบการณ์การเล่นเกมที่เจ๋งกว่า~~~"/>
+  <key id="FBbindtitle1" value="เล่นด้วยกัน"/>
+  <key id="FBbindinfo1" value="โอ้!นั่นใคร? ล็อกอินสู๋เกมผ่านเฟซบุ๊คและเล่นกับเพื่อนคุณ! คุณจะได้รับอัญมณีด้วย! ~"/>
+  <key id="FBbindtitle2" value="รับอัญมณีฟรี"/>
+  <key id="FBbindinfo2" value="อัญมณีไม่พอ? ล็อกอินสู่เกมผ่านเฟซบุ๊ค แล้วรับอัญมณีฟรีและเล่นกับเพื่อนของคุณ~~~"/>
+  <key id="FBbindtitle3" value="เชิญเพื่อนๆ"/>
+  <key id="FBbindinfo3" value="มากเพื่อนเกมได้อย่างราบรื่นมากขึ้น เพิ่มเพื่อนบ้านของคุณลิขิตให้กลายเป็นเพื่อนกันและช่วยเหลือซึ่งกันและกันพร้อมกับเกม!"/>
+  <key id="FBbindforbid" value="อย่าแสดงอีกครั้ง"/>
+  <key id="7DayDetail" value="ล็อกอินทั้งหมด 7 วัน แล้วฉันจะเป็นของคุณ!"/>
+  <key id="7DayTitle" value="เซอร์ไพรส์"/>
+  <key id="npcTip_buyChickHouse" value="ลากสุ่มเพื่อเปิดพื้นที่"/>
+  <key id="npcTip_buyChick" value="ลากสามลูกไก่ในสุ่ม"/>
+  <key id="facebookLogin" value="ใช้บัญชีผู้ใช้ Facebook เพื่อเข้าสู่ระบบเกม"/>
+  <key id="cdkey_error" value="รหัสไถ่ถอนป้อนไม่ถูกต้องอีกครั้งโปรดป้อน~"/>
+  <key id="freeGifttext01" value="มีสิ่งของไม่พอที่จะทำงานชิ้นนี้ให้เสร็จสิ้น? คุณสามารถขอให้เพื่อนช่วยได้! หรือใช้อัญมณีเพื่อทำให้เสร็จทันที~"/>
+  <key id="freeGifttext02" value="ขอให้เพื่อนช่วย"/>
+  <key id="circusText1" value="เอ๋? อะไรอยู่ข้างนอกนั่น?"/>
+  <key id="circusText2" value="หยุดดึงหูฉัน~~~"/>
+  <key id="circusText3" value="ลองเดาดูว่าฉันเป็นใคร"/>
+  <key id="circusText4" value="คุณสามารใช้พุงของลุงบุชเป็นหมอนได~~~"/>
+  <key id="circusText5" value="นี่มันมืดมากเลยนะข้างในนั่น น่ากลัวจัง.."/>
+  <key id="circusText6" value="คุณจะชอบการแสดงของฉัน~~~"/>
+  <key id="circusText7" value="ฉันต้องวันๆนึงเยอะเลย เหนื่อยจัง"/>
+  <key id="circusText8" value="นางฟ้าหมูของเพื่อนบ้านช่างน่ารักจิงๆ~~~"/>
+  <key id="circusTitleLb" value="มีสัตว์น่ารักๆมากมายที่คุณอาจจะอยากได้กลับบ้านด้วยกัน"/>
+  <key id="circusOneLb" value="1.ตรวจสอบสัญลักษญ์บนกล่องให้ดี สัตว์แต่ละตัวมีกล่องของมันเอง"/>
+  <key id="circusTwoLb" value="2.คลิ๊กที่ปุ่มรีเฟรช เพื่อหากล่องที่คุณต้องการ  (รีเฟรชอัตโนมัตทุกๆ 30 นาที)"/>
+  <key id="circusThreeLb" value="3.ซื้อ 5 กล่อง แล้วคุณจะได้รับโอกาสเพื่อเปิดหีบสมบัติ"/>
+  <key id="seedTip" value="หลัง{0}จะสุก"/>
+  <key id="foodTip" value="เก็บมาจาก {0}"/>
+  <key id="fruitTip" value="เก็บมาจาก {0}"/>
+  <key id="workShopTip" value="ทำมาจาก {0}"/>
+  <key id="seedUpgradeTip" value="ใช้เพื่ออัพเกรดยุ้งฉางของคุณ"/>
+  <key id="mateUpgradeTip" value="ใช้เพื่ออัพเกรดโกดังของคุณ"/>
+  <key id="expendFarmTip" value="ใช้เพื่อขยายฟาร์ม"/>
+  <key id="100012_tip" value="ใช้เพื่อระเบิดหินก้อนเล็ก"/>
+  <key id="100013_tip" value="ใช้เพื่อระเบิดหินก้อนใหญ่"/>
+  <key id="100016_tip" value="ใช้ดพื่อเพิ่มสัมภาระ"/>
+  <key id="100010_tip" value="ใช้เพื่อตัดต้นไม้เล็ก"/>
+  <key id="100011_tip" value="ใช้เพื่อตัดต้นไม้ใหญ่"/>
+  <key id="circusGuide1" value="คณะละครสัตว์ของเราอยู่ที่นี่แล้ว! มาพร้อมกับสัตว์น่ารักๆ ซึ่งไม่ใช่ของฟรีๆ"/>
+  <key id="circusGuide2" value="แต่คุณเป็นผู้โชคดี ซึ่งสามารถลองเสี่ยงดวงเพื่อรับฟรี"/>
+  <key id="circusGuideButton1" value="ลองเลย"/>
+  <key id="circusGuideButton2" value="ลองทีหลัง"/>
+  <key id="forFree" value="ฟรี"/>
+  <key id="tutorial_donkeyGuideTip" value="เห็นลาที่น่ารักนี่มั้ย? มันจะเป็นผู้ช่วยในฟาร์มคุณ! ด้วยความช่วยเหลือของมัน คุณจะสามารถซื้อทุก"/>
+  <key id="circusNpcTip" value="เฮ้! เพื่อน! คณะละครสัตว์และฉันจะอยู่กับคุณไม่นาน นี่เป็นของขวัญเล็กๆน้อยๆเพื่อแสดงความขอบคุณ"/>
+  <key id="mysteriousBoxInfo" value="โอ้ ช่างน่าสงสารนัก ฉันคิดว่าน่าจะต้องใช้เวลาเพื่อปรับตัว โปรดดูแลมันด้วย ได้มั้ย?"/>
+  <key id="mysteriousGift" value="ของขวัญลึกลับ"/>
+  <key id="pigTitle" value="นำฉันกลับบ้าน"/>
+  <key id="pigOne" value="ตอนนี้เรามีหมูอยู่เต็มฟาร์ม หลังจากรีชาร์จแล้วมารับพวกมันไปฟรีๆ ทำขั้นตอนที่มีให้เสร็จสิ้นแล้วมารับพวกฉันกลับบ้าน ^_^"/>
+  <key id="pigtwo" value="1. นำอัญมณีไปรีชาร์จสักครั้ง"/>
+  <key id="pigthree" value="2. คลิ๊กปุ่ม 【นำฉันกลับบ้าน】"/>
+  <key id="pigInfo" value="เวลาจะหมดแล้ว นำฉันกลับบ้านด้วยเถิดนายท่าน ^_^"/>
+  <key id="piggoHome" value="นำฉันกลับบ้าน"/>
+  <key id="acceptAll" value="ยอมรับทั้งหมด"/>
+  <key id="giftMsg" value="ของขวัญ"/>
+  <key id="giftSendMsg" value="ของขวัญจากเพื่อน"/>
+  <key id="giftRequestMsg" value="คำขอเป็นเพื่อน"/>
+  <key id="ignore" value="เพิกเฉย"/>
+  <key id="receiveAll" value="เรียกร้องทั้งหมด"/>
+  <key id="toExchange" value="แลกเปลี่ยน"/>
+  <key id="interactionMsg" value="ปฏิกิริยา"/>
+  <key id="msg_visit" value="{0} มาเยี่ยมฟาร์ม  เดินรอบๆสักนิดและค่อยไป"/>
+  <key id="msg_findChest" value="{0} เจอกล่องสมบัติที่ฟาร์มแล้ว!"/>
+  <key id="msg_mate" value="{0} เจอแม่พันธุ์ของสัตว์พวกนี้แล้ว ^_^"/>
+  <key id="msg_thief" value="{0} นำ {1} จากฟาร์มของคุณ"/>
+  <key id="visitBack" value="จ่ายค่าเยี่ยมชม"/>
+  <key id="reveiveAndSignAll" value="เซ็นชื่อทั้งหมด"/>
+  <key id="versionUpdateInfo" value="นี่คือการอัพเดทเกมใหม่ ดาวน์โหลดเลยตอนนี้?"/>
+  <key id="BloodBMW" value="ม้าเฟอร์กานา"/>
+  <key id="BloodBMW_desc" value="ขนม้า/3ชั่วโ"/>
+  <key id="HipHopHorse" value="ม้าฮิปฮอป"/>
+  <key id="HipHopHorse_desc" value="ขนม้า/3ชั่วโ"/>
+  <key id="GypsysHorse" value="ม้ายิปซี"/>
+  <key id="GypsysHorse_desc" value="ขนม้า/2.5ชั่วโ"/>
+  <key id="Hanoverian" value="ม้าฮาโนเวอเรียน"/>
+  <key id="Hanoverian_desc" value="ขนม้า/2.5ชั่วโ"/>
+  <key id="SnowHorse" value="ม้าหิมะ"/>
+  <key id="SnowHorse_desc" value="ขนม้า/2ชั่วโ"/>
+  <key id="Shadowfax" value="สารแห่งความม"/>
+  <key id="SnowHorse_desc" value="ขนม้า/3ชั่วโ"/>
+  <key id="Stallion" value="ม้าพันธุ์อารา"/>
+  <key id="SnowHorse_desc" value="ขนม้า/3ชั่วโ"/>
+  <key id="HorseHair" value="ขนม้า"/>
+  <key id="HorseHair_desc" value="ขนม้า/2ชั่วโ"/>
+  <key id="HorseBag" value="กระเป๋าขน"/>
+  <key id="HorseBag_desc" value="กระเป๋าขน/2ชั่วโ"/>
+  <key id="DailyBuyInfo" value="คุณมีโอกาสครั้งเดียวที่จะซื้อสินค้าชั้นเ"/>
+  <key id="giftTicket" value="ตั๋วลอตเตอรี่"/>
+  <key id="lottery_start" value="เริ่มลอตเตอรี่"/>
+  <key id="lottery_record" value="“{0}”; ลองเสี่ยงโชคกับลอตเตอรี่แล้วชนะ {1}"/>
+  <key id="lottery_this_version" value="รางวัลสูงสุดในรอบนี้"/>
+  <key id="lottery_this_time" value="รางวัลสูงสุดของการวาดในครั้งนี้"/>
+  <key id="congratulations" value="ยินดีด้วย"/>
+  <key id="GoldRabbit" value="รูปปั้นเกียรติยศ(กระต่ายทอง)"/>
+  <key id="SilverRabbit" value="รูปปั้นเกียรติยศ(กระต่ายสีเงิน)"/>
+  <key id="SilverHorse" value="รูปปั้นเกียรติยศ(ม้าสีเงิน)"/>
+  <key id="GoldHorse" value="รูปปั้นเกียรติยศ(ม้าทอง)"/>
+  <key id="RainbowHorse" value="ม้าสายรุ้งแห่งความฝัน"/>
+  <key id="RainbowHorse_desc" value="เหรียญทองและอีเอกซ์พี 8 ชั่วโ"/>
+  <key id="rainbowHorseAct0" value="สายรุ้งวิบวับก็เพราะคุณ"/>
+  <key id="rainbowHorseAct1" value="เชิญเพื่อนทั้ง 3 คน และให้ม้าสายรุ่งฉายแสงอีกครั้ง!"/>
+  <key id="rainbowHorseAct2" value="การเชิญเพื่อนจะสำเร็จได้เมื่อเพื่อนของคุณใช้รหัสประจำตัวเข้าสู่เกม"/>
+  <key id="rainbowHorseAct3" value="กรุณาเข้าสู่เกมยูไอดีของผู้ที่เชิญคุณ(อย่างถูกต้องเพียงครั้งเดียวและควรก่อนเลเวล10) แล้วจึงจะได้รับของขวัญดังกล่าวหลังจากดำเนินการเสร็จสิ้นแล้ว"/>
+  <key id="rainbowHorseAct4" value="ภายหลัง"/>
+  <key id="rainbowHorseAct6" value="รักษา"/>
+  <key id="rainbowHorseAct7" value="ขอบคุณสำหรับการรักษา! เพื่อเป็นการตอบแทน เราตัดสินใจแล้วว่าจะอยู่เพื่อช่วยคุณสร้างฟาร์ม ซึ่งเราสามารถผลิตทองและอีเอ๊กซ์พีได้"/>
+  <key id="rainbowHorseAct8" value="ไม่มีผู้ใช้นี้"/>
+  <key id="rainbowHorseAct9" value="เพื่อน โปรดยื่นมือมาช่วยดูแลฟาร์มเราที มันขึ้นอยู่กับคุณแล้วว่าเรา"/>
+  <key id="discountIntroInfo" value="ทุกๆวันคุณมีโอกาสที่จะซื้อไอเท็มจากเรา"/>
+  <key id="discountIntroInfo2" value="เข้าร่วมเพื่อได้รับของขวัญชิ้นใหญ่ในทุกๆ  {0} การตกลงพิเศษ"/>
+  <key id="discountNumInfo" value="จำนวนผู้เข้:"/>
+  <key id="nextDiscountLb" value="ข้อตกลงพิเศษลำดับต่อไป"/>
+  <key id="disCountboxTip" value="คุณสามารถเปิดกล่องสมบัติเพื่อรับอัญมณี {0}-{1} ชิ้นโด"/>
+  <key id="circusText9" value="เราสามารถเดินทางได้อย่างรวดเร็ว"/>
+  <key id="circusText10" value="ว่ากันว่าฉันเคยมีน้องชาย คือเจ้าม้าโคลนหญ้า"/>
+  <key id="circusText11" value="แม่บอกว่าฉันกลายร่างมาจากมังกร"/>
+  <key id="circusText12" value="เราเพิ่งเริ่มวงให"/>
+  <key id="ge_contribute_activity_two" value="{0} เป็นสิ่งสำคัญในงานเทศกาลนี้ ลองยื่นหลายๆ {0} เท่าที่จะเป็นไปได้ก่อนวันสุดท้าย! เพื่อบรรลุเป้าหมายและรับของรางวัลชิ้นใหญ่!"/>
+  <key id="EventNpc_Text2" value="ผลิตภัณฑ์ของคุณฮิตมาก! ระหว่างที่จัดอีเวนท์ ทุกครั้งที่คุณเสร็จจากการสั่งรถบรรทุก คุณจะได้รับอีเอ็กซ์พีและเหรียญทองเป็นสองเท่า!"/>
+  <key id="ChildSwing" value="ชิงช้าสำหรับเด็ก"/>
+  <key id="Seesaw" value="กระดานหก"/>
+  <key id="Slides" value="กระดานเลื่อนในสนามเด็กเล่น"/>
+  <key id="exchangeSuccessful" value="ยินดีด้วย! เร็วๆนี้บุรุษไปรษณีย์จะส่งรางวัล"/>
+  <key id="EventNpc_Text3" value="เคล็ดลับ: บุชคุณลักษณะสองในระหว่างเหตุการณ์ที่มีที่ไม่ถูกต้อง"/>
+  <key id="EventNpc_Text4" value="คำสั่งซื้อที่มีเตียงคู่มีกิจกรรมอย่างต่อเนื่องชั่วคราวไม่สามารถที่จะซื้อบุชยฟังก์ชั่น!"/>
+  <key id="advertise_page1" value="ข้อตกลงพิเศษสำหรับวันนี้:"/>
+  <key id="advertise_page2" value="รางวัลสูงสุดสำหรับการเสี่ยงโชครอบนี้"/>
+  <key id="rainbowHorseAct10" value="โปรดช่วยฉันด้วย! ตอนที่เวลาหมดลง ฉันจะหายไปตลอดกาลและคุณจะไม่เห็นฉัน"/>
+  <key id="lottery_tip1" value="1. รางวัลสูงสุดในรอบนี้: ทุกครั้งที่มีการหมุนวงล้อแห่งโชค รางวัลสูงสุดจะปรากฎออกมา"/>
+  <key id="lottery_tip2" value="2.รางวัลสูงสุดในการเล่นครั้งนี้: รางวัลที่ดีที่สุดจะแสดงบนวงล้อแห่งโชคในตอนนี้"/>
+  <key id="lottery_tip3" value="3.คุณสามารถร่วมสนุกการลุ้นโชคได้ทุกวัน อย่าลืมเช็ค! ถ้าคุณมีตั๋วลอตเตอรี่ไม่พอ คุณสามารถใช้อัญมณี 2 ชิ้นเพื่อเล่น"/>
+  <key id="lottery_tip4" value="4.หมุนวงล้อแห่งโชคเพื่อเริ่มการลุ้น"/>
+  <key id="openbox" value="เปิดกล่องสมบัติเพื่อรับม้าเหล่านี้"/>
+  <key id="free" value="ฟรี"/>
+  <key id="orderCarfirstOpen" value="เลือกออเดอร์จากทางซ้ายมื"/>
+  <key id="attentionText" value="ยืนยันจะยกเลิกการติดตามมั้ "/>
+  <key id="title_farmHarv" value="เก็บเกี่ยว"/>
+  <key id="title_farmPla" value="หว่านเมล็ด"/>
+  <key id="title_farmSche" value="เสร็จสิ้นการเก็บเกี่ยว"/>
+  <key id="npcTip_caress" value="คลิกที่เจ้าหมู แล้วลากหัวใจไปที่นั่นเพื่อแสดงว่าคุณแคร์พวกมันมากแค่ไหน"/>
+  <key id="introTip_mating" value="เจ้าหมูต้องการการดูแลอย่างสม่ำเสมอ ซึ่งจะทำให้พวกมันมีลูกหมูน้อยๆออกมาดูโลก"/>
+  <key id="npcTip_mating" value="คลิกที่เจ้าหมูอีกครั้ง แล้วคลิกที่รูปหัวใจเพื่อเลือกหมูมาเป็นคู่"/>
+  <key id="introTip_nextFarmland" value="มาเตรียมอาหารเพื่อลูกหมูตัวใหม่กัน"/>
+  <key id="introTip_nextAnimal" value="ผลผลิตนั้นต้องการเวลาในการเติบโตสักหน่อย พวกเราไปทำความเข้าใจกับสัตว์กันก่อนสักหน่อยดีกว่า"/>
+  <key id="title_buyChick" value="ซื้อไก่"/>
+  <key id="npcTip_buyChick2" value="มาซื้อไก่ตัวอื่นกัน"/>
+  <key id="npcTip_buyChick3" value="ไก่ตัวที่สามเป็นยังไง?"/>
+  <key id="title_feedChick" value="ให้อาหาร"/>
+  <key id="npcTip_speedChick1" value="คลิ๊กที่ไก่เพื่อเร่งการผลิต"/>
+  <key id="npcTip_speedChick2" value="เยี่ยมมาก! ไหนลองเร่งความเร็วให้กับไก่ตัวอื่นซิ"/>
+  <key id="npcTip_speedChick3" value="เร่งไก่ตัวที่สามตอนนี้"/>
+  <key id="title_harvestChick" value="เก็บไข่"/>
+  <key id="introTip_buyBakery" value="เจ๋ง! มาเปลี่ยนข้าวสาลีพวกนี้ให้เป็นขนมปังใหม่ๆกัน!"/>
+  <key id="npcTip_buyBakery" value="คลิกที่ร้านค้าบนปุ่มมุมซ้ายเพื่อซื้อเบเกอรี่"/>
+  <key id="npcTip_speedBakery" value="รอให้การสร้างสำเร็จหรือใช้อัญมณีเพื่อเร่งความเร็ว"/>
+  <key id="npcTip_toastBread" value="คลิกที่เบเกอรี่และลากขนมปังไปที่บาร์ผลิตภัณฑ์"/>
+  <key id="npcTip_speedBread" value="คลิกที่ปุ่มเร่งความเร็วด้านล่างขนมปังเพื่อสำเร็จการทำขนมทันที"/>
+  <key id="introTip_buyFeedMill" value="สุดยอด! อย่าปล่อยให้สัตว์ของคุณหิวโหย  - สร้างโรงงานอาหารสัตว์!"/>
+  <key id="npcTip_buyFeedMill" value="คลิกที่ร้านค้าและซื้อโรงงานอาหารสัตว์"/>
+  <key id="npcTip_waitLevel4" value="เมื่อเลเวลคุณสูงขึ้น คุณสามารถผลิตและเก็บเกี่ยวผลิตภัณฑ์ไข่และขนมปังได้มากขึ้น!"/>
+  <key id="introTip_truckCome" value="รถบรรทุกเล็กมาอยู่ที่นี่แล้ว~~สำเร็จออเดอร์เพื่อรับทองและอีเอ็กซ์พี! เตรียมตัวให้พร้อมกับออเดอร์มากมายที่กำลังมา!"/>
+  <key id="npcTip_firstOrder" value="คลิ๋กที่บอร์ดสั่งสินค้าหรือที่รถบรรทุกคันเล็กเพื่อสำเร็จออเดอร์ครั้งแรก!"/>
+  <key id="ORDER" value="คำสั่ง"/>
+  <key id="introTip_secondOrder" value="การผลิตใหม่ๆของเราไม่ทันกับความต้องการ! มาสำเร็จออเดอร์อันต่อไปกันเถอะ!"/>
+  <key id="introTip_continue" value="คุณพัฒนาไปมากจริงๆ! มาทำฟาร์มและรับออเดอร์กันเถอะ !"/>
+  <key id="npcTip_whoIsHim" value="เจ้านั่นเป็นใคร?"/>
+  <key id="npcTip_neighber" value="เฮ้! ฉันคือ Bush ! เพื่อนบ้านของคุณ! ถ้าคุณต้องการอุปกรณ์อะไรให้บอกฉันได้เลย! "/>
+  <key id="introTip_goFriendHome" value="พวกเราน่าจะถามเขาเกี่ยวกับสินค้าบางอย่างได้ ไปเยี่ยมฟาร์มของ Bush กันเถอะ!"/>
+  <key id="npcTip_clickFriBtn" value="คลิกที่ปุ่มเพื่อนที่ปุ่มมุมขวา"/>
+  <key id="introTip_welcome" value="ยินดีต้อนรับสู่ฟาร์มของฉัน! อย่าลืมตรวจสอบชั้นสินค้านั่น! มีของลดราคาเยอะแยะเลย!"/>
+  <key id="npcTip_clickTradeShop" value="คลิกที่ชั้นสินค้าของ Bush แล้วดูซิว่าเขาจะเสนอขายอะไรมั่ง!"/>
+  <key id="introTip_welcomeComeAgain" value="ขอบคุณที่มาเยี่ยมฟาร์มของเรา! จำไว้ว่าคุณและเพื่อนๆสามารถมาเยี่ยมฉันได้ตลอดเลยนะ!"/>
+  <key id="introTip_invistFriend" value="ว้าว! Bush นี่เป็นคนดีจริงๆ! คุณสามารถหาเพื่อนได้จากบาร์เพื่อน และสามารถเพิ่มเพื่อนเป็นเพื่อนบ้านได้จากศูนย์เกม!"/>
+  <key id="orderCarfirstOpen" value="เลือกออเดอร์จากทางซ้ายมือ"/>
+  <key id="title_care" value="ดูแลหมูน้อย"/>
+  <key id="npcTip_goHome" value=" คลิกปุ่มมุมซ้ายข้างล่างเพื่อก"/>
+  <key id="notifytip01" value="เพื่อนที่รัก เจ้าสัตว์ทั้งหลายคิดถึงคุณแล้ว!"/>
+  <key id="notifytip02" value="ความแข็งแกร่งได้ถูกฟื้นฟูแล้ว ตอนนี้อุทิศพลังของคุณเพื่อที่ดินนี้!"/>
+  <key id="notifytip03" value="คณะละครสัตว์ได้มาถึงฟาร์มของคุณแล้ว"/>
+  <key id="notifytip04" value="คณะละครสัตว์กำลังจะจากไปแล้ว คว้าโอกาสสุดท้ายในการซื้อสัตว์ไว้"/>
+  <key id="notifytip05" value="รถไฟกำลังจะออก กรุณาทำการสั่งโดยเร็ว!"/>
+  <key id="notifytip06" value="พืชทั้งหมดถูกเก็บเกี่ยวแล้ว!"/>
+  <key id="notifytip07" value="เครื่องจักรทุกเครื่องทำงานเรียบร้อยหมดแล้ว รีบไปยังฟาร์มของคุณเพื่อตรวจดูสิ"/>
+  <key id="notifytip08" value="{0} สามารถเก็บเกี่ยวได้แล้ว!"/>
+  <key id="notifytip09" value="อีเว้นท์แจกรางวัลในเวลาที่จำกัดเริ่มขึ้นแล้ว!"/>
+  <key id="notifytip10" value="ที่ตั้งข้างถนนของคุณว่างเปล่า ใส่สินค้าเพิ่มเข้าไปตอนนี้เลย!"/>
+  <key id="notifytip11" value="{0} สำเร็จแล้ว ร่วมสนุกในการทำผลิตภัณฑ์ด้วยตัวคุณเอง!"/>
+  <key id="notifytip12" value="Tom พร้อมที่จะค้นหา!"/>
+  <key id="notifytip13" value="มีเพื่อนแวะมาที่ฟาร์มของคุณ ลองไปดูสิว่าเค้าทำอะไรไม่ดีไว้รึเปล่า?"/>
+  <key id="notifytip14" value="{0}ช่วยคุณ เสร็จสิ้นคำสั่งของรถไฟแล้ว！"/>
+  <key id="limitTitle" value="Sale จำนวนจำกัดทั่วโลก"/>
+  <key id="limitInfo" value="ตอนนี้มีซูเปอร์แมนในครอบครัวฉันด้วย! แต่มีแค่ {0} ตัวทั่วโลกเท่านั้น มาดูว่าใครจะเป็นผู้โชคดีที่จะได้พวกเราไป!"/>
+  <key id="limitSold" value="ขายแล้ว:"/>
+  <key id="limitSurplus" value="จำนวนเหลือ:"/>
+  <key id="limitPanicBuy" value="Sale"/>
+  <key id="limitSoldOut" value="ขายหมดแล้ว"/>
+  <key id="WishingTitle1" value="ซ่อมน้ำพุอธิษฐาน"/>
+  <key id="WishingDesc1" value="ยูนิคอนใจดีมาที่ฟาร์มพร้อมกับน้ำพุอธิษฐานแล้ว! มันช่วยทำให้คำอธิษฐานของคุณเป็นจริงได้นะ~ แต่เวลาอธิษฐานจะทำให้เกิดการชำรุด ต้องไปเก็บวัตถุดิบต่อไปนี้เพื่อใช้ซ่อมแซมกัน!"/>
+  <key id="WishingBtn1" value="ซ่อมด่วน"/>
+  <key id="WishingTitle2" value="อธิษฐานขอพร"/>
+  <key id="WishingTips1" value="ไอเทมอธิษฐาน"/>
+  <key id="WishingBtn2" value="อธิษฐาน"/>
+  <key id="WishingDesc2" value="เวลาอธิษฐาน：{0}ช"/>
+  <key id="WishingDesc3" value="นำไอเทมอธิษฐานที่คุณต้องการลากไปไว้ในฟอง"/>
+  <key id="WishingTips2" value="ใช้จ่ายเหรียญทอง："/>
+  <key id="WishingDesc4" value="แนะนำฟังก์ชั่นน้ำพุอธิษฐาน："/>
+  <key id="WishingDesc5" value="1. นำไอเทมอธิษฐานที่คุณต้องการลากไปไว้ในฟอง"/>
+  <key id="WishingDesc6" value="2. ใช้จ่ายเหรียญทองจำนวนหนึ่งเพื่อการอธิษฐาน รอสักครู่แล้วคำอธิษฐานจะเป็นจริง"/>
+  <key id="WishingDesc8" value="3. น้ำพุอธิษฐานอัพเกรดได้ ทุก 1 เลเวลที่อัพเกรดจะลดเวลาอธิษ"/>
+  <key id="ChocolateFountain" value="ช็อคโกแลตน้ำพุ"/>
+  <key id="RaspberryPerfume" value="น้ำหอมพุ่มเบอร์รี่"/>
+  <key id="GrapeSugar" value="เยลลี่องุ่น"/>
+  <key id="ChocolatePopcorn" value="ช็อคโกแลตข้าวโพดคั่ว"/>
+  <key id="ChocolateApple" value="ช็อคโกแลตแอปเปิ้ล"/>
+  <key id="ChocolateStrawBreey" value="ช็อคโกแลตสตรอเบอร์รี่"/>
+  <key id="WishingDesc9" value="อธิษฐานยิ่งเยอะ เลเวลยิ่งสูง ทุกเลเวลที่อัพเกรดขึ้นจะช่วยลดเวลาอธิษฐานลงได้ 4 ชม.นะ"/>
+  <key id="WishingDesc10" value="เวลาคำขอเป็นจริง：{0}ชม."/>
+  <key id="levelInfo_trainRank" value="อันดับคำสั่งยิ่งสูง รางวัลยิ่งเยอะ!"/>
+  <key id="title_aniSche" value="เคล็ดลับผลิตหมูน้อย "/>
+  <key id="title_proBread" value="ผลิตขนมปัง"/>
+  <key id="levelInfo_orderCar" value="คำสั่งรถบรรทุก"/>
+  <key id="levelInfo_achieve" value="สิ่งก่อสร้างหลัก"/>
+  <key id="cdkeydlg0" value="ยินดีด้วยที่คุณได้รับ"/>
+  <key id="cdkeydlg1" value="รับและแบ่งปัน"/>
+  <key id="cdkeydlg2" value="ใน Happy Farm ฉันได้เปิดใช้กล่องของขวัญลึกลับฟรีแล้ว รีบมาเปิดกล่องของขว"/>
+  <key id="levelInfo_soltMachine" value="โชคดีกับการเล่นลอตเตอรี่! มีโอกาสฟรี1ครั้งทุกวัน!เพื่อได้รับสินค้าดีๆที่นี่!"/>
+  <key id="levelInfo_garbage" value="ตอนนี้ฟาร์มกำลังไปได้ดี! พวกเราต้องการที่ดินเพิ่มขี้นและขยายกิจการ!"/>
+  <key id="levelInfo_market" value="เงิน! มาทำเงินให้มากขี้นกัน! ค้าขายกับเพื่อนคุณแล้วสะสมเหรียญทองกัน!"/>
+  <key id="levelInfo_news" value="ฉันกำลังต้องการการผลิตที่มากขึ้น!เป็นเวลาที่เหมาะสมกับความช่วยเหลือจริงๆ!"/>
+  <key id="levelInfo_circus" value="คณะละครสัตว์มีของมาเซอร์ไพรส์คุณเยอะแยะ คุณไม่อยากเป็นเจ้าของเจ้าสัตว์น่ารักๆเหรอ?~~"/>
+  <key id="levelInfo_train" value="รถไฟขนออเดอร์มาเยอะแยะ~ ไปทำออเดอร์พวกนั้นให้เสร็จแล้วรับเหรียญทองรวมถึงเซอร์ไพรส์เจ๋งๆกัน!"/>
+  <key id="levelInfo_enlargeHome" value="ตอนนี้ฟาร์มกำลังไปได้ดี! พวกเราต้องการที่ดินเพิ่มขี้นและขยายกิจการ!"/>
+  <key id="levelInfo_mine" value="นั่นเป็นเหมืองของฉัน! คุณสามารถขุดแร่เหล็ก เงิน และทองได้ที่นั่น!"/>
+  <key id="levelInfo_peddler" value="หูวว~~ เจ้านาย! ข้าจะหาทุกอย่างตามที่ท่านต้องการ!"/>
+  <key id="level_open" value="ปลดล็อกที่เลเวล{0}"/>
+  <key id="WishWell" value="ฟังก์ชั่นน้ำพุอ"/>
+  <key id="SuperPig" value="ซูเปอร์"/>
+  <key id="ChocolateFountain_desc" value="ทำผลิตภัณฑ์ช็อคโกแลตอร่อยๆ"/>
+  <key id="animalBookInfo" value="ซูเปอร์หมูมีจำกัด!"/>
+  <key id="Trampoline" value="เตียงผ้าใบ"/>
+  <key id="animal_rides_desc" value="เครื่องเล่นสำหรับสัตว์เลี้ยง (วางในสวนสัตว์หรรษาได้)"/>
+  <key id="advertise_page3" value="หายากมากๆ!"/>
+  <key id="Recovery" value="พลังงานเต็ม! ไปขโมยผลผลิตของเพื่อนคุณหรือดูแลสัตว์ของคุณ~"/>
+  <key id="Login" value="ต้องการที่จะมีธุรกิจที่รุ่งเรืองมั้ย? ไปทำความรู้จักกับเจ้าของฟาร์มอื่นและค้าขายกับเค้า!"/>
+  <key id="Recovery1" value="ฟื้นตัว"/>
+  <key id="Recovery2" value="ได้รับ {1} เอชพี หลังจาก {0}"/>
+  <key id="Attention" value="ติดตามตอนนี้"/>
+  <key id="Exchange_code" value="โปรดกรอกรหัสกู้คืน"/>
+  <key id="Upgrade" value="อัพเกรด"/>
+  <key id="Diamonds_Upper_limit" value="จำกัด {50}"/>
+  <key id="Attention1" value="เข้าร่วมกิจกรรมแฟนเพจเฟซบุ๊ค รับ CD Key！"/>
+  <key id="exchangeSuccessful" value="ยินดีด้วย! เร็วๆนี้บุรุษไปรษณีย์จะส่งรางวัลไปให้คุณ!"/>
+  <key id="Fund_propaganda" value="คุณสามารถซื้อแผนการเงินนิวบี้ก็ต่อเมื่อเลเวลของคุณไม่สูงไปกว่า เลเวล 20 หลังจากที่ทำการซื้อแล้วและถึงเลเวลที่ต้องการเพื่อรับรางวัลเป็นอัญมณี!  ฉันสามารถขายแผนนี้แก่ผู้เล่นที่เลเวล 20 หรื่อต่ำกว่า กำไรของคุณจะเพิ่มเป็น 600% - คุณกำลังรออะไรอยู่ล่ะ?"/>
+  <key id="Fund_propaganda2" value="คุณได้ทำการซื้อแผนการเงินนิวบี้เรียบร้อยแล้ว ไปถึงเลเวลที่กำหนดและเก็บรวบรวมรางวัลของคุณ"/>
+  <key id="Fund_title" value="กองทุนเพื่อการเติบโตนิวบี้"/>
+  <key id="Fund_lingqu" value="เก็บรวบรวม"/>
+  <key id="Fund_buy" value="ใช้  $9.99 เพื่อซื้อ"/>
+  <key id="Wishcoin" value="{0}/{1}เหรียญทอง"/>
+  <key id="peddlerIntro_npc" value="เจ้าลาน่ารักนี่เป็นผู้ช่วยฟาร์มของคุณ ~~ มันจะหาสิ่งที่คุณต้องการได้ในพริบตาเดียว"/>
+  <key id="peddlerIntro_donkey" value="ฉันคือทอม! จะช่วยคุณหาสินค้าที่คุณต้องการและคอยคำสั่งของคุณจากถนน"/>
+  <key id="peddlerIntro_title" value="ฉันทำมันอย่างนี้"/>
+  <key id="npcTip_truckBackGetReward" value="รอรถบรรทุกกลับมาและคลิกเพื่อรับรางวัลของคุณ"/>
+  <key id="title_buyChickHouse" value="ซื้อบ้านไก่"/>
+  <key id="farm_info" value="ข้อมูลประชาสัมพันธ์"/>
+  <key id="farm_name" value="ชื่อ"/>
+  <key id="choose_portrait" value="เลือก"/>
+  <key id="rename" value="เปลี่ยน"/>
+  <key id="change_portraitAndName" value="เปลี่ยนรูปและชื"/>
+  <key id="WishWellOpen" value="เปิดใช้ฟองเยอะๆ จะได้อธิษฐานไปพร้อมๆ กันไง ^_^"/>
+  <key id="facebook_login" value="ล็อคอิน"/>
+  <key id="shop_houseFirst" value="ต้องซื้อ{0}ก่อนจึงจะซื้อ{1}ได้"/>
+  <key id="advertise_page4" value="ซูเปอร์หมูรุ่นจำนวนจำกัดขายดี!"/>
+  <key id="HeartTree" value="ของตกแต่งต้นไม้รูปหัวใจ"/>
+  <key id="Mischief" value="กล่องของขวัญล้อเล่น"/>
+  <key id="mating_tip1" value="สัตว์เลี้ยงกำลังจิ๊จ๊ะกันอยู่ อย่าเพิ่งขายออกไปนะ~"/>
+  <key id="mating_tip2" value="สัตว์เลี้ยงกำลังเล่นกันอยู่ อย่าเพิ่งขายออกไปนะ~"/>
+  <key id="capacityPercentLb" value="ความจุโกดัง:"/>
+  <key id="tasktip1" value="เมื่อเสร็จสิ้นภารกิจสามอย่างก็สามารถได้รับรางวัลครั้งหนึ่ง ภารกิจยิ่งแยะรางวัลยิ่งดี"/>
+  <key id="tasktip2" value="ค่าแสงแดดไม่เพียงแต่สามารถเปลี่ยนคำสั่งดับเบิล ลดเวลาเครื่องแปรรูป ยังสามารถเปลี่ยนของตกแต่งพิเศษด้วย"/>
+  <key id="tasktip3" value="ภารกิจไม่เพียงแต่สามารถได้รับค่าแสงแดด ยังมาโอกาสได้รับเพชร เหรียญทอง เอ็ชพี เป็นต้น"/>
+  <key id="tasktip4" value="ภารกิจที่ไม่ชอบสามารถลบได้ รอสักระยะหนึ่งก็จะมีภารกิจใหม่เกิดขึ้น"/>
+  <key id="task_complete" value="ภารกิจเสร็จสิ้น"/>
+  <key id="task_point" value="แต้ม"/>
+  <key id="task_exp" value="ค่าประสบการณ์"/>
+  <key id="advertise_frontPage" value="กล่องสมบัติคณะละครสัตว์เริ่มมีการปรับปรุงใหม่！"/>
+  <key id="activityLink" value="เข้าร่วมเกมจิ๊กซอว์ในหน้าFacebook โชว์รูปฟาร์มของคุณ รวบรวมความยกย่องของเพื่อน จะสามารถมีโอกาสได้รับรางวัลสุดคุ้ม และมีโอกาสให้ผู้เล่นทั่วโลกรู้จักคุณด้วย！"/>
+  <key id="mushroomFeedTitle" value="เคลียร์ฟาร์มกันใหญ่"/>
+  <key id="mushroomFeedBody" value="รบกวนเพื่อนๆ รีบมาช่วยเคลียร์วัชพืชและเห็ดในฟาร์มให้หมดนะ！"/>
+  <key id="taskLb11" value="ไปเอาของ{0}อันที่บ้านเพื่อน"/>
+  <key id="taskLb12" value="หมุนวงล้อ{0}ครั้ง"/>
+  <key id="taskLb13" value="เปิดกล่องสมบัติ{0}ครั้ง"/>
+  <key id="taskLb14" value="คณะละครสัตว์ซื้อ{0}ครั้ง"/>
+  <key id="spePrice" value="Sale"/>
+  <key id="exchangeGift_sucTip" value="แลกสำเร็จ อีกสักครู่นายจิงโจ้จะนำมาส่งให้นะ!"/>
+  <key id="taskLb15" value="โค่นต้นไม้หรือเห็ด {0} ครั้ง"/>
+  <key id="taskLb16" value="นำสัตว์เลี้ยงของตัวเองไปผสมพันธุ์กับสัตว์เลี้ยงของเพื่อน {0} ครั้ง"/>
+  <key id="taskLb17" value="ชุบชีวิตไม้ผลของเพื่อน {0} ครั้ง"/>
+  <key id="unLockcountatlevel" value=" {0} ระดับเพื่อปลดล็อค {1} แรก"/>
+  <key id="HeartBrooch" value="เข็มกลัดรูปหัวใจ"/>
+  <key id="AngelNecklace" value="สร้อยนางฟ้า"/>
+  <key id="Diamondring" value="แหวนเพชร"/>
+  <key id="setting_voice" value="เสียง"/>
+  <key id="setting_music" value="เสียงพื้นหลัง"/>
+  <key id="setting_lang" value="ภาษา"/>
+  <key id="setting_help" value="ช่วยเหลือ"/>
+  <key id="changeOkTip" value="แก้ไขสำเร็จ!"/>
+  <key id="vipCard" value="บัตร"/>
+  <key id="vipCard1" value="VIP โกลด์"/>
+  <key id="vipCard2" value="VIP ไดมอนด์"/>
+  <key id="vipCard3" value="VIP แพลตตินั่ม"/>
+  <key id="vipCard4" value="VIP สุพรีม"/>
+  <key id="vipCard5" value="ประสบการณ์ VIP"/>
+  <key id="vipCard6" value="ของขวัญ VIP"/>
+  <key id="vipMyCard" value="บัตร VIP ของฉัน"/>
+  <key id="vipCardOpen" value="เปิดใช้"/>
+  <key id="vipCardReward" value="รับรางวัล"/>
+  <key id="vipCardUp" value="อัพเกรด VIP"/>
+  <key id="vipCardTask1" value="เครื่องแปรรูปเร่งเวลาผลิตฟรี {0} ครั้งต่อวัน"/>
+  <key id="vipCardTask8" value="ทุกวันเร่งน้ำพุอธิษฐานฟรี {0} ครั้ง"/>
+  <key id="vipCardTask6" value="ยอดขอความช่วยเหลือแต่ละคำสั่งรถไฟ+1"/>
+  <key id="vipCardTask5" value="เวลารีเฟรชคำสั่งรถยนต์-10นาที"/>
+  <key id="vipCardTask3" value="ทุกวันเปิดใช้หีบคลับนิรภัยได้ {0} ครั้ง"/>
+  <key id="vipCardTask10" value="ทุกวันรีเฟรชคณะละครสัตว์ฟรี {0} ครั้ง"/>
+  <key id="vipCardTask2" value="ทุกวันรับเพชรฟรี {0} อัน"/>
+  <key id="vipCardTask9" value="ลดค่าจ้างคุณทอมสูงสุด50%"/>
+  <key id="vipCardTaskmore" value="สิทธิพิเศษมากขึ้น โปรดอดใจรอ"/> 
+  <key id="eastereggs_t1" value="สุขสันต์วันอีสเตอร์"/>
+  <key id="eastereggs_t2" value="มีโอกาสรับไข่อีสเตอร์เมื่อเก็บไข่ในช่วงกิจกรรม เก็บไข่อีสเตอร์ให้ครบ 5 ชนิดก็จะได้กระต่ายลายเสือที่ไม่ซ้ำแบบใคร! ไปเก็บไข่อีสเตอร์กัน จะได้แลกมาให้เยอะๆ เลย!"/>
+  <key id="eastereggs_t3" value="ได้รับ {0}"/>
+  <key id="eastereggs_t4" value="ทิป: ไข่อีสเตอร์จะหายไปเมื่อสิ้นสุดกิจกรรม"/>
+  <key id="TigerRabbit" value="กระต่ายลายเสือ"/>
+  <key id="vipCardTip" value="คุณเป็น{0}แล้ว ไม่ต้องซื้ออีก!"/>
+  <key id="fbinfo" value="เชื่อมต่อเฟซบุ๊ค"/>
+  <key id="diadetail" value="รายละเอียด"/>
+  <key id="gift" value="ส่งมอบ"/>
+  <key id="giftagain" value="แจกอีกครั้ง\n{0}"/>
+  <key id="invitebtn" value="เชิญเพื่อนเฟซบุ๊ค"/>
+  <key id="invitedinfo" value="เพื่อนที่เชิญแล้ว:"/>
+  <key id="windupgrade" value="อัพเกรดกังหันลม"/>
+  <key id="comingsoon" value="เร็วๆ นี้"/>
+  <key id="upinfo" value="วันนี้เก็บเพชร{0}อันครบยอดสูงสุดแล้ว โปรดอัพเกรดกังหันลมจะได้เก็บเพิ่มอีก"/>
+  <key id="Received" value="ได้รับแล้ว"/>
+  <key id="OutTime" value="หมดอายุแล้ว"/>
+  <key id="ArenaTime1" value="เวลาเก็บ:{0}"/>
+  <key id="mywind" value="กังหันลมของฉัน"/>
+  <key id="giftdetail2" value="รายละเอียดรางวัล"/>
+  <key id="guideend" value="Take a walk and check new buildings!"/>
+  <key id="repaircont" value="Oh, No!Windmill damaged!"/>
+  <key id="repairtitle" value="Repairing windmills"/>
+  <key id="newAniCnt" value="จำนวนสัตว์"/>
+  <key id="canMateAniCnt" value="จำนวนสัตว์ที่ผสมพันธุ์ได้"/>
+  <key id="newItem" value="สินค้าใหม่"/>
+  <key id="UnLock" value="ปลด"/>
+  <key id="pia" value="ปัง"/>
+  <key id="AnnouncementTitle" value="เตือนด้วยความหวังดี"/>
+  <key id="AnnouncementDesc1" value="เรียนท่านเจ้าของฟาร์ม:\n\n"/>
+  <key id="AnnouncementDesc2" value="แอดเพื่อนรับเพชรถูกย้ายไปยังฟังก์ชั่นกังหันลมแล้ว ระหว่างเพื่อนยังส่งเพชรให้กันได้ ลองดูนะ!\n\n"/>
+  <key id="AnnouncementDesc3" value="เพชรของคุณพร้อมไปรับได้แล้ว ไปกันเ"/>
+  <key id="FreeGet" value="รับฟรี"/>
+  <key id="PutNow" value="วางเดี๋ยวนี้"/>
+  <key id="InviteFr" value="เชิญเพื่อน"/>
+  <key id="InviGift" value="รางวัลเชิญชวน"/>
+  <key id="InviInfo" value="เชิญเพื่อน/ตอบรับเพื่อนจะทำให้คุณได้รับห่อของขวัญเชิญชวนนะ!\nเพียงกรอก ID เกมของผู้ที่เชิญ (มีผลก่อนLv10) แล้วก็คว้ารางวัลกลับบ้านไปเลย!"/>
+  <key id="GetInfo" value="รับได้เพียงครั้งเดียว!"/>
+  <key id="GetNow2" value="รับทันที"/>
+  <key id="SelectPush" value="เลือกเพื่อนที่คุณต้องการเชิญ:"/>
+  <key id="All" value="เลือกทั้งหมด"/>
+  <key id="PushNote" value="ทิป: ในแต่ละครั้งเชิญเพื่อนได้มากสุด 50 คนเท่านั้น"/>
+  <key id="HeadBand" value="ยางรัดขนกระต่าย"/>
+  <key id="Blanket" value="ผ้าห่มขนกระต่าย"/>
+  <key id="Bows" value="คันสีพิณ"/>
+  <key id="Brush" value="หวี"/>
+  <key id="FurMachine" value="เครื่องจัดการขน"/>
+  <key id="GemGet" value="เฮ้! ฉันได้รับเพชรที่{0}แจกให้แล้ว และก็แจกคืนแล้วด้วย! แต้งกิ้ว!"/>
+  <key id="TimeLimit" value="เวลาแจกเพชร: {0}"/>
+  <key id="RepairWind" value="หลังซ่อมกังหันลมจะสามารถแจกของขวัญให้เพื่อนในเฟซบุ๊คได้ทุกวัน หลังอัพเกรดกังหันลมจะได้รับของขวัญมากขึ้นทุกวัน แต่การอัพเกรดกังหันลมต้องขยันมากๆ ล่ะ"/>
+  <key id="mailbox_empty" value="ยังไม่เห็นอะไร รีบไปสำรวจบ้านเพื่อนสิ เผื่อจะ"/>
+  <key id="rewardlost" value="The Gem you sent {0} days ago will expire, please collect it within 24 hours."/>
+  <key id="winnowerInfo4" value="This area displays your Facebook friends, invite your friends to see them here."/>
+  <key id="mailbox_thief" value="ถูกขโมย"/>
+  <key id="mailbox_sendGift" value="ขอความช่วยเหลือสำเร็จ"/>
+  <key id="mailbox_thanksLetter" value="ข้อความขอบคุณ"/>
+  <key id="mailbox_askForGift" value="ขอความช่วยเหลือ"/>
+  <key id="mailbox_breed" value="ผสมพันธุ์สำเร็จ"/>
+  <key id="mailbox_GoToFriendHome" value="เยี่ยม"/>
+  <key id="friendcare" value="{0}กลายเป็นแฟนของคุณ~"/>
+  <key id="send_time" value="{0}วัน{1}ชม.ก่อน"/>
+  <key id="rechargeDis_confirTitle" value="ส่วนลดสุดคุ้มจำกัดเวลา!"/>
+  <key id="rechargeDis_chanceLb" value="นี่เป็นการลดราคาครั้งเดียวเท่านั้นนะ!"/>
+  <key id="rechargeDis_disTip" value="ลด 40%"/>
+  <key id="rechargeDis_chanceLb2" value="อย่าพลาดล่ะ!"/>
+  <key id="rechargeDis_showLb" value="คุณต้องการตรวจสอบส่วนลดอีกครั้ง?"/>
+  <key id="rechargeDis_btnCan" value="ละเลย"/>
+  <key id="rechargeDis_btnOk" value="ตรวจสอบ"/>
+  <key id="carnation_t1" value="รัก ตื่น"/>
+  <key id="carnation_t2" value="เก็บเกี่ยวผลผลิตในช่วงกิจกรรมมีโอกาสได้รับคาร์เนชั่น สะสมครบ 5 สีแลกคาร์เนชั่น 1 ช่อได้เลย! พอมีคาร์เนชั่น 5 ช่อแล้วจะได้รับหมูบัลเล่ต์หนึ่งตัวนะ~"/>
+  <key id="carnation_t3" value="ทิป: พอหมดกิจกรรม คาร์เนชั่นก็จะหายไปนะ รีบๆ แลกกันล่ะ!"/>
+  <key id="carnation_t4" value="ฉันคือหมูบัลเล่ต์ที่น่ารัก เดี๋ยวฉันเต้นให้"/>
+  <key id="Carnation" value="ช่อคาร์เนชั่น"/>
+  <key id="BalletPig" value="หมูบัลเล่ต์"/>
+  <key id="wfriendSelectUITitle" value="ผู้แนะนำ"/>
+  <key id="wfriendSelectUIinfo1" value="โปรดเลือกผู้แนะนำของคุณ คุณจะได้รับรา"/>
+  <key id="wfriendSelectUIinfo2" value="ป้อน UID เกมของผู้แนะนำ"/>
+  <key id="upgradeMaterialTip" value="รับได้จากการเปิดหีบสมบัติ, อัพเกรดรางวัล และเก็บเกี่"/>
+  <key id="energy" value="เอ็ชพี"/>
+  <key id="vipCardTitle1" value="ซื้อ"/>
+  <key id="vipCardTitle2" value="สิทธิพิเศษ"/>
+  <key id="vipCardTitle3" value="VIPของฉัน"/>
+  <key id="vipCardTitle4" value="{0}วัน"/>
+  <key id="vipCardTitle5" value="จำนวนจำกัด"/>
+  <key id="vipCard8" value="{0}ใบ"/>
+  <key id="vipCardTask7" value="ทุกวันจับรางวัลฟรีได้3ครั้ง"/>
+  <key id="vipCardTask30" value="ทุกวันคำขอเป็นจริงทันที{0}ครั้ง"/>
+  <key id="vipCardTitle6" value="ความหวังเป็นจริงแล้ว"/>
+  <key id="vipCardTitle7" value="เวลาลดลง{0}นาที"/>
+  <key id="vipCardTitle8" value="คุณยืนยันใช้{0}อัญมณีเพื่อรับสิทธิพิเศษVIP{1}วันมั้ย?"/>
+  <key id="vipCardTitle10" value="ยินดีด้วยคุณเป็น VIP แล้ว ได้รับสิทธิพิเศษVIP{0}วัน!"/>
+  <key id="levelInfo_wishWell" value="เตรวิตอบสนองล่ะ ~"/>
+  <key id="levelInfo_vip" value="เพิ่มเติมพิเศษ VIP สิทธิ์พิเศษ และเพลิดเพลิน ~"/>
+  <key id="smallAniMateTip" value="ผมอายุ Oh ~"/>
+  <key id="careAnotherTip" value="คุณธนา {0} ผู้ใหญ่อื่น ๆ ~"/>
+  <key id="carComeFrom" value="ที่มา"/>
+  <key id="carNeighbor" value="เพื่อนบ้าน"/>
+  <key id="carBank" value="ธนาคาร"/>
+  <key id="carCircus" value="คณะละครสัตว์"/>
+  <key id="carSchool" value="โรงเรียน"/>
+  <key id="mateActivityIntro" value="กิจกรรมเทศกาลผสมพันธุ์สัตว์กำลังดำเนินอยู่ ดูแลสัตว์จะทำให้พลังงานลดลงครึ่งหนึ่งนะ"/>
+  <key id="mateRandInfo" value="อันดับผสมพันธุ์สัตว์ทั่วโลก"/>
+  <key id="mateIntroInfo" value="ถึงเทศกาลผสมพันธุ์สัตว์อีกครั้ง ดูแลสัตว์เลี้ยงตัวน้อยของคุณในช่วงเวลานี้ จะทำให้พลังงานลดลงครึ่งหนึ่งนะ! พวกเรามีจัดการแข่งผสมพันธุ์สัตว์ทั่วโลกด้วย ต้องมาให้ได้ล่ะ!"/>
+  <key id="mateBoardTitle" value="เทศกาลผสมพันธุ์สัตว์"/>
+  <key id="matePage" value="หาคู่ให้สัตว์ของคุณกัน แล้วออกลูกตัวน้อยมาเยอะๆ เลย!"/>
+  <key id="mateRewardInfo" value="โปรดไปรับรางวัลภายใน 48 ชม.หลังกิจกรรมสิ้นสุดลง!"/>
+  <key id="mateRewardInfo1" value="เข้าเกมใหม่จึงจะรีเฟรชบอร์ดอันดับได้ล่ะ!"/>
+  <key id="carSchool" value="โรงเรียน"/>
+  <key id="allFriends" value="เพื่อนทั้งหมด"/>
+  <key id="mutualConcern" value="ความกังวลร่วมกัน"/>
+  <key id="myAttention" value="แฟน ๆ"/>
+  <key id="cancelfollow" value="ยกเลิกความสนใจ"/>
+  <key id="givemsg" value="ฝากข้อความ"/>
+  <key id="comingsoon" value="คุณลักษณะนี้ยังไม่เปิด เพื่อติดตามความคืบหน้า"/>
+  <key id="mailbox_GoToFriendHome" value="เยี่ยม"/>
+  <key id="mailboxMsg_thief" value="ฟาร์มคุณขโมย {0}"/>
+  <key id="mailboxMsg_sendGift" value="{0} เพื่อช่วยคุณเลือก"/>
+  <key id="mailboxMsg_thanksLetter" value="{0} ส่งหมายเหตุขอบคุณคุณ ~"/>
+  <key id="mailboxMsg_breed" value="{0} เพื่อนฟาร์มน้อยศึกสัต"/>
+  <key id="friendcare" value="{0}กลายเป็นแฟนของคุณ~"/>
+  <key id="headImgSrc" value="อัปโหลดอวตาร"/>
+  <key id="takePhotoTip" value="ภาพถ่าย"/>
+  <key id="choosePhotoTip" value="อัลบั้มรูปภาพโทรศัพท์มือถือ"/>
+  <key id="delete" value="ลบ"/>
+  <key id="setAsHeadImg" value="ตั้งเป็นอวตาร"/>
+  <key id="Hive" value="รังผึ้ง"/>
+  <key id="Hive_desc" value="ผลิตน้ำผึ้ง"/>
+  <key id="StapleMaker" value="เครื่องแปรรูปเมนคอร์ส"/>
+  <key id="StapleMaker_desc" value="ผลิตเมนคอร์ส"/>
+  <key id="SweetMaker" value="เครื่องแปรรูปของหวาน"/>
+  <key id="SweetMaker_desc" value="ผลิตของหวาน"/>
+  <key id="Honey_Lavender" value="น้ำผึ้งลาเวนเดอร์"/>
+  <key id="Honey_Rose" value="น้ำผึ้งกุหลาบ"/>
+  <key id="Honey_Mix" value="น้ำผึ้งลาเวนเดอร์ผสมกุหลาบ"/>
+  <key id="Paste" value="แป้งผสม"/>
+  <key id="Fiber_Bread" value="ขนมปังไฟเบอร์แผ่น"/>
+  <key id="Scones_Apple" value="บิสกิตสโคนแอปเปิ้ล"/>
+  <key id="Pie_Mix" value="พายฟักทองน้ำผึ้งกุหลาบ"/>
+  <key id="Cake_Lowfat" value="พายผลไม้ไขมันต่ำ"/>
+  <key id="Biscuit_RoseMilk" value="คุ้กกี้กุหลาบ"/>
+  <key id="Biscuit_Chocolate" value="คุ้กกี้ช็อคโกแลต"/>
+  <key id="IceCream_Honey" value="ไอศครีมน้ำผึ้งลาเวนเดอร์"/>
+  <key id="Jelly_Raspberry" value="เจลลี่ราสเบอรี่"/>
+  <key id="Cupcakes_Fruitmilk" value="คัพเค้กผลไม้"/>
+  <key id="Yogurt_Raspberry" value="โยเกิร์ตราสเบอรี่"/>
+  <key id="Sugar_Switzerland" value="ท้อฟฟี่นมสัปปะรดสวิส"/>
+  <key id="Cake_Rainbow" value="เค้กรุ้ง"/>
+  <key id="Quiche_Carrot" value="พายคีชแครอทรสอร่อยสไตล์ฝรั่งเศส"/>
+  <key id="Tart_Grapes" value="ทาร์ตสไตล์โปรตุเกส"/>
+  <key id="friendcare" value="{0}กลายเป็นแฟนคลับของคุณ"/>
+  <key id="nearby" value="ใกล้ๆ"/>
+  <key id="comingsoon" value="ฟังก์ชั่นนี้ยังไม่เปิดใช้ โปรดอดใจรอ!"/>
+  <key id="headImgSrc" value="อัพโหลดไอคอนรูป"/>
+  <key id="takePhotoTip" value="ถ่ายรูป"/>
+  <key id="choosePhotoTip" value="แกลลอรี่"/>
+  <key id="delete" value="ลบทิ้ง"/>
+  <key id="setAsHeadImg" value="ตั้งเป็นไอคอน"/>
+  <key id="infoTitle" value="ข้อมูลส่วนตัว"/>
+  <key id="pintutitle1" value="ความชำนาญ"/>
+  <key id="pintutitle2" value="ข้อมูลสัตว์เลี้ยง"/>
+  <key id="pintutitle3" value="ชื่อ"/>
+  <key id="pintutitle4" value="ความหายาก"/>
+  <key id="pintutitle5" value="Lvดาว"/>
+  <key id="pintubook1" value="คุณยืนยันใช้เพชร{0}อันเปิดใช้กระดานนี้มั้ย?"/>
+  <key id="pintubook2" value="คุณยืนยันใช้เพชร{0}อันเพื่อรับสัตว์เลี้ยง : {1}?"/>
+  <key id="pintubook3" value="คลิก ใช้เหรียญทองลาก"/>
+  <key id="pintuinfo1" value="คลิก ใช้เพชรเปิดใช้งาน"/>
+  <key id="allFriends" value="เพื่อนทั้งหมด"/>
+  <key id="mutualConcern" value="ติดตามซึ่งกันและกัน"/>
+  <key id="myAttention" value="แฟนคลับ"/>
+  <key id="farm_info" value="ภาพรวม"/>
+  <key id="allFriends" value="เพื่อนทั้งหมด"/>
+  <key id="mutualConcern" value="ติดตามซึ่งกันและกัน"/>
+  <key id="GemsConfirm1" value="คุณยืนยันใช้เพชร{0}อันมั้ย?"/>
+  <key id="GemsConfirm2" value="Tip"/>
+  <key id="Animal_house_tip" value="ฮัลโหล~ สหายที่รัก มาดูนี่เร็ว! ที่นี่มีอะไรสนุกกว่าเดิมอีก"/>
+  <key id="Animal_house_tip1" value="1. หนังสือเล่มหนาๆ นั่นคือสมุดภาพสัตว์น่ะเอง;"/>
+  <key id="Animal_house_tip2" value="2. สัตว์ที่เพิ่งได้มาใหม่จะมีถ้วยรางวัลเป็นของตนเอง ยิ่งมีสัตว์หลายชนิด ถ้วยรางวัลยิ่งสวยมากขึ้น;"/>
+  <key id="Animal_house_tip3" value="3. สัตว์ที่นำไปผสมพันธุ์ยิ่งดีเท่าไร ลูกที่ออกมายิ่งสุดยอดมากเท่านั้น;"/>
+  <key id="Animal_house_tip4" value="4. เวลาสัตว์เลี้ยงสกปรก อย่าลืมอาบน้ำให้มันนะ คลิกที่บ่อน้ำใหญ่ๆ นั่น ก็พาสัตว์ไปอาบน้ำได้เลย  ระวัง: สัตว์ที่ตัวสกปรกจะเอาไปผสมพันธุ์ไม่ได้;"/>
+  <key id="Animal_house_tip5" value="5. เลือกสัตว์สักตัวไปไว้ในสวนดอกรัก เพื่อนคุณจะได้เอามันไปใช้ ซึ่งจะทำให้คุณได้รับXPกับเสน่ห์ สัตว์น้อยบางตัวอาจจะวิ่งเข้าไปในสวนได้เอง! สัตว์ในสวนจะเริ่มสกปรกเมื่อใช้ครบ5ครั้ง อย่าลืมเปลี่ยนตัวออกมา แล้วพามันไปอาบน้ำล่ะ;"/>
+  <key id="Animal_house_tip6" value="6. คลิกที่ประตูสวยๆ บานใหญ่นั่น เป็นการสลับสถานะเปิดปิดของมัน เวลาที่ประตูเปิด พวกสัตว์จะออกไปวิ่งเล่นได้เองนะ;"/>
+  <key id="Animal_house_tip7" value="7. ที่ประตูสวนสัตว์หรรษามี &quot;ระฆังชุมนุม&quot; คลิกเขย่า พอพวกสัตว์ได้ยินเสียงระฆังก็จะรู้ว่าเจ้านายเรียกพวกมันให้กลับบ้านได้แล้ว;"/>
+  <key id="Animal_house_tip8" value="8. สิ่งก่อสร้างในสวนสัตว์หรรษายังเคลื่อนย้ายไม่ได้ โปรดอดใจรอ;"/>
+  <key id="Animal_mating_confirm1" value="สัตว์ของอีกฝ่ายสกปรกแล้ว ต้องการใช้เพชร5อันเพื่ออาบน้ำแล้วผสมพันธุ์เลยมั้ย"/>
+  <key id="Animal_mating_confirm2" value="สัตว์ของคุณสกปรกแล้ว โปรดอาบน้ำก่อนแล้วค่อยมาผสมพันธุ์"/>
+  <key id="Animal_mating_button1" value="ไปบ้านเขา"/>
+  <key id="Animal_mating_name" value="ที่ฟาร์มของฉัน"/>
+  <key id="Animal_mating_tip1" value="1. หลังสัตว์ของตนเองผสมพันธุ์แล้ว ค่าดูแลจะถูกล้างทิ้ง"/>
+  <key id="Animal_mating_tip2" value="2. เมื่อสัตว์ของเพื่อนสกปรก คุณสามารถใช้เพชรช่วยอาบน้ำ หรือเรียกเพื่อนมาออนไลน์แล้วอาบน้ำฟรี"/>
+  <key id="Animal_mating_tip3" value="3. เมื่อสัตว์ของตัวเองสกปรก โปรดอาบน้ำให้มันก่อนแล้วค่อยไปผสมพันธุ์"/>
+  <key id="Animal_mating_tip4" value="4. ตอนพาไปผสมพันธุ์กับสัตว์ของเพื่อน สัตว์ของตัวเองจะเล่นที่บ้านเพื่อนสักครู่ก่อน"/>
+  <key id="Animal_house_buy" value="ใช้เพชร{0}อันก็เป็นเจ้าของของตกแต่งสวยๆ ชิ้นนี้แล้ว"/>
+  <key id="Animal_house_animal_tip" value="ฉันคือ{1}จากบ้าน{0} ดับเบิลคลิกฉันก็ไปเล่นที่ฟาร์มบ้านฉันได้แล้ว!"/>
+  <key id="Animal_house_swiming" value="ขออภัย อาบน้ำสัตว์พร้อมกันสูงสุดได้เพียง10ตัว"/>
+  <key id="mating_error_tip" value="ไม่มีสัตว์ผสมพันธุ์ในปัจจุบันหรือสัตว์ที่ไม่ได้เติบโตขึ้นอาบน้ำหรือผ้าใบเป็น"/>
+  <key id="noOneLeaveMsgTip" value="ยังไม่มีใครฝากข้อความไว้จ้า~"/>
+  <key id="delConfirmTip" value="ยืนยันลบข้อความนี้ทิ้งหรือ?"/>
+  <key id="privateSend" value="ส่งลับ"/>
+  <key id="whisper" value="กระซิบ"/>
+  <key id="pintu001" value="ทำเสร็จไป"/>
+  <key id="Animal_sell_error" value="Animals can not now sell (bathing, mating, playing trampoline)"/>
+  <key id="resourceNotEnoughIN" value="ยังขาดอีก{0}เหรียญทองก็จะทำเสร็จ! คุณสามารถใช้เพชรเก็บทรัพยากรได้ทันที"/>
+  <key id="OpenPosition" value="เปิดใช้ระบุตำแหน่ง"/>
+  <key id="ClosePosition" value="ปิดการใช้ระบุตำแหน่ง"/>
+  <key id="Seek" value="กำลังค้นหา..."/>
+  <key id="mailbox_ignore" value="ละเลย"/>
+  <key id="shareSend" value="แชร์สำเร็จ!"/>
+  <key id="pintutext004" value="ทุกครั้งที่ย้ายต้องใช้{0}เหรียญทอง"/>
+  <key id="cashconfirm3" value="แตะอีกครั้งเพื่อยืนยัน"/>
+  <key id="cashconfirm2" value="แตะสองครั้งเพื่อยืนยัน"/>
+  <key id="cashconfirm1" value="ยืนยันการใช้เพชร"/>
+  <key id="FootballStatue" value="รูปปั้นฟุตบอล"/>
+  <key id="FootballPigs" value="หมูฟุตบอล"/>
+  <key id="FootballField" value="สนามฟุตบอล"/>
+  <key id="World_Cup_Guide_1" value="พอถึงเทศกาลเวิลด์คัพก็มีอารมณ์เหมือนดูทิ้งง่ะ?"/>
+  <key id="World_Cup_Guide_2" value="ตอนนี้คุณแปลงร่างเป็นกรรมการ ปรับผู้เล่นออกจากสนามไปให้หมด ให้พวกเขาดูบอลโลกไม่ได้!"/>
+  <key id="World_Cup_Guide_3" value="สงครามเลือดที่มีต้นตอมาจากฟุตบอลกำลังก่อตัวขึ้น..."/>
+  <key id="Red_Carded_Title" value="ใบแดงไล่ออก"/>
+  <key id="Red_carded_Text" value="คนข้างๆ ดูบอลไม่ดูคุณ? ยังงี้ต้องไล่ออกให้หมดเลย ฮิฮิ!"/>
+  <key id="Tick_Out" value="ไล่ออกแล้ว"/>
+  <key id="World_Cup_Activity_Help_Text1" value="ใบแดง : ใช้ไล่นักเตะออกไป มีโอกาสได้รับตอนเก็บเกี่ยวผลผลิต"/>
+  <key id="World_Cup_Activity_Help_Text2" value="นักเตะ : โดนใบแดง ทุกครั้งที่ไล่นักเตะออกไปได้ 8 คน จะได้รางวัล 1 ชิ้น"/>
+  <key id="World_Cup_Activity_Help_Text3" value="รางวัล : มีให้เลือกทั้งหมด 4 อย่างนะจ๊ะ ^_^"/>
+  <key id="Fuleco" value="ฟูเลโก้"/>
+  <key id="Week_CharmRank_Title" value="บอร์ดอันดับเสน่ห์รายสัปดาห์"/>
+  <key id="CharmRank_Title" value="บอร์ดอันดับเสน่ห์รวม"/>
+  <key id="Week_Charm" value="เสน่ห์รายสัปดาห์"/>
+  <key id="Last_WeekChampion_Reward_Text" value="แชมป์สัปดาห์ที่แล้ว {0} ได้รับ {1}!"/>
+  <key id="Balance_Time" value="ครบ {0} วันคำนวณ"/>
+  <key id="World_Cup" value="2014FIFA WORLD CUP"/>
+  <key id="con_gift0" value="แจกของขวัญ"/>
+  <key id="con_gift1" value="เลือกของขวัญ"/>
+  <key id="con_gift2" value="ประณีต"/>
+  <key id="con_gift3" value="แจกของชิ้นนี้ คุณจะได้รับ {0}"/>
+  <key id="con_gift4" value="มอบ {0} ให้คุณ หวังว่าจะชอบนะ ^ ^"/>
+  <key id="con_gift5" value="แจกสำเร็จ!"/>
+  <key id="con_gift6" value="ของขวัญส่งไปยังอีเมล์เพื่อนแล้ว~"/>
+  <key id="con_gift7" value="{0} ส่งของขวัญมาให้ล่ะ"/>
+  <key id="SpeBirdNest" value="รังนกสุขสันต์"/>
+  <key id="SpeBirdNest_desc" value="บ้านนกน้อย"/>
+  <key id="SpeFireWorks" value="ดอกไม้ไฟโรแมนติค"/>
+  <key id="SpeFireWorks_desc" value="ตกแต่งท้องฟ้า"/>
+  <key id="infotip1" value="แต้มเสน่ห์ตอนนี้{0}"/>
+  <key id="infotip2" value="ช่วยเพื่อนและสัตว์ให้ผสมพันธุ์จะได้รับแต้มเสน่ห์"/>
+  <key id="infotip3" value="เลเวลEXP{0}"/>
+  <key id="infotip4" value="อัพเลเวลต่อไปต้องใช้{0}"/>
+  <key id="infotip5" value="การผลิตและทำคำสั่งสิ่งก่อสร้างเสร็จจะได้รับ"/>
+  <key id="reward_hint" value="100อันดับแรกทั่วโลกจะได้รับ:"/>
+  <key id="reward_rank" value="อันดับ{0}"/>
+  <key id="unNeartip" value="ตอนนี้ยังไม่พบคนแถวนี"/>
+  <key id="unlikeTip" value="คุณยังไม่ได้ติดตามเขา"/>
+  <key id="cannotSendNullContext" value="เนื้อหาที่ส่งห้ามเว้น"/>
+  <key id="genderchoose" value="การเลือกเพศ"/>
+  <key id="wsNotConstructed" value="{0}ยังสร้างไม่เสร็จ"/>
+  <key id="wsNeedConstruct" value="โปรดสร้าง{0}ก่อน"/>
+  <key id="wsNotUnlocked" value="{0}ยังไม่ได้ปลดล็อค"/>
+  <key id="exceedTip" value="ห้ามพิมพ์เกิน{0}ตัวอักษร"/>
+  <key id="get_pre_reward" value="คุณต้องรับของขวัญชิ้นก่อนหน้า"/>
+  <key id="YellowPig_info" value="ตัวกลมๆ สีเหลือง หน้าสีชมพู"/>
+  <key id="BlackPig_info" value="ผิวดำ คิ้วเข้ม ใส่ตุ้มหูห่วง มองก็รู้เป็นพวกแนว"/>
+  <key id="MixPig_info" value="มีเขี้ยวเป็นอาวุธ มีมงกุฎเป็นสัญลักษณ์ ชอบเขวี้ยงมงกุฎเล่น"/>
+  <key id="ModernPig_info" value="ขนหยิกหยอง เอ้อ! ถ้าขนยาวมากก็ปิดตามิดเลย"/>
+  <key id="GentlemanPig_info" value="ฉันเป็นทหาร~ สวมหมวก แบกกระสุน แต่ปกปิดตัวตนที่น่ารักไว้ไม่ได้"/>
+  <key id="HuaPig_info" value="หนูน้อยสวยน่ารัก หน้าใส ชอบของตกแต่งมีลวดลายเป็นที่สุด"/>
+  <key id="WanDouPig_info" value="อารมณ์ดี สวมหมวก ตัวเขียว ชอบแอ๊บแบ๊ว ดูคล้ายเม็ดถั่วเขียวอ่ะ!"/>
+  <key id="AnglePig_info" value="เด็กผู้หญิงหน้าตาน่ารัก มีปีกคู่หนึ่งที่หลัง เค้าว่าชีบินได้นะ!"/>
+  <key id="SuperPig_info" value="สวมผ้าคลุมซูเปอร์แมน ผู้พิทักษ์ความยุติธรรมและสันติสุขของโลก"/>
+  <key id="BalletPig_info" value="ไม่นึกว่ามันจะเต้นบัลเล่ต์ได้! ใส่กระโปรงบาน แต่งผม เหมือนเจ้าหญิงน้อยเลย"/>
+  <key id="FootballPigs_info" value="นักฟุตบอลรูปหล่อ ผมหยิก ใส่ชุดกีฬา เตะบอลเก่ง แป๊ปเดียวซัลโวไปหลายลูก!"/>
+  <key id="WhiteRabbit_info" value="กระต่ายน้อย ขาวจั๊วะ หูตั้ง ตาสีแดง น่ารักนักแล!"/>
+  <key id="GrayRabbit_info" value="ใครบอกนางซินไม่สวย ดูกระต่ายซินพวกเราก่อน!"/>
+  <key id="AngoraRabbit_info" value="ขนยาวๆ จนปิดตามิด เอกลักษณ์เขาล่ะ"/>
+  <key id="BlackRabbit_info" value="ร่างกายมีราคาดั่งมุก ซุกซนน่ารัก"/>
+  <key id="PandaRabbit_info" value="เหมือนแพนด้าน้อย สีขนประหลาด ดวงตาแวววับสะดุดตา"/>
+  <key id="ChuiErRabbit_info" value="หูตูบใหญ่ หางเป็นพวงสีเทาเข้ม ใครเห็นก็ชอบ!"/>
+  <key id="BaGeRabbit_info" value="พี่8ต่าย ต่ายพี่8 ไม่แน่ทั้งสองมีอะไรเกี่ยวกัน หน้าตาคล้ายกันมาก!"/>
+  <key id="MiniRabbit_info" value="เจ้านี่ซุกซนน่ารัก ใส่เสื้อผ้าสะดุดตา หูผูกกันด้วย!"/>
+  <key id="TigerRabbit_info" value="นี่มันเสือหรือกระต่าย? ใส่ชุดหนังเสือใช่มั้ยน่ารักขนาดแน๊ะ"/>
+  <key id="BloodBMW_info" value="ม้ากระตือรือร้น ด้านหน้ามีสีขาว วิ่งเร็วแน่ๆ"/>
+  <key id="HipHopHorse_info" value="เธอชอบร็อคกับฮิปฮอปมั้ย? ม้าตัวนี้ชอบนะ ใส่หูฟัง รองเท้าผ้าใบ แนวเขาล่ะ"/>
+  <key id="GypsysHorse_info" value="ตัวสีชมพู ขนคอยาวๆ ดูสวยสง่า"/>
+  <key id="Hanoverian_info" value="ตัวล่ำๆ สีน้ำตาลเข้ม"/>
+  <key id="SnowHorse_info" value="ยังกับหิมะตกใส่ตัว ลายจุดขาวอมเทาดูแล้วน่ามองนัก"/>
+  <key id="Shadowfax_info" value="ลายทางขาวดำ ม้าลายใช่ม๊า!"/>
+  <key id="Stallion_info" value="ตัวขาววอก หรือจะเป็น &quot;อัศวินม้าขาว&quot; กันแน่นะ"/>
+  <key id="RainbowHorse_info" value="ตัวสีฟ้า ให้ความรู้สึกเหมือนฝัน แผงขนคอกับหางสีรุ้งสดใส คำเดียวสวย"/>
+  <key id="Whitealpaca_info" value="ตัวขาวจั๊วะ หูแบน แอ๊บแบ๊ว ชอบคาบหญ้า..."/>
+  <key id="Brownalpaca_info" value="ตาโต หน้าแดง หางฟูเหมือนสายไหม บนจมูกมีแครอท"/>
+  <key id="Blackalpaca_info" value="ชอบสไตล์โรแมนติค ผมหน้าม้า ปากคาบกุหลาบอยู่ดอกนึง"/>
+  <key id="Modernalpaca_info" value="เอกลักษณ์ตัวเปลี่ยนสีได้ ใส่หมวกคาบไปป์ เท่ห์ซะไม่มี"/>
+  <key id="Gentlemanalpaca_info" value="เธอเคยเห็นผ้าพันคอสีรุ้งมั้ย? อัลปาก้าตัวนี้มีล่ะ ถุงเท้ากับหางมันก็สีรุ้งด้วย"/>
+  <key id="Colorfulalpaca_info" value="ตัวสีสายไหมล่อตาล่อใจ ด้านหลังมีปีก บนหัวมีรัศมีนางฟ้าฟรุ๊งฟริ๊ง"/>
+  <key id="Mickeyalpaca_info" value="ถ้าเธอชอบดิสนีย์ งั้นเธอก็ต้องชอบเจ้านี่ หูมิกกี้ จมูกกลมๆ ซนน่าดู"/>
+  <key id="Barbiealpaca_info" value="เจ้าหญิงบาร์บี้ สวมมงกุฎ ตาโตประกาย สวยสุดคือหางรูปดอกไม้"/>
+  <key id="Clownalpaca_info" value="หมวกโจ๊กเกอร์อารมณ์ขัน จมูกแดง ใส่ชุดตัวเล็กน่ารัก ยังกะโจ๊กเกอร์แน่ะ"/>
+  <key id="Beach_chair" value="เก้าอี้ชายหาด"/>
+  <key id="The_water_slides" value="สไลด์เดอร์น้ำ"/>
+  <key id="Building_the_manor" value="ปรับปรุงสวน"/>
+  <key id="Building_the_manor_tip" value="คุณยินดีใช้{0}เพชรซ่อมของตกแต่งชิ้นนี้มั้ย?"/>
+  <key id="The_statue_info1" value="ได้รับ4อย่าง ปลดล็อครูปปั้นทันที"/>
+  <key id="The_statue_info2" value="ได้รับ8อย่าง ปลดล็อครูปปั้นทันที"/>
+  <key id="Barbiealpaca" value="อัลปาก้าบาร์บี้"/>
+  <key id="Rockalpaca" value="อัลปาก้าเอลวิส"/>
+  <key id="Clownalpaca" value="อัลปาก้าโจ๊กเกอร์"/>
+  <key id="helpTip" value="คุณยังไม่ได้เปิดใช้ฟังก์ชั่น GPS : โปรดตรวจสอบอุปกรณ์ของคุณว่า [ติดตั้ง]-&gt;[ส่วนตัว]-&gt;[บริการ GPS] ได้เปิดใช้งานแล้ว และอนุญาตให้ 'Happy Farm' ใช้บริการระบุตำแหน่งนี้"/>
+  <key id="MagicScarecrowW" value="หุ่นไล่กาเวทย์ (ชาย)"/>
+  <key id="MagicScarecrowM" value="หุ่นไล่กาเวทย์ (หญิง)"/>
+  <key id="DealsSend" value="ลดสุดคุ้ม"/>
+  <key id="DealsSendTest" value="ซื้อกล่องของขวัญสุดคุ้ม รับอัลปาก้าในฝันฟรี"/>
+  <key id="DealsSendTips" value="เมื่อซื้อสำเร็จแล้ว อย่าลืมกลับมาที่นี่เพื่อรับอัลปาก้าในฝันด้วยนะ!"/>
+  <key id="had_send_msg" value="โพสต์ไปยังวอลล์เขาแล้ว"/>
+  <key id="last_week" value="สัปดาห์ก่อน"/>
+  <key id="current_week" value="สัปดาห์นี้"/>
+  <key id="newAddFriendSuccessMsg" value="คุณกับแฟนคลับเป็นเพื่อนกันแล้ว"/>
+  <key id="newAddCareSuccessMsg" value="คุณเป็นแฟนคลับของเขาแล้ว"/>
+  <key id="newFullFriendListMsg" value="รายชื่อเพื่อนของคุณเต็มแล้ว (สูงสุด"/>
+  <key id="boy" value="ชาย"/>
+  <key id="girl" value="หญิง"/>
+  <key id="allPeople" value="ทั้งหมด"/>
+  <key id="football_popcorn" value="ป๊อปคอร์นเวิลด์คัพ"/>
+  <key id="brazil_beer" value="เบียร์บราซิล"/>
+  <key id="football_fan_head" value="หมวกเชียร์"/>
+  <key id="football_jersey" value="เสื้อทีม"/>
+  <key id="brazil_barbecue" value="BBQบราซิล"/>
+  <key id="rio_fort_glory" value="ริโอเบอร์เกอร์"/>
+  <key id="hot_brazil_drink" value="เครื่องดื่มแซมบ้า"/>
+  <key id="worldCup_cake" value="เค้กเวิลด์คัพ"/>
+  <key id="football_ball" value="บอลลูนฟุตบอล"/>
+  <key id="football_rail" value="ซอยฟุตบอล"/>
+  <key id="color_football_lamp" value="โคมฟุตบอล"/>
+  <key id="hot_brazil_flag" value="ธงแซมบ้า"/>
+  <key id="football_flower" value="ซอคเกอร์ฟลอร่า"/>
+  <key id="from_worldCup" value="มาจากเวิลด์คัพ"/>
+  <key id="fooball_baby_tip" value="ดูเวิลด์คัพไม่ดีเท่ากินนอนเที่ยวเล่น!"/>
+  <key id="football_transfer" value="ลูกบอลหมุนขึ้น"/>
+  <key id="worldCup_2_hint" value="ในช่วงกิจกรรม ทำคำสั่งเวิลด์คัพเสร็จจะได้รับลูกบอลเล็ก ใช้แลกของที่คุณชอบ~"/>
+  <key id="go_to_order" value="ไปดูคำสั่ง"/>
+  <key id="server_error2" value="หมดเวลาเชื่อมต่อเซิร์ฟเวอร์ โปรดลองใหม่~"/>
+  <key id="server_error3" value="เราพยายามกันตลอด แต่เน็ทคุณไม่ค่อยเป็นใจเลย!~"/>
+  <key id="workshopStar_0" value="ทุกวันขอเกียร์จากเพื่อน{0}ได้"/>
+  <key id="workshopStar_1" value="ทุกวันมอบเกียร์ให้เพื่อน{0}ได้"/>
+  <key id="workshopStar_2" value="มีโอกาส 5% ของการส่งออกเป็นสองเท่าของชิ้นงาน"/>
+  <key id="workshopStar_3" value="ขอแสดงความยินดีเครื่องปรับความสำเร็จ"/>
+  <key id="workshopStar_4" value="ส่งขึ้นครั้ง {0} ร้องขอทุกวัน"/>
+  <key id="gear" value="เกียร์"/>
+  <key id="pintu004" value="เล่นซ้ำ"/>
+  <key id="pintu005" value="โปรดอดใจรอ"/>
+  <key id="pintu006" value="ต่อจิ๊กซอว์สำเร็จได้รับ{0} คุณยืนยันใช้เพชร{1}เม็ดเริ่มใหม่มั้ย?"/>
+  <key id="Flag_br" value="ธงชาติบราซิล"/>
+  <key id="Flag_mx" value="ธงชาติเม็กซิโก"/>
+  <key id="Flag_cl" value="ธงชาติชิลี"/>
+  <key id="Flag_nl" value="ธงชาติฮอลแลนด์"/>
+  <key id="Flag_co" value="ธงชาติโคลัมเบีย"/>
+  <key id="Flag_gr" value="ธงชาติกรีซ"/>
+  <key id="Flag_uy" value="ธงชาติอุรุกวัย"/>
+  <key id="Flag_cr" value="ธงชาติคอสตาริกา"/>
+  <key id="Flag_fr" value="ธงชาติฝรั่งเศส"/>
+  <key id="Flag_ch" value="ธงชาติสวิตเซอร์แลนด์"/>
+  <key id="Flag_ng" value="ธงชาติไนจีเรีย"/>
+  <key id="Flag_ar" value="ธงชาติอาร์เจนตินา"/>
+  <key id="Flag_de" value="ธงชาติเยอรมัน"/>
+  <key id="Flag_dz" value="ธงชาติแอลจีเรีย"/>
+  <key id="Flag_be" value="ธงชาติเบลเยียม"/>
+  <key id="Flag_en" value="ธงชาติสหรัฐอเมริกา"/>
+  <key id="news_flag" value="เชียร์ทีมที่คุณชอบ!"/>
+  <key id="workshopGearInfo" value="ฮัลโหล! ทางเราอัพเดทวิธีอัพดาวเครื่องแปรรูปใหม่แล้ว ใช้เกียร์จำนวนหนึ่งก็อัพดาวได้เลย; ไปขอเกียร์จากเพ"/>
+  <key id="Rockalpaca_info" value="มีเอลวิสเป็นไอดอล เพลงร็อคคือจิตวิญญาณ แดนซ์กระจายคืออะไรที่มันชอบสุดๆ!"/>
+  <key id="Farmeralpaca_info" value="สวมหมวกฟาง ไว้หนวดเฟิ้ม เป็นอัลปาก้าที่ขยันที่สุดในตระกูลเลย!"/>
+  <key id="limittip" value="อัลปาก้า2ตัวนี้ แต่ละตัวมีขายแค่วันละ{0}ตัว แค่{1}วันเท่านั้นนะ!"/>
+  <key id="limittip1" value="ชาวนาคือผู้ประเสริฐสุดในโลก!"/>
+  <key id="limittip2" value="พวกเรามาร็อคตามจังหวะดนตรีกัน!"/>
+  <key id="limitSoldOutIn" value="วันนี้ขายหมดแล้ว"/>
+  <key id="diaoyuinfo1" value="Fishing will be available very soon, stay tuned!"/>
+  <key id="Decoration_Interaction_tip" value="ทิป: สามารถใช้สิ่งนี้เล่นกับสัตว์ได้"/>
+  <key id="Corsair" value="เรือสลัด"/>
+  <key id="Sandpile" value="ปราสาททราย"/>
+  <key id="Shakes" value="สั่นเอามันส์"/>
+  <key id="Farmeralpaca" value="อัลปาก้าชาวนา"/>
+  <key id="Colorfulalpaca" value="อัลปาก้าในฝัน"/>
+  <key id="sunLimitTip" value="The sun value limit is 100."/>
+  <key id="diaoyu1" value="เยี่ยมไปเลย คุณตกได้{0}แล้ว!"/>
+  <key id="diaoyu2" value="โชคดีไม่ใช่เล่น ได้พบกับ{0} เลยได้โอกาสซื้อ{0}ครั้งล่ะ!"/>
+  <key id="diaoyu3" value="ตกปลา"/>
+  <key id="diaoyu4" value="ยินดีด้วย"/>
+  <key id="diaoyu5" value="คันเบ็ด"/>
+  <key id="diaoyu_fish1" value="ปลากระพง"/>
+  <key id="diaoyu_fish2" value="ปลาปักเป้า"/>
+  <key id="diaoyu_fish3" value="ปลาจาระเม็ด"/>
+  <key id="diaoyu_fish4" value="ปลาตาเหลือก"/>
+  <key id="diaoyu_fish5" value="ปลาสร้อยนกเขา"/>
+  <key id="diaoyu_fish6" value="ปลาดุก"/>
+  <key id="diaoyuinfo1" value="ที่นี่จะตกปลาได้เร็วๆ นี้ อดใจรอกันนะ"/>
+  <key id="Fish_library" value="แพปลา"/>
+  <key id="Red_lure" value="เหยื่อแดง"/>
+  <key id="Green_lure" value="เหยื่อเขียว"/>
+  <key id="Blue_lure" value="เหยื่อฟ้า"/>
+  <key id="Yellow_lure" value="เหยื่อเหลือง"/>
+  <key id="Purple_lure" value="เหยื่อม่วง"/>
+  <key id="Bait_machine" value="เครื่องแปรรูปเหยื่อ"/>
+  <key id="Pearl" value="มุก"/>
+  <key id="BarbedWire" value="แหลวด"/>
+  <key id="Float" value="ลูกลอย"/>
+  <key id="Rope" value="เอ็นเชือก"/>
+  <key id="Fisheries1" value="น้ำตื้น"/>
+  <key id="Fisheries2" value="เขตต้นกก"/>
+  <key id="Fisheries3" value="น้ำลึก"/>
+  <key id="Fisheries4" value="สระบัว"/>
+  <key id="Fisheriesinfo1" value="ปลดล็อคบ่อปลา"/>
+  <key id="Fisheriesinfo2" value="ปลาน่ารักๆ มาใหม่รอคุณที่บ่อนะ"/>
+  <key id="diaoyunpcinfo1" value="ตกปลายังไง?"/>
+  <key id="diaoyu6" value="ออเดอร์นี้ต้องใช้{0} ใช้เพชรซื้อได้"/>
+  <key id="diaoyuinfo3" value="เครื่องแปรรูปเหยื่อ สร้างเสร็จแล้ว ผลิต เหยื่อแดง สักตัว"/>
+  <key id="diaoyuinfo4" value="เยี่ยมเลย คุณตกได้ ปลากระพง และทำคำสั่งซื้อรถบรรทุกเสร็จ!"/>
+  <key id="diaoyuinfo5" value="คุณต้องใช้เหยื่อตกปลา ตอนนี้ไปสร้าง เครื่องแปรรูปเหยื่อ"/>
+  <key id="diaoyuinfo2" value="ยินดีที่คุณได้รับ ปลากระพง มีคำสั่งใหม่ต้องการ ปลาสีสัน รีบไปตกปลาเร็ว!"/>
+  <key id="rechagrgeNewInfo" value="ช่วงกิจกรรมเติม$4.99รับ110เพชรทันที!"/>
+  <key id="rechargeNewTitle" value="ส่วนลดเติมเงิน"/>
+  <key id="diaoyuifish_tip" value="ตกปลาที่บ่อ"/>
+  <key id="diaoyuifish_tip1" value="ใช้อัพเกรด{0}ของคุณ"/>
+  <key id="Pearl_tip" value="ใช้ผลิต{0}"/>
+  <key id="levelInfo_fishpond" value="ที่นี่มีปลาแพงๆ หายาก ทำคำสั่งตกปลาเสร็จจะได้รับมุก"/>
+  <key id="levelInfo_fishpond1" value="ปลาต้องปล่อยไว้ที่แพปลา"/>
+  <key id="levelInfo_fishpond2" value="ในสมุดภาพมีปลาอีกเพียบกำลังรอคุณมาเก็บ"/>
+  <key id="levelInfo_fishpond280001" value="แลกเหยื่อได้ที่นี่"/>
+  <key id="diaoyu_fish3" value="ปลาไพลิน"/>
+  <key id="diaoyu_fish5" value="ปลาสีสัน"/>
+  <key id="diaoyu_fish6" value="ปลายักษ์เขียว"/>
+  <key id="windguideinfo" value="กิจกรรมแจกเพชรให้เพื่อนจะสิ้นสุดใน{0}วัน แต่จะแจกของขวัญให้กันและกันได้แทน!"/>
+  <key id="winnowertips" value="เวอร์ชั่นเกมของเพื่อนต่ำเกินไป คุณแจกของขวัญให้ไม่ได้ โปรดแจ้งให้เพื่อนอัพเวอร์ชั่นใหม่ด่วน~"/>
+  <key id="windguide" value="ยินดีด้วย! คุณมีสิ่งก่อสร้างใหม่ - กังหันลม! เก็บของขวัญฟรีได้ที่นี่ทุกวันเลย! รีบนำไปตกแต่งฟาร์มคุณกัน!"/>
+  <key id="repaircont2" value="มีบางอย่างผิดปกติกับกังหันลม โปรดติดต่อเฟซบุ๊คเพื่อซ่อมด่วน! อัพเกรดกังหันลม จะได้ของขวัญเพิ่มขึ้นทุกๆ วัน!"/>
+  <key id="diano" value="วันนี้ยังไม่ได้เก็บของขวัญ:"/>
+  <key id="giftedinfo" value="วันนี้เก็บของขวัญแล้ว: {0}"/>
+  <key id="giftdetail" value="ของขวัญวันนี้มาจาก: "/>
+  <key id="inviteinfo" value="เฮ้! ฉันกำลังเล่นเกมสุดเจ๋ง - แฮ้ปปี้ฟาร์ม! มาเล่นด้วยกันสิ! แจกของขวัญให้กันและกันได้ด้วยนะ!"/>
+  <key id="UpInfo" value="กังหันลม Lv.{0} อนุญาตให้คุณเก็บของขวัญไม่เกิน {1} ชิ้นต่อวัน!"/>
+  <key id="UpInfo2" value="อัพเกรดกังหันลมจะเก็บรางวัลได้ถึง{0}ชิ้นต่อวัน!"/>
+  <key id="FreeInfo" value="ปล.: กิจกรรมแจกของขวัญสิ้นสุดแล้ว แต่คุณแจกเกียร์ให้กันแทนได้! \nยังมีของขวัญเด็ดๆ อีกมากกำลังตามมา!"/>
+  <key id="winnowerInfo2" value="ของขวัญให้คุณ{0}วันก่อนหมดอายุแล้ว"/>
+  <key id="winnowerInfo3" value="ส่งของขวัญให้คุณ1ชิ้น ส่งคืนให้มั่งน๊า"/>
+  <key id="levelInfo_winnower" value="กังหันลมส่งของขวัญให้เพื่อนได้นะ~"/>
+  <key id="Guard_Content" value="ให้อาหารฉัน ฉันช่วยเธอเฝ้าฟาร์ม ไม่ให้ของโดนขโมยได้นะ!"/>
+  <key id="Guard_Hint" value="เขย่าอุปกรณ์คุณ ฉันจะได้ช่วยคุณหาหีบสมบัติอัตโนมัติ~"/>
+  <key id="No_Steal_Hint" value="โฮ่ง~ แอบหยิบตอนเจ้าของไม่อยู่ เป็นเรื่องไร้มารยาทนะ!"/>
+  <key id="News_Guard_Hint" value="สุนัขอากิตะขอเซอร์ไพรส์คุณด้วยฟังก์ชั่นใหม่!"/>
+  <key id="Guarding_State" value="เวลาเฝ้ายามยังไม่สิ้นสุด ฉันขออยู่ต่ออีกหน่อยแล้วค่อยพัก!"/>
+  <key id="mateHouse_Name" value="ต้นรัก"/>
+  <key id="mateHouse_Choose" value="เลือกสัตว์"/>
+  <key id="mateHouse_dragAnimal" value="ลากสัตว์สักตัวไปผสมพันธุ์ที่ต้นรัก"/>
+  <key id="mateHouse_Gain" value="รับ"/>
+  <key id="mateHouse_domate" value="ผสมพันธุ์"/>
+  <key id="mateHouse_dospeedup" value="เฉลยเร็วๆ นี้"/>
+  <key id="mateHouse_speeduptip" value="{0}ของคุณจะคลอดลูก{0}หน้าตาเป็นไงนะ?"/>
+  <key id="mateHouse_nothanks" value="ละทิ้ง"/>
+  <key id="mateHouse_productCount" value="ผลผลิต"/>
+  <key id="mateHouse_one" value="1ตัว"/>
+  <key id="mateHouse_two" value="แฝด"/>
+  <key id="mateHouse_petratehigh" value="โอกาสสูง"/>
+  <key id="mateHouse_petratemiddle" value="โอกาสพอควร"/>
+  <key id="mateHouse_petratelow" value="โอกาสต่ำ"/>
+  <key id="mateHouse_petaddrate" value="เพิ่ม"/>
+  <key id="animaltype_pig" value="หมู"/>
+  <key id="animaltype_rabbit" value="กระต่าย"/>
+  <key id="animaltype_horse" value="ม้า"/>
+  <key id="animaltype_alpaca" value="อัลปาก้า"/>
+  <key id="animaltype_chick" value="ไก่"/>
+  <key id="holystone" value="Cupid's heart"/>
+  <key id="holystone_tip" value="The treasure box can get"/>
+  <key id="petAddTopError" value="The probability is very high."/>
+  <key id="Data_Loading_Desc" value="Data synchronization, Please Wait ..."/>
+  <key id="pintuinfo2" value="ทำเสร็จถึง50%ดูชื่อสัตว์ได้"/>
+  <key id="pintuinfo3" value="คลิกย้าย ทุก45นาทีฟื้นฟู1ก้าว"/>
+  <key id="pintutips1" value="คุณยืนยันใช้{0}เพชรย้ายมั้ย?"/>
+  <key id="pintubtn" value="รับทันที"/>
+  <key id="pintuname" value="ชื่อ: ? 50%มองเห็น"/>
+  <key id="pintuinfo4" value="ความชำนาญถึง100%จะเปิดใช้ส่วนสีเทา1อัน"/>
+  <key id="pintuwalk" value="จำนวนก้าวที่ย้ายได้:"/>
+  <key id="gemsmachine" value="ธนาคารจะใช้เพชรซื้อผลิตภัณฑ์"/>
+  <key id="buyPet_action" value="ใช้ตั๋วแลกเปลี่ยน แลกแมวหรือสุนัข{0}ตัว"/>
+  <key id="pintu002" value="ช่วยหมูซื่อบื้อ"/>
+  <key id="pintutips3" value="ช่วยหมูซื่อบื้อหลงทาง แจกสัตว์ใหม่ล่าสุดให้คุณ!"/>
+  <key id="newbox_9" value="กล่องมายา"/>
+  <key id="newbox_10" value="ชนะลิงป่วน ได้สมบัติสุดยอด เธอนี่โชคดีที่ส"/>
+  <key id="marketAdd" value="โฆษณา:3 ชั่วโมง"/>
+  <key id="newCircusBox" value="กล่องสมบัติสัตว์"/>
+  <key id="gotoLb" value="ตรวจดู"/>
+  <key id="Exchange1" value="แลกเหรียญรางวัล"/>
+  <key id="newbox_0" value="ทายดูสิในแต่ละกล่องมีอะไรเอ่ย? มาลองทายกัน! กล่องสุดท้ายจะมีเซอร์ไพรส์ยกใหญ่ด้วยนะ! ชนะฉันให้ได้ เธอก็เอาไปเลย! มากันเร็วๆ~"/>
+  <key id="newbox_1" value="กล้าดีนี่ ฟังกติกาเกมให้ดีล่ะ! 1. ถ้าเธอเจอของดี ไปต่อได้ สมบัติเป็นของเธอ 2. ถ้าเธอเจอสมาชิกลิงของเรา ของที่เธอหาเจอทั้งหมดต้องกลายเป็นของฉัน!"/>
+  <key id="newbox_2" value="ครั้งนี้โชคไม่เข้าข้างเธอ สมบัติก่อนหน้านี้เป็นของฉันล่ะ~ อย่าร้องสิจ๊ะ คนดี ฮิฮิ!"/>
+  <key id="newbox_3" value="เจ๋งอ่ะ! คุณได้รับไอเทมดังนี้:"/>
+  <key id="newbox_4" value="เปิดใช้ทันที"/>
+  <key id="newbox_5" value="เปิดใช้ทั้งหมด"/>
+  <key id="newbox_6" value="เอารางวัลที่มีตอนนี้ไป"/>
+  <key id="newbox_8" value="ยังเหลือรางวัลสุ่มอีกอย"/>
+  <key id="babyAni" value="เบบี้"/>
+  <key id="baby_intro" value="ต้องดูแลให้อาหาร"/>
+  <key id="canmate_title" value="มันโตขึ้นแล้ว!"/>
+  <key id="canmate_intro_" value="ตอนนี้ไปผสมพันธุ์เพิ่มสัตว์ใหม่ๆ กัน!"/>
+  <key id="adultAni" value="โตเต็มวัย"/>
+  <key id="adult_intro" value="ผสมพันธุ์ได้"/>
+  <key id="seniorAni" value="สุดยอด"/>
+  <key id="senior_intro" value="แลกได้"/>
+  <key id="canExchange_title" value="เพราะคุณใส่ใจดูแล มันจึงกลายเป็นสุดยอดสัตว์!"/>
+  <key id="canExchange_intro" value="ได้ยินคนในคณะละครสัตว์พูดว่า พวกเขายินดีจะแลกสุดยอดสัตว์กับสัตว์หายากนะ ไม่ลองไปดูอ่ะ!"/>
+  <key id="seniorAniTip" value="สุดยอด{0}"/>
+  <key id="toSeniorTip" value="ให้อาหาร{0}ครั้งจะอัพเกรด"/>
+  <key id="noSeniorTip" value="ตอนนี้ไม่มีสุดยอดสัตว์นะ~"/>
+  <key id="aniHouseFullTip" value="บ้านสัตว์ถึงขั้นสูงสุดแล้ว อัพเกรดก่อนค่อยปล่อยสัตว์ออกมา!"/>
+  <key id="seniorHouseFullTip" value="โกดังถึงขั้นสูงสุดแล้ว อัพเกรดก่อนค่อยฝากเก็บสัตว์!"/>
+  <key id="seniorHouse" value="โกดัง"/>
+  <key id="deposit" value="ฝากเก็บ"/>
+  <key id="myEx" value="การแลกของฉัน"/>
+  <key id="getExCoin" value="ได้รับเหรียญแลก"/>
+  <key id="mySeniorAni" value="สุดยอดสัตว์ของฉัน"/>
+  <key id="mySeniorAni_des" value="ขายสุดยอดสัตว์จะได้รับเหรียญแลก"/>
+  <key id="exNewAni" value="แลก"/>
+  <key id="exNewAni_des" value="ใช้เหรียญแลกไปแลกสัตว์หายากกัน!"/>
+  <key id="noThisSeniorAni" value="คุณไม่มีสุดยอดสัตว์ตัวนี้!"/>
+  <key id="getInstant" value="ได้รับทันที"/>
+  <key id="exAniConfirmTip" value="แลกสัตว์ตัวนี้ต้องใช้เหรียญแลก ยืนยันแลกมั้ย?"/>
+  <key id="aniSellConfirmTip" value="สัตว์น้อยตัวนี้ค่อนข้างหายาก ยืนยันขายมั้ย?"/>
+  <key id="cannotBuyTip" value="สัตว์ไม่อนุญาตให้ซื้อโดยตรง"/>
+  <key id="ScoutPig" value="หมูลูกเสือ"/>
+  <key id="ScoutPig_info" value="ลูกหมูที่เครซี่การผจญภัยในป่าและกีฬาทางน้ำ"/>
+  <key id="NativePig_info" value="ลูกหมูประสาทรับรู้ทางตาและกลิ่นไวขั้นเทพ"/>
+  <key id="LionsPig" value="หมูราชสีห์"/>
+  <key id="LionsPig_info" value="ราชาผู้กล้าตะลุยในศึกเป็นตายรักแค้น"/>
+  <key id="PunkPig" value="หมูพังค์กี้"/>
+  <key id="PunkPig_info" value="ภายนอกดื้อดุดัน แต่จิตใจใสซื่อบริสุทธิ์"/>
+  <key id="RaccoonsPig" value="หมูแรคคูน"/>
+  <key id="RaccoonsPig_info" value="ลูกหมูขนงาม รักสะอาดสุดๆ"/>
+  <key id="ZombiePig" value="หมูซอมบี้"/>
+  <key id="ZombiePig_info" value="ลูกหมูโบราณลึกลับจากจีน"/>
+  <key id="CowsPig" value="หมูโคนม"/>
+  <key id="CowsPig_info" value="ไม่ผลิตนม แต่ให้ความรู้สึกที่หวานหอมกว่านม"/>
+  <key id="HalloweenPig" value="ลูกหมูฮาโลวีน"/>
+  <key id="HalloweenPig_info" value="เป็นลูกหมูที่ชอบฮาโลวีนมาก ดี๊ด๊าจะแต่งองค์ไปตลอด"/>
+  <key id="ExNewAniNew" value="เปิดใช้ฟังก์ชั่นแลกใหม่ล่าสุด คณะละครสัตว์ชุดใหม่รอคุณอยู่!"/>
+  <key id="openfishtitle" value="เปิดใช้บ่อตกปลา"/>
+  <key id="openfishinfo1" value="สะสมไอเทมดังนี้ให้ครบ ซ่อมสิ่งก่อสร้างบ่อปลา แล้วเริ่มตกปลาได้เลย!"/>
+  <key id="getfish" value="เจ๋งไปเลย คุณตก{1}ขนาด{0}ปอนด์ได้!"/>
+  <key id="fishing" value="ไปตกปลาต่อ"/>
+  <key id="errorfish" value="เสียใจด้วย {1}ขนาด{0}ปอนด์หนีไปได้! ลองใหม่นะ เพิ่มโอกาส{2}%!"/>
+  <key id="againfish" value="ลองอีกครั้ง"/>
+  <key id="errorfish2" value="แย่จัง ปลาตัวนี้เจ้าเล่ห์ ว่ายหนีไปแระ~"/>
+  <key id="fishorder" value="มาจากพ่อค้าปลา"/>
+  <key id="FishingZone" value="เขตตกปลา: {0}"/>
+  <key id="fishRewarded" value="ได้รับรางวัล: {0}"/>
+  <key id="HighestRecord" value="บันทึกสูงสุด: {0}ปอนด์"/>
+  <key id="WeightChart" value="บอร์ดอันดับน้ำหนัก"/>
+  <key id="diaoyuinfo11" value="เรามาเตรียมงานกันก่อนนะ!"/>
+  <key id="openfishfinish" value="บ่อปลาสร้างเสร็จแล้ว รีบไปตกกันเร็ว!"/>
+  <key id="diaoyuinfo7" value="คลิกที่บ่อเริ่มตกปลา"/>
+  <key id="Boss_lure" value="เหยื่อยอดปลา"/>
+  <key id="Boss_fish1" value="ยอดปลาน้ำตื้น"/>
+  <key id="Boss_fish2" value="ยอดปลาต้นกก"/>
+  <key id="Boss_fish3" value="ยอดปลาน้ำลึก"/>
+  <key id="Boss_fish4" value="ยอดปลาดอกบัว"/>
+  <key id="lbsfish" value="{0}ปอนด์"/>
+  <key id="achievement32" value="ยอดนักตกปลาเบ็ด"/>
+  <key id="fish_action" value="รวมปลาที่ใช้เหยื่อตกได้{0}ตัว"/>
+  <key id="achievement33" value="ผู้พิชิตปลาใหญ่"/>
+  <key id="updateFishWeight_action" value="ปลาที่ใช้เหยื่อตกขนาด{0}ปอนด์"/>
+  <key id="achievement34" value="ท่าประมง"/>
+  <key id="expfish_action" value="ขยายเขตตกปลา{0}ครั้ง"/>
+  <key id="achievement35" value="เพื่อนประมงสุดยอด"/>
+  <key id="updateFishDay_action" value="รวมตกปลา{0}วัน"/>
+  <key id="achievement36" value="ผู้พิชิตBoss"/>
+  <key id="updateBossFish_action" value="รวมปลาBossที่ใช้เหยื่อตกได้{0}ตัว"/>
+  <key id="sorry" value="แต่น่าเสียดายที่!"/>
+  <key id="opennewfish" value="รอเปิดใช้เขตตกปลาใหม่ล่าสุด"/>
+  <key id="oldmantips1" value="ลูกลอยส่ายแรงเมื่อไร ได้เวลาดึงเบ็ดเมื่อนั้น!"/>
+  <key id="oldmantips2" value="เก็บเบ็ดยิ่งช้า ยิ่งได้ปลาตัวโตนะ!"/>
+  <key id="oldmantips3" value="ตกปลามียอดสูงสุด แวะมาดูบ่อยๆ ล่ะ~"/>
+  <key id="oldmantips4" value="คุณตกยอดปลาได้กี่ตัวแล้ว?"/>
+  <key id="oldmantips5" value="ได้ยินว่ามีคนตกปลาหนัก50ปอนด์ได้ล่ะ!"/>
+  <key id="diaoyu_fishing3" value="แพปลาเต็มแล้ว รีบไปอัพเกรดเร็ว!"/>
+  <key id="aniExTip" value="สุดยอดสัตว์\nให้อาหารสัตว์{0}ครั้ง สัตว์จะอัพเป็นสุดยอดสัตว์\nโกดัง\nคลิกปุ่ม &quot;ฝากเก็บ&quot; จะทำการเก็บสุดยอดสัตว์ไว้ในโกดัง\nเก็บสุดยอดสัตว์ไว้ในโกดัง ไม่กินที่ในบ้านสัตว์"/>
+  <key id="NativePig" value="หมูแดง"/>
+  <key id="alreadySatisfied" value="สภาพพอใจ"/>
+  <key id="NoChart" value="ยังไม่ขึ้นบอร์ด"/>
+  <key id="fishMachine" value="เครื่องแปรรูปเนื้อปลา"/>
+  <key id="makeNumKey" value="ผลิต {0}"/>
+  <key id="make" value="ผลิต"/>
+  <key id="CannedFish" value="ปลาประป๋อง"/>
+  <key id="Sashimi" value="เนื้อปลา"/>
+  <key id="fishMachineNum" value="เครื่องแปรรูปเนื้อปลาผลิตได้เต็มที่แล้ว"/>
+  <key id="fishMachineLess" value="ไม่เหลือปลาใช้แปรรูปแล้ว ไปตกเพิ่มก่อน!"/>
+  <key id="BarbecueFish" value="ปลาย่าง"/>
+  <key id="FriedFish" value="สเต็คปลา"/>
+  <key id="FishboneFishbone" value="สร้อยก้างปลา"/>
+  <key id="FishSoup" value="น้ำแกงปลา"/>
+  <key id="FishPlatter" value="เนื้อปลาจานรวม"/>
+  <key id="FishboneBracelet" value="สร้อยก้างปลา"/>
+  <key id="ChangeFishRodTips5" value="แตะฉันเปลี่ยนคันเบ็ดได้!"/>
+  <key id="ChangeFishRodTips6" value="{0}ยังใช้ได้อีก1ครั้งนะ~"/>
+  <key id="ChangeFishRodTitle" value="เปลี่ยนคันเบ็ด"/>
+  <key id="FishingLine" value="สายเบ็ด"/>
+  <key id="Reel" value="รอก"/>
+  <key id="fish_line_Tips" value="เพิ่มเรทจับปลาสำเร็จ:"/>
+  <key id="fish_rod_Tips" value="เพิ่มเรทจับปลาเยอะขึ้น:"/>
+  <key id="fish_reel_Tips" value="เพิ่มเวลาจับปลา:"/>
+  <key id="ChangeFishRodTips4" value="จำนวนครั้งที่ใช้ได้:"/>
+  <key id="FishingLine1" value="สายถัก"/>
+  <key id="FishingLine2" value="สายคาร์บอน"/>
+  <key id="FishingLine3" value="สายสังเคราะห์"/>
+  <key id="FishingLine4" value="สายไนล่อน"/>
+  <key id="FishingLine5" value="สายเอ็น"/>
+  <key id="FishingLine6" value="สายเซรามิก"/>
+  <key id="Reel1" value="รอกธรรมดา"/>
+  <key id="Reel2" value="รอกรักษ์โลกEVA"/>
+  <key id="Reel3" value="รอกดีบุก"/>
+  <key id="Reel4" value="เฟืองเหล็ก"/>
+  <key id="Reel5" value="เฟืองโลหะ"/>
+  <key id="Reel6" value="เฟืองอัลลอย"/>
+  <key id="FishingRod1" value="เบ็ดไม้ไผ่"/>
+  <key id="FishingRod2" value="เบ็ดแก้ว"/>
+  <key id="FishingRod3" value="เบ็ดคาร์บอน"/>
+  <key id="FishingRod4" value="เบ็ดไฟเบอร์"/>
+  <key id="FishingRod5" value="เบ็ดนาโน"/>
+  <key id="FishingRod6" value="เบ็ดไทเทเนียม"/>
+  <key id="SaleInfo" value="ลดกระหน่ำคุ้มสุดๆ โอกาสซื้อครั้งนี้ครั้งเดียวเด้อ!"/>
+  <key id="TotalConsumerTitle" value="มหกรรมช้อปปิ้ง"/>
+  <key id="TotalConsumerTime" value="นับถอยหลัง:"/>
+  <key id="TotalConsumerDesc1" value="ใช้จ่ายเพชรถึงจำนวนรับของขวัญฟรี:"/>
+  <key id="TotalConsumerDesc2" value="รางวัลสำหรับใช้จ่าย {0} เพชร"/>
+  <key id="setting_push" value="เสียงพร้อมท์"/>
+  <key id="setting_more" value="เพิ่มเติม"/>
+  <key id="setting_Advanced" value="ขั้นสูง"/>
+  <key id="setting_push1" value="แจ้งเตือน ของ ฟาร์ม"/>
+  <key id="setting_push1_1" value="แจ้งเตือน ของ ผลผลิต"/>
+  <key id="setting_push1_2" value="แจ้งเตือน ของ สัตว์"/>
+  <key id="setting_push1_3" value="แจ้งเตือน ของ แผงริมถนน"/>
+  <key id="setting_push1_4" value="แจ้งเตือน ของ เครื่องแปรรูป"/>
+  <key id="setting_push1_5" value="แจ้งเตือน ของ คำสั่งรถไฟ"/>
+  <key id="setting_push1_6" value="แจ้งเตือน ของ กิจกรรม"/>
+  <key id="setting_push1_7" value="แจ้งเตือน ของ ทอม"/>
+  <key id="setting_push1_8" value="แจ้งเตือน ของ เพื่อน"/>
+  <key id="setting_push1_9" value="แจ้งเตือน ของ คณะละครสัตว์"/>
+  <key id="setting_push1_10" value="แจ้งเตือน ของ อื่นๆ"/>
+  <key id="setting_push2" value="แจ้งเตือน ของ เกมตกปลา"/>
+  <key id="setting_push2_1" value="แจ้งเตือน ของ การตกปลา"/>
+  <key id="setting_pushdesc2_1" value="คุณตกปลาในบ่อได้แล้ว!"/>
+  <key id="setting_pushdesc2_2" value="มีคนทำลายสถิติของคุณแล้ว! ไปดูเร็ว!"/>
+  <key id="Cactus" value="ตะบองเพชร"/>
+  <key id="Hammocks" value="เปลญวน"/>
+  <key id="Stove" value="เตา"/>
+  <key id="Clothesline" value="เชือกตากผ้า"/>
+  <key id="StoneRoad" value="ถนนแผ่นหิน"/>
+  <key id="CactusJelly" value="เจลลี่ตะบองเพชร"/>
+  <key id="CactusWine" value="เหล้าตะบองเพชร"/>
+  <key id="CactusJuice" value="น้ำตะบองเพชร"/>
+  <key id="ChocolateCactus" value="ช็อคโกแลตตะบองเพชร"/>
+  <key id="Rice" value="ต้นข้าว"/>
+  <key id="ProcessorMaker" value="เครื่องจัดการขน"/>
+  <key id="TrainInfo" value="เพื่อเป็นโบนัสให้ผู้เล่นทุกท่าน ทีมงานจะปรับปรุงกติการับรางวัลบอร์ดอันดับรถไฟใหม่ ขอให้ผู้เล่นไปรับรางวัลที่ค้างไว้โดยด่วน"/>
+  <key id="TrainInfo_1" value="1. รางวัลบอร์ดอันดับทั่วโลกเพิ่มเป็น 1000 อันดับแรก"/>
+  <key id="TrainInfo_2" value="2. ยกเลิกรางวัลเข้าร่วมบอร์ดอันดับทั่วโลก"/>
+  <key id="TrainInfo_3" value="3. รายละเอียดรางวัลดังนี้:"/>
+  <key id="TrainInfo_4" value="อันดับที่{0}: {1}เพชร"/>
+  <key id="setting_tipsIOS" value="หากจะดูการแจ้ง ไปที่ติดตั้ง->ศูนย์แจ้ง->เปิดใช้ Happy Farm"/>
+  <key id="setting_tipsAndroid" value="ตั้งแต่แอนดรอยด์ 2.5.9 เป็นต้นไป ถ้าจะดูการแจ้ง ต้องเปิดใช้ฟังก์ชั่นนี้ก่อน ไปที่ติดตั้ง->แอพ -> Happy Farm -> แสดงการแจ้ง"/>
+  <key id="Sunflower" value="ดอกทานตะวัน"/>
+  <key id="SunflowerBiscuits" value="คุ้กกี้ทานตะวัน"/>
+  <key id="SunflowerPerfume" value="น้ำหอมทานตะวัน"/>
+  <key id="SunflowerOil" value="น้ำมันทานตะวัน"/>
+  <key id="_forgetinfoLb_Text" value="ยินดีด้วย คุณได้รับรางวัลล็อคอินสุดบึ้ม!"/>
+  <key id="Fans_title" value="ค่ายชุมนุมแฟนคลับ"/>
+  <key id="Fans_desc" value="อธิบายกิจกรรมล่าสุด:"/>
+  <key id="Newcomers_title" value="ช่วยให้คุณเติบโต"/>
+  <key id="Newcomers_desc" value="ในกรณีที่ถึงระดับชั้นประถมศึกษาปี {0} ระดับ {1} ชั้น {2} จะได้รับของที่ระลึกตามลำดับสอดคล้อง!"/>
+  <key id="Newcomers_packs" value=" แพ็คระดับ {0}"/>
+  <key id="Treasure_title" value="หาสมบัติกับเพื่อน"/>
+  <key id="Treasure_info1" value="{0}ชวนคุณไปหาสมบัติด้วยกัน!"/>
+  <key id="Treasure_btn2" value="ตกลง"/>
+  <key id="Treasure_info2" value="{0}ชวนคุณไปหาสมบัติด้วยกัน! ยินดีไปกับเขามั้ย?"/>
+  <key id="Treasure_desc2" value="ทำคำสั่งเสร็จจะได้รับแผนที่สมบัติ!"/>
+  <key id="Treasure_btn3" value="เริ่มหาสมบัติ"/>
+  <key id="Treasure_reconfirmed2" value="วัตถุดิบไม่พอทำไม่เสร็จ? ใช้เพชรทำเสร็จทันที!"/>
+  <key id="Treasure_reconfirmed3" value="เปลี่ยนเพื่อนแล้วจะเริ่มคิดจำนวนคำสั่งใหม่ ยืนยันเปลี่ยน?"/>
+  <key id="Treasure_tips1" value="ต้องการ{0}"/>
+  <key id="Treasure_details1" value="ทำคำสั่งเสร็จจะได้รับเศษแผนที่สมบัติ"/>
+  <key id="Treasure_details2" value="แผนที่สมบูรณ์แล้วจะได้รับรางวัลหีบสมบัติ"/>
+  <key id="Treasure_details3" value="ชวนเพื่อนไปหาสมบัติด้วยกันได้"/>
+  <key id="Treasure_details4" value="ชวนเพื่อนสำเร็จแล้วจะได้รับรางวัลเพิ่ม"/>
+  <key id="Treasure_haveFriends" value="เพื่อนคนนี้หาเพื่อนไปหาสมบัติด้วยได้แล้ว! ไปชวนคนอื่นนะ~"/>
+  <key id="Treasure_NoFriends" value="ไม่มีเพื่อนที่เหมาะสมให้เลือก ไปหาสมบัติด้วยตัวเองก่อนละกัน ระหว่างทางอาจเจอเพื่อน!"/>
+  <key id="WeekPaiHang" value="1 รถไฟทั่วโลกเพิ่มขึ้นและ standings รายสัปดาห์ \n2 สำหรับหนึ่งสัปดาห์เป็นหน่วย รวมยอดสั่งรถไฟเป็นอันดับโลก รางวัลการจัดอันดับด้านบน 1000 อาจจะชำระ \n3 ในรายการในช่วงสัปดาห์ ตราบสั่งรถไฟ 1 สมบูรณ์สามารถวาดบางโจวเข้าร่วมรางวัล 5 เพชร \n4 จัดอันดับประจำสัปดาห์สิ้นสุดจุดที่สัปดาห์นี้จะว่างเปล่า และเริ่มออกโบนัส \n5 ออกเวลาโบนัสต่อสัปดาห์ ออกรางวัลในสัปดาห์สุดท้ายของสัปดาห์ ตามวงจรนี้ \n6 การจัดอันดับในด้านบน 1000 ชื่อของรางวัลมีดังนี้: \n1th: สถานที่ 2 เพชร\n 100: เพชร\n 80 3 ตำแหน่ง: เพชร\n 60 di4-6ming: 50 เพชร\n di7-10ming: 40 เพชร\n di11-50ming: 30 เพชร\n di51-100ming: 20 เพชร\n di101-1000ming: 10 เพชร"/>
+  <key id="had_invite_friend" value="กิจกรรมหาสมบัติเริ่มไปแล้ว ตอบรับคำชวนจากเพื่อนคนนี้ไม่ได้อีก!"/>
+  <key id="Fans_desc2" value="ได้รับรหัสรางวัลฟรี:"/>
+  <key id="Scallop" value="หอยเชลล์"/>
+  <key id="Clams" value="หอยลาย"/>
+  <key id="Bangzhu" value="หอยมุก"/>
+  <key id="Tortoise" value="ตะพาบ"/>
+  <key id="Crayfish" value="กุ้งมังกร"/>
+  <key id="Crab" value="ปู"/>
+  <key id="SpicyLobster" value="ผัดเผ็ดกุ้งมังกร"/>
+  <key id="SteamedCrabs" value="ปูขนนึ่ง"/>
+  <key id="SteamingClams" value="ไข่ตุ๋นหอยลาย"/>
+  <key id="SteamedScallops" value="หอยเชลล์นึ่ง"/>
+  <key id="TurtleSoup" value="ซุปตะพาบ"/>
+  <key id="PearlNecklace" value="สร้อยมุก"/>
+  <key id="LittleNets" value="อวนจับปลา"/>
+  <key id="OrdinaryNets" value="อวนธรรมดา"/>
+  <key id="LuxuryNets" value="อวนหรู"/>
+  <key id="NetProcessingMachine" value="เครื่องแปรรูปอวน"/>
+  <key id="SeafoodProcessingMachines" value="เครื่องแปรรูปซีฟู้ด"/>
+  <key id="CatchOn" value="เยี่ยมไปเลย เธอจับได้ :"/>
+  <key id="WaitTime" value="เวลาคอย:"/>
+  <key id="HoneyFish" value="ปลาน้ำผึ้ง"/>
+  <key id="FriedFishRow" value="สเต็กปลาทอด"/>
+  <key id="SeafoodNoodles" value="ก๋วยเตี๋ยวซีฟู้ด"/>
+  <key id="FishSoup" value="น้ำแกงลูกชิ้น"/>
+  <key id="FishTacos" value="เค้กข้าวโพดปลากรอบ"/>
+  <key id="FishBurger" value="เบอร์เกอร์ปลา"/>
+  <key id="SteamedFish" value="ปลานึ่ง"/>
+  <key id="CannedFish" value="ปลากระป๋อง"/>
+  <key id="Sushi" value="ซูชิ"/>
+  <key id="Ceviche" value="ปลาดองน้ำส้ม"/>
+  <key id="FishScaleCollagenCapsules" value="แคปซูลคอลลาเจน"/>
+  <key id="RetroScaleBracelet" value="กำไลเกล็ดปลาแอนทีค"/>
+  <key id="NobleScaleShoes" value="รองเท้าเกล็ดปลาเลิศหรู"/>
+  <key id="ToothBoneNecklace" value="สร้อยก้างปลา"/>
+  <key id="WSJ_Rules" value="1. ในช่วงกิจกรรม ปลูกพืชมีโอกาสได้รับลูกอมฮาโลวีน \n2. ใช้ลูกอมฮาโลวีนกับฟักทองไปแลกน้ำยาไล่ปีศาจ \n3. ใช้น้ำยาไล่ปีศาจกำจัดซอมบี้ โดยเลเวลซอมบี้จะกำหนดปริมาณน้ำยาที่ต้องใช้ \n4. กำจัดซอมบี้จะได้รับรางวัลหรือคริสตัลปีศาจ \n5. ใช้คริสตัลปีศาจไปแลกของตกแต่ง \n6. หลังรับของตกแต่ง3ชิ้นแรกแล้ว จะได้รับชิ้นที่4ฟรี \n7. ของตกแต่งชิ้นที่4รับฟรีได้ครั้งเดียว ส่วน3ชิ้นแรกแลกได้ไม่จำกัดจำนวน\n 8. ลูกอมฮาโลวีน, น้ำยาไล่ปีศาจ และคริสตัลปีศาจใช้ซื้อขายไม่ได้"/>
+  <key id="WSJ_Candy" value="ลูกอมฮาโลวีน"/>
+  <key id="WSJ_Potion" value="น้ำยาไล่ปีศาจ"/>
+  <key id="WSJ_Spar" value="คริสตัลปีศาจ"/>
+  <key id="WSJ_CZombie" value="ซอมบี้ต้น"/>
+  <key id="WSJ_ZZombie" value="ซอมบี้กลาง"/>
+  <key id="WSJ_GZombie" value="ซอมบี้สุดยอด"/>
+  <key id="WSJ_Story" value="คืนฮาโลวีน วิญญาณเพ่นพ่าน เหล่าซอมบี้ดาหน้ามาบุกฟาร์มแล้ว!"/>
+  <key id="WSJ_Theme" value="กำจัดซอมบี้"/>
+  <key id="WSJ_Pumpkins1" value="โคมฟักทอง"/>
+  <key id="WSJ_Pumpkins2" value="โคมฟักทองพิลึก"/>
+  <key id="WSJ_Ghost" value="ต้นไม้ผี"/>
+  <key id="WSJ_Witch" value="แม่มดชั่ว"/>
+  <key id="levelInfo_fishpond280002" value="ที่นี่แปรรูปซีฟู้ดได้"/>
+  <key id="levelInfo_fishpond280003" value="ที่นี่ผลิตอวนได้"/>
+  <key id="OpenMachine" value="เปิดใช้{0}"/>
+  <key id="BuildingMachineCoin" value="คุณยินยอมใช้{0}เหรียญทองเปิดใช้เครื่องแปรรูปนี้มั้ย?"/>
+  <key id="WSJ_Buy" value="ซื้อน้ำยาไล่ปีศาจสำเร็จ!"/>
+  <key id="WSJ_DuiHuan" value="แลกสำเร็จ!"/>
+  <key id="WSJ_NoBuy" value="คุณไม่ได้ขับไล่ยา!"/>
+  <key id="CaptureNumber" value="จำนวนจับได้: {0}ตัว"/>
+  <key id="NumberRankings" value="บอร์ดจำนวน"/>
+  <key id="Number" value="{0}ตัว"/>
+  <key id="Ghost" value="บอลลูนผี"/>
+  <key id="Monster" value="พุ่มไม้ผีดุ"/>
+  <key id="DYFishing" value="โย้ว！พวกพ้อง！ถึงเวลากักตุนเนื้อปลากันแล้ว ช้าอยู่ใยรีบๆไปตกปลาสิ ยิ่งหนักยิ่งดี！ฉันรับประกันว่าในฤดูหนาวเนื้อปลาต้องราคาพุ้งกระฉูดแน่นอนเลย！ตกปลาตามเป้าหมายของคุณแล้วคุณจะได้ผลตอบแทนอย่างมหาศาล！ร่วมมือกับเจ้าของฟาร์มจากทั่วโลกพิชิตกิจกรรมทั่วโลกซะ！เพชรระยิบระยับรอคุณอยู่！"/>
+  <key id="Sandcastle" value="ปราสาททราย"/>
+  
+  <key id="ChristmasRepairTitle" value="ซ่อมรถลากหิมะ"/>
+  <key id="ChristmasRepairDesc1" value="รถลากหิมะของฉันพังอ่ะ ช่วยซ่อมหน่อยสิ! เดี๋ยวฉันให้ของขวัญคริสต์มาสตอบแทนนะ~"/>
+  <key id="ChristmasRepairBtn1" value="ไปซ่อม"/>
+  <key id="ChristmasRepairDesc3" value="ตัดไม้ผลจะได้รับ"/>
+  <key id="ChristmasRepairDesc4" value="เก็บเกี่ยวผลผลิตมีโอกาสได้รับ"/>
+  <key id="ChristmasRepairDesc5" value="เก็บผลผลิตสัตว์มีโอกาสได้รับ"/>
+  <key id="ChristmasRepairDesc6" value="ใช้วัสดุซ่อมรถลากจะได้รับ"/>
+  <key id="ChristmasRepairDesc7" value="ได้รับ3รางวัลแรกรับฟรีอีกหนึ่ง"/>
+  
+  <key id="ChristmasPig" value="ลูกหมูคริสต์มาส"/>
+  <key id="ElkAlpaca" value="ลูกหมูเรนเดียร์"/>
+  <key id="ChristmasColorfulTree" value="ต้นคริสต์มาสหลากสี"/>
+  <key id="ChristmasSnowMan" value="สุภาพบุรุษสโนว์แมน"/>
+  <key id="ChristmasSnowWoman" value="เลดี้สโนว์เกิร์ล"/>
+  <key id="Snowmobile" value="รถลากคริสต์มาส"/>
+  <key id="ChristmasSantaClaus" value="ซานตาคลอส"/>
+  <key id="IcePool" value="บ่อน้ำแข็ง"/>
+  <key id="ChristmasFence" value="รั้วคริสต์มาส"/>
+  <key id="SnowBall" value="ลูกบอลหิมะ"/>
+  <key id="MistletoeTree" value="ต้นกาฝาก"/>
+  <key id="LittleCandyTree" value="ต้นลูกอม"/>
+  <key id="BigCandyTree" value="ต้นลูกอมเวทย์"/>
+  <key id="ChristmasStockingSpree" value="ถุงเท้าคริสต์มาส"/>
+  
+  <key id="ChristmasGiftExchange" value="แลกของขวัญคริสต์มาส"/>
+  <key id="ChristmasRepairDesc2" value="ตอนเก็บผลผลิตเครื่องแปรรูปมีโอกาสได้รับ:"/>
+  <key id="ChristmasRepairTips" value="วัตถุดิบไม่พอ ซ่อมไม่ได้"/>
+  <key id="ChristmasBells" value="ระฆังคริสต์มาส"/>
+  
+  <key id="ElkAlpaca_info" value="ไอเทมสำหรับเทศกาลคริสต์มาส2014 สัตว์หายากที่คุณมิควรพลาด!"/>
+  <key id="Pay_Xmasalpaca_1" value="เติมเงินแจกรางวัล"/>
+  <key id="Pay_Xmasalpaca_4" value="เติมเงินรวดเดียวถึง$9.99จะได้รับฟรี！"/>
+  <key id="Pay_Xmasalpaca_5" value="เติมเงินแล้วก็อย่าลืมรับฉันกลับบ้านด้วยละ！"/>
+  <key id="2ChristmasCard1" value="เทศกาลXmasนี้ ขอมอบ{ต้นลูกอมเวทย์}แสนสวยให้คุณ เมอรี่คริสต์มาสจ้า!"/>
+  <key id="2ChristmasCard2" value="ด้วยรักจากทีมงาน Happy Farm"/>
+  <key id="2ChristmasSnowflake" value="ครั้งนี้ได้รับ:"/>
+  <key id="2ChristmasTitle" value="ตกแต่งต้นคริสต์มาส"/>
+  <key id="2ChristmasSnowmanTip1" value="ทำภารกิจซานตาคลอส รับถุงเท้าคริสต์มาส, ตกแต่งต้นคริสต์มาส, รับรางวัลนะ~"/>
+  <key id="2ChristmasSnowmanTip2" value="ทำภารกิจจากฉัน รับถุงเท้าคริสต์มาสกัน!"/>
+  <key id="2ChristmasBtn1" value="ไปรับภารกิจ"/>
+  <key id="2ChristmasTitle2" value="แนะนำกิจกรรม"/>
+  <key id="2ChristmasDesc1" value="ถุงเท้าคริสต์มาส: รับเมื่อทำภารกิจซานตาคลอสเสร็จ"/>
+  <key id="2ChristmasDesc2" value="วัตถุดิบตกแต่งต้นคริสต์มาส: รับถุงเท้าคริสต์มาสให้พอที่จะตกแต่งต้นคริสต์มาส"/>
+  <key id="2ChristmasDesc3" value="กล่องของขวัญXmas: ของขวัญที่ได้รับหลังตกแต่งต้นคริสต์มาส"/>
+  <key id="2ChristmasDesc4" value="ต้นคริสต์มาส: ตกแต่งเสร็จหมดแล้วจะได้รับต้นคริสต์มาสหลากสี"/>
+  <key id="2ChristmasTree" value="รับต้นคริสต์มาสที่คุณตกแต่ง:"/>
+  
+  <key id="ChristmasHorse" value="ลูกม้าคริสต์มาส"/>
+  <key id="ChristmasHorse_info" value="คลุมด้วยผ้าสีแดง, สวมถุงเท้าแดง, ย่ำอยู่ในหิมะ สวยมากๆ!"/>
+  <key id="ChristmasColorfulTree1" value="ต้นคริสต์มาส"/>
+  <key id="ChristmasColorfulTree2" value="ขอบคุณต้นคริสต์มาส"/>
+  
+  <key id="2ChristmasOrder1" value="ได้ยินว่าของที่ฟาร์มคุณเพียบเลย ช่วยฉันเตรียมหน่อยได้เปล่า?"/>
+  <key id="2ChristmasOrder2" value="ต้องการเวลา: {0}ชม."/>
+  <key id="2ChristmasOrder3" value="ซานตาคลอสกำลังแจกของขวัญ"/>
+  <key id="2ChristmasOrder4" value="ซาสตาคลอสกำลังพักผ่อน"/>
+  <key id="2ChristmasOrder5" value="ซานตาคลอสกลับมาอีกใน: {0}ชม.{1}นาที"/>
+  <key id="2ChristmasOrder6" value="ซานตาคลอสจะกลับมาแล้ว"/>
+  
+  <key id="2ChristmasOrder8" value="ฉันต้องการเตรียมของขวัญ"/>
+  <key id="2ChristmasOrder9" value="5000อันดับแรกทั่วโลกจะได้รับ:"/>
+  
+  <key id="TwoYearTitle1" value="พวกเรา2ขวบแล้ว!"/>
+  <key id="TwoYearDesc1" value="ขอบคุณที่มีกัน ผ่านเวลาที่งดงามมาด้วยกัน วันเดือนที่ผ่าน มิตรภาพที่ยืนยง~ งานฉลอง Happy Farm ครบ 2 ขวบเปิดฉากขึ้นแล้ว!"/>
+  <key id="TwoYearBtn1" value="รับของขวัญครบรอบ"/>
+  <key id="TwoYearBtn2" value="เปิดใช้หีบลึกลับ"/>
+  <key id="TwoYearBtn3" value="ของที่ระลึกลดครึ่งราคา"/>
+  <key id="TwoYearDesc2_1" value="ในวาระครบรอบ 2 ขวบ Happy Farm ขอมอบลูกสัตว์ตัวน้อยแสนลึกลับให้คุณ 1 ตัว เขากำลังนั่งรถไฟมา ส่งจม.ไปเร่งเขาหน่อย!"/>
+  <key id="TwoYearDesc2_2" value="ทิป: ซองจม.รับได้ที่ห้องผลิต"/>
+  <key id="TwoYearDesc3" value="{0}วัน{1}ชม."/>
+  <key id="TwoYearDesc4" value="ทุกครั้งที่ใช้ซอง ฉันจะเร็วขึ้น{0}ชม.ล่ะ~"/>
+  <key id="TwoYearBtn4" value="เร่ง"/>
+  <key id="TwoYearDesc5" value="ยังมีหีบลึกลับอีกเพียบที่จะส่งมา แต่ต้องมีกุญแจถึงจะเปิดได้~ กุญแจซ่อนอยู่ที่ไม้ผลหรือใต้เห็ด ต้องตัดทิ้งถึงจะเก็บได้! ช่วยเพื่อนก็รับได้เช่นกันจ้า~"/>
+  <key id="TwoYearDesc6" value="ทิป: ทุกครั้งที่เปิดหีบลึกลับ ต้องรอ{0}ชม.จึงจะเปิดได้อีก"/>
+  <key id="TwoYearDesc7" value="เสร็จแล้ว"/>
+  
+  <key id="Envelope" value="ซอง"/>
+  <key id="Feather_Turkey" value="ขนนก"/>
+  <key id="Mask" value="หน้ากากขนนก"/>
+  <key id="Fan" value="พัดขนนก"/>
+  <key id="Shakes_Dolphin" value="เขย่าโลมา"/>
+  <key id="Shakes_Aircraft" value="เขย่าเครื่องบิน"/>
+  <key id="Turkey_White" value="ไก่งวงบรอนซ์"/>
+  <key id="Turkey_Gray" value="ไก่งวงนิโคลัส"/>
+  <key id="Turkey_Black" value="ไก่งวงเบ็ตติน่า"/>
+  <key id="Turkey_Red" value="ไก่งวงเบอร์บอน"/>
+  <key id="Turkey_Color" value="ไก่งวงนารากันเซ็ต"/>
+  <key id="SilveryTurkey" value="รูปปั้นสีเงิน (ไก่งวง)"/>
+  <key id="TurkeyStatue" value="รูปปั้นเกียรติยศ (ไก่งวง)"/>
+  <key id="SilveryTurkey_desc" value="ตกแต่งฟาร์มของคุณ"/>
+  <key id="TurkeyStatue_desc" value="ตกแต่งฟาร์มของคุณ"/>
+  <key id="Turkey_White_info" value="ตัวสีบรอนซ์ มองไกลๆ เหมือนรูปปั้นเลย!"/>
+  <key id="Turkey_Gray_info" value="ขนสีขาวโพลน หางใหญ่ ยังกะพัด~ "/>
+  <key id="Turkey_Black_info" value="พระเจ้าประทานร่างสีดำ, วิญญาณสีดำ แต่มันดันเอาไปหาแสงสว่าง..."/>
+  <key id="Turkey_Red_info" value="ตัวสีสดแสบซ่าน มองแล้วให้อารมณ์ตรุษจีน!"/>
+  <key id="Turkey_Color_info" value="สีรุ้งเหรอ? สีรุ้งยังพรรณนาไม่พอเลยน่ะสิ? ลายพร้อย สวยเริ่ด!"/>
+  
+  <key id="diaoyuinfo6" value="พวกเรา2ขวบแล้ว!"/>
+</module>
+</root>

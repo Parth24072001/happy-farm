@@ -1,0 +1,516 @@
+{
+"bones": [
+	{ "name": "TutorialChickFeed" },
+	{ "name": "Action", "parent": "TutorialChickFeed", "x": -194.44, "y": 254.69 },
+	{ "name": "Chick", "parent": "TutorialChickFeed", "x": 166.17, "y": 205.12 },
+	{ "name": "Chick3", "parent": "TutorialChickFeed", "x": 33.07, "y": 235.09, "scaleX": -1 },
+	{ "name": "Chick6", "parent": "TutorialChickFeed", "x": 94.18, "y": 160.65 },
+	{ "name": "Hand", "parent": "TutorialChickFeed", "x": 5.22, "y": 59.27 },
+	{ "name": "House", "parent": "TutorialChickFeed", "x": 68.58, "y": 42.29 },
+	{ "name": "Panel", "parent": "TutorialChickFeed", "x": -198.92, "y": 249.42 },
+	{ "name": "Arrow", "parent": "Panel", "x": 45.79, "y": -25.21 },
+	{ "name": "Bar", "parent": "Action", "x": -34.55, "y": 52.06 },
+	{ "name": "Chick1", "parent": "Chick", "x": 0.84, "y": -12.05 },
+	{ "name": "Chick2", "parent": "Chick", "x": 0.32, "y": -13.72 },
+	{ "name": "Chick4", "parent": "Chick3", "x": 0.84, "y": -12.05 },
+	{ "name": "Chick5", "parent": "Chick3", "x": 0.32, "y": -13.72 },
+	{ "name": "Chick7", "parent": "Chick6", "x": 0.84, "y": -12.05 },
+	{ "name": "Chick8", "parent": "Chick6", "x": 0.32, "y": -13.72 },
+	{ "name": "Number", "parent": "Bar", "x": 0.93, "y": 0.62 }
+],
+"slots": [
+	{ "name": "House1", "bone": "House", "attachment": "Png/House1" },
+	{ "name": "House2", "bone": "House", "attachment": "Png/House2" },
+	{ "name": "House3", "bone": "House", "attachment": "Png/House3" },
+	{ "name": "House4", "bone": "House", "attachment": "Png/House4" },
+	{ "name": "House5", "bone": "House", "attachment": "Png/House5" },
+	{ "name": "House6", "bone": "House", "attachment": "Png/House6" },
+	{ "name": "House7", "bone": "House", "attachment": "Png/House7" },
+	{ "name": "Panel", "bone": "Panel" },
+	{ "name": "Arrow", "bone": "Arrow" },
+	{ "name": "Chicken1_1", "bone": "Chick1", "attachment": "Png/Chicken1_1" },
+	{ "name": "Chicken1_12", "bone": "Chick4", "attachment": "Png/Chicken1_1" },
+	{ "name": "Chicken1_122", "bone": "Chick7", "attachment": "Png/Chicken1_1" },
+	{ "name": "Chick1_2", "bone": "Chick1", "attachment": "Png/Chicken1_2" },
+	{ "name": "Chick1_22", "bone": "Chick4", "attachment": "Png/Chicken1_2" },
+	{ "name": "Chick1_222", "bone": "Chick7", "attachment": "Png/Chicken1_2" },
+	{ "name": "Chick1_3", "bone": "Chick1", "attachment": "Png/Chicken1_3" },
+	{ "name": "Chick1_32", "bone": "Chick4", "attachment": "Png/Chicken1_3" },
+	{ "name": "Chick1_322", "bone": "Chick7", "attachment": "Png/Chicken1_3" },
+	{ "name": "Chick1_4", "bone": "Chick1", "attachment": "Png/Chicken1_4" },
+	{ "name": "Chick1_42", "bone": "Chick4", "attachment": "Png/Chicken1_4" },
+	{ "name": "Chick1_422", "bone": "Chick7", "attachment": "Png/Chicken1_4" },
+	{ "name": "Chick1_5", "bone": "Chick1", "attachment": "Png/Chicken1_5" },
+	{ "name": "Chick1_52", "bone": "Chick4", "attachment": "Png/Chicken1_5" },
+	{ "name": "Chick1_522", "bone": "Chick7", "attachment": "Png/Chicken1_5" },
+	{ "name": "Chicken2_1", "bone": "Chick2" },
+	{ "name": "Chicken2_12", "bone": "Chick5" },
+	{ "name": "Chicken2_122", "bone": "Chick8" },
+	{ "name": "Chick2_2", "bone": "Chick2" },
+	{ "name": "Chick2_22", "bone": "Chick5" },
+	{ "name": "Chick2_222", "bone": "Chick8" },
+	{ "name": "Chick2_3", "bone": "Chick2" },
+	{ "name": "Chick2_32", "bone": "Chick5" },
+	{ "name": "Chick2_322", "bone": "Chick8" },
+	{ "name": "Food", "bone": "Action" },
+	{ "name": "Bar", "bone": "Bar" },
+	{ "name": "s3", "bone": "Number" },
+	{ "name": "Hand", "bone": "Hand" }
+],
+"skins": {
+	"default": {
+		"Arrow": {
+			"Png/Arrow": { "scaleX": 1.25, "scaleY": 1.25, "width": 41, "height": 49 }
+		},
+		"Bar": {
+			"Png/Bar": { "scaleX": 1.25, "scaleY": 1.25, "width": 42, "height": 25 }
+		},
+		"Chick1_2": {
+			"Png/Chicken1_2": { "x": 12.57, "y": -31.43, "scaleX": -1, "width": 17, "height": 20 }
+		},
+		"Chick1_22": {
+			"Png/Chicken1_2": { "x": 12.57, "y": -31.43, "scaleX": -1, "width": 17, "height": 20 }
+		},
+		"Chick1_222": {
+			"Png/Chicken1_2": { "x": 12.57, "y": -31.43, "scaleX": -1, "width": 17, "height": 20 }
+		},
+		"Chick1_3": {
+			"Png/Chicken1_3": { "x": 0.33, "y": -33.64, "scaleX": -1, "width": 19, "height": 24 }
+		},
+		"Chick1_32": {
+			"Png/Chicken1_3": { "x": 0.33, "y": -33.64, "scaleX": -1, "width": 19, "height": 24 }
+		},
+		"Chick1_322": {
+			"Png/Chicken1_3": { "x": 0.33, "y": -33.64, "scaleX": -1, "width": 19, "height": 24 }
+		},
+		"Chick1_4": {
+			"Png/Chicken1_4": { "x": -13.22, "y": -28.41, "scaleX": -1, "width": 10, "height": 13 }
+		},
+		"Chick1_42": {
+			"Png/Chicken1_4": { "x": -13.22, "y": -28.41, "scaleX": -1, "width": 10, "height": 13 }
+		},
+		"Chick1_422": {
+			"Png/Chicken1_4": { "x": -13.22, "y": -28.41, "scaleX": -1, "width": 10, "height": 13 }
+		},
+		"Chick1_5": {
+			"Png/Chicken1_5": { "x": -0.37, "y": -49.94, "scaleX": -1, "width": 24, "height": 15 }
+		},
+		"Chick1_52": {
+			"Png/Chicken1_5": { "x": -0.37, "y": -49.94, "scaleX": -1, "width": 24, "height": 15 }
+		},
+		"Chick1_522": {
+			"Png/Chicken1_5": { "x": -0.37, "y": -49.94, "scaleX": -1, "width": 24, "height": 15 }
+		},
+		"Chick2_2": {
+			"Png/Chicken2_2": { "x": 4.29, "y": -31.55, "width": 39, "height": 27 }
+		},
+		"Chick2_22": {
+			"Png/Chicken2_2": { "x": 4.29, "y": -31.55, "width": 39, "height": 27 }
+		},
+		"Chick2_222": {
+			"Png/Chicken2_2": { "x": 4.29, "y": -31.55, "width": 39, "height": 27 }
+		},
+		"Chick2_3": {
+			"Png/Chicken2_3": { "x": 0.77, "y": -50.63, "width": 30, "height": 15 }
+		},
+		"Chick2_32": {
+			"Png/Chicken2_3": { "x": 0.77, "y": -50.63, "width": 30, "height": 15 }
+		},
+		"Chick2_322": {
+			"Png/Chicken2_3": { "x": 0.77, "y": -50.63, "width": 30, "height": 15 }
+		},
+		"Chicken1_1": {
+			"Png/Chicken1_1": { "scaleX": -1, "width": 18, "height": 45 }
+		},
+		"Chicken1_12": {
+			"Png/Chicken1_1": { "scaleX": -1, "width": 18, "height": 45 }
+		},
+		"Chicken1_122": {
+			"Png/Chicken1_1": { "scaleX": -1, "width": 18, "height": 45 }
+		},
+		"Chicken2_1": {
+			"Png/Chicken2_1": { "width": 18, "height": 42 }
+		},
+		"Chicken2_12": {
+			"Png/Chicken2_1": { "width": 18, "height": 42 }
+		},
+		"Chicken2_122": {
+			"Png/Chicken2_1": { "width": 18, "height": 42 }
+		},
+		"Food": {
+			"Png/Food": { "scaleX": 1.25, "scaleY": 1.25, "width": 111, "height": 87 }
+		},
+		"Hand": {
+			"Png/Hand": { "x": 37.23, "y": -31.65, "scaleX": 1.25, "scaleY": 1.25, "width": 73, "height": 68 }
+		},
+		"House1": {
+			"Png/House1": { "x": -21.44, "y": 256.57, "scaleX": 1.25, "scaleY": 1.25, "width": 78, "height": 78 }
+		},
+		"House2": {
+			"Png/House2": { "x": 53.55, "y": 246.33, "scaleX": 1.25, "scaleY": 1.25, "width": 66, "height": 59 }
+		},
+		"House3": {
+			"Png/House3": { "x": -178.66, "y": 110.97, "scaleX": 1.25, "scaleY": 1.25, "width": 60, "height": 114 }
+		},
+		"House4": {
+			"Png/House4": { "x": -118.41, "y": 110.47, "scaleX": 1.25, "scaleY": 1.25, "width": 43, "height": 142 }
+		},
+		"House5": {
+			"Png/House5": { "x": 4.25, "y": 100.9, "scaleX": 1.25, "scaleY": 1.25, "width": 165, "height": 202 }
+		},
+		"House6": {
+			"Png/House6": { "x": 133.69, "y": 120, "scaleX": 1.25, "scaleY": 1.25, "width": 43, "height": 141 }
+		},
+		"House7": {
+			"Png/House7": { "x": 192.73, "y": 118.66, "scaleX": 1.25, "scaleY": 1.25, "width": 62, "height": 114 }
+		},
+		"Panel": {
+			"Png/Panel": { "scaleX": 1.25, "scaleY": 1.25, "width": 199, "height": 169 }
+		},
+		"s3": {
+			"Png/s0": { "width": 25, "height": 41 },
+			"Png/s1": { "width": 25, "height": 41 },
+			"Png/s2": { "width": 25, "height": 41 },
+			"Png/s3": { "width": 25, "height": 41 }
+		}
+	}
+},
+"animations": {
+	"TutorialChickFeed": {
+		"bones": {
+			"House": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Hand": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1333, "angle": 0 },
+					{ "time": 0.3, "angle": 6 },
+					{ "time": 0.4666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.8333, "angle": 0 },
+					{ "time": 0.9333, "angle": 3.5 },
+					{ "time": 1, "angle": 0, "curve": "stepped" },
+					{ "time": 1.3333, "angle": 0 },
+					{ "time": 1.4666, "angle": 359 },
+					{ "time": 1.6666, "angle": 0, "curve": "stepped" },
+					{ "time": 2.0333, "angle": 0 },
+					{ "time": 2.1333, "angle": 3.5 },
+					{ "time": 2.2, "angle": 0, "curve": "stepped" },
+					{ "time": 2.3333, "angle": 0 },
+					{ "time": 2.5333, "angle": 3 },
+					{ "time": 2.8333, "angle": 0, "curve": "stepped" },
+					{ "time": 3.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 185.03, "y": -32.97, "curve": "stepped" },
+					{ "time": 0.1333, "x": 185.03, "y": -32.97 },
+					{ "time": 0.4666, "x": 65.16, "y": 107.99, "curve": "stepped" },
+					{ "time": 1.3333, "x": 65.16, "y": 107.99 },
+					{ "time": 1.6666, "x": -194.41, "y": 180.27, "curve": "stepped" },
+					{ "time": 2.1333, "x": -194.41, "y": 180.27 },
+					{ "time": 2.2, "x": -186.27, "y": 180.27, "curve": "stepped" },
+					{ "time": 2.3333, "x": -186.27, "y": 180.27 },
+					{ "time": 2.5333, "x": 21.29, "y": 175.78 },
+					{ "time": 2.7, "x": 145.73, "y": 149.79 },
+					{ "time": 2.8333, "x": 100.97, "y": 61.56 },
+					{ "time": 2.9333, "x": 54.91, "y": 42.98, "curve": "stepped" },
+					{ "time": 3.3333, "x": 54.91, "y": 42.98 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.8333, "x": 1, "y": 1 },
+					{ "time": 0.9333, "x": 0.85, "y": 0.85 },
+					{ "time": 1, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 2.0333, "x": 1, "y": 1 },
+					{ "time": 2.1333, "x": 0.85, "y": 0.85, "curve": "stepped" },
+					{ "time": 3.3333, "x": 0.85, "y": 0.85 }
+				]
+			},
+			"Action": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.1333, "x": 0, "y": 0 },
+					{ "time": 2.2, "x": 5.09, "y": 3.05, "curve": "stepped" },
+					{ "time": 2.3333, "x": 5.09, "y": 3.05 },
+					{ "time": 2.5333, "x": 222.88, "y": -0.26 },
+					{ "time": 2.7, "x": 341.73, "y": -29.48 },
+					{ "time": 2.8333, "x": 298.57, "y": -112.48 },
+					{ "time": 2.9333, "x": 255.75, "y": -129.44, "curve": "stepped" },
+					{ "time": 3.3333, "x": 255.75, "y": -129.44 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 2.1333, "x": 1, "y": 1 },
+					{ "time": 2.2, "x": 1.05, "y": 1.05, "curve": "stepped" },
+					{ "time": 3.3333, "x": 1.05, "y": 1.05 }
+				]
+			},
+			"Number": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Bar": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.1333, "x": 0, "y": 0 },
+					{ "time": 2.2, "x": 35.48, "y": 26.28, "curve": "stepped" },
+					{ "time": 3.3333, "x": 35.48, "y": 26.28 }
+				]
+			}
+		},
+		"slots": {
+			"Arrow": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 1, "name": "Png/Arrow" },
+					{ "time": 2.2, "name": null }
+				]
+			},
+			"Bar": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 1, "name": "Png/Bar" },
+					{ "time": 3.2333, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 3.1, "color": "ffffffff" },
+					{ "time": 3.2333, "color": "ffffff00" }
+				]
+			},
+			"Chick1_2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Chicken1_2" },
+					{ "time": 2.7666, "name": null }
+				]
+			},
+			"Chick1_3": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Chicken1_3" },
+					{ "time": 2.7666, "name": null }
+				]
+			},
+			"Chick1_4": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Chicken1_4" },
+					{ "time": 2.7666, "name": null }
+				]
+			},
+			"Chick1_5": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Chicken1_5" },
+					{ "time": 2.7666, "name": null }
+				]
+			},
+			"Chick1_22": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Chicken1_2" },
+					{ "time": 2.5666, "name": null }
+				]
+			},
+			"Chick1_32": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Chicken1_3" },
+					{ "time": 2.5666, "name": null }
+				]
+			},
+			"Chick1_42": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Chicken1_4" },
+					{ "time": 2.5666, "name": null }
+				]
+			},
+			"Chick1_52": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Chicken1_5" },
+					{ "time": 2.5666, "name": null }
+				]
+			},
+			"Chick1_222": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Chicken1_2" },
+					{ "time": 2.9, "name": null }
+				]
+			},
+			"Chick1_322": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Chicken1_3" },
+					{ "time": 2.9, "name": null }
+				]
+			},
+			"Chick1_422": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Chicken1_4" },
+					{ "time": 2.9, "name": null }
+				]
+			},
+			"Chick1_522": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Chicken1_5" },
+					{ "time": 2.9, "name": null }
+				]
+			},
+			"Chick2_2": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 2.7666, "name": "Png/Chicken2_2" }
+				]
+			},
+			"Chick2_3": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 2.7666, "name": "Png/Chicken2_3" }
+				]
+			},
+			"Chick2_22": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 2.5666, "name": "Png/Chicken2_2" }
+				]
+			},
+			"Chick2_32": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 2.5666, "name": "Png/Chicken2_3" }
+				]
+			},
+			"Chick2_222": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 2.9, "name": "Png/Chicken2_2" }
+				]
+			},
+			"Chick2_322": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 2.9, "name": "Png/Chicken2_3" }
+				]
+			},
+			"Chicken1_1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Chicken1_1" },
+					{ "time": 2.7666, "name": null }
+				]
+			},
+			"Chicken1_12": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Chicken1_1" },
+					{ "time": 2.5666, "name": null }
+				]
+			},
+			"Chicken1_122": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Chicken1_1" },
+					{ "time": 2.9, "name": null }
+				]
+			},
+			"Chicken2_1": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 2.7666, "name": "Png/Chicken2_1" }
+				]
+			},
+			"Chicken2_12": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 2.5666, "name": "Png/Chicken2_1" }
+				]
+			},
+			"Chicken2_122": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 2.9, "name": "Png/Chicken2_1" }
+				]
+			},
+			"Food": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 1, "name": "Png/Food" },
+					{ "time": 3.2333, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 3.1, "color": "ffffffff" },
+					{ "time": 3.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 3.3333, "color": "ffffff00" }
+				]
+			},
+			"Hand": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.0666, "name": "Png/Hand" },
+					{ "time": 3.3333, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.0666, "color": "ffffff00" },
+					{ "time": 0.1666, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 3.1, "color": "ffffffff" },
+					{ "time": 3.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 3.3333, "color": "ffffff00" }
+				]
+			},
+			"House1": {
+				"attachment": [
+					{ "time": 0, "name": "Png/House1" }
+				]
+			},
+			"House2": {
+				"attachment": [
+					{ "time": 0, "name": "Png/House2" }
+				]
+			},
+			"House3": {
+				"attachment": [
+					{ "time": 0, "name": "Png/House3" }
+				]
+			},
+			"House4": {
+				"attachment": [
+					{ "time": 0, "name": "Png/House4" }
+				]
+			},
+			"House5": {
+				"attachment": [
+					{ "time": 0, "name": "Png/House5" }
+				]
+			},
+			"House6": {
+				"attachment": [
+					{ "time": 0, "name": "Png/House6" }
+				]
+			},
+			"House7": {
+				"attachment": [
+					{ "time": 0, "name": "Png/House7" }
+				]
+			},
+			"Panel": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 1, "name": "Png/Panel" },
+					{ "time": 2.2, "name": null }
+				]
+			},
+			"s3": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 1, "name": "Png/s3" },
+					{ "time": 2.5666, "name": "Png/s2" },
+					{ "time": 2.7666, "name": "Png/s1" },
+					{ "time": 2.9, "name": "Png/s0" },
+					{ "time": 3.2333, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 3.1, "color": "ffffffff" },
+					{ "time": 3.2333, "color": "ffffff00" }
+				]
+			}
+		}
+	}
+}
+}

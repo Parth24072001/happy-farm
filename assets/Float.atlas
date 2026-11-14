@@ -1,0 +1,19 @@
+
+Float-1.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/di
+  rotate: true
+  xy: 2, 26
+  size: 110, 55
+  orig: 110, 55
+  offset: 0, 0
+  index: -1
+images/guang1
+  rotate: false
+  xy: 2, 2
+  size: 19, 22
+  orig: 19, 22
+  offset: 0, 0
+  index: -1

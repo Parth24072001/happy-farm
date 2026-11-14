@@ -1,0 +1,82 @@
+
+Sandcastle.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/bao_1
+  rotate: false
+  xy: 2, 3
+  size: 515, 209
+  orig: 515, 209
+  offset: 0, 0
+  index: -1
+images/bao_2
+  rotate: true
+  xy: 519, 65
+  size: 147, 138
+  orig: 147, 138
+  offset: 0, 0
+  index: -1
+images/qi_1
+  rotate: true
+  xy: 748, 175
+  size: 37, 28
+  orig: 37, 28
+  offset: 0, 0
+  index: -1
+images/qi_2
+  rotate: true
+  xy: 701, 70
+  size: 38, 29
+  orig: 38, 29
+  offset: 0, 0
+  index: -1
+images/qi_3
+  rotate: false
+  xy: 732, 80
+  size: 37, 29
+  orig: 37, 29
+  offset: 0, 0
+  index: -1
+images/qiche_1
+  rotate: false
+  xy: 659, 164
+  size: 87, 48
+  orig: 87, 48
+  offset: 0, 0
+  index: -1
+images/qiche_2
+  rotate: true
+  xy: 659, 66
+  size: 42, 40
+  orig: 42, 40
+  offset: 0, 0
+  index: -1
+images/qiche_3
+  rotate: true
+  xy: 707, 111
+  size: 51, 45
+  orig: 51, 45
+  offset: 0, 0
+  index: -1
+images/qiche_4
+  rotate: false
+  xy: 654, 2
+  size: 93, 61
+  orig: 93, 61
+  offset: 0, 0
+  index: -1
+images/qiche_5
+  rotate: true
+  xy: 659, 110
+  size: 52, 46
+  orig: 52, 46
+  offset: 0, 0
+  index: -1
+images/ying
+  rotate: false
+  xy: 519, 13
+  size: 133, 50
+  orig: 133, 50
+  offset: 0, 0
+  index: -1

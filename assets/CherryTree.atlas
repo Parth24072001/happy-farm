@@ -1,0 +1,61 @@
+
+CherryTree.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tu/Cherry1
+  rotate: false
+  xy: 772, 34
+  size: 28, 67
+  orig: 28, 68
+  offset: 0, 1
+  index: -1
+tu/Cherry2
+  rotate: false
+  xy: 653, 11
+  size: 117, 110
+  orig: 117, 110
+  offset: 0, 0
+  index: -1
+tu/Cherry3
+  rotate: false
+  xy: 772, 142
+  size: 70, 92
+  orig: 70, 92
+  offset: 0, 0
+  index: -1
+tu/Cherry4
+  rotate: false
+  xy: 367, 18
+  size: 284, 216
+  orig: 284, 216
+  offset: 0, 0
+  index: -1
+tu/Cherry5
+  rotate: false
+  xy: 653, 123
+  size: 117, 111
+  orig: 117, 111
+  offset: 0, 0
+  index: -1
+tu/Cherry6
+  rotate: false
+  xy: 2, 2
+  size: 363, 232
+  orig: 367, 232
+  offset: 3, 0
+  index: -1
+tu/Cherry7
+  rotate: true
+  xy: 802, 58
+  size: 43, 37
+  orig: 45, 37
+  offset: 1, 0
+  index: -1
+tu/YinYing
+  rotate: false
+  xy: 772, 103
+  size: 59, 37
+  orig: 59, 37
+  offset: 0, 0
+  index: -1

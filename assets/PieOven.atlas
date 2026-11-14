@@ -1,0 +1,166 @@
+
+PieOven.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+PieOvenPng/Crown
+  rotate: false
+  xy: 133, 2
+  size: 41, 45
+  orig: 42, 47
+  offset: 0, 0
+  index: -1
+PieOvenPng/Dai
+  rotate: true
+  xy: 127, 214
+  size: 50, 80
+  orig: 50, 80
+  offset: 0, 0
+  index: -1
+PieOvenPng/Di
+  rotate: false
+  xy: 2, 103
+  size: 119, 70
+  orig: 119, 70
+  offset: 0, 0
+  index: -1
+PieOvenPng/Ding
+  rotate: true
+  xy: 123, 49
+  size: 112, 73
+  orig: 112, 73
+  offset: 0, 0
+  index: -1
+PieOvenPng/Guang
+  rotate: true
+  xy: 75, 70
+  size: 31, 33
+  orig: 31, 33
+  offset: 0, 0
+  index: -1
+PieOvenPng/Huo0001
+  rotate: false
+  xy: 206, 188
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+PieOvenPng/Huo0002
+  rotate: false
+  xy: 206, 176
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+PieOvenPng/Huo0003
+  rotate: false
+  xy: 206, 164
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+PieOvenPng/Huo0004
+  rotate: false
+  xy: 206, 152
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+PieOvenPng/Huo0005
+  rotate: false
+  xy: 207, 27
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+PieOvenPng/Huo0006
+  rotate: false
+  xy: 207, 15
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+PieOvenPng/Kou
+  rotate: false
+  xy: 71, 2
+  size: 60, 45
+  orig: 60, 45
+  offset: 0, 0
+  index: -1
+PieOvenPng/Mei1
+  rotate: false
+  xy: 207, 3
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+PieOvenPng/Mei2
+  rotate: true
+  xy: 206, 200
+  size: 12, 11
+  orig: 12, 11
+  offset: 0, 0
+  index: -1
+PieOvenPng/Mei3
+  rotate: false
+  xy: 198, 137
+  size: 18, 13
+  orig: 18, 13
+  offset: 0, 0
+  index: -1
+PieOvenPng/Men
+  rotate: false
+  xy: 2, 2
+  size: 67, 45
+  orig: 67, 45
+  offset: 0, 0
+  index: -1
+PieOvenPng/Mian
+  rotate: true
+  xy: 198, 39
+  size: 30, 15
+  orig: 30, 15
+  offset: 0, 0
+  index: -1
+PieOvenPng/Qi
+  rotate: false
+  xy: 110, 91
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+PieOvenPng/Qiang
+  rotate: false
+  xy: 2, 175
+  size: 123, 89
+  orig: 123, 89
+  offset: 0, 0
+  index: -1
+PieOvenPng/Shoutao
+  rotate: true
+  xy: 176, 2
+  size: 35, 29
+  orig: 35, 29
+  offset: 0, 0
+  index: -1
+PieOvenPng/Tong
+  rotate: true
+  xy: 2, 53
+  size: 48, 71
+  orig: 48, 71
+  offset: 0, 0
+  index: -1
+PieOvenPng/Zhang
+  rotate: true
+  xy: 198, 71
+  size: 64, 17
+  orig: 64, 17
+  offset: 0, 0
+  index: -1
+PieOvenPng/Zhuo
+  rotate: true
+  xy: 127, 163
+  size: 49, 77
+  orig: 49, 77
+  offset: 0, 0
+  index: -1

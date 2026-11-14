@@ -1,0 +1,12 @@
+
+Tutorial_FarmSchematic.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+png/har_schema
+  rotate: false
+  xy: 2, 2
+  size: 388, 232
+  orig: 388, 232
+  offset: 0, 0
+  index: -1

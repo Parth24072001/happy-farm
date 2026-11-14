@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Farm — Loading</title>
+<style>
+  * { box-sizing:border-box }
+  body {
+    margin:0; min-height:100vh; display:flex; flex-direction:column;
+    align-items:center; justify-content:center; gap:14px;
+    background:#0f1a12; font-family:"Trebuchet MS", system-ui, sans-serif; color:#eef6e8;
+  }
+  .phone {
+    width:min(960px,100vw); aspect-ratio:16/9; position:relative; overflow:hidden;
+    border:6px solid #5a3a1c; border-radius:18px;
+    box-shadow:0 24px 80px #000a;
+    background:
+      radial-gradient(ellipse at 50% 0, #dff3ff 0%, transparent 55%),
+      linear-gradient(180deg, #b7ddf2 0%, #9ed0eb 42%, #7eb8d8 72%, #5f9ec0 100%);
+  }
+  .art {
+    position:absolute; left:0; top:0; width:100%; height:auto;
+    display:block; z-index:1;
+    filter:drop-shadow(0 8px 10px #0003);
+  }
+  .snow {
+    position:absolute; inset:0; z-index:3; pointer-events:none;
+    background-image:
+      radial-gradient(2px 2px at 10% 20%, #fff8, transparent),
+      radial-gradient(2px 2px at 30% 60%, #fff6, transparent),
+      radial-gradient(3px 3px at 70% 30%, #fffa, transparent),
+      radial-gradient(2px 2px at 85% 70%, #fff7, transparent),
+      radial-gradient(2px 2px at 50% 80%, #fff5, transparent),
+      radial-gradient(3px 3px at 20% 85%, #fff8, transparent);
+    animation: drift 9s linear infinite;
+  }
+  @keyframes drift {
+    from { transform: translateY(0) }
+    to { transform: translateY(40px) }
+  }
+  .ui {
+    position:absolute; left:50%; bottom:7%; transform:translateX(-50%);
+    width:min(520px,84%); z-index:5; text-align:center;
+  }
+  .panel {
+    background:#14301acc; border:2px solid #e2c36a88; border-radius:18px;
+    padding:14px 16px 12px; backdrop-filter:blur(6px);
+    box-shadow:0 8px 24px #0005;
+  }
+  .label {
+    font-weight:900; letter-spacing:3px; font-size:clamp(13px,2.1vw,17px);
+    color:#fff; text-shadow:0 2px 0 #1a3a14; margin-bottom:10px;
+  }
+  .track {
+    position:relative; width:100%; height:34px;
+    background-image:url("assets/progressBarBg.png");
+    background-size:100% 100%; background-repeat:no-repeat;
+  }
+  .fill-wrap {
+    position:absolute; left:3.4%; top:20%; bottom:20%; width:0%;
+    max-width:93.2%; overflow:hidden; border-radius:999px;
+  }
+  .fill-wrap img {
+    display:block; height:100%; width:520px; max-width:none; object-fit:fill;
+  }
+  .pct {
+    margin-top:8px; font-size:12px; font-weight:900; color:#235018;
+    background:#fff6c8ef; display:inline-block; padding:3px 11px;
+    border-radius:999px; border:1px solid #c49a3d;
+  }
+  .controls {
+    display:flex; gap:10px; align-items:center; justify-content:center; flex-wrap:wrap;
+  }
+  .controls button {
+    border:2px solid #a66b2d; border-radius:14px; cursor:pointer;
+    background:linear-gradient(#fff2a7,#f2b94d); padding:8px 14px;
+    font-weight:900; color:#75411c; box-shadow:0 2px 0 #a16a31;
+  }
+  .note { font-size:12px; color:#9bb08a; text-align:center; max-width:900px; padding:0 12px }
+  .note a { color:#c6e89a }
+</style>
+</head>
+<body>
+  <div class="phone" id="screen">
+    <img class="art" src="assets/loading_frames/loading.png?v=5" alt="Happy Farm loading art">
+    <div class="snow"></div>
+    <div class="ui">
+      <div class="panel">
+        <div class="label" id="label">LOADING…</div>
+        <div class="track" aria-label="Loading progress">
+          <div class="fill-wrap" id="fill">
+            <img src="assets/progressBar.png" alt="">
+          </div>
+        </div>
+        <div class="pct" id="pct">0%</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button type="button" id="musicBtn">🔊 Music ON</button>
+    <button type="button" id="replay">↻ Replay</button>
+  </div>
+  <p class="note">
+    Full splash visible · progress left → right · music on
+    · <a href="candy_day_farm.html">Enter farm</a>
+    · <a href="aloot_farm_visual_preview.html">All assets</a>
+  </p>
+
+  <audio id="bgm" src="assets/ingame_music_01.ogg" loop preload="auto"></audio>
+  <audio id="sfx" src="assets/LevelUp.ogg" preload="auto"></audio>
+
+<script>
+const fill = document.getElementById('fill');
+const pctEl = document.getElementById('pct');
+const label = document.getElementById('label');
+const bgm = document.getElementById('bgm');
+const sfx = document.getElementById('sfx');
+const musicBtn = document.getElementById('musicBtn');
+
+bgm.volume = 0.45;
+sfx.volume = 0.5;
+
+let musicOn = true;
+let p = 0;
+let timer = null;
+const msgs = ['LOADING…', 'CONNECTING…', 'LOADING FARM…', 'ALMOST READY…'];
+
+function setMusic(on) {
+  musicOn = on;
+  musicBtn.textContent = on ? '🔊 Music ON' : '🔇 Music OFF';
+  if (on) bgm.play().catch(() => {});
+  else bgm.pause();
+}
+
+function finish() {
+  clearInterval(timer);
+  label.textContent = 'DONE!';
+  pctEl.textContent = '100%';
+  fill.style.width = '93.2%';
+  if (musicOn) sfx.play().catch(() => {});
+  setTimeout(() => { location.href = 'candy_day_farm.html?v=2'; }, 900);
+}
+
+function tick() {
+  const step = p < 60 ? 1.8 : p < 85 ? 0.9 : 0.35;
+  p = Math.min(100, p + step);
+  fill.style.width = (p * 0.932) + '%';
+  pctEl.textContent = Math.floor(p) + '%';
+  if (p > 20) label.textContent = msgs[1];
+  if (p > 45) label.textContent = msgs[2];
+  if (p > 80) label.textContent = msgs[3];
+  if (p >= 100) finish();
+}
+
+function start() {
+  p = 0;
+  fill.style.width = '0%';
+  pctEl.textContent = '0%';
+  label.textContent = msgs[0];
+  clearInterval(timer);
+  timer = setInterval(tick, 45);
+  setMusic(true);
+}
+
+musicBtn.onclick = () => setMusic(!musicOn);
+document.getElementById('replay').onclick = start;
+document.body.addEventListener('click', () => {
+  if (musicOn && bgm.paused) bgm.play().catch(() => {});
+}, { once: true });
+
+start();
+</script>
+</body>
+</html>

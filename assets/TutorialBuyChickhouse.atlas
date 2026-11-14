@@ -1,0 +1,33 @@
+
+TutorialBuyChickhouse.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Png/Hand
+  rotate: false
+  xy: 326, 15
+  size: 73, 68
+  orig: 73, 68
+  offset: 0, 0
+  index: -1
+Png/House
+  rotate: false
+  xy: 212, 2
+  size: 112, 81
+  orig: 113, 81
+  offset: 0, 0
+  index: -1
+Png/Shop
+  rotate: true
+  xy: 212, 85
+  size: 115, 119
+  orig: 115, 120
+  offset: 0, 0
+  index: -1
+Png/Store-panel1
+  rotate: false
+  xy: 2, 8
+  size: 208, 192
+  orig: 210, 192
+  offset: 1, 0
+  index: -1

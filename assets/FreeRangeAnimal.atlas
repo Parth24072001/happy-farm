@@ -1,0 +1,68 @@
+
+FreeRangeAnimal.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+rander/rander
+  rotate: false
+  xy: 2, 7
+  size: 559, 540
+  orig: 559, 540
+  offset: 0, 0
+  index: -1
+rander/rander-_1
+  rotate: true
+  xy: 563, 262
+  size: 285, 106
+  orig: 285, 106
+  offset: 0, 0
+  index: -1
+rander/rander-_2
+  rotate: false
+  xy: 563, 203
+  size: 120, 57
+  orig: 120, 57
+  offset: 0, 0
+  index: -1
+rander/rander-_3
+  rotate: true
+  xy: 610, 75
+  size: 66, 44
+  orig: 66, 44
+  offset: 0, 0
+  index: -1
+rander/rander-_4
+  rotate: true
+  xy: 563, 63
+  size: 138, 45
+  orig: 138, 45
+  offset: 0, 0
+  index: -1
+rander/rander-_5
+  rotate: false
+  xy: 563, 2
+  size: 94, 25
+  orig: 94, 25
+  offset: 0, 0
+  index: -1
+rander/rander-_6
+  rotate: false
+  xy: 563, 29
+  size: 92, 32
+  orig: 92, 32
+  offset: 0, 0
+  index: -1
+rander/rander-_7
+  rotate: true
+  xy: 657, 143
+  size: 58, 33
+  orig: 58, 33
+  offset: 0, 0
+  index: -1
+rander/rander-_8
+  rotate: true
+  xy: 656, 67
+  size: 74, 34
+  orig: 74, 34
+  offset: 0, 0
+  index: -1

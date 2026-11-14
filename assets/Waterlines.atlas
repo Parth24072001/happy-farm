@@ -1,0 +1,47 @@
+
+Waterlines.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tu/Shui1
+  rotate: false
+  xy: 2, 8
+  size: 157, 68
+  orig: 157, 71
+  offset: 0, 2
+  index: -1
+tu/Shui2
+  rotate: false
+  xy: 161, 32
+  size: 107, 44
+  orig: 107, 44
+  offset: 0, 0
+  index: -1
+tu/Shui3
+  rotate: true
+  xy: 326, 28
+  size: 13, 17
+  orig: 13, 17
+  offset: 0, 0
+  index: -1
+tu/Shui4
+  rotate: true
+  xy: 270, 43
+  size: 33, 71
+  orig: 35, 71
+  offset: 1, 0
+  index: -1
+tu/Shui5
+  rotate: true
+  xy: 161, 2
+  size: 28, 42
+  orig: 28, 42
+  offset: 0, 0
+  index: -1
+tu/Shui6
+  rotate: false
+  xy: 270, 4
+  size: 54, 37
+  orig: 56, 37
+  offset: 2, 0
+  index: -1

@@ -1,0 +1,124 @@
+
+Man_UI.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ManPng/ArmL
+  rotate: false
+  xy: 601, 4
+  size: 64, 118
+  orig: 75, 128
+  offset: 6, 2
+  index: -1
+ManPng/ArmL1
+  rotate: false
+  xy: 667, 17
+  size: 71, 105
+  orig: 75, 119
+  offset: 2, 12
+  index: -1
+ManPng/ArmR
+  rotate: false
+  xy: 268, 80
+  size: 90, 169
+  orig: 97, 175
+  offset: 2, 2
+  index: -1
+ManPng/Body
+  rotate: false
+  xy: 518, 124
+  size: 260, 125
+  orig: 264, 129
+  offset: 2, 2
+  index: -1
+ManPng/Body2
+  rotate: false
+  xy: 2, 2
+  size: 264, 247
+  orig: 268, 251
+  offset: 2, 2
+  index: -1
+ManPng/Eye
+  rotate: true
+  xy: 360, 80
+  size: 7, 10
+  orig: 11, 14
+  offset: 2, 2
+  index: -1
+ManPng/Eyeball
+  rotate: false
+  xy: 538, 96
+  size: 26, 26
+  orig: 30, 30
+  offset: 2, 2
+  index: -1
+ManPng/Eyebrow
+  rotate: false
+  xy: 518, 89
+  size: 18, 33
+  orig: 20, 37
+  offset: 0, 3
+  index: -1
+ManPng/Eyelid
+  rotate: false
+  xy: 566, 96
+  size: 26, 26
+  orig: 30, 30
+  offset: 2, 2
+  index: -1
+ManPng/Eyelid2
+  rotate: false
+  xy: 780, 192
+  size: 26, 13
+  orig: 30, 17
+  offset: 2, 2
+  index: -1
+ManPng/HandL
+  rotate: false
+  xy: 740, 25
+  size: 45, 97
+  orig: 49, 101
+  offset: 2, 2
+  index: -1
+ManPng/HandR
+  rotate: true
+  xy: 478, 6
+  size: 81, 121
+  orig: 85, 125
+  offset: 2, 2
+  index: -1
+ManPng/Head
+  rotate: true
+  xy: 360, 89
+  size: 160, 156
+  orig: 164, 160
+  offset: 2, 2
+  index: -1
+ManPng/LegL
+  rotate: true
+  xy: 268, 4
+  size: 74, 94
+  orig: 78, 98
+  offset: 2, 2
+  index: -1
+ManPng/LegR
+  rotate: true
+  xy: 372, 3
+  size: 84, 104
+  orig: 88, 108
+  offset: 2, 2
+  index: -1
+ManPng/Mouth
+  rotate: false
+  xy: 780, 207
+  size: 35, 17
+  orig: 37, 18
+  offset: 0, 1
+  index: -1
+ManPng/Mouth2
+  rotate: false
+  xy: 780, 226
+  size: 37, 23
+  orig: 40, 25
+  offset: 2, 2
+  index: -1

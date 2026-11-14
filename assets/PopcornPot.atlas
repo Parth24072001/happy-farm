@@ -1,0 +1,131 @@
+
+PopcornPot.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+PopcornMachinePng/BaShou
+  rotate: true
+  xy: 156, 183
+  size: 11, 21
+  orig: 11, 21
+  offset: 0, 0
+  index: -1
+PopcornMachinePng/BaoMH
+  rotate: true
+  xy: 66, 4
+  size: 31, 17
+  orig: 31, 17
+  offset: 0, 0
+  index: -1
+PopcornMachinePng/Crown
+  rotate: true
+  xy: 123, 13
+  size: 39, 46
+  orig: 40, 46
+  offset: 1, 0
+  index: -1
+PopcornMachinePng/Dai
+  rotate: false
+  xy: 152, 54
+  size: 48, 55
+  orig: 48, 55
+  offset: 0, 0
+  index: -1
+PopcornMachinePng/Dai2
+  rotate: false
+  xy: 102, 181
+  size: 52, 83
+  orig: 52, 83
+  offset: 0, 0
+  index: -1
+PopcornMachinePng/Deng
+  rotate: true
+  xy: 156, 216
+  size: 48, 45
+  orig: 48, 45
+  offset: 0, 0
+  index: -1
+PopcornMachinePng/DiMian
+  rotate: false
+  xy: 2, 86
+  size: 148, 65
+  orig: 148, 65
+  offset: 0, 0
+  index: -1
+PopcornMachinePng/Gan
+  rotate: true
+  xy: 142, 155
+  size: 24, 5
+  orig: 24, 5
+  offset: 0, 0
+  index: -1
+PopcornMachinePng/Guo
+  rotate: false
+  xy: 2, 37
+  size: 83, 47
+  orig: 83, 47
+  offset: 0, 0
+  index: -1
+PopcornMachinePng/GuoG
+  rotate: true
+  xy: 87, 19
+  size: 65, 34
+  orig: 65, 34
+  offset: 0, 0
+  index: -1
+PopcornMachinePng/Huo
+  rotate: true
+  xy: 54, 2
+  size: 33, 10
+  orig: 34, 10
+  offset: 0, 0
+  index: -1
+PopcornMachinePng/JiXiang
+  rotate: true
+  xy: 2, 153
+  size: 111, 98
+  orig: 111, 98
+  offset: 0, 0
+  index: -1
+PopcornMachinePng/Qi
+  rotate: false
+  xy: 179, 184
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+PopcornMachinePng/Tong
+  rotate: false
+  xy: 152, 111
+  size: 49, 68
+  orig: 49, 68
+  offset: 0, 0
+  index: -1
+PopcornMachinePng/YanC1
+  rotate: false
+  xy: 171, 15
+  size: 14, 37
+  orig: 14, 37
+  offset: 0, 0
+  index: -1
+PopcornMachinePng/YanC2
+  rotate: true
+  xy: 156, 196
+  size: 18, 40
+  orig: 18, 40
+  offset: 0, 0
+  index: -1
+PopcornMachinePng/YanC3
+  rotate: true
+  xy: 2, 3
+  size: 32, 50
+  orig: 32, 50
+  offset: 0, 0
+  index: -1
+PopcornMachinePng/YanCG
+  rotate: false
+  xy: 102, 156
+  size: 38, 23
+  orig: 38, 23
+  offset: 0, 0
+  index: -1

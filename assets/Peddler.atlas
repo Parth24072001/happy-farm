@@ -1,0 +1,180 @@
+
+Peddler.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+PeddlerPng/Bag
+  rotate: false
+  xy: 177, 87
+  size: 52, 52
+  orig: 52, 52
+  offset: 0, 0
+  index: -1
+PeddlerPng/Body
+  rotate: true
+  xy: 2, 69
+  size: 70, 92
+  orig: 70, 92
+  offset: 0, 0
+  index: -1
+PeddlerPng/Body2
+  rotate: true
+  xy: 2, 35
+  size: 32, 54
+  orig: 32, 54
+  offset: 0, 0
+  index: -1
+PeddlerPng/Box
+  rotate: true
+  xy: 96, 77
+  size: 62, 79
+  orig: 63, 79
+  offset: 0, 0
+  index: -1
+PeddlerPng/Ear
+  rotate: false
+  xy: 231, 88
+  size: 15, 51
+  orig: 15, 51
+  offset: 0, 0
+  index: -1
+PeddlerPng/Effect
+  rotate: true
+  xy: 157, 53
+  size: 22, 18
+  orig: 25, 18
+  offset: 2, 0
+  index: -1
+PeddlerPng/Eye
+  rotate: true
+  xy: 272, 18
+  size: 9, 8
+  orig: 9, 8
+  offset: 0, 0
+  index: -1
+PeddlerPng/Eye1
+  rotate: false
+  xy: 23, 2
+  size: 19, 19
+  orig: 19, 19
+  offset: 0, 0
+  index: -1
+PeddlerPng/Eye2
+  rotate: false
+  xy: 94, 13
+  size: 19, 14
+  orig: 19, 14
+  offset: 0, 0
+  index: -1
+PeddlerPng/EyeBall
+  rotate: false
+  xy: 2, 14
+  size: 19, 19
+  orig: 19, 19
+  offset: 0, 0
+  index: -1
+PeddlerPng/Hair
+  rotate: false
+  xy: 83, 20
+  size: 9, 47
+  orig: 9, 47
+  offset: 0, 0
+  index: -1
+PeddlerPng/Head
+  rotate: true
+  xy: 96, 29
+  size: 46, 59
+  orig: 46, 59
+  offset: 0, 0
+  index: -1
+PeddlerPng/Hoof
+  rotate: false
+  xy: 2, 3
+  size: 9, 9
+  orig: 9, 9
+  offset: 0, 0
+  index: -1
+PeddlerPng/LLegB
+  rotate: false
+  xy: 58, 2
+  size: 11, 33
+  orig: 11, 33
+  offset: 0, 0
+  index: -1
+PeddlerPng/LLegF
+  rotate: true
+  xy: 23, 23
+  size: 10, 30
+  orig: 10, 30
+  offset: 0, 0
+  index: -1
+PeddlerPng/Mouth
+  rotate: false
+  xy: 58, 37
+  size: 23, 30
+  orig: 23, 30
+  offset: 0, 0
+  index: -1
+PeddlerPng/Neck
+  rotate: true
+  xy: 177, 37
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+PeddlerPng/Nose
+  rotate: false
+  xy: 248, 105
+  size: 30, 34
+  orig: 30, 34
+  offset: 0, 0
+  index: -1
+PeddlerPng/Shadow
+  rotate: true
+  xy: 248, 89
+  size: 14, 28
+  orig: 15, 29
+  offset: 1, 0
+  index: -1
+PeddlerPng/Tail
+  rotate: false
+  xy: 71, 2
+  size: 10, 33
+  orig: 10, 33
+  offset: 0, 0
+  index: -1
+PeddlerPng/Tail2
+  rotate: true
+  xy: 157, 41
+  size: 10, 14
+  orig: 10, 14
+  offset: 0, 0
+  index: -1
+PeddlerPng/Tongue
+  rotate: true
+  xy: 115, 14
+  size: 13, 25
+  orig: 13, 25
+  offset: 0, 0
+  index: -1
+PeddlerPng/ULegB
+  rotate: true
+  xy: 217, 2
+  size: 25, 53
+  orig: 26, 54
+  offset: 0, 1
+  index: -1
+PeddlerPng/ULegF
+  rotate: true
+  xy: 157, 3
+  size: 32, 58
+  orig: 32, 58
+  offset: 0, 0
+  index: -1
+PeddlerPng/pai
+  rotate: false
+  xy: 243, 29
+  size: 36, 57
+  orig: 36, 57
+  offset: 0, 0
+  index: -1

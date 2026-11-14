@@ -1,0 +1,131 @@
+
+WSJ_ZZombie.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/shen_
+  rotate: true
+  xy: 2, 14
+  size: 35, 49
+  orig: 37, 49
+  offset: 2, 0
+  index: -1
+images/shen_1
+  rotate: false
+  xy: 163, 95
+  size: 30, 9
+  orig: 33, 9
+  offset: 2, 0
+  index: -1
+images/shen_2
+  rotate: true
+  xy: 162, 119
+  size: 7, 42
+  orig: 8, 45
+  offset: 1, 2
+  index: -1
+images/shen_3
+  rotate: true
+  xy: 72, 55
+  size: 16, 24
+  orig: 17, 25
+  offset: 1, 1
+  index: -1
+images/shen_4
+  rotate: false
+  xy: 145, 75
+  size: 16, 29
+  orig: 16, 29
+  offset: 0, 0
+  index: -1
+images/tou_
+  rotate: false
+  xy: 2, 51
+  size: 68, 75
+  orig: 68, 76
+  offset: 0, 0
+  index: -1
+images/tou_1
+  rotate: false
+  xy: 25, 2
+  size: 14, 10
+  orig: 14, 10
+  offset: 0, 0
+  index: -1
+images/tou_2
+  rotate: false
+  xy: 116, 59
+  size: 17, 11
+  orig: 19, 12
+  offset: 2, 1
+  index: -1
+images/tou_3
+  rotate: true
+  xy: 102, 72
+  size: 32, 41
+  orig: 32, 41
+  offset: 0, 0
+  index: -1
+images/tou_4
+  rotate: false
+  xy: 197, 110
+  size: 4, 7
+  orig: 6, 8
+  offset: 1, 1
+  index: -1
+images/tou_5
+  rotate: false
+  xy: 206, 119
+  size: 16, 7
+  orig: 16, 8
+  offset: 0, 0
+  index: -1
+images/tou_6
+  rotate: false
+  xy: 2, 2
+  size: 21, 10
+  orig: 21, 11
+  offset: 0, 0
+  index: -1
+images/tui_
+  rotate: true
+  xy: 53, 19
+  size: 30, 16
+  orig: 33, 19
+  offset: 2, 1
+  index: -1
+images/tui_1
+  rotate: true
+  xy: 102, 106
+  size: 20, 58
+  orig: 20, 59
+  offset: 0, 0
+  index: -1
+images/tui_2
+  rotate: false
+  xy: 72, 73
+  size: 28, 53
+  orig: 30, 54
+  offset: 1, 1
+  index: -1
+images/tui_3
+  rotate: false
+  xy: 163, 80
+  size: 24, 13
+  orig: 26, 14
+  offset: 1, 0
+  index: -1
+images/tui_4
+  rotate: false
+  xy: 98, 56
+  size: 16, 14
+  orig: 17, 15
+  offset: 1, 0
+  index: -1
+images/ying
+  rotate: false
+  xy: 162, 106
+  size: 33, 11
+  orig: 34, 13
+  offset: 0, 1
+  index: -1

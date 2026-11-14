@@ -1,0 +1,215 @@
+
+Swan.png
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+SwanPng/Shadow
+  rotate: false
+  xy: 174, 142
+  size: 70, 28
+  orig: 70, 28
+  offset: 0, 0
+  index: -1
+SwanPng/SwanBody1
+  rotate: false
+  xy: 135, 64
+  size: 37, 33
+  orig: 37, 33
+  offset: 0, 0
+  index: -1
+SwanPng/SwanBody2
+  rotate: false
+  xy: 135, 36
+  size: 32, 26
+  orig: 32, 26
+  offset: 0, 0
+  index: -1
+SwanPng/SwanBodyHu
+  rotate: false
+  xy: 224, 107
+  size: 41, 33
+  orig: 41, 33
+  offset: 0, 0
+  index: -1
+SwanPng/SwanClaw
+  rotate: false
+  xy: 221, 86
+  size: 15, 16
+  orig: 15, 16
+  offset: 0, 0
+  index: -1
+SwanPng/SwanEffect
+  rotate: false
+  xy: 2, 18
+  size: 77, 152
+  orig: 77, 152
+  offset: 0, 0
+  index: -1
+SwanPng/SwanHead
+  rotate: false
+  xy: 246, 153
+  size: 19, 17
+  orig: 19, 17
+  offset: 0, 0
+  index: -1
+SwanPng/SwanHeadHu
+  rotate: false
+  xy: 169, 10
+  size: 25, 19
+  orig: 25, 19
+  offset: 0, 0
+  index: -1
+SwanPng/SwanHungry
+  rotate: false
+  xy: 81, 99
+  size: 91, 71
+  orig: 91, 71
+  offset: 0, 0
+  index: -1
+SwanPng/SwanMouth1
+  rotate: false
+  xy: 221, 77
+  size: 15, 7
+  orig: 15, 7
+  offset: 0, 0
+  index: -1
+SwanPng/SwanMouth2
+  rotate: false
+  xy: 146, 5
+  size: 17, 8
+  orig: 17, 8
+  offset: 0, 0
+  index: -1
+SwanPng/SwanMouth3
+  rotate: false
+  xy: 247, 31
+  size: 12, 8
+  orig: 12, 8
+  offset: 0, 0
+  index: -1
+SwanPng/SwanMouth4
+  rotate: false
+  xy: 250, 98
+  size: 15, 7
+  orig: 15, 7
+  offset: 0, 0
+  index: -1
+SwanPng/SwanNeck1
+  rotate: false
+  xy: 220, 5
+  size: 16, 24
+  orig: 16, 24
+  offset: 0, 0
+  index: -1
+SwanPng/SwanNeck2
+  rotate: false
+  xy: 238, 91
+  size: 10, 14
+  orig: 10, 14
+  offset: 0, 0
+  index: -1
+SwanPng/SwanNeck3
+  rotate: false
+  xy: 238, 77
+  size: 10, 12
+  orig: 10, 12
+  offset: 0, 0
+  index: -1
+SwanPng/SwanNeck4
+  rotate: false
+  xy: 250, 86
+  size: 9, 10
+  orig: 9, 10
+  offset: 0, 0
+  index: -1
+SwanPng/SwanNeck5
+  rotate: false
+  xy: 246, 142
+  size: 9, 9
+  orig: 9, 9
+  offset: 0, 0
+  index: -1
+SwanPng/SwanNeck6
+  rotate: false
+  xy: 135, 2
+  size: 9, 11
+  orig: 9, 11
+  offset: 0, 0
+  index: -1
+SwanPng/SwanNeck7
+  rotate: false
+  xy: 238, 10
+  size: 17, 19
+  orig: 17, 19
+  offset: 0, 0
+  index: -1
+SwanPng/SwanNeckHu
+  rotate: false
+  xy: 247, 41
+  size: 12, 18
+  orig: 12, 18
+  offset: 0, 0
+  index: -1
+SwanPng/SwanTail
+  rotate: false
+  xy: 196, 6
+  size: 22, 23
+  orig: 22, 23
+  offset: 0, 0
+  index: -1
+SwanPng/SwanWater0001
+  rotate: false
+  xy: 2, 3
+  size: 76, 13
+  orig: 76, 13
+  offset: 0, 0
+  index: -1
+SwanPng/SwanWater0002
+  rotate: false
+  xy: 174, 61
+  size: 76, 13
+  orig: 76, 13
+  offset: 0, 0
+  index: -1
+SwanPng/SwanWater0003
+  rotate: false
+  xy: 169, 46
+  size: 76, 13
+  orig: 76, 13
+  offset: 0, 0
+  index: -1
+SwanPng/SwanWater0004
+  rotate: false
+  xy: 169, 31
+  size: 76, 13
+  orig: 76, 13
+  offset: 0, 0
+  index: -1
+SwanPng/SwanWing1
+  rotate: false
+  xy: 174, 76
+  size: 45, 26
+  orig: 45, 26
+  offset: 0, 0
+  index: -1
+SwanPng/SwanWing2
+  rotate: false
+  xy: 81, 8
+  size: 52, 89
+  orig: 52, 89
+  offset: 0, 0
+  index: -1
+SwanPng/SwanWing3
+  rotate: false
+  xy: 174, 104
+  size: 48, 36
+  orig: 48, 36
+  offset: 0, 0
+  index: -1
+SwanPng/SwanWingHu
+  rotate: false
+  xy: 135, 15
+  size: 32, 19
+  orig: 32, 19
+  offset: 0, 0
+  index: -1

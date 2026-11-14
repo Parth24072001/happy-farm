@@ -1,0 +1,207 @@
+{
+"skeleton": { "hash": "71pKJcbB7BPpuCxViiRMl85jCCI", "spine": "2.1.03", "width": 559, "height": 548.63 },
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone", "parent": "root", "x": 1.69, "y": 574.26 }
+],
+"slots": [
+	{ "name": "root2", "bone": "root", "attachment": "rander/rander" },
+	{ "name": "rander/rander-_1", "bone": "bone", "attachment": "rander/rander-_1" },
+	{ "name": "bone", "bone": "bone", "attachment": "rander/rander-_2" },
+	{ "name": "bone2", "bone": "bone", "attachment": "rander/rander-_3" },
+	{ "name": "bone3", "bone": "bone", "attachment": "rander/rander-_4" },
+	{ "name": "bone4", "bone": "bone", "attachment": "rander/rander-_5" },
+	{ "name": "bone5", "bone": "bone", "attachment": "rander/rander-_6" },
+	{ "name": "bone6", "bone": "bone", "attachment": "rander/rander-_7" },
+	{ "name": "bone7", "bone": "bone", "attachment": "rander/rander-_8" }
+],
+"skins": {
+	"default": {
+		"bone": {
+			"rander/rander-_2": { "x": -116.94, "y": -197.1, "width": 120, "height": 57 }
+		},
+		"bone2": {
+			"rander/rander-_3": { "x": -204.98, "y": -262.14, "width": 66, "height": 44 }
+		},
+		"bone3": {
+			"rander/rander-_4": { "x": -137.31, "y": -367.91, "rotation": -14.79, "width": 138, "height": 45 }
+		},
+		"bone4": {
+			"rander/rander-_5": { "x": -268.71, "y": -391.57, "rotation": 26.17, "width": 94, "height": 25 }
+		},
+		"bone5": {
+			"rander/rander-_6": { "x": -210.23, "y": -436.9, "rotation": -16.21, "width": 92, "height": 32 }
+		},
+		"bone6": {
+			"rander/rander-_7": { "x": -9.19, "y": -444.78, "rotation": 53.98, "width": 58, "height": 33 }
+		},
+		"bone7": {
+			"rander/rander-_8": { "x": 180.67, "y": -360.03, "width": 74, "height": 34 }
+		},
+		"rander/rander-_1": {
+			"rander/rander-_1": { "x": -47.57, "y": -131.69, "rotation": -16.33, "width": 285, "height": 106 }
+		},
+		"root2": {
+			"rander/rander": { "x": -41.81, "y": 254.82, "width": 559, "height": 540 }
+		}
+	}
+},
+"animations": {
+	"Empty_1": {
+		"slots": {
+			"bone": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_2" },
+					{ "time": 0.0333, "name": "rander/rander-_2" }
+				]
+			},
+			"bone2": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_3" },
+					{ "time": 0.0333, "name": "rander/rander-_3" }
+				]
+			},
+			"bone3": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_4" },
+					{ "time": 0.0333, "name": "rander/rander-_4" }
+				]
+			},
+			"bone4": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_5" },
+					{ "time": 0.0333, "name": "rander/rander-_5" }
+				]
+			},
+			"bone5": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_6" },
+					{ "time": 0.0333, "name": "rander/rander-_6" }
+				]
+			},
+			"bone6": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_7" },
+					{ "time": 0.0333, "name": "rander/rander-_7" }
+				]
+			},
+			"bone7": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_8" },
+					{ "time": 0.0333, "name": "rander/rander-_8" }
+				]
+			},
+			"rander/rander-_1": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_1" },
+					{ "time": 0.0333, "name": "rander/rander-_1" }
+				]
+			}
+		}
+	},
+	"Empty_2": {
+		"slots": {
+			"bone": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_2" },
+					{ "time": 0.0333, "name": "rander/rander-_2" }
+				]
+			},
+			"bone2": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_3" },
+					{ "time": 0.0333, "name": "rander/rander-_3" }
+				]
+			},
+			"bone3": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_4" },
+					{ "time": 0.0333, "name": "rander/rander-_4" }
+				]
+			},
+			"bone4": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_5" },
+					{ "time": 0.0333, "name": "rander/rander-_5" }
+				]
+			},
+			"bone5": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_6" },
+					{ "time": 0.0333, "name": "rander/rander-_6" }
+				]
+			},
+			"bone6": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_7" },
+					{ "time": 0.0333, "name": "rander/rander-_7" }
+				]
+			},
+			"bone7": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_8" },
+					{ "time": 0.0333, "name": "rander/rander-_8" }
+				]
+			},
+			"rander/rander-_1": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_1" },
+					{ "time": 0.0333, "name": "rander/rander-_1" }
+				]
+			}
+		}
+	},
+	"Empty_3": {
+		"slots": {
+			"bone": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_2" },
+					{ "time": 0.0333, "name": "rander/rander-_2" }
+				]
+			},
+			"bone2": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_3" },
+					{ "time": 0.0333, "name": "rander/rander-_3" }
+				]
+			},
+			"bone3": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_4" },
+					{ "time": 0.0333, "name": "rander/rander-_4" }
+				]
+			},
+			"bone4": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_5" },
+					{ "time": 0.0333, "name": "rander/rander-_5" }
+				]
+			},
+			"bone5": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_6" },
+					{ "time": 0.0333, "name": "rander/rander-_6" }
+				]
+			},
+			"bone6": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_7" },
+					{ "time": 0.0333, "name": "rander/rander-_7" }
+				]
+			},
+			"bone7": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_8" },
+					{ "time": 0.0333, "name": "rander/rander-_8" }
+				]
+			},
+			"rander/rander-_1": {
+				"attachment": [
+					{ "time": 0, "name": "rander/rander-_1" },
+					{ "time": 0.0333, "name": "rander/rander-_1" }
+				]
+			}
+		}
+	}
+}
+}

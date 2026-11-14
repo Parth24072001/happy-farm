@@ -1,0 +1,61 @@
+
+AppleTree.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tu/YinYing
+  rotate: false
+  xy: 2, 2
+  size: 59, 37
+  orig: 59, 37
+  offset: 0, 0
+  index: -1
+tu/apple0
+  rotate: true
+  xy: 178, 168
+  size: 72, 55
+  orig: 72, 55
+  offset: 0, 0
+  index: -1
+tu/apple1
+  rotate: true
+  xy: 139, 25
+  size: 14, 44
+  orig: 14, 44
+  offset: 0, 0
+  index: -1
+tu/apple2
+  rotate: true
+  xy: 2, 41
+  size: 199, 174
+  orig: 199, 174
+  offset: 0, 0
+  index: -1
+tu/apple3
+  rotate: true
+  xy: 63, 9
+  size: 30, 74
+  orig: 30, 74
+  offset: 0, 0
+  index: -1
+tu/apple4
+  rotate: true
+  xy: 2, 242
+  size: 278, 228
+  orig: 278, 228
+  offset: 0, 0
+  index: -1
+tu/apple5
+  rotate: false
+  xy: 178, 86
+  size: 49, 80
+  orig: 49, 81
+  offset: 0, 1
+  index: -1
+tu/apple6
+  rotate: true
+  xy: 178, 41
+  size: 43, 40
+  orig: 43, 40
+  offset: 0, 0
+  index: -1

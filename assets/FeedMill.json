@@ -1,0 +1,1365 @@
+{
+"bones": [
+	{ "name": "root" },
+	{ "name": "DiMian", "parent": "root", "x": -2.15, "y": 59.04 },
+	{ "name": "JiShenQian", "parent": "DiMian", "x": 21.51, "y": 80.44 },
+	{ "name": "TongQian", "parent": "DiMian", "x": 70.05, "y": -6.68 },
+	{ "name": "XiaoTong", "parent": "DiMian", "x": -45.55, "y": 22.9 },
+	{ "name": "XiaoTong2", "parent": "DiMian", "x": -75.76, "y": 0.33 },
+	{ "name": "ChuKou", "parent": "JiShenQian", "x": 24.88, "y": -17.19 },
+	{ "name": "HuangLiang", "parent": "XiaoTong2", "y": 20.84 },
+	{ "name": "JiShenHou", "parent": "JiShenQian", "x": -44.93, "y": 82.36 },
+	{ "name": "LiangShi", "parent": "JiShenQian", "x": -0.78, "y": 57.74 },
+	{ "name": "LvLiang", "parent": "XiaoTong", "x": -1.51, "y": 20.84 },
+	{ "name": "TongHou", "parent": "TongQian", "x": -7.58, "y": 31.07 },
+	{ "name": "bone", "parent": "JiShenQian", "x": 38.52, "y": 24.29 },
+	{ "name": "ChaXiao", "parent": "ChuKou", "x": 10.27, "y": -7.73 },
+	{ "name": "SL", "parent": "ChuKou", "x": 16.25, "y": -27.04 },
+	{ "name": "SiLiao", "parent": "TongHou", "x": 6.44, "y": -6.44 },
+	{ "name": "ZhiZhu", "parent": "JiShenHou", "x": -8.92, "y": 16.43 },
+	{ "name": "JiaoBanQi", "parent": "ZhiZhu", "x": 50.91, "y": -7.55 }
+],
+"slots": [
+	{ "name": "DiMian", "bone": "DiMian", "attachment": "SiLiaoJiPng/dimian" },
+	{ "name": "JiShenHou", "bone": "JiShenHou", "attachment": "SiLiaoJiPng/jishenhou" },
+	{ "name": "LiangShi", "bone": "LiangShi" },
+	{ "name": "JiaoBanQi", "bone": "JiaoBanQi", "attachment": "SiLiaoJiPng/jiaobanqi1" },
+	{ "name": "JiShenQian", "bone": "JiShenQian", "attachment": "SiLiaoJiPng/jishenqian" },
+	{ "name": "ZhiZhu", "bone": "ZhiZhu", "attachment": "SiLiaoJiPng/zhizhu" },
+	{ "name": "TongHou", "bone": "TongHou", "attachment": "SiLiaoJiPng/tonghou" },
+	{ "name": "ShiLiao", "bone": "SiLiao" },
+	{ "name": "TongQian", "bone": "TongQian", "attachment": "SiLiaoJiPng/tongqian" },
+	{ "name": "ChuKou", "bone": "ChuKou", "attachment": "SiLiaoJiPng/chukou" },
+	{ "name": "ChaXiao", "bone": "ChaXiao", "attachment": "SiLiaoJiPng/chaxiao1" },
+	{ "name": "XiaoTong", "bone": "XiaoTong", "attachment": "SiLiaoJiPng/xiaotong" },
+	{ "name": "LvLiang", "bone": "LvLiang" },
+	{ "name": "XiaoTong2", "bone": "XiaoTong2", "attachment": "SiLiaoJiPng/xiaotong" },
+	{ "name": "HuangLiang", "bone": "HuangLiang" },
+	{ "name": "SL", "bone": "SL" },
+	{ "name": "Crown", "bone": "bone" }
+],
+"skins": {
+	"default": {
+		"ChaXiao": {
+			"SiLiaoJiPng/chaxiao1": { "x": -0.44, "y": 6.25, "width": 24, "height": 23 },
+			"SiLiaoJiPng/chaxiao2": { "x": 0.44, "y": 10.72, "width": 26, "height": 32 }
+		},
+		"ChuKou": {
+			"SiLiaoJiPng/chukou": { "x": 7.59, "y": -12.51, "width": 42, "height": 46 }
+		},
+		"Crown": {
+			"SiLiaoJiPng/Crown": { "x": -65.15, "y": -5.66, "scaleX": -0.808, "scaleY": 0.798, "rotation": 9.27, "width": 43, "height": 49 }
+		},
+		"DiMian": {
+			"SiLiaoJiPng/dimian": { "x": 5.99, "y": -20.02, "scaleX": 1.908, "scaleY": 1.908, "width": 118, "height": 48 }
+		},
+		"HuangLiang": {
+			"SiLiaoJiPng/huangliang": { "y": 1.9, "width": 37, "height": 20 }
+		},
+		"JiShenHou": {
+			"SiLiaoJiPng/jishenhou": { "x": 37.19, "y": -13.8, "scaleX": 1.252, "scaleY": 1.252, "width": 112, "height": 69 }
+		},
+		"JiShenQian": {
+			"SiLiaoJiPng/jishenqian": { "x": -3.89, "y": -1.64, "scaleX": 1.24, "scaleY": 1.24, "width": 110, "height": 133 }
+		},
+		"JiaoBanQi": {
+			"SiLiaoJiPng/jiaobanqi1": { "x": 2.65, "y": -16.19, "width": 79, "height": 64 },
+			"SiLiaoJiPng/jiaobanqi2": { "x": 0.45, "y": -18.02, "width": 94, "height": 67 },
+			"SiLiaoJiPng/jiaobanqi3": { "y": -21.45, "width": 66, "height": 70 },
+			"SiLiaoJiPng/jiaobanqi4": { "x": 5.36, "y": -23.24, "width": 49, "height": 70 }
+		},
+		"LiangShi": {
+			"SiLiaoJiPng/liangshi": { "x": -1.5, "y": -1.71, "scaleX": 2.241, "scaleY": 2.241, "width": 52, "height": 23 }
+		},
+		"LvLiang": {
+			"SiLiaoJiPng/lvliang": { "x": 1.14, "y": 1.14, "width": 39, "height": 20 }
+		},
+		"SL": {
+			"SiLiaoJiPng/sl1": { "x": -1.58, "y": 0.24, "width": 18, "height": 15 },
+			"SiLiaoJiPng/sl2": { "x": -1.58, "y": -2.07, "width": 18, "height": 19 },
+			"SiLiaoJiPng/sl3": { "x": -0.73, "y": -3.78, "width": 19, "height": 23 },
+			"SiLiaoJiPng/sl4": { "x": 0.24, "y": -4.39, "width": 21, "height": 24 }
+		},
+		"ShiLiao": {
+			"SiLiaoJiPng/siliao": { "x": -0.44, "y": 4.91, "width": 50, "height": 24 }
+		},
+		"TongHou": {
+			"SiLiaoJiPng/tonghou": { "x": 4.02, "y": -2.23, "width": 60, "height": 47 }
+		},
+		"TongQian": {
+			"SiLiaoJiPng/tongqian": { "x": -3.57, "y": 10.72, "width": 60, "height": 46 }
+		},
+		"XiaoTong": {
+			"SiLiaoJiPng/xiaotong": { "x": -1.14, "y": 11.07, "width": 48, "height": 54 }
+		},
+		"XiaoTong2": {
+			"SiLiaoJiPng/xiaotong": { "x": -0.76, "y": 12.6, "width": 48, "height": 54 }
+		},
+		"ZhiZhu": {
+			"SiLiaoJiPng/zhizhu": { "x": 32.03, "y": 17.59, "width": 75, "height": 51 }
+		}
+	}
+},
+"animations": {
+	"Click": {
+		"bones": {
+			"DiMian": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiShenQian": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"TongQian": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2666, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": 0, "y": -2.41 },
+					{ "time": 0.4333, "x": -0.39, "y": 11.23 },
+					{ "time": 0.5333, "x": 0, "y": -2.41 },
+					{ "time": 0.6, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0.2666, "x": 1, "y": 1 },
+					{ "time": 0.3333, "x": 1, "y": 0.945 },
+					{ "time": 0.4333, "x": 1, "y": 1 },
+					{ "time": 0.5333, "x": 1, "y": 0.945 },
+					{ "time": 0.6, "x": 1, "y": 1 }
+				]
+			},
+			"XiaoTong": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1333, "x": 0, "y": 0 },
+					{ "time": 0.2, "x": -0.64, "y": -3.87 },
+					{ "time": 0.3, "x": -2, "y": 30.14 },
+					{ "time": 0.3666, "x": -0.64, "y": -3.87 },
+					{ "time": 0.4, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0.1333, "x": 1, "y": 1 },
+					{ "time": 0.2, "x": 1, "y": 0.903 },
+					{ "time": 0.3, "x": 1, "y": 1 },
+					{ "time": 0.3666, "x": 1, "y": 0.903 },
+					{ "time": 0.4, "x": 1, "y": 1 }
+				]
+			},
+			"XiaoTong2": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.0666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.0666, "x": 1.29, "y": -3.22 },
+					{ "time": 0.1666, "x": 0, "y": 25.21 },
+					{ "time": 0.2333, "x": 1.29, "y": -3.22 },
+					{ "time": 0.3, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.0666, "x": 1, "y": 0.935 },
+					{ "time": 0.1666, "x": 1, "y": 1 },
+					{ "time": 0.2333, "x": 1, "y": 0.935 },
+					{ "time": 0.3, "x": 1, "y": 1 }
+				]
+			},
+			"ChuKou": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"HuangLiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiShenHou": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"LiangShi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"LvLiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"TongHou": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ChaXiao": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"SL": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"SiLiao": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ZhiZhu": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiaoBanQi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1, "angle": -8.1 },
+					{ "time": 0.2666, "angle": 12.52 },
+					{ "time": 0.4, "angle": -8.1 },
+					{ "time": 0.5, "angle": 5.18 },
+					{ "time": 0.5666, "angle": -3.87 },
+					{ "time": 0.6, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6, "x": 0, "y": 0 }
+				]
+			}
+		}
+	},
+	"Click_Crown": {
+		"bones": {
+			"DiMian": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiShenQian": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"TongQian": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2666, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": 0, "y": -2.41 },
+					{ "time": 0.4333, "x": -0.39, "y": 11.23 },
+					{ "time": 0.5333, "x": 0, "y": -2.41 },
+					{ "time": 0.6, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0.2666, "x": 1, "y": 1 },
+					{ "time": 0.3333, "x": 1, "y": 0.945 },
+					{ "time": 0.4333, "x": 1, "y": 1 },
+					{ "time": 0.5333, "x": 1, "y": 0.945 },
+					{ "time": 0.6, "x": 1, "y": 1 }
+				]
+			},
+			"XiaoTong": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1333, "x": 0, "y": 0 },
+					{ "time": 0.2, "x": -0.64, "y": -3.87 },
+					{ "time": 0.3, "x": -2, "y": 30.14 },
+					{ "time": 0.3666, "x": -0.64, "y": -3.87 },
+					{ "time": 0.4, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0.1333, "x": 1, "y": 1 },
+					{ "time": 0.2, "x": 1, "y": 0.903 },
+					{ "time": 0.3, "x": 1, "y": 1 },
+					{ "time": 0.3666, "x": 1, "y": 0.903 },
+					{ "time": 0.4, "x": 1, "y": 1 }
+				]
+			},
+			"XiaoTong2": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.0666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.0666, "x": 1.29, "y": -3.22 },
+					{ "time": 0.1666, "x": 0, "y": 25.21 },
+					{ "time": 0.2333, "x": 1.29, "y": -3.22 },
+					{ "time": 0.3, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.0666, "x": 1, "y": 0.935 },
+					{ "time": 0.1666, "x": 1, "y": 1 },
+					{ "time": 0.2333, "x": 1, "y": 0.935 },
+					{ "time": 0.3, "x": 1, "y": 1 }
+				]
+			},
+			"ChuKou": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"HuangLiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiShenHou": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"LiangShi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"LvLiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"TongHou": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ChaXiao": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"SL": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"SiLiao": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ZhiZhu": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiaoBanQi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1, "angle": -8.1 },
+					{ "time": 0.2666, "angle": 12.52 },
+					{ "time": 0.4, "angle": -8.1 },
+					{ "time": 0.5, "angle": 5.18 },
+					{ "time": 0.5666, "angle": -3.87 },
+					{ "time": 0.6, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6, "x": 0, "y": 0 }
+				]
+			}
+		},
+		"slots": {
+			"Crown": {
+				"attachment": [
+					{ "time": 0, "name": "SiLiaoJiPng/Crown" }
+				]
+			}
+		}
+	},
+	"Close": {
+		"bones": {
+			"DiMian": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiShenQian": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"TongQian": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"XiaoTong": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"XiaoTong2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ChuKou": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"HuangLiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiShenHou": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"LiangShi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"LvLiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"TongHou": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ChaXiao": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"SL": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"SiLiao": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ZhiZhu": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiaoBanQi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			}
+		}
+	},
+	"Close_Crown": {
+		"bones": {
+			"DiMian": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiShenQian": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.0333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"TongQian": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"XiaoTong": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"XiaoTong2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ChuKou": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"HuangLiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiShenHou": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"LiangShi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"LvLiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"TongHou": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ChaXiao": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"SL": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"SiLiao": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ZhiZhu": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiaoBanQi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			}
+		},
+		"slots": {
+			"Crown": {
+				"attachment": [
+					{ "time": 0, "name": "SiLiaoJiPng/Crown" }
+				]
+			}
+		}
+	},
+	"Working": {
+		"bones": {
+			"HuangLiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"LvLiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"SiLiao": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 1.6333, "angle": 0 },
+					{ "time": 1.7, "angle": 10.13 },
+					{ "time": 1.7666, "angle": 0 },
+					{ "time": 1.8333, "angle": 10.13 },
+					{ "time": 1.9, "angle": 0 },
+					{ "time": 1.9666, "angle": 10.13 },
+					{ "time": 2.0333, "angle": 0 },
+					{ "time": 2.1, "angle": 10.13 },
+					{ "time": 2.1666, "angle": 0 },
+					{ "time": 2.2333, "angle": 10.13 },
+					{ "time": 2.3, "angle": 0 },
+					{ "time": 2.3666, "angle": 10.13 },
+					{ "time": 2.4333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.6333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.7, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.7666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.8333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.9, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.9666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.0333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.1, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.2333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.3, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.3666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.4333, "x": 0, "y": 0 }
+				]
+			},
+			"LiangShi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2, "angle": -5.77 },
+					{ "time": 0.4, "angle": 0 },
+					{ "time": 0.6, "angle": -5.77 },
+					{ "time": 0.8, "angle": 0 },
+					{ "time": 1, "angle": -5.77 },
+					{ "time": 1.2, "angle": 0 },
+					{ "time": 1.4, "angle": -5.77 },
+					{ "time": 1.6, "angle": 0 },
+					{ "time": 1.8, "angle": -5.77 },
+					{ "time": 2, "angle": 0 },
+					{ "time": 2.2, "angle": -5.77 },
+					{ "time": 2.4, "angle": 0 },
+					{ "time": 2.6, "angle": -5.77 },
+					{ "time": 2.8, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2, "x": 0.74, "y": -1.48 },
+					{ "time": 0.4, "x": 0, "y": 0 },
+					{ "time": 0.6, "x": 0.74, "y": -1.48 },
+					{ "time": 0.8, "x": 0, "y": 0 },
+					{ "time": 1, "x": 0.74, "y": -1.48 },
+					{ "time": 1.2, "x": 0, "y": 0 },
+					{ "time": 1.4, "x": 0.74, "y": -1.48 },
+					{ "time": 1.6, "x": 0, "y": 0 },
+					{ "time": 1.8, "x": 0.74, "y": -1.48 },
+					{ "time": 2, "x": 0, "y": 0 },
+					{ "time": 2.2, "x": 0.74, "y": -1.48 },
+					{ "time": 2.4, "x": 0, "y": 0 },
+					{ "time": 2.6, "x": 0.74, "y": -1.48 },
+					{ "time": 2.8, "x": 0, "y": 0 }
+				]
+			},
+			"JiaoBanQi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"DiMian": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiShenQian": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"TongQian": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"XiaoTong": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"XiaoTong2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ChuKou": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiShenHou": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"TongHou": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ChaXiao": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"SL": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ZhiZhu": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2, "angle": 1.85 },
+					{ "time": 0.4, "angle": 0 },
+					{ "time": 0.6, "angle": 1.85 },
+					{ "time": 0.8, "angle": 0 },
+					{ "time": 1, "angle": 1.85 },
+					{ "time": 1.2, "angle": 0 },
+					{ "time": 1.4, "angle": 1.85 },
+					{ "time": 1.6, "angle": 0 },
+					{ "time": 1.8, "angle": 1.85 },
+					{ "time": 2, "angle": 0 },
+					{ "time": 2.2, "angle": 1.85 },
+					{ "time": 2.4, "angle": 0 },
+					{ "time": 2.6, "angle": 1.85 },
+					{ "time": 2.8, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.8, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.2, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.4, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.6, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.2, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.4, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.6, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.8, "x": 0, "y": 0 }
+				]
+			}
+		},
+		"slots": {
+			"ChaXiao": {
+				"attachment": [
+					{ "time": 1.4333, "name": "SiLiaoJiPng/chaxiao2" },
+					{ "time": 2.5333, "name": "SiLiaoJiPng/chaxiao1" }
+				]
+			},
+			"HuangLiang": {
+				"attachment": [
+					{ "time": 0, "name": "SiLiaoJiPng/huangliang" }
+				]
+			},
+			"JiaoBanQi": {
+				"attachment": [
+					{ "time": 0, "name": "SiLiaoJiPng/jiaobanqi2" },
+					{ "time": 0.1333, "name": "SiLiaoJiPng/jiaobanqi3" },
+					{ "time": 0.2666, "name": "SiLiaoJiPng/jiaobanqi4" },
+					{ "time": 0.4, "name": "SiLiaoJiPng/jiaobanqi2" },
+					{ "time": 0.5333, "name": "SiLiaoJiPng/jiaobanqi3" },
+					{ "time": 0.6666, "name": "SiLiaoJiPng/jiaobanqi4" },
+					{ "time": 0.8, "name": "SiLiaoJiPng/jiaobanqi2" },
+					{ "time": 0.9333, "name": "SiLiaoJiPng/jiaobanqi3" },
+					{ "time": 1.0666, "name": "SiLiaoJiPng/jiaobanqi4" },
+					{ "time": 1.2, "name": "SiLiaoJiPng/jiaobanqi2" },
+					{ "time": 1.3333, "name": "SiLiaoJiPng/jiaobanqi3" },
+					{ "time": 1.4666, "name": "SiLiaoJiPng/jiaobanqi4" },
+					{ "time": 1.6, "name": "SiLiaoJiPng/jiaobanqi2" },
+					{ "time": 1.7333, "name": "SiLiaoJiPng/jiaobanqi3" },
+					{ "time": 1.8666, "name": "SiLiaoJiPng/jiaobanqi4" },
+					{ "time": 2, "name": "SiLiaoJiPng/jiaobanqi2" },
+					{ "time": 2.1333, "name": "SiLiaoJiPng/jiaobanqi3" },
+					{ "time": 2.2666, "name": "SiLiaoJiPng/jiaobanqi4" },
+					{ "time": 2.4, "name": "SiLiaoJiPng/jiaobanqi2" },
+					{ "time": 2.5333, "name": "SiLiaoJiPng/jiaobanqi3" },
+					{ "time": 2.6666, "name": "SiLiaoJiPng/jiaobanqi4" },
+					{ "time": 2.8, "name": "SiLiaoJiPng/jiaobanqi2" }
+				]
+			},
+			"LiangShi": {
+				"attachment": [
+					{ "time": 0, "name": "SiLiaoJiPng/liangshi" },
+					{ "time": 0.4, "name": "SiLiaoJiPng/liangshi" },
+					{ "time": 0.8, "name": "SiLiaoJiPng/liangshi" },
+					{ "time": 1.2, "name": "SiLiaoJiPng/liangshi" },
+					{ "time": 1.6, "name": "SiLiaoJiPng/liangshi" },
+					{ "time": 2, "name": "SiLiaoJiPng/liangshi" },
+					{ "time": 2.4, "name": "SiLiaoJiPng/liangshi" },
+					{ "time": 2.8, "name": "SiLiaoJiPng/liangshi" }
+				]
+			},
+			"LvLiang": {
+				"attachment": [
+					{ "time": 0, "name": "SiLiaoJiPng/lvliang" }
+				]
+			},
+			"SL": {
+				"attachment": [
+					{ "time": 1.5, "name": "SiLiaoJiPng/sl1" },
+					{ "time": 1.5666, "name": "SiLiaoJiPng/sl2" },
+					{ "time": 1.6333, "name": "SiLiaoJiPng/sl3" },
+					{ "time": 1.7, "name": "SiLiaoJiPng/sl4" },
+					{ "time": 1.7666, "name": "SiLiaoJiPng/sl3" },
+					{ "time": 1.8333, "name": "SiLiaoJiPng/sl4" },
+					{ "time": 1.9, "name": "SiLiaoJiPng/sl3" },
+					{ "time": 1.9666, "name": "SiLiaoJiPng/sl4" },
+					{ "time": 2.0333, "name": "SiLiaoJiPng/sl3" },
+					{ "time": 2.1, "name": "SiLiaoJiPng/sl4" },
+					{ "time": 2.1666, "name": "SiLiaoJiPng/sl3" },
+					{ "time": 2.2333, "name": "SiLiaoJiPng/sl4" },
+					{ "time": 2.3, "name": "SiLiaoJiPng/sl3" },
+					{ "time": 2.3666, "name": "SiLiaoJiPng/sl2" },
+					{ "time": 2.4333, "name": "SiLiaoJiPng/sl1" },
+					{ "time": 2.5, "name": null }
+				]
+			},
+			"ShiLiao": {
+				"attachment": [
+					{ "time": 0, "name": "SiLiaoJiPng/siliao" }
+				]
+			}
+		}
+	},
+	"Working_Crown": {
+		"bones": {
+			"HuangLiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"LvLiang": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"SiLiao": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 1.6333, "angle": 0 },
+					{ "time": 1.7, "angle": 10.13 },
+					{ "time": 1.7666, "angle": 0 },
+					{ "time": 1.8333, "angle": 10.13 },
+					{ "time": 1.9, "angle": 0 },
+					{ "time": 1.9666, "angle": 10.13 },
+					{ "time": 2.0333, "angle": 0 },
+					{ "time": 2.1, "angle": 10.13 },
+					{ "time": 2.1666, "angle": 0 },
+					{ "time": 2.2333, "angle": 10.13 },
+					{ "time": 2.3, "angle": 0 },
+					{ "time": 2.3666, "angle": 10.13 },
+					{ "time": 2.4333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.6333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.7, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.7666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.8333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.9, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.9666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.0333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.1, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.2333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.3, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.3666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.4333, "x": 0, "y": 0 }
+				]
+			},
+			"LiangShi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2, "angle": -5.77 },
+					{ "time": 0.4, "angle": 0 },
+					{ "time": 0.6, "angle": -5.77 },
+					{ "time": 0.8, "angle": 0 },
+					{ "time": 1, "angle": -5.77 },
+					{ "time": 1.2, "angle": 0 },
+					{ "time": 1.4, "angle": -5.77 },
+					{ "time": 1.6, "angle": 0 },
+					{ "time": 1.8, "angle": -5.77 },
+					{ "time": 2, "angle": 0 },
+					{ "time": 2.2, "angle": -5.77 },
+					{ "time": 2.4, "angle": 0 },
+					{ "time": 2.6, "angle": -5.77 },
+					{ "time": 2.8, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2, "x": 0.74, "y": -1.48 },
+					{ "time": 0.4, "x": 0, "y": 0 },
+					{ "time": 0.6, "x": 0.74, "y": -1.48 },
+					{ "time": 0.8, "x": 0, "y": 0 },
+					{ "time": 1, "x": 0.74, "y": -1.48 },
+					{ "time": 1.2, "x": 0, "y": 0 },
+					{ "time": 1.4, "x": 0.74, "y": -1.48 },
+					{ "time": 1.6, "x": 0, "y": 0 },
+					{ "time": 1.8, "x": 0.74, "y": -1.48 },
+					{ "time": 2, "x": 0, "y": 0 },
+					{ "time": 2.2, "x": 0.74, "y": -1.48 },
+					{ "time": 2.4, "x": 0, "y": 0 },
+					{ "time": 2.6, "x": 0.74, "y": -1.48 },
+					{ "time": 2.8, "x": 0, "y": 0 }
+				]
+			},
+			"JiaoBanQi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"DiMian": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiShenQian": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"TongQian": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"XiaoTong": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"XiaoTong2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ChuKou": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiShenHou": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"TongHou": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ChaXiao": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"SL": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"ZhiZhu": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2, "angle": 1.85 },
+					{ "time": 0.4, "angle": 0 },
+					{ "time": 0.6, "angle": 1.85 },
+					{ "time": 0.8, "angle": 0 },
+					{ "time": 1, "angle": 1.85 },
+					{ "time": 1.2, "angle": 0 },
+					{ "time": 1.4, "angle": 1.85 },
+					{ "time": 1.6, "angle": 0 },
+					{ "time": 1.8, "angle": 1.85 },
+					{ "time": 2, "angle": 0 },
+					{ "time": 2.2, "angle": 1.85 },
+					{ "time": 2.4, "angle": 0 },
+					{ "time": 2.6, "angle": 1.85 },
+					{ "time": 2.8, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.8, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.2, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.4, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.6, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.2, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.4, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.6, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.8, "x": 0, "y": 0 }
+				]
+			}
+		},
+		"slots": {
+			"ChaXiao": {
+				"attachment": [
+					{ "time": 1.4333, "name": "SiLiaoJiPng/chaxiao2" },
+					{ "time": 2.5333, "name": "SiLiaoJiPng/chaxiao1" }
+				]
+			},
+			"Crown": {
+				"attachment": [
+					{ "time": 0, "name": "SiLiaoJiPng/Crown" }
+				]
+			},
+			"HuangLiang": {
+				"attachment": [
+					{ "time": 0, "name": "SiLiaoJiPng/huangliang" }
+				]
+			},
+			"JiaoBanQi": {
+				"attachment": [
+					{ "time": 0, "name": "SiLiaoJiPng/jiaobanqi2" },
+					{ "time": 0.1333, "name": "SiLiaoJiPng/jiaobanqi3" },
+					{ "time": 0.2666, "name": "SiLiaoJiPng/jiaobanqi4" },
+					{ "time": 0.4, "name": "SiLiaoJiPng/jiaobanqi2" },
+					{ "time": 0.5333, "name": "SiLiaoJiPng/jiaobanqi3" },
+					{ "time": 0.6666, "name": "SiLiaoJiPng/jiaobanqi4" },
+					{ "time": 0.8, "name": "SiLiaoJiPng/jiaobanqi2" },
+					{ "time": 0.9333, "name": "SiLiaoJiPng/jiaobanqi3" },
+					{ "time": 1.0666, "name": "SiLiaoJiPng/jiaobanqi4" },
+					{ "time": 1.2, "name": "SiLiaoJiPng/jiaobanqi2" },
+					{ "time": 1.3333, "name": "SiLiaoJiPng/jiaobanqi3" },
+					{ "time": 1.4666, "name": "SiLiaoJiPng/jiaobanqi4" },
+					{ "time": 1.6, "name": "SiLiaoJiPng/jiaobanqi2" },
+					{ "time": 1.7333, "name": "SiLiaoJiPng/jiaobanqi3" },
+					{ "time": 1.8666, "name": "SiLiaoJiPng/jiaobanqi4" },
+					{ "time": 2, "name": "SiLiaoJiPng/jiaobanqi2" },
+					{ "time": 2.1333, "name": "SiLiaoJiPng/jiaobanqi3" },
+					{ "time": 2.2666, "name": "SiLiaoJiPng/jiaobanqi4" },
+					{ "time": 2.4, "name": "SiLiaoJiPng/jiaobanqi2" },
+					{ "time": 2.5333, "name": "SiLiaoJiPng/jiaobanqi3" },
+					{ "time": 2.6666, "name": "SiLiaoJiPng/jiaobanqi4" },
+					{ "time": 2.8, "name": "SiLiaoJiPng/jiaobanqi2" }
+				]
+			},
+			"LiangShi": {
+				"attachment": [
+					{ "time": 0, "name": "SiLiaoJiPng/liangshi" },
+					{ "time": 0.4, "name": "SiLiaoJiPng/liangshi" },
+					{ "time": 0.8, "name": "SiLiaoJiPng/liangshi" },
+					{ "time": 1.2, "name": "SiLiaoJiPng/liangshi" },
+					{ "time": 1.6, "name": "SiLiaoJiPng/liangshi" },
+					{ "time": 2, "name": "SiLiaoJiPng/liangshi" },
+					{ "time": 2.4, "name": "SiLiaoJiPng/liangshi" },
+					{ "time": 2.8, "name": "SiLiaoJiPng/liangshi" }
+				]
+			},
+			"LvLiang": {
+				"attachment": [
+					{ "time": 0, "name": "SiLiaoJiPng/lvliang" }
+				]
+			},
+			"SL": {
+				"attachment": [
+					{ "time": 1.5, "name": "SiLiaoJiPng/sl1" },
+					{ "time": 1.5666, "name": "SiLiaoJiPng/sl2" },
+					{ "time": 1.6333, "name": "SiLiaoJiPng/sl3" },
+					{ "time": 1.7, "name": "SiLiaoJiPng/sl4" },
+					{ "time": 1.7666, "name": "SiLiaoJiPng/sl3" },
+					{ "time": 1.8333, "name": "SiLiaoJiPng/sl4" },
+					{ "time": 1.9, "name": "SiLiaoJiPng/sl3" },
+					{ "time": 1.9666, "name": "SiLiaoJiPng/sl4" },
+					{ "time": 2.0333, "name": "SiLiaoJiPng/sl3" },
+					{ "time": 2.1, "name": "SiLiaoJiPng/sl4" },
+					{ "time": 2.1666, "name": "SiLiaoJiPng/sl3" },
+					{ "time": 2.2333, "name": "SiLiaoJiPng/sl4" },
+					{ "time": 2.3, "name": "SiLiaoJiPng/sl3" },
+					{ "time": 2.3666, "name": "SiLiaoJiPng/sl2" },
+					{ "time": 2.4333, "name": "SiLiaoJiPng/sl1" },
+					{ "time": 2.5, "name": null }
+				]
+			},
+			"ShiLiao": {
+				"attachment": [
+					{ "time": 0, "name": "SiLiaoJiPng/siliao" }
+				]
+			}
+		}
+	}
+}
+}

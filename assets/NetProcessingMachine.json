@@ -1,0 +1,2914 @@
+{
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone", "parent": "root", "y": 655.67 },
+	{ "name": "JIAZI", "parent": "bone", "x": -52.3, "y": -514.09 },
+	{ "name": "JIQI", "parent": "bone", "x": -106.66, "y": -456.15 },
+	{ "name": "ZDI", "parent": "bone", "x": -145.33, "y": -573.76 },
+	{ "name": "bone27", "parent": "bone", "x": -125.69, "y": -504.77 },
+	{ "name": "bone10", "parent": "JIAZI", "x": 50.64, "y": -104.71 },
+	{ "name": "bone18", "parent": "JIAZI", "x": 70.47, "y": 21.11 },
+	{ "name": "bone19", "parent": "JIAZI", "x": 105.84, "y": 36.88 },
+	{ "name": "bone2", "parent": "JIQI", "x": 64.03, "y": -16.71 },
+	{ "name": "bone29", "parent": "JIAZI", "x": 84.65, "y": -40.63 },
+	{ "name": "bone3", "parent": "JIQI", "x": 30.04, "y": -86.23 },
+	{ "name": "bone5", "parent": "JIAZI", "x": 29.05, "y": -53.91 },
+	{ "name": "bone6", "parent": "JIAZI", "x": 30.49, "y": 4.33 },
+	{ "name": "bone7", "parent": "JIAZI", "x": 20.33, "y": -48.92 },
+	{ "name": "bone8", "parent": "JIAZI", "x": 135.62, "y": -51.83 },
+	{ "name": "bone9", "parent": "JIAZI", "x": 66.86, "y": -75.19 },
+	{ "name": "bone12", "parent": "bone19", "x": -1.13, "y": 31.08 },
+	{ "name": "bone13", "parent": "bone7", "x": 30.72, "y": 36.56 },
+	{ "name": "bone14", "parent": "bone7", "x": 43.12, "y": 42.89 },
+	{ "name": "bone15", "parent": "bone7", "x": 55.06, "y": 49.22 },
+	{ "name": "bone16", "parent": "bone7", "x": 66.47, "y": 54.57 },
+	{ "name": "bone17", "parent": "bone7", "x": 77.53, "y": 59.12 },
+	{ "name": "bone20", "parent": "bone6", "x": -0.45, "y": 32.01 },
+	{ "name": "bone21", "parent": "bone18", "x": -0.87, "y": 32.66 },
+	{ "name": "bone22", "parent": "bone7", "x": 14.6, "y": 28.26 },
+	{ "name": "bone23", "parent": "bone2", "x": -3.89, "y": 25.92, "scaleX": 1.51, "scaleY": 1.5 },
+	{ "name": "bone24", "parent": "bone2", "x": 10.49, "y": 37.14, "scaleX": 1.51, "scaleY": 1.5 },
+	{ "name": "bone25", "parent": "bone2", "x": -55.63, "y": 21.67, "scaleX": 0.917, "scaleY": 0.917 },
+	{ "name": "bone26", "parent": "bone2", "x": -11.53, "y": 38.46, "scaleX": 1.51, "scaleY": 1.5 },
+	{ "name": "bone28", "parent": "bone3", "x": -40.88, "y": 40.92 },
+	{ "name": "bone4", "parent": "bone3", "x": -48.94, "y": 38.35 }
+],
+"slots": [
+	{ "name": "Di_", "bone": "ZDI", "attachment": "images/Di_" },
+	{ "name": "bone10", "bone": "bone10", "attachment": "images/ying" },
+	{ "name": "bone102", "bone": "bone8", "attachment": "images/ying" },
+	{ "name": "jiqi_1", "bone": "JIQI", "attachment": "images/jiqi_1" },
+	{ "name": "JIQI", "bone": "JIQI", "attachment": "images/jiqi_2" },
+	{ "name": "bone22", "bone": "JIQI", "attachment": "images/jiqi_3" },
+	{ "name": "ying", "bone": "bone25", "attachment": "images/ying" },
+	{ "name": "jiqi_4", "bone": "bone2", "attachment": "images/jiqi_4" },
+	{ "name": "jiqi_5", "bone": "bone3", "attachment": "images/jiqi_5" },
+	{ "name": "Bashou_2", "bone": "bone28", "attachment": "images/Bashou_2" },
+	{ "name": "Bashou_1", "bone": "bone27", "attachment": "images/Bashou_1" },
+	{ "name": "Bashou", "bone": "bone4", "attachment": "images/Bashou" },
+	{ "name": "JIAZI", "bone": "JIAZI", "attachment": "images/jiqi_12" },
+	{ "name": "bone52", "bone": "JIAZI", "attachment": "images/jiqi_13" },
+	{ "name": "bone53", "bone": "JIAZI", "attachment": "images/jiqi_14" },
+	{ "name": "bone54", "bone": "JIAZI", "attachment": "images/jiqi_15" },
+	{ "name": "jiqi_8", "bone": "bone5", "attachment": "images/jiqi_8" },
+	{ "name": "jiqi_11", "bone": "bone8", "attachment": "images/jiqi_11" },
+	{ "name": "jiqi_9", "bone": "bone9", "attachment": "images/jiqi_9" },
+	{ "name": "wang2", "bone": "bone29", "attachment": "images/wang" },
+	{ "name": "jiqi_7", "bone": "bone7", "attachment": "images/jiqi_7" },
+	{ "name": "jiqi_10", "bone": "bone10", "attachment": "images/jiqi_10" },
+	{ "name": "Xian_52", "bone": "bone13", "attachment": "images/Xian_5" },
+	{ "name": "Xian_523", "bone": "bone22", "attachment": "images/Xian_5" },
+	{ "name": "Xian_522", "bone": "bone14", "attachment": "images/Xian_5" },
+	{ "name": "Xian_5222", "bone": "bone15", "attachment": "images/Xian_5" },
+	{ "name": "Xian_52222", "bone": "bone16", "attachment": "images/Xian_5" },
+	{ "name": "Xian_522222", "bone": "bone17", "attachment": "images/Xian_5" },
+	{ "name": "jiqi_6", "bone": "JIAZI", "attachment": "images/jiqi_6" },
+	{ "name": "Xian_1", "bone": "bone6", "attachment": "images/Xian_1" },
+	{ "name": "Xian_2", "bone": "bone18", "attachment": "images/Xian_2" },
+	{ "name": "Xian_3", "bone": "bone19", "attachment": "images/Xian_3" },
+	{ "name": "Xian_4", "bone": "bone20", "attachment": "images/Xian_4" },
+	{ "name": "Xian_42", "bone": "bone21", "attachment": "images/Xian_4" },
+	{ "name": "Xian_43", "bone": "bone12", "attachment": "images/Xian_4" },
+	{ "name": "Yan0001", "bone": "bone23", "attachment": "images/Yan0004" },
+	{ "name": "Yan00012", "bone": "bone24", "attachment": "images/Yan0005" },
+	{ "name": "Yan0001222", "bone": "bone26", "attachment": "images/Yan0005" },
+	{ "name": "bone2", "bone": "bone2", "attachment": "images/Crown" }
+],
+"skins": {
+	"default": {
+		"Bashou": {
+			"images/Bashou": { "x": 2.18, "y": -1.53, "width": 29, "height": 36 }
+		},
+		"Bashou_1": {
+			"images/Bashou_1": { "x": 2.17, "y": -2, "width": 28, "height": 31 }
+		},
+		"Bashou_2": {
+			"images/Bashou_2": { "x": 0.58, "y": 0.9, "scaleX": 0.92, "scaleY": 1.123, "rotation": 23.86, "width": 20, "height": 9 }
+		},
+		"Di_": {
+			"images/Di_": { "x": 145.13, "y": 1.26, "scaleX": 2, "scaleY": 2, "width": 159, "height": 92 }
+		},
+		"JIAZI": {
+			"images/jiqi_12": { "x": 120.11, "y": 13.12, "width": 32, "height": 51 }
+		},
+		"JIQI": {
+			"images/jiqi_2": { "x": 55.89, "y": -128.45, "rotation": -26.45, "width": 123, "height": 28 }
+		},
+		"Xian_1": {
+			"images/Xian_1": { "y": 16.33, "width": 24, "height": 37 }
+		},
+		"Xian_2": {
+			"images/Xian_2": { "y": 16.02, "width": 25, "height": 37 }
+		},
+		"Xian_3": {
+			"images/Xian_3": { "y": 15.7, "width": 24, "height": 36 }
+		},
+		"Xian_4": {
+			"images/Xian_4": { "y": 9.65, "width": 3, "height": 19 }
+		},
+		"Xian_42": {
+			"images/Xian_4": { "y": 9.03, "width": 3, "height": 19 }
+		},
+		"Xian_43": {
+			"images/Xian_4": { "y": 9.56, "width": 3, "height": 19 }
+		},
+		"Xian_52": {
+			"images/Xian_5": { "width": 4, "height": 21 }
+		},
+		"Xian_522": {
+			"images/Xian_5": { "width": 4, "height": 21 }
+		},
+		"Xian_5222": {
+			"images/Xian_5": { "width": 4, "height": 21 }
+		},
+		"Xian_52222": {
+			"images/Xian_5": { "width": 4, "height": 21 }
+		},
+		"Xian_522222": {
+			"images/Xian_5": { "width": 4, "height": 21 }
+		},
+		"Xian_523": {
+			"images/Xian_5": { "width": 4, "height": 21 }
+		},
+		"Yan0001": {
+			"images/Yan0001": { "y": 10.76, "width": 3, "height": 24 },
+			"images/Yan0002": { "y": 10.76, "width": 3, "height": 24 },
+			"images/Yan0003": { "y": 10.76, "width": 3, "height": 24 },
+			"images/Yan0004": { "y": 10.76, "width": 3, "height": 24 },
+			"images/Yan0005": { "y": 10.76, "width": 3, "height": 24 },
+			"images/Yan0006": { "y": 10.76, "width": 3, "height": 24 },
+			"images/Yan0007": { "y": 10.76, "width": 3, "height": 24 },
+			"images/Yan0008": { "y": 10.76, "width": 3, "height": 24 }
+		},
+		"Yan00012": {
+			"images/Yan0001": { "y": 10.43, "width": 3, "height": 24 },
+			"images/Yan0002": { "y": 10.43, "width": 3, "height": 24 },
+			"images/Yan0003": { "y": 10.43, "width": 3, "height": 24 },
+			"images/Yan0004": { "y": 10.43, "width": 3, "height": 24 },
+			"images/Yan0005": { "y": 10.43, "width": 3, "height": 24 },
+			"images/Yan0006": { "y": 10.43, "width": 3, "height": 24 },
+			"images/Yan0007": { "y": 10.43, "width": 3, "height": 24 },
+			"images/Yan0008": { "y": 10.43, "width": 3, "height": 24 }
+		},
+		"Yan0001222": {
+			"images/Yan0001": { "y": 10.83, "width": 3, "height": 24 },
+			"images/Yan0002": { "y": 10.83, "width": 3, "height": 24 },
+			"images/Yan0003": { "y": 10.83, "width": 3, "height": 24 },
+			"images/Yan0004": { "y": 10.83, "width": 3, "height": 24 },
+			"images/Yan0005": { "y": 10.83, "width": 3, "height": 24 },
+			"images/Yan0006": { "y": 10.83, "width": 3, "height": 24 },
+			"images/Yan0007": { "y": 10.83, "width": 3, "height": 24 },
+			"images/Yan0008": { "y": 10.83, "width": 3, "height": 24 }
+		},
+		"bone10": {
+			"images/ying": { "color": "ffffff68", "x": 4.07, "y": -0.13, "scaleX": -1.632, "scaleY": 1.655, "width": 25, "height": 13 }
+		},
+		"bone102": {
+			"images/ying": { "color": "ffffff68", "x": 4.75, "y": 1.11, "scaleX": -1.632, "scaleY": 1.655, "width": 25, "height": 13 }
+		},
+		"bone2": {
+			"images/Crown": { "x": 33.83, "y": 47.36, "width": 43, "height": 49 }
+		},
+		"bone22": {
+			"images/jiqi_3": { "x": 180.6, "y": -77.42, "rotation": -27, "width": 50, "height": 16 }
+		},
+		"bone52": {
+			"images/jiqi_13": { "x": 126.35, "y": -15.05, "rotation": -27.54, "width": 46, "height": 17 }
+		},
+		"bone53": {
+			"images/jiqi_14": { "x": 0.74, "y": -41.54, "width": 18, "height": 60 }
+		},
+		"bone54": {
+			"images/jiqi_15": { "x": 28.7, "y": -69.78, "rotation": -27.17, "width": 53, "height": 23 }
+		},
+		"jiqi_1": {
+			"images/jiqi_1": { "x": 68.8, "y": -38.44, "width": 188, "height": 150 }
+		},
+		"jiqi_10": {
+			"images/jiqi_10": { "x": 5.04, "y": 21.44, "width": 27, "height": 53 }
+		},
+		"jiqi_11": {
+			"images/jiqi_11": { "x": 5.5, "y": 22.35, "width": 27, "height": 53 }
+		},
+		"jiqi_4": {
+			"images/jiqi_4": { "x": 6.72, "y": 27.97, "rotation": 22.81, "width": 117, "height": 52 }
+		},
+		"jiqi_5": {
+			"images/jiqi_5": { "x": -14.02, "y": 22.89, "width": 65, "height": 91 }
+		},
+		"jiqi_6": {
+			"images/jiqi_6": { "x": 67.84, "y": 17.37, "rotation": 25.27, "width": 163, "height": 29 }
+		},
+		"jiqi_7": {
+			"images/jiqi_7": { "x": 43.03, "y": 28.53, "rotation": 26.16, "width": 118, "height": 18 }
+		},
+		"jiqi_8": {
+			"images/jiqi_8": { "color": "c4c4c4ff", "x": 38.11, "y": 27.64, "rotation": 25.54, "width": 106, "height": 17 }
+		},
+		"jiqi_9": {
+			"images/jiqi_9": { "x": 33.15, "y": 25.11, "rotation": 23.86, "width": 90, "height": 21 }
+		},
+		"wang2": {
+			"images/wang": { "rotation": 27.69, "width": 93, "height": 50 }
+		},
+		"ying": {
+			"images/ying": { "x": 72.96, "y": 0.46, "scaleX": 6, "scaleY": 6, "width": 25, "height": 13 }
+		}
+	}
+},
+"animations": {
+	"Click": {
+		"bones": {
+			"bone6": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone18": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone19": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone20": {
+				"rotate": [
+					{ "time": 0, "angle": -4.5 },
+					{ "time": 0.2333, "angle": 6.33 },
+					{ "time": 0.4666, "angle": -4.5 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": -31.07, "curve": "stepped" },
+					{ "time": 0.4666, "x": 0, "y": -31.07 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 2.558, "curve": "stepped" },
+					{ "time": 0.4666, "x": 1, "y": 2.558 }
+				]
+			},
+			"bone21": {
+				"rotate": [
+					{ "time": 0, "angle": 7.23 },
+					{ "time": 0.2333, "angle": -7.18 },
+					{ "time": 0.4666, "angle": 7.23 }
+				],
+				"translate": [
+					{ "time": 0, "x": 1.81, "y": -27.5, "curve": "stepped" },
+					{ "time": 0.4666, "x": 1.81, "y": -27.5 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 2.416, "curve": "stepped" },
+					{ "time": 0.4666, "x": 1, "y": 2.416 }
+				]
+			},
+			"bone12": {
+				"rotate": [
+					{ "time": 0, "angle": -6.3 },
+					{ "time": 0.2333, "angle": 5.4 },
+					{ "time": 0.4666, "angle": -6.3 }
+				],
+				"translate": [
+					{ "time": 0, "x": -0.9, "y": -28.84, "curve": "stepped" },
+					{ "time": 0.4666, "x": -0.9, "y": -28.84 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 2.348, "curve": "stepped" },
+					{ "time": 0.4666, "x": 1, "y": 2.348 }
+				]
+			},
+			"bone23": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2666, "angle": 3.79 },
+					{ "time": 0.3666, "angle": -1.48 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2666, "x": -2.6, "y": 1.5 },
+					{ "time": 0.3666, "x": -3.62, "y": -4.36 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone24": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2666, "angle": 3.79 },
+					{ "time": 0.3666, "angle": -1.48 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2666, "x": -3.42, "y": 2.36 },
+					{ "time": 0.3666, "x": -3.45, "y": -4.86 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone26": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2666, "angle": 3.79 },
+					{ "time": 0.3666, "angle": -1.48 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2666, "x": -3.47, "y": 1.01 },
+					{ "time": 0.3666, "x": -3.4, "y": -4.09 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"JIAZI": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": 0, "y": -2.96 },
+					{ "time": 0.3666, "x": 0, "y": 2.37 },
+					{ "time": 0.4666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"JIQI": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2666, "x": 0, "y": 3.56 },
+					{ "time": 0.3666, "x": 0, "y": -4.75 },
+					{ "time": 0.4666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.2666, "x": 1, "y": 1.023 },
+					{ "time": 0.3666, "x": 1, "y": 0.975 },
+					{ "time": 0.4666, "x": 1, "y": 1 }
+				]
+			},
+			"bone10": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2666, "angle": -3.79 },
+					{ "time": 0.3666, "angle": 1.48 },
+					{ "time": 0.4666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2666, "x": 0.66, "y": 6.18 },
+					{ "time": 0.3666, "x": 3.3, "y": 1.75 },
+					{ "time": 0.4666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.2666, "x": 1, "y": 1.046 },
+					{ "time": 0.3666, "x": 1, "y": 0.973 },
+					{ "time": 0.4666, "x": 1, "y": 1 }
+				]
+			},
+			"bone3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone5": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": 0, "y": -1.78 },
+					{ "time": 0.4666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone7": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": 0, "y": 5.34 },
+					{ "time": 0.4666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone8": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone9": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone13": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone14": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone15": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone16": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone17": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone22": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone4": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1, "angle": -9.77 },
+					{ "time": 0.2333, "angle": 0 },
+					{ "time": 0.3666, "angle": 7.59 },
+					{ "time": 0.4666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone25": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2666, "angle": 3.14 },
+					{ "time": 0.4666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2666, "x": 8.56, "y": -7.74 },
+					{ "time": 0.3666, "x": 4.35, "y": -0.76 },
+					{ "time": 0.4666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.999, "y": 0.999 },
+					{ "time": 0.2666, "x": 0.857, "y": 0.857 },
+					{ "time": 0.4666, "x": 0.999, "y": 0.999 }
+				]
+			}
+		},
+		"slots": {
+			"Xian_1": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Xian_2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Xian_3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Yan0001": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Yan00012": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Yan0001222": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"bone2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"wang2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"ying": {
+				"color": [
+					{ "time": 0, "color": "ffffffc1" }
+				]
+			}
+		}
+	},
+	"Click_Crown": {
+		"bones": {
+			"bone6": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone18": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone19": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone20": {
+				"rotate": [
+					{ "time": 0, "angle": -4.5 },
+					{ "time": 0.2333, "angle": 6.33 },
+					{ "time": 0.4666, "angle": -4.5 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": -31.07, "curve": "stepped" },
+					{ "time": 0.4666, "x": 0, "y": -31.07 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 2.558, "curve": "stepped" },
+					{ "time": 0.4666, "x": 1, "y": 2.558 }
+				]
+			},
+			"bone21": {
+				"rotate": [
+					{ "time": 0, "angle": 7.23 },
+					{ "time": 0.2333, "angle": -7.18 },
+					{ "time": 0.4666, "angle": 7.23 }
+				],
+				"translate": [
+					{ "time": 0, "x": 1.81, "y": -27.5, "curve": "stepped" },
+					{ "time": 0.4666, "x": 1.81, "y": -27.5 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 2.416, "curve": "stepped" },
+					{ "time": 0.4666, "x": 1, "y": 2.416 }
+				]
+			},
+			"bone12": {
+				"rotate": [
+					{ "time": 0, "angle": -6.3 },
+					{ "time": 0.2333, "angle": 5.4 },
+					{ "time": 0.4666, "angle": -6.3 }
+				],
+				"translate": [
+					{ "time": 0, "x": -0.9, "y": -28.84, "curve": "stepped" },
+					{ "time": 0.4666, "x": -0.9, "y": -28.84 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 2.348, "curve": "stepped" },
+					{ "time": 0.4666, "x": 1, "y": 2.348 }
+				]
+			},
+			"bone23": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2666, "angle": 3.79 },
+					{ "time": 0.3666, "angle": -1.48 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2666, "x": -2.6, "y": 1.5 },
+					{ "time": 0.3666, "x": -3.62, "y": -4.36 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone24": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2666, "angle": 3.79 },
+					{ "time": 0.3666, "angle": -1.48 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2666, "x": -3.42, "y": 2.36 },
+					{ "time": 0.3666, "x": -3.45, "y": -4.86 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone26": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2666, "angle": 3.79 },
+					{ "time": 0.3666, "angle": -1.48 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2666, "x": -3.47, "y": 1.01 },
+					{ "time": 0.3666, "x": -3.4, "y": -4.09 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"JIAZI": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": 0, "y": -2.96 },
+					{ "time": 0.3666, "x": 0, "y": 2.37 },
+					{ "time": 0.4666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"JIQI": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2666, "x": 0, "y": 3.56 },
+					{ "time": 0.3666, "x": 0, "y": -4.75 },
+					{ "time": 0.4666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.2666, "x": 1, "y": 1.023 },
+					{ "time": 0.3666, "x": 1, "y": 0.975 },
+					{ "time": 0.4666, "x": 1, "y": 1 }
+				]
+			},
+			"bone10": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2666, "angle": -3.79 },
+					{ "time": 0.3666, "angle": 1.48 },
+					{ "time": 0.4666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2666, "x": 0.66, "y": 6.18 },
+					{ "time": 0.3666, "x": 3.3, "y": 1.75 },
+					{ "time": 0.4666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.2666, "x": 1, "y": 1.046 },
+					{ "time": 0.3666, "x": 1, "y": 0.973 },
+					{ "time": 0.4666, "x": 1, "y": 1 }
+				]
+			},
+			"bone3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone5": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": 0, "y": -1.78 },
+					{ "time": 0.4666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone7": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": 0, "y": 5.34 },
+					{ "time": 0.4666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone8": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone9": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone13": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone14": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone15": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone16": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone17": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone22": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone4": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1, "angle": -9.77 },
+					{ "time": 0.2333, "angle": 0 },
+					{ "time": 0.3666, "angle": 7.59 },
+					{ "time": 0.4666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone25": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2666, "angle": 3.14 },
+					{ "time": 0.4666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2666, "x": 8.56, "y": -7.74 },
+					{ "time": 0.3666, "x": 4.35, "y": -0.76 },
+					{ "time": 0.4666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.999, "y": 0.999 },
+					{ "time": 0.2666, "x": 0.857, "y": 0.857 },
+					{ "time": 0.4666, "x": 0.999, "y": 0.999 }
+				]
+			}
+		},
+		"slots": {
+			"Xian_1": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Xian_2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Xian_3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Yan0001": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Yan00012": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Yan0001222": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"bone2": {
+				"attachment": [
+					{ "time": 0, "name": "images/Crown" }
+				]
+			},
+			"wang2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"ying": {
+				"color": [
+					{ "time": 0, "color": "ffffffc1" }
+				]
+			}
+		}
+	},
+	"Close": {
+		"bones": {
+			"bone6": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone18": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone19": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone20": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": -31.07 },
+					{ "time": 0.0333, "x": 0, "y": -17.74 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 2.558 }
+				]
+			},
+			"bone21": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 1.81, "y": -27.5 },
+					{ "time": 0.0333, "x": 1.81, "y": -15.47 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 2.416 }
+				]
+			},
+			"bone12": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": -0.9, "y": -28.84 },
+					{ "time": 0.0333, "x": -0.9, "y": -16.38 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 2.348 }
+				]
+			},
+			"bone23": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone24": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone26": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"JIAZI": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"JIQI": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone10": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone5": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone7": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone8": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone9": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone13": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone14": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone15": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone16": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone17": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone22": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone4": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"slots": {
+			"Xian_1": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Xian_2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Xian_3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Yan0001": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Yan00012": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Yan0001222": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"bone2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"jiqi_1": {
+				"attachment": [
+					{ "time": 0.0333, "name": "images/jiqi_1" }
+				]
+			},
+			"wang2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			}
+		}
+	},
+	"Close_Crown": {
+		"bones": {
+			"bone6": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone18": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone19": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone20": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": -31.07 },
+					{ "time": 0.0333, "x": 0, "y": -17.74 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 2.558 }
+				]
+			},
+			"bone21": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 1.81, "y": -27.5 },
+					{ "time": 0.0333, "x": 1.81, "y": -15.47 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 2.416 }
+				]
+			},
+			"bone12": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": -0.9, "y": -28.84 },
+					{ "time": 0.0333, "x": -0.9, "y": -16.38 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 2.348 }
+				]
+			},
+			"bone23": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone24": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone26": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"JIAZI": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"JIQI": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone10": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone5": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone7": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone8": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone9": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone13": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone14": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone15": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone16": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone17": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone22": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone4": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"slots": {
+			"Xian_1": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Xian_2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Xian_3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Yan0001": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Yan00012": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Yan0001222": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"wang2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			}
+		}
+	},
+	"Working": {
+		"bones": {
+			"JIAZI": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": -1.38, "y": 2.77 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 1, "x": -1.38, "y": 2.77 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.3333, "x": 1, "y": 1.027 },
+					{ "time": 0.6666, "x": 1, "y": 1 },
+					{ "time": 1, "x": 1, "y": 1.027 },
+					{ "time": 1.3333, "x": 1, "y": 1 }
+				]
+			},
+			"JIQI": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": -1.84, "y": 2.77 },
+					{ "time": 0.3333, "x": 0, "y": 0 },
+					{ "time": 0.6666, "x": -1.84, "y": 2.77 },
+					{ "time": 1, "x": 0, "y": 0 },
+					{ "time": 1.3333, "x": -1.84, "y": 2.77 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.036, "y": 1.018 },
+					{ "time": 0.3333, "x": 1, "y": 1 },
+					{ "time": 0.6666, "x": 1.036, "y": 1.018 },
+					{ "time": 1, "x": 1, "y": 1 },
+					{ "time": 1.3333, "x": 1.036, "y": 1.018 }
+				]
+			},
+			"ZDI": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone10": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone18": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": 4.94 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.5, "angle": -2.98 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.8333, "angle": 4.94 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.1666, "angle": -2.98 },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone19": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": -4.05 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.5, "angle": 4.94 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.8333, "angle": -4.05 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.1666, "angle": 4.94 },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": 0, "y": 0.92 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 1, "x": 0, "y": 0.92 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.3333, "x": 1, "y": 1.027 },
+					{ "time": 0.6666, "x": 1, "y": 1 },
+					{ "time": 1, "x": 1, "y": 1.027 },
+					{ "time": 1.3333, "x": 1, "y": 1 }
+				]
+			},
+			"bone3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone5": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": -2.19, "y": -0.62 },
+					{ "time": 0.3333, "x": 0.31, "y": 0 },
+					{ "time": 0.6666, "x": -2.19, "y": -0.62 },
+					{ "time": 1, "x": 0.31, "y": 0 },
+					{ "time": 1.3333, "x": -2.19, "y": -0.62 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone6": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": -5.88 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.5, "angle": 7.24 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.8333, "angle": -5.88 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.1666, "angle": 7.24 },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone7": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": -1.56, "y": 2.19 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 1, "x": -1.56, "y": 2.19 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone8": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone9": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone12": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone13": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": -3.9 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.5, "angle": 4.47 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.8333, "angle": -3.9 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.1666, "angle": 4.47 },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 0.31, "y": 0 },
+					{ "time": 0.3333, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": -0.94, "y": 0 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 0.8333, "x": 0.31, "y": 0 },
+					{ "time": 1, "x": 0, "y": 0 },
+					{ "time": 1.1666, "x": -0.94, "y": 0 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone14": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": 4.95 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.5, "angle": -5.85 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.8333, "angle": 4.95 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.1666, "angle": -5.85 },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": -0.94, "y": 0 },
+					{ "time": 0.3333, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": 0.62, "y": 0 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 0.8333, "x": -0.94, "y": 0 },
+					{ "time": 1, "x": 0, "y": 0 },
+					{ "time": 1.1666, "x": 0.62, "y": 0 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone15": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": -3.88 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.5, "angle": 5.39 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.8333, "angle": -3.88 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.1666, "angle": 5.39 },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 0.31, "y": 0 },
+					{ "time": 0.3333, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": -1.25, "y": 0 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 0.8333, "x": 0.31, "y": 0 },
+					{ "time": 1, "x": 0, "y": 0 },
+					{ "time": 1.1666, "x": -1.25, "y": 0 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone16": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": 5.85 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.5, "angle": -5.79 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.8333, "angle": 5.85 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.1666, "angle": -5.79 },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": -0.62, "y": 0 },
+					{ "time": 0.3333, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": 1.25, "y": 0 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 0.8333, "x": -0.62, "y": 0 },
+					{ "time": 1, "x": 0, "y": 0 },
+					{ "time": 1.1666, "x": 1.25, "y": 0 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone17": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": -5.84 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.5, "angle": 7.69 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.8333, "angle": -5.84 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.1666, "angle": 7.69 },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 0.94, "y": 0 },
+					{ "time": 0.3333, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": -1.25, "y": 0 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 0.8333, "x": 0.94, "y": 0 },
+					{ "time": 1, "x": 0, "y": 0 },
+					{ "time": 1.1666, "x": -1.25, "y": 0 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone20": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone21": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone22": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": 6.38 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.5, "angle": -7.96 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.8333, "angle": 6.38 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.1666, "angle": -7.96 },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": -1.57, "y": 0.31 },
+					{ "time": 0.3333, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": 1.25, "y": 0 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 0.8333, "x": -1.57, "y": 0.31 },
+					{ "time": 1, "x": 0, "y": 0 },
+					{ "time": 1.1666, "x": 1.25, "y": 0 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone23": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone24": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone25": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.999, "y": 0.999 }
+				]
+			},
+			"bone26": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone4": {
+				"rotate": [
+					{ "time": 0, "angle": -9.84 },
+					{ "time": 0.3333, "angle": 8.09 },
+					{ "time": 0.6666, "angle": -9.84 },
+					{ "time": 1, "angle": 8.09 },
+					{ "time": 1.3333, "angle": -9.84 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": -0.34, "y": 2.73 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 1, "x": -0.34, "y": 2.73 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone28": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.3333, "angle": -6.75 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 1, "angle": 2.69 },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": 0, "y": 0.64 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 1, "x": 0, "y": -0.64 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				]
+			},
+			"bone29": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": -4.1, "y": 1.99 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 1, "x": -4.1, "y": 1.99 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.3333, "x": 1.131, "y": 1.131 },
+					{ "time": 0.6666, "x": 1, "y": 1 },
+					{ "time": 1, "x": 1.131, "y": 1.131 },
+					{ "time": 1.3333, "x": 1, "y": 1 }
+				]
+			},
+			"bone27": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1333, "angle": -61.57 },
+					{ "time": 0.2666, "angle": -132.3 },
+					{ "time": 0.4, "angle": 166.2 },
+					{ "time": 0.5333, "angle": 94.67 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.8, "angle": -61.57 },
+					{ "time": 0.9333, "angle": -132.3 },
+					{ "time": 1.0666, "angle": 166.2 },
+					{ "time": 1.2, "angle": 94.67 },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": -2.05, "y": 0 },
+					{ "time": 0.1333, "x": 0, "y": 1.7 },
+					{ "time": 0.2666, "x": 1.36, "y": 2.39 },
+					{ "time": 0.4, "x": 3.07, "y": 1.36 },
+					{ "time": 0.5333, "x": -0.68, "y": 0.68 },
+					{ "time": 0.6666, "x": -2.05, "y": 0 },
+					{ "time": 0.8, "x": 0, "y": 1.7 },
+					{ "time": 0.9333, "x": 1.36, "y": 2.39 },
+					{ "time": 1.0666, "x": 3.07, "y": 1.36 },
+					{ "time": 1.2, "x": -0.68, "y": 0.68 },
+					{ "time": 1.3333, "x": -2.05, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.1333, "x": 1, "y": 0.84 },
+					{ "time": 0.2666, "x": 0.99, "y": 0.922 },
+					{ "time": 0.4, "x": 0.961, "y": 0.851 },
+					{ "time": 0.5333, "x": 1.113, "y": 0.806 },
+					{ "time": 0.6666, "x": 1, "y": 1 },
+					{ "time": 0.8, "x": 1, "y": 0.84 },
+					{ "time": 0.9333, "x": 0.99, "y": 0.922 },
+					{ "time": 1.0666, "x": 0.961, "y": 0.851 },
+					{ "time": 1.2, "x": 1.113, "y": 0.806 },
+					{ "time": 1.3333, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"slots": {
+			"Yan0001": {
+				"attachment": [
+					{ "time": 0, "name": "images/Yan0006" },
+					{ "time": 0.0666, "name": "images/Yan0007" },
+					{ "time": 0.1333, "name": "images/Yan0008" },
+					{ "time": 0.2, "name": "images/Yan0001" },
+					{ "time": 0.2666, "name": "images/Yan0002" },
+					{ "time": 0.3333, "name": "images/Yan0003" },
+					{ "time": 0.4, "name": "images/Yan0004" },
+					{ "time": 0.4666, "name": "images/Yan0005" },
+					{ "time": 0.5333, "name": "images/Yan0006" },
+					{ "time": 0.6, "name": "images/Yan0007" },
+					{ "time": 0.6666, "name": "images/Yan0008" },
+					{ "time": 0.7333, "name": "images/Yan0001" },
+					{ "time": 0.8, "name": "images/Yan0002" },
+					{ "time": 0.8666, "name": "images/Yan0003" },
+					{ "time": 0.9333, "name": "images/Yan0004" },
+					{ "time": 1, "name": "images/Yan0005" },
+					{ "time": 1.0666, "name": "images/Yan0006" },
+					{ "time": 1.1333, "name": "images/Yan0007" },
+					{ "time": 1.2, "name": "images/Yan0008" },
+					{ "time": 1.2666, "name": "images/Yan0001" },
+					{ "time": 1.3333, "name": "images/Yan0002" }
+				]
+			},
+			"Yan00012": {
+				"attachment": [
+					{ "time": 0, "name": "images/Yan0004" },
+					{ "time": 0.0666, "name": "images/Yan0005" },
+					{ "time": 0.1333, "name": "images/Yan0006" },
+					{ "time": 0.2, "name": "images/Yan0007" },
+					{ "time": 0.2666, "name": "images/Yan0008" },
+					{ "time": 0.3333, "name": "images/Yan0001" },
+					{ "time": 0.4, "name": "images/Yan0002" },
+					{ "time": 0.4666, "name": "images/Yan0003" },
+					{ "time": 0.5333, "name": "images/Yan0004" },
+					{ "time": 0.6, "name": "images/Yan0005" },
+					{ "time": 0.6666, "name": "images/Yan0006" },
+					{ "time": 0.7333, "name": "images/Yan0007" },
+					{ "time": 0.8, "name": "images/Yan0008" },
+					{ "time": 0.8666, "name": "images/Yan0001" },
+					{ "time": 0.9333, "name": "images/Yan0002" },
+					{ "time": 1, "name": "images/Yan0003" },
+					{ "time": 1.0666, "name": "images/Yan0004" },
+					{ "time": 1.1333, "name": "images/Yan0005" },
+					{ "time": 1.2, "name": "images/Yan0006" },
+					{ "time": 1.2666, "name": "images/Yan0007" },
+					{ "time": 1.3333, "name": "images/Yan0008" }
+				]
+			},
+			"Yan0001222": {
+				"attachment": [
+					{ "time": 0, "name": "images/Yan0001" },
+					{ "time": 0.0666, "name": "images/Yan0002" },
+					{ "time": 0.1333, "name": "images/Yan0003" },
+					{ "time": 0.2, "name": "images/Yan0004" },
+					{ "time": 0.2666, "name": "images/Yan0005" },
+					{ "time": 0.3333, "name": "images/Yan0006" },
+					{ "time": 0.4, "name": "images/Yan0007" },
+					{ "time": 0.4666, "name": "images/Yan0008" },
+					{ "time": 0.5333, "name": "images/Yan0001" },
+					{ "time": 0.6, "name": "images/Yan0002" },
+					{ "time": 0.6666, "name": "images/Yan0003" },
+					{ "time": 0.7333, "name": "images/Yan0004" },
+					{ "time": 0.8, "name": "images/Yan0005" },
+					{ "time": 0.8666, "name": "images/Yan0006" },
+					{ "time": 0.9333, "name": "images/Yan0007" },
+					{ "time": 1, "name": "images/Yan0008" },
+					{ "time": 1.0666, "name": "images/Yan0001" },
+					{ "time": 1.1333, "name": "images/Yan0002" },
+					{ "time": 1.2, "name": "images/Yan0003" },
+					{ "time": 1.2666, "name": "images/Yan0004" },
+					{ "time": 1.3333, "name": "images/Yan0005" }
+				]
+			},
+			"bone2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			}
+		}
+	},
+	"Working_Crown": {
+		"bones": {
+			"JIAZI": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": -1.38, "y": 2.77 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 1, "x": -1.38, "y": 2.77 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.3333, "x": 1, "y": 1.027 },
+					{ "time": 0.6666, "x": 1, "y": 1 },
+					{ "time": 1, "x": 1, "y": 1.027 },
+					{ "time": 1.3333, "x": 1, "y": 1 }
+				]
+			},
+			"JIQI": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": -1.84, "y": 2.77 },
+					{ "time": 0.3333, "x": 0, "y": 0 },
+					{ "time": 0.6666, "x": -1.84, "y": 2.77 },
+					{ "time": 1, "x": 0, "y": 0 },
+					{ "time": 1.3333, "x": -1.84, "y": 2.77 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.036, "y": 1.018 },
+					{ "time": 0.3333, "x": 1, "y": 1 },
+					{ "time": 0.6666, "x": 1.036, "y": 1.018 },
+					{ "time": 1, "x": 1, "y": 1 },
+					{ "time": 1.3333, "x": 1.036, "y": 1.018 }
+				]
+			},
+			"ZDI": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone10": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone18": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": 4.94 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.5, "angle": -2.98 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.8333, "angle": 4.94 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.1666, "angle": -2.98 },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone19": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": -4.05 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.5, "angle": 4.94 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.8333, "angle": -4.05 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.1666, "angle": 4.94 },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": 0, "y": 0.92 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 1, "x": 0, "y": 0.92 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.3333, "x": 1, "y": 1.027 },
+					{ "time": 0.6666, "x": 1, "y": 1 },
+					{ "time": 1, "x": 1, "y": 1.027 },
+					{ "time": 1.3333, "x": 1, "y": 1 }
+				]
+			},
+			"bone3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone5": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": -2.19, "y": -0.62 },
+					{ "time": 0.3333, "x": 0.31, "y": 0 },
+					{ "time": 0.6666, "x": -2.19, "y": -0.62 },
+					{ "time": 1, "x": 0.31, "y": 0 },
+					{ "time": 1.3333, "x": -2.19, "y": -0.62 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone6": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": -5.88 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.5, "angle": 7.24 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.8333, "angle": -5.88 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.1666, "angle": 7.24 },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone7": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": -1.56, "y": 2.19 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 1, "x": -1.56, "y": 2.19 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone8": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone9": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone12": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone13": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": -3.9 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.5, "angle": 4.47 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.8333, "angle": -3.9 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.1666, "angle": 4.47 },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 0.31, "y": 0 },
+					{ "time": 0.3333, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": -0.94, "y": 0 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 0.8333, "x": 0.31, "y": 0 },
+					{ "time": 1, "x": 0, "y": 0 },
+					{ "time": 1.1666, "x": -0.94, "y": 0 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone14": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": 4.95 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.5, "angle": -5.85 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.8333, "angle": 4.95 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.1666, "angle": -5.85 },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": -0.94, "y": 0 },
+					{ "time": 0.3333, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": 0.62, "y": 0 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 0.8333, "x": -0.94, "y": 0 },
+					{ "time": 1, "x": 0, "y": 0 },
+					{ "time": 1.1666, "x": 0.62, "y": 0 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone15": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": -3.88 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.5, "angle": 5.39 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.8333, "angle": -3.88 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.1666, "angle": 5.39 },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 0.31, "y": 0 },
+					{ "time": 0.3333, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": -1.25, "y": 0 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 0.8333, "x": 0.31, "y": 0 },
+					{ "time": 1, "x": 0, "y": 0 },
+					{ "time": 1.1666, "x": -1.25, "y": 0 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone16": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": 5.85 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.5, "angle": -5.79 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.8333, "angle": 5.85 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.1666, "angle": -5.79 },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": -0.62, "y": 0 },
+					{ "time": 0.3333, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": 1.25, "y": 0 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 0.8333, "x": -0.62, "y": 0 },
+					{ "time": 1, "x": 0, "y": 0 },
+					{ "time": 1.1666, "x": 1.25, "y": 0 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone17": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": -5.84 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.5, "angle": 7.69 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.8333, "angle": -5.84 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.1666, "angle": 7.69 },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 0.94, "y": 0 },
+					{ "time": 0.3333, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": -1.25, "y": 0 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 0.8333, "x": 0.94, "y": 0 },
+					{ "time": 1, "x": 0, "y": 0 },
+					{ "time": 1.1666, "x": -1.25, "y": 0 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone20": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone21": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone22": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": 6.38 },
+					{ "time": 0.3333, "angle": 0 },
+					{ "time": 0.5, "angle": -7.96 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.8333, "angle": 6.38 },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.1666, "angle": -7.96 },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": -1.57, "y": 0.31 },
+					{ "time": 0.3333, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": 1.25, "y": 0 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 0.8333, "x": -1.57, "y": 0.31 },
+					{ "time": 1, "x": 0, "y": 0 },
+					{ "time": 1.1666, "x": 1.25, "y": 0 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone23": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone24": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone25": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.999, "y": 0.999 }
+				]
+			},
+			"bone26": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone4": {
+				"rotate": [
+					{ "time": 0, "angle": -9.84 },
+					{ "time": 0.3333, "angle": 8.09 },
+					{ "time": 0.6666, "angle": -9.84 },
+					{ "time": 1, "angle": 8.09 },
+					{ "time": 1.3333, "angle": -9.84 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": -0.34, "y": 2.73 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 1, "x": -0.34, "y": 2.73 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone28": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.3333, "angle": -6.75 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 1, "angle": 2.69 },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": 0, "y": 0.64 },
+					{ "time": 0.6666, "x": 0, "y": 0 },
+					{ "time": 1, "x": 0, "y": -0.64 },
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				]
+			},
+			"bone27": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1333, "angle": -61.57 },
+					{ "time": 0.2666, "angle": -132.3 },
+					{ "time": 0.4, "angle": 166.2 },
+					{ "time": 0.5333, "angle": 94.67 },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.8, "angle": -61.57 },
+					{ "time": 0.9333, "angle": -132.3 },
+					{ "time": 1.0666, "angle": 166.2 },
+					{ "time": 1.2, "angle": 94.67 },
+					{ "time": 1.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": -2.05, "y": 0 },
+					{ "time": 0.1333, "x": 0, "y": 1.7 },
+					{ "time": 0.2666, "x": 1.36, "y": 2.39 },
+					{ "time": 0.4, "x": 3.07, "y": 1.36 },
+					{ "time": 0.5333, "x": -0.68, "y": 0.68 },
+					{ "time": 0.6666, "x": -2.05, "y": 0 },
+					{ "time": 0.8, "x": 0, "y": 1.7 },
+					{ "time": 0.9333, "x": 1.36, "y": 2.39 },
+					{ "time": 1.0666, "x": 3.07, "y": 1.36 },
+					{ "time": 1.2, "x": -0.68, "y": 0.68 },
+					{ "time": 1.3333, "x": -2.05, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.1333, "x": 1, "y": 0.84 },
+					{ "time": 0.2666, "x": 0.99, "y": 0.922 },
+					{ "time": 0.4, "x": 0.961, "y": 0.851 },
+					{ "time": 0.5333, "x": 1.113, "y": 0.806 },
+					{ "time": 0.6666, "x": 1, "y": 1 },
+					{ "time": 0.8, "x": 1, "y": 0.84 },
+					{ "time": 0.9333, "x": 0.99, "y": 0.922 },
+					{ "time": 1.0666, "x": 0.961, "y": 0.851 },
+					{ "time": 1.2, "x": 1.113, "y": 0.806 },
+					{ "time": 1.3333, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"slots": {
+			"Yan0001": {
+				"attachment": [
+					{ "time": 0, "name": "images/Yan0006" },
+					{ "time": 0.0666, "name": "images/Yan0007" },
+					{ "time": 0.1333, "name": "images/Yan0008" },
+					{ "time": 0.2, "name": "images/Yan0001" },
+					{ "time": 0.2666, "name": "images/Yan0002" },
+					{ "time": 0.3333, "name": "images/Yan0003" },
+					{ "time": 0.4, "name": "images/Yan0004" },
+					{ "time": 0.4666, "name": "images/Yan0005" },
+					{ "time": 0.5333, "name": "images/Yan0006" },
+					{ "time": 0.6, "name": "images/Yan0007" },
+					{ "time": 0.6666, "name": "images/Yan0008" },
+					{ "time": 0.7333, "name": "images/Yan0001" },
+					{ "time": 0.8, "name": "images/Yan0002" },
+					{ "time": 0.8666, "name": "images/Yan0003" },
+					{ "time": 0.9333, "name": "images/Yan0004" },
+					{ "time": 1, "name": "images/Yan0005" },
+					{ "time": 1.0666, "name": "images/Yan0006" },
+					{ "time": 1.1333, "name": "images/Yan0007" },
+					{ "time": 1.2, "name": "images/Yan0008" },
+					{ "time": 1.2666, "name": "images/Yan0001" },
+					{ "time": 1.3333, "name": "images/Yan0002" }
+				]
+			},
+			"Yan00012": {
+				"attachment": [
+					{ "time": 0, "name": "images/Yan0004" },
+					{ "time": 0.0666, "name": "images/Yan0005" },
+					{ "time": 0.1333, "name": "images/Yan0006" },
+					{ "time": 0.2, "name": "images/Yan0007" },
+					{ "time": 0.2666, "name": "images/Yan0008" },
+					{ "time": 0.3333, "name": "images/Yan0001" },
+					{ "time": 0.4, "name": "images/Yan0002" },
+					{ "time": 0.4666, "name": "images/Yan0003" },
+					{ "time": 0.5333, "name": "images/Yan0004" },
+					{ "time": 0.6, "name": "images/Yan0005" },
+					{ "time": 0.6666, "name": "images/Yan0006" },
+					{ "time": 0.7333, "name": "images/Yan0007" },
+					{ "time": 0.8, "name": "images/Yan0008" },
+					{ "time": 0.8666, "name": "images/Yan0001" },
+					{ "time": 0.9333, "name": "images/Yan0002" },
+					{ "time": 1, "name": "images/Yan0003" },
+					{ "time": 1.0666, "name": "images/Yan0004" },
+					{ "time": 1.1333, "name": "images/Yan0005" },
+					{ "time": 1.2, "name": "images/Yan0006" },
+					{ "time": 1.2666, "name": "images/Yan0007" },
+					{ "time": 1.3333, "name": "images/Yan0008" }
+				]
+			},
+			"Yan0001222": {
+				"attachment": [
+					{ "time": 0, "name": "images/Yan0001" },
+					{ "time": 0.0666, "name": "images/Yan0002" },
+					{ "time": 0.1333, "name": "images/Yan0003" },
+					{ "time": 0.2, "name": "images/Yan0004" },
+					{ "time": 0.2666, "name": "images/Yan0005" },
+					{ "time": 0.3333, "name": "images/Yan0006" },
+					{ "time": 0.4, "name": "images/Yan0007" },
+					{ "time": 0.4666, "name": "images/Yan0008" },
+					{ "time": 0.5333, "name": "images/Yan0001" },
+					{ "time": 0.6, "name": "images/Yan0002" },
+					{ "time": 0.6666, "name": "images/Yan0003" },
+					{ "time": 0.7333, "name": "images/Yan0004" },
+					{ "time": 0.8, "name": "images/Yan0005" },
+					{ "time": 0.8666, "name": "images/Yan0006" },
+					{ "time": 0.9333, "name": "images/Yan0007" },
+					{ "time": 1, "name": "images/Yan0008" },
+					{ "time": 1.0666, "name": "images/Yan0001" },
+					{ "time": 1.1333, "name": "images/Yan0002" },
+					{ "time": 1.2, "name": "images/Yan0003" },
+					{ "time": 1.2666, "name": "images/Yan0004" },
+					{ "time": 1.3333, "name": "images/Yan0005" }
+				]
+			}
+		}
+	}
+}
+}

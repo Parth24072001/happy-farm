@@ -1,0 +1,138 @@
+
+WSJ_Witch.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/Huo0001
+  rotate: false
+  xy: 2, 2
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+images/Huo0002
+  rotate: false
+  xy: 14, 2
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+images/Huo0003
+  rotate: false
+  xy: 26, 2
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+images/Huo0004
+  rotate: false
+  xy: 38, 2
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+images/Huo0005
+  rotate: false
+  xy: 50, 2
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+images/Huo0006
+  rotate: false
+  xy: 62, 2
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+images/Ren_1
+  rotate: true
+  xy: 58, 59
+  size: 117, 93
+  orig: 119, 94
+  offset: 1, 1
+  index: -1
+images/Ren_2
+  rotate: false
+  xy: 153, 206
+  size: 38, 31
+  orig: 39, 32
+  offset: 0, 1
+  index: -1
+images/Ren_3
+  rotate: true
+  xy: 153, 117
+  size: 87, 62
+  orig: 89, 63
+  offset: 1, 1
+  index: -1
+images/Ren_4
+  rotate: false
+  xy: 58, 14
+  size: 129, 43
+  orig: 129, 43
+  offset: 0, 0
+  index: -1
+images/Ren_5
+  rotate: false
+  xy: 2, 178
+  size: 149, 59
+  orig: 149, 59
+  offset: 0, 0
+  index: -1
+images/Ren_6
+  rotate: true
+  xy: 2, 130
+  size: 46, 49
+  orig: 46, 50
+  offset: 0, 0
+  index: -1
+images/Ren_7
+  rotate: false
+  xy: 74, 2
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+images/Saoshu_1
+  rotate: false
+  xy: 2, 239
+  size: 189, 25
+  orig: 189, 26
+  offset: 0, 1
+  index: -1
+images/Saoshu_2
+  rotate: true
+  xy: 2, 14
+  size: 101, 54
+  orig: 102, 55
+  offset: 0, 1
+  index: -1
+images/Saoshu_3
+  rotate: false
+  xy: 214, 227
+  size: 3, 16
+  orig: 3, 16
+  offset: 0, 0
+  index: -1
+images/Saoshu_4
+  rotate: false
+  xy: 153, 75
+  size: 32, 40
+  orig: 32, 41
+  offset: 0, 0
+  index: -1
+images/Saoshu_5
+  rotate: true
+  xy: 193, 207
+  size: 36, 19
+  orig: 36, 19
+  offset: 0, 0
+  index: -1
+images/yan
+  rotate: false
+  xy: 193, 245
+  size: 23, 19
+  orig: 24, 20
+  offset: 0, 1
+  index: -1

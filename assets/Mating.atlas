@@ -1,0 +1,19 @@
+
+Mating.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tu/KongXin
+  rotate: false
+  xy: 2, 2
+  size: 235, 207
+  orig: 256, 256
+  offset: 14, 21
+  index: -1
+tu/Xin
+  rotate: true
+  xy: 239, 26
+  size: 183, 132
+  orig: 256, 256
+  offset: 41, 59
+  index: -1

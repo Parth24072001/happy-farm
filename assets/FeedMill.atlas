@@ -1,0 +1,166 @@
+
+FeedMill.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SiLiaoJiPng/Crown
+  rotate: true
+  xy: 289, 3
+  size: 41, 48
+  orig: 43, 49
+  offset: 1, 0
+  index: -1
+SiLiaoJiPng/chaxiao1
+  rotate: true
+  xy: 216, 2
+  size: 24, 23
+  orig: 24, 23
+  offset: 0, 0
+  index: -1
+SiLiaoJiPng/chaxiao2
+  rotate: false
+  xy: 511, 13
+  size: 26, 32
+  orig: 26, 32
+  offset: 0, 0
+  index: -1
+SiLiaoJiPng/chukou
+  rotate: true
+  xy: 241, 2
+  size: 42, 46
+  orig: 42, 46
+  offset: 0, 0
+  index: -1
+SiLiaoJiPng/dimian
+  rotate: true
+  xy: 114, 22
+  size: 118, 48
+  orig: 118, 48
+  offset: 0, 0
+  index: -1
+SiLiaoJiPng/huangliang
+  rotate: false
+  xy: 511, 47
+  size: 37, 20
+  orig: 37, 20
+  offset: 0, 0
+  index: -1
+SiLiaoJiPng/jiaobanqi1
+  rotate: true
+  xy: 304, 61
+  size: 79, 64
+  orig: 79, 64
+  offset: 0, 0
+  index: -1
+SiLiaoJiPng/jiaobanqi2
+  rotate: true
+  xy: 235, 46
+  size: 94, 67
+  orig: 94, 67
+  offset: 0, 0
+  index: -1
+SiLiaoJiPng/jiaobanqi3
+  rotate: false
+  xy: 423, 70
+  size: 66, 70
+  orig: 66, 70
+  offset: 0, 0
+  index: -1
+SiLiaoJiPng/jiaobanqi4
+  rotate: true
+  xy: 491, 91
+  size: 49, 70
+  orig: 49, 70
+  offset: 0, 0
+  index: -1
+SiLiaoJiPng/jishenhou
+  rotate: true
+  xy: 164, 28
+  size: 112, 69
+  orig: 112, 69
+  offset: 0, 0
+  index: -1
+SiLiaoJiPng/jishenqian
+  rotate: false
+  xy: 2, 8
+  size: 110, 132
+  orig: 110, 133
+  offset: 0, 0
+  index: -1
+SiLiaoJiPng/liangshi
+  rotate: true
+  xy: 486, 16
+  size: 52, 23
+  orig: 52, 23
+  offset: 0, 0
+  index: -1
+SiLiaoJiPng/lvliang
+  rotate: false
+  xy: 516, 69
+  size: 39, 20
+  orig: 39, 20
+  offset: 0, 0
+  index: -1
+SiLiaoJiPng/siliao
+  rotate: false
+  xy: 164, 2
+  size: 50, 24
+  orig: 50, 24
+  offset: 0, 0
+  index: -1
+SiLiaoJiPng/sl1
+  rotate: true
+  xy: 135, 2
+  size: 18, 15
+  orig: 18, 15
+  offset: 0, 0
+  index: -1
+SiLiaoJiPng/sl2
+  rotate: true
+  xy: 114, 2
+  size: 18, 19
+  orig: 18, 19
+  offset: 0, 0
+  index: -1
+SiLiaoJiPng/sl3
+  rotate: true
+  xy: 491, 70
+  size: 19, 23
+  orig: 19, 23
+  offset: 0, 0
+  index: -1
+SiLiaoJiPng/sl4
+  rotate: true
+  xy: 539, 24
+  size: 21, 24
+  orig: 21, 24
+  offset: 0, 0
+  index: -1
+SiLiaoJiPng/tonghou
+  rotate: true
+  xy: 389, 3
+  size: 60, 47
+  orig: 60, 47
+  offset: 0, 0
+  index: -1
+SiLiaoJiPng/tongqian
+  rotate: true
+  xy: 438, 8
+  size: 60, 46
+  orig: 60, 46
+  offset: 0, 0
+  index: -1
+SiLiaoJiPng/xiaotong
+  rotate: false
+  xy: 339, 5
+  size: 48, 54
+  orig: 48, 54
+  offset: 0, 0
+  index: -1
+SiLiaoJiPng/zhizhu
+  rotate: true
+  xy: 370, 65
+  size: 75, 51
+  orig: 75, 51
+  offset: 0, 0
+  index: -1

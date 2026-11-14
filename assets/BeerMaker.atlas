@@ -1,0 +1,152 @@
+
+BeerMaker.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+NiangJiuJiPng/Bei
+  rotate: true
+  xy: 356, 27
+  size: 35, 36
+  orig: 35, 36
+  offset: 0, 0
+  index: -1
+NiangJiuJiPng/CaiLiao
+  rotate: false
+  xy: 295, 22
+  size: 46, 28
+  orig: 46, 28
+  offset: 0, 0
+  index: -1
+NiangJiuJiPng/Crown
+  rotate: true
+  xy: 394, 17
+  size: 34, 35
+  orig: 34, 39
+  offset: 0, 0
+  index: -1
+NiangJiuJiPng/Dai
+  rotate: false
+  xy: 115, 2
+  size: 52, 60
+  orig: 52, 64
+  offset: 0, 0
+  index: -1
+NiangJiuJiPng/DiMian
+  rotate: false
+  xy: 2, 69
+  size: 134, 70
+  orig: 134, 70
+  offset: 0, 0
+  index: -1
+NiangJiuJiPng/DouH
+  rotate: false
+  xy: 237, 12
+  size: 56, 38
+  orig: 56, 38
+  offset: 0, 0
+  index: -1
+NiangJiuJiPng/DouQian
+  rotate: false
+  xy: 411, 53
+  size: 57, 36
+  orig: 57, 36
+  offset: 0, 0
+  index: -1
+NiangJiuJiPng/Guo1
+  rotate: true
+  xy: 351, 2
+  size: 13, 21
+  orig: 13, 21
+  offset: 0, 0
+  index: -1
+NiangJiuJiPng/Guo2
+  rotate: false
+  xy: 295, 2
+  size: 20, 18
+  orig: 20, 18
+  offset: 0, 0
+  index: -1
+NiangJiuJiPng/JIShen
+  rotate: true
+  xy: 138, 64
+  size: 75, 115
+  orig: 75, 115
+  offset: 0, 0
+  index: -1
+NiangJiuJiPng/JiShenG
+  rotate: false
+  xy: 169, 15
+  size: 66, 47
+  orig: 66, 47
+  offset: 0, 0
+  index: -1
+NiangJiuJiPng/Jiu
+  rotate: true
+  xy: 237, 52
+  size: 10, 11
+  orig: 10, 11
+  offset: 0, 0
+  index: -1
+NiangJiuJiPng/JiuLiu1
+  rotate: false
+  xy: 394, 53
+  size: 10, 9
+  orig: 10, 9
+  offset: 0, 0
+  index: -1
+NiangJiuJiPng/JiuLiu2
+  rotate: false
+  xy: 343, 41
+  size: 10, 9
+  orig: 10, 9
+  offset: 0, 0
+  index: -1
+NiangJiuJiPng/JiuLiu3
+  rotate: false
+  xy: 169, 2
+  size: 10, 11
+  orig: 10, 11
+  offset: 0, 0
+  index: -1
+NiangJiuJiPng/Kou
+  rotate: false
+  xy: 431, 19
+  size: 33, 32
+  orig: 33, 32
+  offset: 0, 0
+  index: -1
+NiangJiuJiPng/MuJia
+  rotate: false
+  xy: 2, 5
+  size: 111, 62
+  orig: 114, 62
+  offset: 0, 0
+  index: -1
+NiangJiuJiPng/MuTong
+  rotate: false
+  xy: 255, 52
+  size: 99, 87
+  orig: 99, 87
+  offset: 0, 0
+  index: -1
+NiangJiuJiPng/PiJiu
+  rotate: false
+  xy: 317, 4
+  size: 32, 16
+  orig: 32, 16
+  offset: 0, 0
+  index: -1
+NiangJiuJiPng/PiJiuT
+  rotate: false
+  xy: 356, 64
+  size: 53, 75
+  orig: 53, 75
+  offset: 0, 0
+  index: -1
+NiangJiuJiPng/Tong
+  rotate: true
+  xy: 411, 91
+  size: 48, 59
+  orig: 48, 59
+  offset: 0, 0
+  index: -1

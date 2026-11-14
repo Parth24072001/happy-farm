@@ -1,0 +1,278 @@
+
+SnowHorse.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+HorsePng/Body1
+  rotate: false
+  xy: 61, 17
+  size: 54, 59
+  orig: 56, 66
+  offset: 2, 4
+  index: -1
+HorsePng/Body2
+  rotate: false
+  xy: 2, 4
+  size: 57, 72
+  orig: 59, 74
+  offset: 2, 0
+  index: -1
+HorsePng/Body3
+  rotate: false
+  xy: 161, 32
+  size: 44, 44
+  orig: 49, 46
+  offset: 3, 2
+  index: -1
+HorsePng/EarL
+  rotate: true
+  xy: 104, 2
+  size: 13, 21
+  orig: 18, 25
+  offset: 2, 2
+  index: -1
+HorsePng/EarR
+  rotate: true
+  xy: 439, 33
+  size: 13, 19
+  orig: 16, 23
+  offset: 2, 2
+  index: -1
+HorsePng/Eye
+  rotate: false
+  xy: 471, 22
+  size: 8, 8
+  orig: 12, 12
+  offset: 2, 2
+  index: -1
+HorsePng/EyeballL
+  rotate: true
+  xy: 257, 2
+  size: 5, 12
+  orig: 9, 16
+  offset: 2, 2
+  index: -1
+HorsePng/EyeballR
+  rotate: false
+  xy: 437, 17
+  size: 15, 14
+  orig: 19, 18
+  offset: 2, 2
+  index: -1
+HorsePng/EyelidL1
+  rotate: true
+  xy: 271, 2
+  size: 5, 12
+  orig: 9, 16
+  offset: 2, 2
+  index: -1
+HorsePng/EyelidL2
+  rotate: false
+  xy: 491, 21
+  size: 5, 9
+  orig: 9, 16
+  offset: 2, 5
+  index: -1
+HorsePng/EyelidR1
+  rotate: false
+  xy: 437, 2
+  size: 15, 13
+  orig: 19, 18
+  offset: 2, 4
+  index: -1
+HorsePng/EyelidR2
+  rotate: false
+  xy: 454, 19
+  size: 15, 11
+  orig: 19, 13
+  offset: 2, 1
+  index: -1
+HorsePng/Hair
+  rotate: false
+  xy: 257, 9
+  size: 29, 30
+  orig: 29, 32
+  offset: 0, 1
+  index: -1
+HorsePng/Hair2
+  rotate: false
+  xy: 357, 8
+  size: 26, 30
+  orig: 26, 30
+  offset: 0, 0
+  index: -1
+HorsePng/Head
+  rotate: true
+  xy: 357, 40
+  size: 36, 39
+  orig: 39, 41
+  offset: 2, 0
+  index: -1
+HorsePng/HoofB
+  rotate: false
+  xy: 481, 32
+  size: 16, 15
+  orig: 19, 19
+  offset: 1, 2
+  index: -1
+HorsePng/HoofF
+  rotate: true
+  xy: 288, 2
+  size: 17, 13
+  orig: 20, 18
+  offset: 1, 3
+  index: -1
+HorsePng/HoofF2
+  rotate: true
+  xy: 143, 5
+  size: 18, 16
+  orig: 21, 19
+  offset: 1, 2
+  index: -1
+HorsePng/LLegB
+  rotate: true
+  xy: 61, 2
+  size: 13, 41
+  orig: 18, 44
+  offset: 2, 2
+  index: -1
+HorsePng/LLegF
+  rotate: false
+  xy: 425, 11
+  size: 10, 28
+  orig: 14, 31
+  offset: 2, 1
+  index: -1
+HorsePng/Lian1
+  rotate: true
+  xy: 439, 48
+  size: 28, 40
+  orig: 28, 43
+  offset: 0, 0
+  index: -1
+HorsePng/MLegB
+  rotate: false
+  xy: 331, 5
+  size: 24, 34
+  orig: 26, 36
+  offset: 0, 2
+  index: -1
+HorsePng/Moutn
+  rotate: true
+  xy: 127, 2
+  size: 21, 14
+  orig: 24, 18
+  offset: 2, 2
+  index: -1
+HorsePng/Neck1
+  rotate: false
+  xy: 117, 25
+  size: 42, 51
+  orig: 44, 53
+  offset: 2, 2
+  index: -1
+HorsePng/Neck2
+  rotate: true
+  xy: 398, 41
+  size: 35, 39
+  orig: 38, 43
+  offset: 2, 2
+  index: -1
+HorsePng/Nose
+  rotate: false
+  xy: 481, 49
+  size: 21, 27
+  orig: 26, 31
+  offset: 3, 2
+  index: -1
+HorsePng/NoseL
+  rotate: false
+  xy: 454, 2
+  size: 10, 15
+  orig: 14, 18
+  offset: 2, 1
+  index: -1
+HorsePng/NoseR
+  rotate: false
+  xy: 460, 32
+  size: 19, 14
+  orig: 22, 20
+  offset: 2, 3
+  index: -1
+HorsePng/Shadow
+  rotate: false
+  xy: 409, 11
+  size: 14, 28
+  orig: 15, 29
+  offset: 0, 0
+  index: -1
+HorsePng/Sleep
+  rotate: false
+  xy: 481, 22
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+HorsePng/Tail1
+  rotate: false
+  xy: 303, 5
+  size: 26, 14
+  orig: 28, 18
+  offset: 0, 2
+  index: -1
+HorsePng/Tail2
+  rotate: false
+  xy: 209, 2
+  size: 26, 36
+  orig: 26, 37
+  offset: 0, 0
+  index: -1
+HorsePng/Tail3
+  rotate: true
+  xy: 310, 41
+  size: 35, 45
+  orig: 36, 45
+  offset: 0, 0
+  index: -1
+HorsePng/ULegBL
+  rotate: true
+  xy: 262, 41
+  size: 35, 46
+  orig: 38, 48
+  offset: 2, 0
+  index: -1
+HorsePng/ULegBR
+  rotate: true
+  xy: 161, 2
+  size: 28, 46
+  orig: 29, 50
+  offset: 0, 2
+  index: -1
+HorsePng/ULegF
+  rotate: true
+  xy: 207, 46
+  size: 30, 53
+  orig: 33, 56
+  offset: 2, 1
+  index: -1
+HorsePng/Zong1
+  rotate: false
+  xy: 237, 2
+  size: 18, 37
+  orig: 18, 49
+  offset: 0, 6
+  index: -1
+HorsePng/Zong2
+  rotate: true
+  xy: 288, 21
+  size: 18, 41
+  orig: 18, 45
+  offset: 0, 4
+  index: -1
+HorsePng/Zong3
+  rotate: false
+  xy: 385, 7
+  size: 22, 31
+  orig: 22, 34
+  offset: 0, 3
+  index: -1

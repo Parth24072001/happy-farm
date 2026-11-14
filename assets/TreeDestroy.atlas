@@ -1,0 +1,299 @@
+
+TreeDestroy.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Shu0ShiTou/FuZi
+  rotate: false
+  xy: 911, 190
+  size: 31, 43
+  orig: 31, 43
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/HeTao1
+  rotate: true
+  xy: 2, 2
+  size: 25, 26
+  orig: 25, 26
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/HeTao2
+  rotate: true
+  xy: 322, 103
+  size: 130, 143
+  orig: 130, 143
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/JuZi
+  rotate: false
+  xy: 48, 15
+  size: 78, 21
+  orig: 78, 21
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/LanMei1
+  rotate: true
+  xy: 2, 29
+  size: 43, 44
+  orig: 43, 44
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/LanMei2
+  rotate: true
+  xy: 207, 17
+  size: 27, 18
+  orig: 27, 18
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/PineappleTree01
+  rotate: true
+  xy: 287, 18
+  size: 41, 29
+  orig: 41, 29
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/PineappleTree02
+  rotate: true
+  xy: 884, 21
+  size: 93, 59
+  orig: 93, 59
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/PingGuo1
+  rotate: false
+  xy: 793, 116
+  size: 116, 117
+  orig: 116, 117
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/PingGuo2
+  rotate: false
+  xy: 318, 6
+  size: 31, 29
+  orig: 31, 29
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/PitayaTree01
+  rotate: false
+  xy: 467, 26
+  size: 83, 76
+  orig: 83, 76
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/PitayaTree02
+  rotate: false
+  xy: 351, 7
+  size: 30, 28
+  orig: 30, 28
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/PuTao1
+  rotate: true
+  xy: 287, 61
+  size: 33, 31
+  orig: 33, 31
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/PuTao2
+  rotate: true
+  xy: 48, 38
+  size: 34, 95
+  orig: 34, 95
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/PuTao3
+  rotate: false
+  xy: 249, 9
+  size: 36, 85
+  orig: 36, 85
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/PuTao4
+  rotate: true
+  xy: 460, 2
+  size: 22, 90
+  orig: 22, 90
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/TeaTree1
+  rotate: false
+  xy: 911, 124
+  size: 31, 19
+  orig: 31, 19
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/TeaTree2
+  rotate: true
+  xy: 415, 43
+  size: 58, 50
+  orig: 58, 50
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/YeiZi
+  rotate: false
+  xy: 467, 104
+  size: 163, 129
+  orig: 163, 129
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/YeiZi1
+  rotate: false
+  xy: 911, 145
+  size: 31, 43
+  orig: 31, 43
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/YinYing
+  rotate: false
+  xy: 168, 46
+  size: 79, 48
+  orig: 79, 48
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/YingTao1
+  rotate: false
+  xy: 415, 2
+  size: 43, 39
+  orig: 43, 39
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/YingTao2
+  rotate: false
+  xy: 168, 96
+  size: 152, 137
+  orig: 152, 137
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/da1
+  rotate: true
+  xy: 632, 8
+  size: 104, 160
+  orig: 104, 160
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/da1_1
+  rotate: false
+  xy: 383, 6
+  size: 25, 29
+  orig: 25, 29
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/da1_2
+  rotate: false
+  xy: 878, 3
+  size: 36, 16
+  orig: 36, 16
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/da1_3
+  rotate: false
+  xy: 822, 4
+  size: 54, 21
+  orig: 54, 21
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/da1_4
+  rotate: true
+  xy: 128, 8
+  size: 28, 15
+  orig: 28, 15
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/da1_5
+  rotate: true
+  xy: 227, 22
+  size: 22, 19
+  orig: 22, 19
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/da2
+  rotate: true
+  xy: 167, 18
+  size: 26, 38
+  orig: 26, 38
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/shu
+  rotate: true
+  xy: 2, 74
+  size: 159, 164
+  orig: 159, 164
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/shu1
+  rotate: false
+  xy: 145, 21
+  size: 20, 26
+  orig: 20, 26
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/shu_1
+  rotate: false
+  xy: 632, 114
+  size: 159, 119
+  orig: 159, 119
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/xiao1
+  rotate: false
+  xy: 552, 2
+  size: 69, 100
+  orig: 69, 100
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/xiao1_1
+  rotate: true
+  xy: 322, 37
+  size: 64, 91
+  orig: 64, 91
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/xiao2
+  rotate: true
+  xy: 794, 3
+  size: 22, 26
+  orig: 22, 26
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/xiaoshu
+  rotate: false
+  xy: 794, 27
+  size: 88, 87
+  orig: 88, 87
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/xiaoshu1
+  rotate: true
+  xy: 916, 5
+  size: 14, 21
+  orig: 14, 21
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/xiaoshu_1
+  rotate: true
+  xy: 30, 15
+  size: 12, 11
+  orig: 12, 11
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/xiaoshu_2
+  rotate: true
+  xy: 145, 49
+  size: 23, 21
+  orig: 23, 21
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/xiaoshu_3
+  rotate: false
+  xy: 145, 9
+  size: 14, 10
+  orig: 14, 10
+  offset: 0, 0
+  index: -1
+Shu0ShiTou/xiaoshu_4
+  rotate: false
+  xy: 287, 4
+  size: 18, 12
+  orig: 18, 12
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,229 @@
+
+Chick.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ChickPng/Body
+  rotate: true
+  xy: 50, 12
+  size: 32, 36
+  orig: 32, 36
+  offset: 0, 0
+  index: -1
+ChickPng/CEye
+  rotate: false
+  xy: 153, 5
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+ChickPng/ChickShadow
+  rotate: true
+  xy: 187, 16
+  size: 10, 4
+  orig: 10, 4
+  offset: 0, 0
+  index: -1
+ChickPng/Claw
+  rotate: true
+  xy: 257, 2
+  size: 6, 16
+  orig: 6, 16
+  offset: 0, 0
+  index: -1
+ChickPng/Crest
+  rotate: true
+  xy: 153, 15
+  size: 4, 7
+  orig: 4, 7
+  offset: 0, 0
+  index: -1
+ChickPng/Crest2
+  rotate: true
+  xy: 275, 2
+  size: 6, 10
+  orig: 6, 10
+  offset: 0, 0
+  index: -1
+ChickPng/FEye
+  rotate: false
+  xy: 163, 5
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+ChickPng/FNeck
+  rotate: true
+  xy: 123, 2
+  size: 17, 28
+  orig: 17, 28
+  offset: 0, 0
+  index: -1
+ChickPng/Fbody
+  rotate: true
+  xy: 2, 17
+  size: 27, 46
+  orig: 27, 46
+  offset: 0, 0
+  index: -1
+ChickPng/GEye
+  rotate: true
+  xy: 75, 2
+  size: 8, 9
+  orig: 8, 9
+  offset: 0, 0
+  index: -1
+ChickPng/HEye
+  rotate: false
+  xy: 292, 15
+  size: 10, 9
+  orig: 10, 9
+  offset: 0, 0
+  index: -1
+ChickPng/HNeck
+  rotate: true
+  xy: 2, 4
+  size: 11, 33
+  orig: 11, 33
+  offset: 0, 0
+  index: -1
+ChickPng/HWing
+  rotate: true
+  xy: 257, 10
+  size: 14, 19
+  orig: 14, 19
+  offset: 0, 0
+  index: -1
+ChickPng/HarvestEffect0001
+  rotate: false
+  xy: 224, 26
+  size: 25, 18
+  orig: 25, 18
+  offset: 0, 0
+  index: -1
+ChickPng/HarvestEffect0002
+  rotate: false
+  xy: 251, 26
+  size: 25, 18
+  orig: 25, 18
+  offset: 0, 0
+  index: -1
+ChickPng/HarvestEffect0003
+  rotate: false
+  xy: 278, 26
+  size: 25, 18
+  orig: 25, 18
+  offset: 0, 0
+  index: -1
+ChickPng/HarvestEffect0004
+  rotate: true
+  xy: 193, 2
+  size: 25, 18
+  orig: 25, 18
+  offset: 0, 0
+  index: -1
+ChickPng/Hbody
+  rotate: true
+  xy: 131, 21
+  size: 23, 29
+  orig: 23, 29
+  offset: 0, 0
+  index: -1
+ChickPng/Head
+  rotate: false
+  xy: 213, 6
+  size: 19, 18
+  orig: 19, 18
+  offset: 0, 0
+  index: -1
+ChickPng/LCrest
+  rotate: true
+  xy: 234, 2
+  size: 5, 14
+  orig: 5, 14
+  offset: 0, 0
+  index: -1
+ChickPng/LLeg
+  rotate: true
+  xy: 292, 10
+  size: 3, 9
+  orig: 3, 9
+  offset: 0, 0
+  index: -1
+ChickPng/Mouth
+  rotate: false
+  xy: 62, 2
+  size: 11, 8
+  orig: 11, 8
+  offset: 0, 0
+  index: -1
+ChickPng/Mouth2
+  rotate: true
+  xy: 37, 2
+  size: 13, 8
+  orig: 13, 8
+  offset: 0, 0
+  index: -1
+ChickPng/Neck
+  rotate: true
+  xy: 193, 29
+  size: 15, 29
+  orig: 15, 29
+  offset: 0, 0
+  index: -1
+ChickPng/SD_1
+  rotate: false
+  xy: 47, 2
+  size: 13, 8
+  orig: 13, 8
+  offset: 0, 0
+  index: -1
+ChickPng/SD_2
+  rotate: false
+  xy: 162, 15
+  size: 23, 11
+  orig: 23, 11
+  offset: 0, 0
+  index: -1
+ChickPng/Tail
+  rotate: false
+  xy: 304, 15
+  size: 8, 9
+  orig: 8, 9
+  offset: 0, 0
+  index: -1
+ChickPng/ULeg
+  rotate: false
+  xy: 278, 10
+  size: 12, 14
+  orig: 12, 14
+  offset: 0, 0
+  index: -1
+ChickPng/Wing
+  rotate: true
+  xy: 234, 9
+  size: 15, 21
+  orig: 15, 21
+  offset: 0, 0
+  index: -1
+ChickPng/Wing2
+  rotate: true
+  xy: 88, 23
+  size: 21, 41
+  orig: 21, 41
+  offset: 0, 0
+  index: -1
+ChickPng/WingL2
+  rotate: true
+  xy: 88, 2
+  size: 19, 33
+  orig: 19, 33
+  offset: 0, 0
+  index: -1
+ChickPng/WingR2
+  rotate: true
+  xy: 162, 28
+  size: 16, 29
+  orig: 16, 29
+  offset: 0, 0
+  index: -1

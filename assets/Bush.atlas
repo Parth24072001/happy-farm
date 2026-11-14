@@ -1,0 +1,327 @@
+
+Bush.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+manpng/Eyebrows1
+  rotate: true
+  xy: 30, 62
+  size: 11, 10
+  orig: 13, 11
+  offset: 1, 0
+  index: -1
+manpng/Eyebrows2
+  rotate: false
+  xy: 57, 19
+  size: 8, 8
+  orig: 9, 9
+  offset: 0, 0
+  index: -1
+manpng/Ku1
+  rotate: false
+  xy: 33, 14
+  size: 10, 18
+  orig: 11, 18
+  offset: 0, 0
+  index: -1
+manpng/Ku2
+  rotate: true
+  xy: 43, 190
+  size: 14, 33
+  orig: 16, 35
+  offset: 1, 2
+  index: -1
+manpng/Ku3
+  rotate: false
+  xy: 57, 29
+  size: 8, 10
+  orig: 8, 10
+  offset: 0, 0
+  index: -1
+manpng/Shadow
+  rotate: true
+  xy: 65, 266
+  size: 23, 11
+  orig: 25, 16
+  offset: 1, 3
+  index: -1
+manpng/YF
+  rotate: false
+  xy: 58, 356
+  size: 16, 19
+  orig: 28, 30
+  offset: 5, 5
+  index: -1
+manpng/arm_s1
+  rotate: false
+  xy: 2, 109
+  size: 29, 40
+  orig: 30, 42
+  offset: 0, 1
+  index: -1
+manpng/arm_s2
+  rotate: true
+  xy: 40, 206
+  size: 32, 36
+  orig: 32, 37
+  offset: 0, 0
+  index: -1
+manpng/arm_x1
+  rotate: true
+  xy: 2, 3
+  size: 22, 29
+  orig: 24, 31
+  offset: 1, 1
+  index: -1
+manpng/arm_x1_1
+  rotate: true
+  xy: 35, 291
+  size: 24, 41
+  orig: 24, 43
+  offset: 0, 1
+  index: -1
+manpng/arm_x2
+  rotate: false
+  xy: 33, 115
+  size: 21, 34
+  orig: 23, 36
+  offset: 1, 1
+  index: -1
+manpng/arm_x2_1
+  rotate: false
+  xy: 43, 151
+  size: 26, 37
+  orig: 27, 37
+  offset: 1, 0
+  index: -1
+manpng/arm_x2_2
+  rotate: false
+  xy: 35, 317
+  size: 41, 37
+  orig: 42, 38
+  offset: 1, 0
+  index: -1
+manpng/body1
+  rotate: true
+  xy: 2, 437
+  size: 81, 73
+  orig: 82, 75
+  offset: 0, 1
+  index: -1
+manpng/body2
+  rotate: true
+  xy: 2, 356
+  size: 79, 38
+  orig: 81, 40
+  offset: 1, 1
+  index: -1
+manpng/body3
+  rotate: false
+  xy: 2, 69
+  size: 26, 38
+  orig: 31, 42
+  offset: 2, 1
+  index: -1
+manpng/collar
+  rotate: false
+  xy: 2, 296
+  size: 31, 58
+  orig: 31, 62
+  offset: 0, 4
+  index: -1
+manpng/collar2
+  rotate: false
+  xy: 28, 240
+  size: 35, 49
+  orig: 45, 62
+  offset: 0, 10
+  index: -1
+manpng/ear1
+  rotate: false
+  xy: 45, 19
+  size: 10, 13
+  orig: 12, 15
+  offset: 1, 1
+  index: -1
+manpng/ear2
+  rotate: false
+  xy: 67, 24
+  size: 8, 10
+  orig: 10, 13
+  offset: 1, 1
+  index: -1
+manpng/eye1
+  rotate: true
+  xy: 42, 356
+  size: 7, 8
+  orig: 9, 10
+  offset: 1, 1
+  index: -1
+manpng/eye2
+  rotate: false
+  xy: 70, 116
+  size: 6, 7
+  orig: 8, 9
+  offset: 1, 1
+  index: -1
+manpng/eye_1
+  rotate: true
+  xy: 52, 356
+  size: 7, 4
+  orig: 9, 5
+  offset: 1, 0
+  index: -1
+manpng/eye_2
+  rotate: true
+  xy: 73, 429
+  size: 6, 3
+  orig: 8, 5
+  offset: 1, 1
+  index: -1
+manpng/eyes1
+  rotate: false
+  xy: 42, 70
+  size: 2, 3
+  orig: 4, 5
+  offset: 1, 1
+  index: -1
+manpng/eyes2
+  rotate: false
+  xy: 42, 65
+  size: 2, 3
+  orig: 4, 5
+  offset: 1, 1
+  index: -1
+manpng/hand1
+  rotate: false
+  xy: 2, 27
+  size: 24, 40
+  orig: 26, 42
+  offset: 1, 1
+  index: -1
+manpng/hand1_1
+  rotate: false
+  xy: 2, 195
+  size: 36, 42
+  orig: 38, 43
+  offset: 1, 0
+  index: -1
+manpng/hand2
+  rotate: false
+  xy: 30, 75
+  size: 14, 32
+  orig: 16, 33
+  offset: 1, 1
+  index: -1
+manpng/hat
+  rotate: true
+  xy: 2, 239
+  size: 55, 24
+  orig: 55, 26
+  offset: 0, 1
+  index: -1
+manpng/head
+  rotate: false
+  xy: 2, 151
+  size: 39, 42
+  orig: 41, 44
+  offset: 1, 1
+  index: -1
+manpng/hoof1
+  rotate: true
+  xy: 54, 41
+  size: 19, 12
+  orig: 21, 14
+  offset: 1, 1
+  index: -1
+manpng/hoof2
+  rotate: true
+  xy: 65, 247
+  size: 17, 11
+  orig: 19, 13
+  offset: 1, 1
+  index: -1
+manpng/leg1
+  rotate: false
+  xy: 46, 86
+  size: 24, 27
+  orig: 26, 32
+  offset: 1, 1
+  index: -1
+manpng/leg2
+  rotate: false
+  xy: 56, 125
+  size: 20, 24
+  orig: 24, 27
+  offset: 1, 1
+  index: -1
+manpng/leg3
+  rotate: true
+  xy: 46, 62
+  size: 22, 25
+  orig: 24, 27
+  offset: 2, 2
+  index: -1
+manpng/leg4
+  rotate: false
+  xy: 28, 34
+  size: 24, 26
+  orig: 26, 32
+  offset: 0, 3
+  index: -1
+manpng/mouth
+  rotate: true
+  xy: 68, 49
+  size: 11, 8
+  orig: 13, 10
+  offset: 1, 1
+  index: -1
+manpng/mouth_b
+  rotate: false
+  xy: 50, 9
+  size: 10, 8
+  orig: 12, 10
+  offset: 1, 1
+  index: -1
+manpng/mouth_c
+  rotate: true
+  xy: 67, 12
+  size: 10, 8
+  orig: 12, 10
+  offset: 1, 1
+  index: -1
+manpng/nose
+  rotate: true
+  xy: 68, 36
+  size: 11, 8
+  orig: 12, 10
+  offset: 0, 1
+  index: -1
+manpng/oo1
+  rotate: true
+  xy: 33, 2
+  size: 10, 15
+  orig: 11, 17
+  offset: 0, 1
+  index: -1
+manpng/oo2
+  rotate: true
+  xy: 56, 115
+  size: 8, 12
+  orig: 10, 14
+  offset: 1, 1
+  index: -1
+manpng/shoulder1
+  rotate: false
+  xy: 42, 365
+  size: 14, 70
+  orig: 14, 72
+  offset: 0, 2
+  index: -1
+manpng/shoulder2
+  rotate: false
+  xy: 58, 377
+  size: 13, 58
+  orig: 15, 60
+  offset: 1, 1
+  index: -1

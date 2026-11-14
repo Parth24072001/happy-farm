@@ -1,0 +1,649 @@
+{
+"bones": [
+	{ "name": "shu" },
+	{ "name": "bone1", "parent": "shu", "length": 40.47, "x": 0.3, "y": -13.4, "rotation": 90 },
+	{ "name": "bone3", "parent": "shu", "x": 225.75, "y": 40.64 },
+	{ "name": "yinying", "parent": "shu", "x": 0.68, "y": -2.73, "scaleX": 3.086, "scaleY": 2.824 },
+	{ "name": "bone2", "parent": "bone1", "length": 47.19, "x": 35.12, "y": -0.38, "rotation": 0.45 },
+	{ "name": "huaguo", "parent": "bone3", "x": -157.53, "y": 71.32, "scaleX": 0.821, "scaleY": 0.821, "rotation": 34.07 },
+	{ "name": "huaguo-copy", "parent": "bone3", "x": -305.61, "y": 142.75, "rotation": 48.34 },
+	{ "name": "huaguo-copy2", "parent": "bone3", "x": -224.19, "y": 120.81, "rotation": 29.45 },
+	{ "name": "huaguo-copy3", "parent": "bone3", "x": -135.27, "y": 118.44, "scaleX": 0.731, "scaleY": 0.731, "rotation": 10.35 },
+	{ "name": "huaguo-copy4", "parent": "bone3", "x": -263.84, "y": 209.31, "rotation": 48.34 },
+	{ "name": "huaguo-copy5", "parent": "bone3", "x": -189.5, "y": 231.25, "scaleX": 0.731, "scaleY": 0.731, "rotation": 26.61 },
+	{ "name": "huaguo-copy6", "parent": "bone3", "x": -140.64, "y": 173.91, "rotation": -19.65 },
+	{ "name": "huaguo-copy7", "parent": "bone3", "x": -227.73, "y": 171.78, "scaleX": 0.731, "scaleY": 0.731, "rotation": 26.61 },
+	{ "name": "huaguo-copy8", "parent": "bone3", "x": -289.22, "y": 76.93, "scaleX": 0.731, "scaleY": 0.731, "rotation": 80.67 },
+	{ "name": "huaguo-copy9", "parent": "bone3", "x": -214.97, "y": 62.92, "scaleX": 0.731, "scaleY": 0.731, "rotation": 63.75 }
+],
+"slots": [
+	{ "name": "YinYing", "bone": "yinying" },
+	{ "name": "apple-1", "bone": "bone1" },
+	{ "name": "apple0", "bone": "bone2" },
+	{ "name": "apple6", "bone": "huaguo" },
+	{ "name": "apple6-copy8", "bone": "huaguo-copy9" },
+	{ "name": "apple6-copy7", "bone": "huaguo-copy8" },
+	{ "name": "apple6-copy6", "bone": "huaguo-copy7" },
+	{ "name": "apple6-copy5", "bone": "huaguo-copy5" },
+	{ "name": "apple6-copy3", "bone": "huaguo-copy3" },
+	{ "name": "apple6-copy", "bone": "huaguo-copy" },
+	{ "name": "apple6-copy4", "bone": "huaguo-copy4" },
+	{ "name": "apple6-copy2", "bone": "huaguo-copy2" },
+	{ "name": "apple6-copy22", "bone": "huaguo-copy6" }
+],
+"skins": {
+	"default": {
+		"YinYing": {
+			"tu/YinYing": { "width": 59, "height": 37 }
+		},
+		"apple-1": {
+			"tu/CitruslimonTree1": { "x": 26.45, "rotation": -90, "width": 58, "height": 56 },
+			"tu/CitruslimonTree3": { "x": 35.09, "y": 0.66, "rotation": -90, "width": 88, "height": 79 },
+			"tu/CitruslimonTree5": { "x": 34.78, "rotation": -90, "width": 75, "height": 73 }
+		},
+		"apple0": {
+			"tu/CitruslimonTree2": { "x": 72.8, "y": -0.57, "rotation": -90.45, "width": 145, "height": 115 },
+			"tu/CitruslimonTree4": { "x": 133.27, "y": -5.81, "rotation": -90.45, "width": 230, "height": 198 },
+			"tu/CitruslimonTree6": { "x": 156.3, "y": -7.69, "rotation": -90.45, "width": 296, "height": 261 }
+		},
+		"apple6": {
+			"tu/CitruslimonTree7": { "width": 63, "height": 59 }
+		},
+		"apple6-copy": {
+			"tu/CitruslimonTree7": { "width": 63, "height": 59 }
+		},
+		"apple6-copy2": {
+			"tu/CitruslimonTree7": { "width": 63, "height": 59 }
+		},
+		"apple6-copy22": {
+			"tu/CitruslimonTree7": { "width": 63, "height": 59 }
+		},
+		"apple6-copy3": {
+			"tu/CitruslimonTree7": { "width": 63, "height": 59 }
+		},
+		"apple6-copy4": {
+			"tu/CitruslimonTree7": { "width": 63, "height": 59 }
+		},
+		"apple6-copy5": {
+			"tu/CitruslimonTree7": { "width": 63, "height": 59 }
+		},
+		"apple6-copy6": {
+			"tu/CitruslimonTree7": { "width": 63, "height": 59 }
+		},
+		"apple6-copy7": {
+			"tu/CitruslimonTree7": { "width": 63, "height": 59 }
+		},
+		"apple6-copy8": {
+			"tu/CitruslimonTree7": { "width": 63, "height": 59 }
+		}
+	}
+},
+"animations": {
+	"CitruslimonTree_1": {
+		"bones": {
+			"yinying": {
+				"scale": [
+					{ "time": 0, "x": -0.406, "y": -0.284 }
+				]
+			}
+		},
+		"slots": {
+			"YinYing": {
+				"attachment": [
+					{ "time": 0, "name": "tu/YinYing" }
+				]
+			},
+			"apple0": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree2" }
+				]
+			},
+			"apple6": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree1" }
+				]
+			},
+			"apple6-copy": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy4": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy5": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy6": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy7": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy8": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy22": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			}
+		}
+	},
+	"CitruslimonTree_2": {
+		"bones": {
+			"huaguo": {
+				"translate": [
+					{ "time": 0, "x": -113.59, "y": 62.35 }
+				]
+			},
+			"yinying": {
+				"scale": [
+					{ "time": 0, "x": 0.383, "y": 0.175 }
+				]
+			}
+		},
+		"slots": {
+			"YinYing": {
+				"attachment": [
+					{ "time": 0, "name": "tu/YinYing" }
+				]
+			},
+			"apple0": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree4" }
+				]
+			},
+			"apple6": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree3" }
+				]
+			},
+			"apple6-copy": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy4": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy5": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy6": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy7": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy8": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy22": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			}
+		}
+	},
+	"CitruslimonTree_3": {
+		"slots": {
+			"YinYing": {
+				"attachment": [
+					{ "time": 0, "name": "tu/YinYing" }
+				]
+			},
+			"apple0": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree6" }
+				]
+			},
+			"apple6": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree5" }
+				]
+			},
+			"apple6-copy": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy4": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy5": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy6": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy7": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy8": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy22": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			}
+		}
+	},
+	"CitruslimonTree_1HALF": {
+		"bones": {
+			"huaguo": {
+				"translate": [
+					{ "time": 0, "x": 23.94, "y": -35.11 }
+				]
+			},
+			"yinying": {
+				"scale": [
+					{ "time": 0, "x": -0.405, "y": -0.281 }
+				]
+			},
+			"huaguo-copy3": {
+				"translate": [
+					{ "time": 0, "x": -25.53, "y": -51.07 }
+				]
+			},
+			"huaguo-copy5": {
+				"translate": [
+					{ "time": 0, "x": -22.52, "y": -157.8 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.875, "y": 0.875 }
+				]
+			},
+			"huaguo-copy9": {
+				"rotate": [
+					{ "time": 0, "angle": -18.84 }
+				],
+				"translate": [
+					{ "time": 0, "x": 23.78, "y": -42.08 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.722, "y": 0.722 }
+				]
+			},
+			"huaguo-copy8": {
+				"translate": [
+					{ "time": 0, "x": 33.55, "y": -57.33 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.82, "y": 0.82 }
+				]
+			}
+		},
+		"slots": {
+			"YinYing": {
+				"attachment": [
+					{ "time": 0, "name": "tu/YinYing" }
+				]
+			},
+			"apple0": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree2" }
+				]
+			},
+			"apple6": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree1" }
+				]
+			},
+			"apple6-copy": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy4": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy5": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree7" }
+				]
+			},
+			"apple6-copy6": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy7": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree7" }
+				]
+			},
+			"apple6-copy8": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree7" }
+				]
+			},
+			"apple6-copy22": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			}
+		}
+	},
+	"CitruslimonTree_2HALF": {
+		"bones": {
+			"yinying": {
+				"scale": [
+					{ "time": 0, "x": 0.385, "y": 0.175 }
+				]
+			},
+			"huaguo-copy2": {
+				"rotate": [
+					{ "time": 0.6666, "angle": 35.77 }
+				],
+				"translate": [
+					{ "time": 0, "x": -30.41, "y": 33.25 }
+				],
+				"scale": [
+					{ "time": 0.6666, "x": 0.842, "y": 0.842 }
+				]
+			},
+			"huaguo-copy3": {
+				"translate": [
+					{ "time": 0, "x": -32.15, "y": -39.51 }
+				]
+			},
+			"huaguo-copy6": {
+				"rotate": [
+					{ "time": 0, "angle": 24.03 }
+				],
+				"translate": [
+					{ "time": 0, "x": -17.17, "y": -56.53 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.857, "y": 0.857 }
+				]
+			},
+			"huaguo-copy5": {
+				"translate": [
+					{ "time": 0, "x": -4.76, "y": -56.17 }
+				]
+			},
+			"huaguo-copy7": {
+				"rotate": [
+					{ "time": 0, "angle": -55.85 }
+				],
+				"translate": [
+					{ "time": 0, "x": -5.46, "y": -64.15 }
+				],
+				"scale": [
+					{ "time": 0, "x": -0.461, "y": 1 }
+				]
+			},
+			"huaguo-copy": {
+				"translate": [
+					{ "time": 0, "x": 26.36, "y": -63.9 }
+				]
+			},
+			"huaguo-copy4": {
+				"rotate": [
+					{ "time": 0, "angle": -19.43 }
+				],
+				"translate": [
+					{ "time": 0, "x": -10.23, "y": -60.08 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.855, "y": 0.855 }
+				]
+			},
+			"huaguo-copy8": {
+				"translate": [
+					{ "time": 0.6666, "x": 20.57, "y": -6.61 }
+				]
+			},
+			"huaguo-copy9": {
+				"translate": [
+					{ "time": 0, "x": 25, "y": 5.48 }
+				]
+			}
+		},
+		"slots": {
+			"YinYing": {
+				"attachment": [
+					{ "time": 0, "name": "tu/YinYing" },
+					{ "time": 0.6666, "name": null }
+				]
+			},
+			"apple0": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree4" },
+					{ "time": 0.6666, "name": "tu/CitruslimonTree4" }
+				]
+			},
+			"apple6": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.6666, "name": null }
+				]
+			},
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree3" },
+					{ "time": 0.6666, "name": "tu/CitruslimonTree3" }
+				]
+			},
+			"apple6-copy": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.6666, "name": null }
+				]
+			},
+			"apple6-copy2": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree7" },
+					{ "time": 0.6666, "name": "tu/CitruslimonTree7" }
+				]
+			},
+			"apple6-copy3": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.6666, "name": null }
+				]
+			},
+			"apple6-copy4": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.6666, "name": null }
+				]
+			},
+			"apple6-copy5": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree7" },
+					{ "time": 0.6666, "name": "tu/CitruslimonTree7" }
+				]
+			},
+			"apple6-copy6": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree7" },
+					{ "time": 0.6666, "name": "tu/CitruslimonTree7" }
+				]
+			},
+			"apple6-copy7": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree7" },
+					{ "time": 0.6666, "name": "tu/CitruslimonTree7" }
+				]
+			},
+			"apple6-copy8": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree7" },
+					{ "time": 0.6666, "name": "tu/CitruslimonTree7" }
+				]
+			},
+			"apple6-copy22": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree7" },
+					{ "time": 0.6666, "name": "tu/CitruslimonTree7" }
+				]
+			}
+		}
+	},
+	"CitruslimonTree_3HALF": {
+		"slots": {
+			"YinYing": {
+				"attachment": [
+					{ "time": 0, "name": "tu/YinYing" }
+				]
+			},
+			"apple0": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree6" }
+				]
+			},
+			"apple6": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree7" }
+				]
+			},
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree5" }
+				]
+			},
+			"apple6-copy": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree7" }
+				]
+			},
+			"apple6-copy2": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree7" }
+				]
+			},
+			"apple6-copy3": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree7" }
+				]
+			},
+			"apple6-copy4": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree7" }
+				]
+			},
+			"apple6-copy5": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree7" }
+				]
+			},
+			"apple6-copy6": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree7" }
+				]
+			},
+			"apple6-copy7": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree7" }
+				]
+			},
+			"apple6-copy8": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree7" }
+				]
+			},
+			"apple6-copy22": {
+				"attachment": [
+					{ "time": 0, "name": "tu/CitruslimonTree7" }
+				]
+			}
+		}
+	}
+}
+}

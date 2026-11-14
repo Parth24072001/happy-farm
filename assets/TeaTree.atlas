@@ -1,0 +1,33 @@
+
+TeaTree.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tu1/TeaTree1
+  rotate: false
+  xy: 412, 53
+  size: 77, 87
+  orig: 77, 89
+  offset: 0, 0
+  index: -1
+tu1/TeaTree2
+  rotate: false
+  xy: 295, 32
+  size: 115, 108
+  orig: 115, 109
+  offset: 0, 0
+  index: -1
+tu1/TeaTree3
+  rotate: false
+  xy: 2, 2
+  size: 144, 138
+  orig: 144, 138
+  offset: 0, 0
+  index: -1
+tu1/TeaTree4
+  rotate: false
+  xy: 148, 3
+  size: 145, 137
+  orig: 145, 137
+  offset: 0, 0
+  index: -1

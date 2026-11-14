@@ -1,0 +1,169 @@
+{
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone", "parent": "root", "x": 66.16, "y": 95.1, "scaleX": 0.5, "scaleY": 0.5 },
+	{ "name": "bone2", "parent": "root", "x": 69.16, "y": 155.49, "scaleX": 0.8, "scaleY": 0.8 },
+	{ "name": "bone3", "parent": "root", "x": 42.72, "y": 213.02, "scaleX": 0.8, "scaleY": 0.8 },
+	{ "name": "bone4", "parent": "root", "x": -11.56, "y": 247.25, "scaleX": 0.8, "scaleY": 0.8 },
+	{ "name": "bone5", "parent": "root", "x": -79.25, "y": 114.05, "scaleX": 0.57, "scaleY": 0.57 },
+	{ "name": "bone6", "parent": "root", "x": -85.97, "y": 183.21, "scaleX": 0.57, "scaleY": 0.57 },
+	{ "name": "bone7", "parent": "root", "x": -61.13, "y": 232.5, "scaleX": 0.65, "scaleY": 0.65 }
+],
+"slots": [
+	{ "name": "zhuanpan", "bone": "root" },
+	{ "name": "guang", "bone": "bone" },
+	{ "name": "guang3", "bone": "bone4" },
+	{ "name": "guang32", "bone": "bone7" },
+	{ "name": "guang2", "bone": "bone2" },
+	{ "name": "guang22", "bone": "bone3" },
+	{ "name": "guang42", "bone": "bone6" },
+	{ "name": "guang4", "bone": "bone5", "color": "e0e0e0ff" }
+],
+"skins": {
+	"default": {
+		"guang": {
+			"tu/guang": { "x": 0.93, "y": -0.67, "scaleX": 1.51, "scaleY": 1.51, "width": 67, "height": 65 }
+		},
+		"guang2": {
+			"tu/guang": { "x": -5.41, "y": 2.38, "scaleX": 1.51, "scaleY": 1.51, "width": 67, "height": 65 }
+		},
+		"guang22": {
+			"tu/guang": { "x": -3.31, "y": -4.09, "scaleX": 1.51, "scaleY": 1.51, "width": 67, "height": 65 }
+		},
+		"guang3": {
+			"tu/guang": { "x": 1.32, "y": -4, "scaleX": 1.51, "scaleY": 1.51, "width": 67, "height": 65 }
+		},
+		"guang32": {
+			"tu/guang": { "x": 3.45, "y": -2.86, "scaleX": 1.51, "scaleY": 1.51, "width": 67, "height": 65 }
+		},
+		"guang4": {
+			"tu/guang": { "x": -0.93, "y": 6.1, "scaleX": 0.794, "scaleY": 1.176, "rotation": 16.58, "width": 67, "height": 65 }
+		},
+		"guang42": {
+			"tu/guang": { "color": "d9d9d9ff", "x": 0.95, "y": 0.79, "scaleX": 1.039, "scaleY": 1.51, "rotation": -16.32, "width": 67, "height": 65 }
+		},
+		"zhuanpan": {
+			"tu/zhuanpan": { "x": -4.03, "y": 127.08, "width": 172, "height": 255 }
+		}
+	}
+},
+"animations": {
+	"SlotMachine": {
+		"slots": {
+			"zhuanpan": {
+				"attachment": [
+					{ "time": 0, "name": "tu/zhuanpan" }
+				]
+			}
+		}
+	},
+	"SlotMachine_play": {
+		"slots": {
+			"guang": {
+				"attachment": [
+					{ "time": 0, "name": "tu/guang" },
+					{ "time": 0.4666, "name": "tu/guang" },
+					{ "time": 0.9333, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffff3c" },
+					{ "time": 0.2333, "color": "ffffffff" },
+					{ "time": 0.4666, "color": "ffffff3c" },
+					{ "time": 0.7, "color": "ffffffff" },
+					{ "time": 0.9333, "color": "ffffff3c" }
+				]
+			},
+			"guang2": {
+				"attachment": [
+					{ "time": 0, "name": "tu/guang" },
+					{ "time": 0.4666, "name": "tu/guang" },
+					{ "time": 0.9333, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffff" },
+					{ "time": 0.2333, "color": "ffffff3c" },
+					{ "time": 0.4666, "color": "ffffffff" },
+					{ "time": 0.7, "color": "ffffff3c" },
+					{ "time": 0.9333, "color": "ffffffff" }
+				]
+			},
+			"guang3": {
+				"attachment": [
+					{ "time": 0, "name": "tu/guang" },
+					{ "time": 0.4666, "name": "tu/guang" },
+					{ "time": 0.9333, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffff" },
+					{ "time": 0.2333, "color": "ffffff3c" },
+					{ "time": 0.4666, "color": "ffffffff" },
+					{ "time": 0.7, "color": "ffffff3c" },
+					{ "time": 0.9333, "color": "ffffffff" }
+				]
+			},
+			"guang4": {
+				"attachment": [
+					{ "time": 0, "name": "tu/guang" },
+					{ "time": 0.4666, "name": "tu/guang" },
+					{ "time": 0.9333, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "e0e0e03c" },
+					{ "time": 0.2333, "color": "e0e0e0ff" },
+					{ "time": 0.4666, "color": "e0e0e03c" },
+					{ "time": 0.7, "color": "e0e0e0ff" },
+					{ "time": 0.9333, "color": "e0e0e03c" }
+				]
+			},
+			"guang22": {
+				"attachment": [
+					{ "time": 0, "name": "tu/guang" },
+					{ "time": 0.4666, "name": "tu/guang" },
+					{ "time": 0.9333, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffff3c" },
+					{ "time": 0.2333, "color": "ffffffff" },
+					{ "time": 0.4666, "color": "ffffff3c" },
+					{ "time": 0.7, "color": "ffffffff" },
+					{ "time": 0.9333, "color": "ffffff3c" }
+				]
+			},
+			"guang32": {
+				"attachment": [
+					{ "time": 0, "name": "tu/guang" },
+					{ "time": 0.4666, "name": "tu/guang" },
+					{ "time": 0.9333, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffff3c" },
+					{ "time": 0.2333, "color": "ffffffff" },
+					{ "time": 0.4666, "color": "ffffff3c" },
+					{ "time": 0.7, "color": "ffffffff" },
+					{ "time": 0.9333, "color": "ffffff3c" }
+				]
+			},
+			"guang42": {
+				"attachment": [
+					{ "time": 0, "name": "tu/guang" },
+					{ "time": 0.4666, "name": "tu/guang" },
+					{ "time": 0.9333, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffff" },
+					{ "time": 0.2333, "color": "ffffff3c" },
+					{ "time": 0.4666, "color": "ffffffff" },
+					{ "time": 0.7, "color": "ffffff3c" },
+					{ "time": 0.9333, "color": "ffffffff" }
+				]
+			},
+			"zhuanpan": {
+				"attachment": [
+					{ "time": 0, "name": "tu/zhuanpan" },
+					{ "time": 0.9333, "name": null }
+				]
+			}
+		}
+	}
+}
+}

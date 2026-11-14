@@ -1,0 +1,19 @@
+{
+"bones": [
+	{ "name": "root", "rotation": -0.41 },
+	{ "name": "bone", "parent": "root", "x": -26.56, "y": 44.61 }
+],
+"slots": [
+	{ "name": "har_schema", "bone": "bone", "attachment": "png/har_schema" }
+],
+"skins": {
+	"default": {
+		"har_schema": {
+			"png/har_schema": { "x": 27.46, "y": 80.18, "width": 388, "height": 232 }
+		}
+	}
+},
+"animations": {
+	"Tutorial_FarmSchematic": {}
+}
+}

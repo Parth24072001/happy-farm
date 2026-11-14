@@ -1,0 +1,1446 @@
+{
+"bones": [
+	{ "name": "root" },
+	{ "name": "Bei", "parent": "root", "x": -89.95, "y": 55.35 },
+	{ "name": "Dai", "parent": "root", "x": 65.85, "y": 95.23 },
+	{ "name": "DiMian", "parent": "root", "x": 13.92, "y": 71.45 },
+	{ "name": "JiShen", "parent": "root", "x": 2.53, "y": 151.51 },
+	{ "name": "MuJia", "parent": "root", "x": -36.65, "y": 91.88 },
+	{ "name": "PiJiuT", "parent": "root", "x": 50.44, "y": 121.03 },
+	{ "name": "Tong", "parent": "root", "x": 107.05, "y": 78.82 },
+	{ "name": "Guo1", "parent": "Tong", "x": 8.71, "y": 27.8 },
+	{ "name": "Guo2", "parent": "Tong", "x": -6.7, "y": 29.47 },
+	{ "name": "JiShenG", "parent": "JiShen", "x": -5.01, "y": 48.28 },
+	{ "name": "Jiu", "parent": "Bei", "x": 1, "y": 19.09 },
+	{ "name": "MuTong", "parent": "MuJia", "x": -4.01, "y": 24.78 },
+	{ "name": "PiJiu", "parent": "PiJiuT", "x": -0.66, "y": 40.53 },
+	{ "name": "bone", "parent": "JiShen", "x": -15.29, "y": 14.76 },
+	{ "name": "CaiLiao", "parent": "JiShenG", "x": 0.66, "y": 32.19 },
+	{ "name": "DouH", "parent": "JiShenG", "x": -6.7, "y": 37.55 },
+	{ "name": "JiuLiu1", "parent": "Jiu", "x": -2.5, "y": 3.7, "scaleX": 1.259, "scaleY": 1.259 },
+	{ "name": "Kou", "parent": "MuTong", "x": -32.15, "y": -10.04 },
+	{ "name": "DouQian", "parent": "DouH", "x": 11.05, "y": -15.4 }
+],
+"slots": [
+	{ "name": "DiMian", "bone": "DiMian", "attachment": "NiangJiuJiPng/DiMian" },
+	{ "name": "PiJiuT", "bone": "PiJiuT", "attachment": "NiangJiuJiPng/PiJiuT" },
+	{ "name": "PiJiu", "bone": "PiJiu" },
+	{ "name": "JIShen", "bone": "JiShen", "attachment": "NiangJiuJiPng/JIShen" },
+	{ "name": "Crown", "bone": "bone" },
+	{ "name": "JiShenG", "bone": "JiShenG", "attachment": "NiangJiuJiPng/JiShenG" },
+	{ "name": "DouH", "bone": "DouH", "attachment": "NiangJiuJiPng/DouH" },
+	{ "name": "CaiLiao", "bone": "CaiLiao" },
+	{ "name": "DouQian", "bone": "DouQian", "attachment": "NiangJiuJiPng/DouQian" },
+	{ "name": "MuTong", "bone": "MuTong", "attachment": "NiangJiuJiPng/MuTong" },
+	{ "name": "MuJia", "bone": "MuJia", "attachment": "NiangJiuJiPng/MuJia" },
+	{ "name": "Bei", "bone": "Bei", "attachment": "NiangJiuJiPng/Bei" },
+	{ "name": "Jiu", "bone": "Jiu" },
+	{ "name": "JiuLiu1", "bone": "JiuLiu1" },
+	{ "name": "Kou", "bone": "Kou", "attachment": "NiangJiuJiPng/Kou" },
+	{ "name": "Dai", "bone": "Dai", "attachment": "NiangJiuJiPng/Dai" },
+	{ "name": "Tong", "bone": "Tong", "attachment": "NiangJiuJiPng/Tong" },
+	{ "name": "Guo1", "bone": "Guo1", "attachment": "NiangJiuJiPng/Guo1" },
+	{ "name": "Guo2", "bone": "Guo2", "attachment": "NiangJiuJiPng/Guo2" }
+],
+"skins": {
+	"default": {
+		"Bei": {
+			"NiangJiuJiPng/Bei": { "x": -1.33, "y": 12.05, "width": 35, "height": 36 }
+		},
+		"CaiLiao": {
+			"NiangJiuJiPng/CaiLiao": { "x": -3.35, "y": 4.35, "width": 46, "height": 28 }
+		},
+		"Crown": {
+			"NiangJiuJiPng/Crown": { "x": 6.89, "y": 2.36, "scaleX": 0.792, "scaleY": 0.792, "rotation": 0.66, "width": 34, "height": 39 }
+		},
+		"Dai": {
+			"NiangJiuJiPng/Dai": { "x": -0.33, "y": 12.39, "width": 52, "height": 64 }
+		},
+		"DiMian": {
+			"NiangJiuJiPng/DiMian": { "x": 5.24, "y": -10.33, "scaleX": 1.954, "scaleY": 1.954, "rotation": 28.18, "width": 134, "height": 70 }
+		},
+		"DouH": {
+			"NiangJiuJiPng/DouH": { "x": 5.02, "y": -2.34, "width": 56, "height": 38 }
+		},
+		"DouQian": {
+			"NiangJiuJiPng/DouQian": { "x": -7.7, "y": 1.34, "width": 57, "height": 36 }
+		},
+		"Guo1": {
+			"NiangJiuJiPng/Guo1": { "width": 13, "height": 21 }
+		},
+		"Guo2": {
+			"NiangJiuJiPng/Guo2": { "width": 20, "height": 18 }
+		},
+		"JIShen": {
+			"NiangJiuJiPng/JIShen": { "x": -1.55, "y": -3.32, "width": 75, "height": 115 }
+		},
+		"JiShenG": {
+			"NiangJiuJiPng/JiShenG": { "x": -1, "y": 1, "width": 66, "height": 47 }
+		},
+		"Jiu": {
+			"NiangJiuJiPng/Jiu": { "y": 7.7, "scaleX": 2.005, "scaleY": 2.005, "width": 10, "height": 11 }
+		},
+		"JiuLiu1": {
+			"NiangJiuJiPng/JiuLiu1": { "x": 1, "y": 3.01, "width": 10, "height": 9 },
+			"NiangJiuJiPng/JiuLiu2": { "x": 1, "y": 3.01, "width": 10, "height": 9 },
+			"NiangJiuJiPng/JiuLiu3": { "x": 2.34, "y": 2.01, "width": 10, "height": 11 }
+		},
+		"Kou": {
+			"NiangJiuJiPng/Kou": { "x": -5.7, "y": -0.99, "width": 33, "height": 32 }
+		},
+		"MuJia": {
+			"NiangJiuJiPng/MuJia": { "x": -8.64, "y": -9.69, "width": 114, "height": 62 }
+		},
+		"MuTong": {
+			"NiangJiuJiPng/MuTong": { "x": -4.02, "y": 1, "width": 99, "height": 87 }
+		},
+		"PiJiu": {
+			"NiangJiuJiPng/PiJiu": { "x": -0.33, "y": 2, "width": 32, "height": 16 }
+		},
+		"PiJiuT": {
+			"NiangJiuJiPng/PiJiuT": { "x": -2.68, "y": 16.74, "width": 53, "height": 75 }
+		},
+		"Tong": {
+			"NiangJiuJiPng/Tong": { "x": -0.67, "y": 9.04, "width": 48, "height": 59 }
+		}
+	}
+},
+"animations": {
+	"Click": {
+		"bones": {
+			"Bei": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.0333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1333, "angle": 0 },
+					{ "time": 0.2333, "angle": -10.31 },
+					{ "time": 0.3, "angle": 8.68 },
+					{ "time": 0.3666, "angle": -6.29 },
+					{ "time": 0.4, "angle": 6.75 },
+					{ "time": 0.4333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.0333, "x": 0, "y": -1 },
+					{ "time": 0.1333, "x": 0, "y": 16 },
+					{ "time": 0.2333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.3, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.3666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4333, "x": 0, "y": 0 }
+				]
+			},
+			"Dai": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.0333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.0333, "x": -0.56, "y": -2.83 },
+					{ "time": 0.1333, "x": 0, "y": 11.92 },
+					{ "time": 0.2, "x": 0.56, "y": 6.24 },
+					{ "time": 0.2333, "x": 0, "y": 0 }
+				]
+			},
+			"DiMian": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiShen": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"MuJia": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"PiJiuT": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.0666, "angle": 4.27 },
+					{ "time": 0.1666, "angle": -2.88 },
+					{ "time": 0.2333, "angle": 4.27 },
+					{ "time": 0.3, "angle": -6.04 },
+					{ "time": 0.3666, "angle": 3.87 },
+					{ "time": 0.4, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0666, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 2.83, "y": 4.54 },
+					{ "time": 0.2333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.3, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.3666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 0 }
+				]
+			},
+			"Tong": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 0, "y": -1.7 },
+					{ "time": 0.2666, "x": -0.56, "y": 25.55 },
+					{ "time": 0.3333, "x": 0, "y": -1.7 },
+					{ "time": 0.4, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4333, "x": 0, "y": 0 }
+				]
+			},
+			"Guo1": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2666, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": -2.12, "y": 38.76 },
+					{ "time": 0.4, "x": 0, "y": 0 }
+				]
+			},
+			"Guo2": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2666, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": -0.53, "y": 26.01 },
+					{ "time": 0.4, "x": 0, "y": 0 }
+				]
+			},
+			"JiShenG": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1, "x": 0, "y": -4.54 },
+					{ "time": 0.2666, "x": 0, "y": 5.68 },
+					{ "time": 0.4, "x": 0, "y": -4.54 },
+					{ "time": 0.4666, "x": 0, "y": 2 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Jiu": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"MuTong": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"PiJiu": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"DouH": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2, "x": 0, "y": -2 },
+					{ "time": 0.3333, "x": 0, "y": 1 }
+				]
+			},
+			"JiuLiu1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Kou": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"DouQian": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"CaiLiao": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			}
+		}
+	},
+	"Click_Crown": {
+		"bones": {
+			"Bei": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.0333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1333, "angle": 0 },
+					{ "time": 0.2333, "angle": -10.31 },
+					{ "time": 0.3, "angle": 8.68 },
+					{ "time": 0.3666, "angle": -6.29 },
+					{ "time": 0.4, "angle": 6.75 },
+					{ "time": 0.4333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.0333, "x": 0, "y": -1 },
+					{ "time": 0.1333, "x": 0, "y": 16 },
+					{ "time": 0.2333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.3, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.3666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4333, "x": 0, "y": 0 }
+				]
+			},
+			"Dai": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.0333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.0333, "x": -0.56, "y": -2.83 },
+					{ "time": 0.1333, "x": 0, "y": 11.92 },
+					{ "time": 0.2, "x": 0.56, "y": 6.24 },
+					{ "time": 0.2333, "x": 0, "y": 0 }
+				]
+			},
+			"DiMian": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiShen": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"MuJia": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"PiJiuT": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.0666, "angle": 4.27 },
+					{ "time": 0.1666, "angle": -2.88 },
+					{ "time": 0.2333, "angle": 4.27 },
+					{ "time": 0.3, "angle": -6.04 },
+					{ "time": 0.3666, "angle": 3.87 },
+					{ "time": 0.4, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.0666, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 2.83, "y": 4.54 },
+					{ "time": 0.2333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.3, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.3666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 0 }
+				]
+			},
+			"Tong": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 0, "y": -1.7 },
+					{ "time": 0.2666, "x": -0.56, "y": 25.55 },
+					{ "time": 0.3333, "x": 0, "y": -1.7 },
+					{ "time": 0.4, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4333, "x": 0, "y": 0 }
+				]
+			},
+			"Guo1": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2666, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": -2.12, "y": 38.76 },
+					{ "time": 0.4, "x": 0, "y": 0 }
+				]
+			},
+			"Guo2": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2666, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": -0.53, "y": 26.01 },
+					{ "time": 0.4, "x": 0, "y": 0 }
+				]
+			},
+			"JiShenG": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1, "x": 0, "y": -4.54 },
+					{ "time": 0.2666, "x": 0, "y": 5.68 },
+					{ "time": 0.4, "x": 0, "y": -4.54 },
+					{ "time": 0.4666, "x": 0, "y": 2 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Jiu": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"MuTong": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"PiJiu": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"DouH": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2, "x": 0, "y": -2 },
+					{ "time": 0.3333, "x": 0, "y": 1 }
+				]
+			},
+			"JiuLiu1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Kou": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"DouQian": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"CaiLiao": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			}
+		},
+		"slots": {
+			"Crown": {
+				"attachment": [
+					{ "time": 0, "name": "NiangJiuJiPng/Crown" }
+				]
+			}
+		}
+	},
+	"Close": {
+		"bones": {
+			"Bei": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Dai": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"DiMian": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiShen": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"MuJia": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"PiJiuT": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Tong": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Guo1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Guo2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiShenG": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Jiu": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"MuTong": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"PiJiu": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"DouH": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiuLiu1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Kou": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"DouQian": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"CaiLiao": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			}
+		}
+	},
+	"Close_Crown": {
+		"bones": {
+			"Bei": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Dai": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"DiMian": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiShen": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.0333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"MuJia": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"PiJiuT": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Tong": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Guo1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Guo2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiShenG": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Jiu": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"MuTong": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"PiJiu": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"DouH": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"JiuLiu1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"Kou": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"DouQian": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"CaiLiao": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			}
+		},
+		"slots": {
+			"Crown": {
+				"attachment": [
+					{ "time": 0, "name": "NiangJiuJiPng/Crown" }
+				]
+			}
+		}
+	},
+	"Working": {
+		"bones": {
+			"PiJiu": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"CaiLiao": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": 4.49 },
+					{ "time": 0.3333, "angle": -5.03 },
+					{ "time": 0.5, "angle": 0 },
+					{ "time": 0.6666, "angle": 4.49 },
+					{ "time": 0.8333, "angle": -5.03 },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": -0.65, "y": 1.62 },
+					{ "time": 0.3333, "x": 2.27, "y": 0.65 },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.6666, "x": -0.65, "y": 1.62 },
+					{ "time": 0.8333, "x": 2.27, "y": 0.65 },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"Jiu": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"JiuLiu1": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Bei": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Dai": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"DiMian": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"JiShen": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"MuJia": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"PiJiuT": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Tong": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Guo1": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Guo2": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"JiShenG": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.7333, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": 0, "y": -1 },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.7333, "x": 0, "y": 6 },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"MuTong": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.8333, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": -0.39, "y": 0.19 },
+					{ "time": 0.3333, "x": 0.39, "y": 0.19 },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.6666, "x": -0.39, "y": 0.19 },
+					{ "time": 0.8333, "x": 0.39, "y": 0.19 },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"DouH": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.7333, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": 0, "y": 1 },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.7333, "x": 0, "y": 1 },
+					{ "time": 1, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.2333, "x": 1.032, "y": 1.009 },
+					{ "time": 0.5, "x": 1, "y": 1 },
+					{ "time": 0.7333, "x": 1.032, "y": 1.009 },
+					{ "time": 1, "x": 1, "y": 1 }
+				]
+			},
+			"Kou": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"DouQian": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.7333, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.7333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.2333, "x": 1.032, "y": 1.009 },
+					{ "time": 0.5, "x": 1, "y": 1 },
+					{ "time": 0.7333, "x": 1.032, "y": 1.009 },
+					{ "time": 1, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"slots": {
+			"CaiLiao": {
+				"attachment": [
+					{ "time": 0, "name": "NiangJiuJiPng/CaiLiao" },
+					{ "time": 0.5, "name": "NiangJiuJiPng/CaiLiao" }
+				]
+			},
+			"Jiu": {
+				"attachment": [
+					{ "time": 0, "name": "NiangJiuJiPng/Jiu" },
+					{ "time": 0.5, "name": "NiangJiuJiPng/Jiu" }
+				]
+			},
+			"JiuLiu1": {
+				"attachment": [
+					{ "time": 0, "name": "NiangJiuJiPng/JiuLiu1" },
+					{ "time": 0.0333, "name": "NiangJiuJiPng/JiuLiu2" },
+					{ "time": 0.0666, "name": "NiangJiuJiPng/JiuLiu3" },
+					{ "time": 0.1, "name": "NiangJiuJiPng/JiuLiu1" },
+					{ "time": 0.1333, "name": "NiangJiuJiPng/JiuLiu2" },
+					{ "time": 0.1666, "name": "NiangJiuJiPng/JiuLiu3" },
+					{ "time": 0.2, "name": "NiangJiuJiPng/JiuLiu1" },
+					{ "time": 0.2333, "name": "NiangJiuJiPng/JiuLiu2" },
+					{ "time": 0.2666, "name": "NiangJiuJiPng/JiuLiu3" },
+					{ "time": 0.3333, "name": "NiangJiuJiPng/JiuLiu2" },
+					{ "time": 0.3666, "name": "NiangJiuJiPng/JiuLiu3" },
+					{ "time": 0.4333, "name": "NiangJiuJiPng/JiuLiu2" },
+					{ "time": 0.4666, "name": "NiangJiuJiPng/JiuLiu3" },
+					{ "time": 0.5, "name": "NiangJiuJiPng/JiuLiu1" },
+					{ "time": 0.5333, "name": "NiangJiuJiPng/JiuLiu2" },
+					{ "time": 0.5666, "name": "NiangJiuJiPng/JiuLiu3" },
+					{ "time": 0.6, "name": "NiangJiuJiPng/JiuLiu1" },
+					{ "time": 0.6333, "name": "NiangJiuJiPng/JiuLiu2" },
+					{ "time": 0.6666, "name": "NiangJiuJiPng/JiuLiu3" },
+					{ "time": 0.7, "name": "NiangJiuJiPng/JiuLiu1" },
+					{ "time": 0.7333, "name": "NiangJiuJiPng/JiuLiu2" },
+					{ "time": 0.7666, "name": "NiangJiuJiPng/JiuLiu3" },
+					{ "time": 0.8333, "name": "NiangJiuJiPng/JiuLiu2" },
+					{ "time": 0.8666, "name": "NiangJiuJiPng/JiuLiu3" },
+					{ "time": 0.9333, "name": "NiangJiuJiPng/JiuLiu2" },
+					{ "time": 0.9666, "name": "NiangJiuJiPng/JiuLiu3" },
+					{ "time": 1, "name": "NiangJiuJiPng/JiuLiu1" }
+				]
+			},
+			"PiJiu": {
+				"attachment": [
+					{ "time": 0, "name": "NiangJiuJiPng/PiJiu" },
+					{ "time": 0.5, "name": "NiangJiuJiPng/PiJiu" }
+				]
+			}
+		}
+	},
+	"Working_Crown": {
+		"bones": {
+			"PiJiu": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"CaiLiao": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1666, "angle": 4.49 },
+					{ "time": 0.3333, "angle": -5.03 },
+					{ "time": 0.5, "angle": 0 },
+					{ "time": 0.6666, "angle": 4.49 },
+					{ "time": 0.8333, "angle": -5.03 },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": -0.65, "y": 1.62 },
+					{ "time": 0.3333, "x": 2.27, "y": 0.65 },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.6666, "x": -0.65, "y": 1.62 },
+					{ "time": 0.8333, "x": 2.27, "y": 0.65 },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"Jiu": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"JiuLiu1": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Bei": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Dai": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"DiMian": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"JiShen": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"MuJia": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"PiJiuT": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Tong": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Guo1": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"Guo2": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"JiShenG": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.7333, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": 0, "y": -1 },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.7333, "x": 0, "y": 6 },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"MuTong": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.3333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.8333, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": -0.39, "y": 0.19 },
+					{ "time": 0.3333, "x": 0.39, "y": 0.19 },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.6666, "x": -0.39, "y": 0.19 },
+					{ "time": 0.8333, "x": 0.39, "y": 0.19 },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			},
+			"DouH": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.7333, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": 0, "y": 1 },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.7333, "x": 0, "y": 1 },
+					{ "time": 1, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.2333, "x": 1.032, "y": 1.009 },
+					{ "time": 0.5, "x": 1, "y": 1 },
+					{ "time": 0.7333, "x": 1.032, "y": 1.009 },
+					{ "time": 1, "x": 1, "y": 1 }
+				]
+			},
+			"Kou": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			},
+			"DouQian": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.2333, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5, "angle": 0, "curve": "stepped" },
+					{ "time": 0.7333, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.7333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.2333, "x": 1.032, "y": 1.009 },
+					{ "time": 0.5, "x": 1, "y": 1 },
+					{ "time": 0.7333, "x": 1.032, "y": 1.009 },
+					{ "time": 1, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"slots": {
+			"CaiLiao": {
+				"attachment": [
+					{ "time": 0, "name": "NiangJiuJiPng/CaiLiao" },
+					{ "time": 0.5, "name": "NiangJiuJiPng/CaiLiao" }
+				]
+			},
+			"Crown": {
+				"attachment": [
+					{ "time": 0, "name": "NiangJiuJiPng/Crown" }
+				]
+			},
+			"Jiu": {
+				"attachment": [
+					{ "time": 0, "name": "NiangJiuJiPng/Jiu" },
+					{ "time": 0.5, "name": "NiangJiuJiPng/Jiu" }
+				]
+			},
+			"JiuLiu1": {
+				"attachment": [
+					{ "time": 0, "name": "NiangJiuJiPng/JiuLiu1" },
+					{ "time": 0.0333, "name": "NiangJiuJiPng/JiuLiu2" },
+					{ "time": 0.0666, "name": "NiangJiuJiPng/JiuLiu3" },
+					{ "time": 0.1, "name": "NiangJiuJiPng/JiuLiu1" },
+					{ "time": 0.1333, "name": "NiangJiuJiPng/JiuLiu2" },
+					{ "time": 0.1666, "name": "NiangJiuJiPng/JiuLiu3" },
+					{ "time": 0.2, "name": "NiangJiuJiPng/JiuLiu1" },
+					{ "time": 0.2333, "name": "NiangJiuJiPng/JiuLiu2" },
+					{ "time": 0.2666, "name": "NiangJiuJiPng/JiuLiu3" },
+					{ "time": 0.3333, "name": "NiangJiuJiPng/JiuLiu2" },
+					{ "time": 0.3666, "name": "NiangJiuJiPng/JiuLiu3" },
+					{ "time": 0.4333, "name": "NiangJiuJiPng/JiuLiu2" },
+					{ "time": 0.4666, "name": "NiangJiuJiPng/JiuLiu3" },
+					{ "time": 0.5, "name": "NiangJiuJiPng/JiuLiu1" },
+					{ "time": 0.5333, "name": "NiangJiuJiPng/JiuLiu2" },
+					{ "time": 0.5666, "name": "NiangJiuJiPng/JiuLiu3" },
+					{ "time": 0.6, "name": "NiangJiuJiPng/JiuLiu1" },
+					{ "time": 0.6333, "name": "NiangJiuJiPng/JiuLiu2" },
+					{ "time": 0.6666, "name": "NiangJiuJiPng/JiuLiu3" },
+					{ "time": 0.7, "name": "NiangJiuJiPng/JiuLiu1" },
+					{ "time": 0.7333, "name": "NiangJiuJiPng/JiuLiu2" },
+					{ "time": 0.7666, "name": "NiangJiuJiPng/JiuLiu3" },
+					{ "time": 0.8333, "name": "NiangJiuJiPng/JiuLiu2" },
+					{ "time": 0.8666, "name": "NiangJiuJiPng/JiuLiu3" },
+					{ "time": 0.9333, "name": "NiangJiuJiPng/JiuLiu2" },
+					{ "time": 0.9666, "name": "NiangJiuJiPng/JiuLiu3" },
+					{ "time": 1, "name": "NiangJiuJiPng/JiuLiu1" }
+				]
+			},
+			"PiJiu": {
+				"attachment": [
+					{ "time": 0, "name": "NiangJiuJiPng/PiJiu" },
+					{ "time": 0.5, "name": "NiangJiuJiPng/PiJiu" }
+				]
+			}
+		}
+	}
+}
+}

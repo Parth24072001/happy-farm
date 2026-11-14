@@ -1,0 +1,166 @@
+
+Hive.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Png/Crown
+  rotate: true
+  xy: 324, 25
+  size: 41, 45
+  orig: 42, 47
+  offset: 0, 0
+  index: -1
+Png/feng
+  rotate: true
+  xy: 262, 77
+  size: 30, 24
+  orig: 31, 25
+  offset: 1, 1
+  index: -1
+Png/fengc
+  rotate: false
+  xy: 143, 10
+  size: 63, 67
+  orig: 63, 69
+  offset: 0, 1
+  index: -1
+Png/fengc1
+  rotate: false
+  xy: 288, 68
+  size: 111, 96
+  orig: 111, 96
+  offset: 0, 0
+  index: -1
+Png/fengc1d
+  rotate: false
+  xy: 2, 75
+  size: 131, 89
+  orig: 131, 90
+  offset: 0, 0
+  index: -1
+Png/fengc2
+  rotate: false
+  xy: 135, 109
+  size: 151, 55
+  orig: 152, 56
+  offset: 1, 1
+  index: -1
+Png/fengch
+  rotate: false
+  xy: 2, 2
+  size: 58, 50
+  orig: 58, 50
+  offset: 0, 0
+  index: -1
+Png/fengmi
+  rotate: false
+  xy: 262, 8
+  size: 24, 17
+  orig: 24, 18
+  offset: 0, 0
+  index: -1
+Png/fengmig
+  rotate: true
+  xy: 401, 129
+  size: 35, 37
+  orig: 36, 38
+  offset: 1, 1
+  index: -1
+Png/fengx2
+  rotate: true
+  xy: 208, 4
+  size: 73, 52
+  orig: 73, 52
+  offset: 0, 0
+  index: -1
+Png/fengx2gai
+  rotate: false
+  xy: 62, 8
+  size: 79, 44
+  orig: 80, 44
+  offset: 0, 0
+  index: -1
+Png/gan
+  rotate: true
+  xy: 2, 54
+  size: 19, 130
+  orig: 19, 130
+  offset: 0, 0
+  index: -1
+Png/gan2
+  rotate: true
+  xy: 62, 2
+  size: 4, 23
+  orig: 4, 23
+  offset: 0, 0
+  index: -1
+Png/m5
+  rotate: true
+  xy: 371, 22
+  size: 8, 18
+  orig: 9, 18
+  offset: 1, 0
+  index: -1
+Png/m6
+  rotate: false
+  xy: 418, 35
+  size: 9, 31
+  orig: 10, 32
+  offset: 0, 0
+  index: -1
+Png/mi
+  rotate: false
+  xy: 262, 27
+  size: 60, 39
+  orig: 61, 39
+  offset: 0, 0
+  index: -1
+Png/mi1
+  rotate: true
+  xy: 401, 68
+  size: 59, 33
+  orig: 60, 35
+  offset: 0, 1
+  index: -1
+Png/mi2
+  rotate: true
+  xy: 320, 2
+  size: 6, 8
+  orig: 7, 8
+  offset: 1, 0
+  index: -1
+Png/mi3
+  rotate: true
+  xy: 307, 5
+  size: 20, 11
+  orig: 21, 13
+  offset: 1, 1
+  index: -1
+Png/mi4
+  rotate: false
+  xy: 288, 8
+  size: 17, 17
+  orig: 17, 18
+  offset: 0, 0
+  index: -1
+Png/michi
+  rotate: false
+  xy: 320, 10
+  size: 14, 13
+  orig: 15, 13
+  offset: 1, 0
+  index: -1
+Png/mifeng
+  rotate: true
+  xy: 371, 32
+  size: 34, 45
+  orig: 34, 46
+  offset: 0, 0
+  index: -1
+Png/yingzi
+  rotate: false
+  xy: 135, 79
+  size: 120, 28
+  orig: 121, 28
+  offset: 1, 0
+  index: -1

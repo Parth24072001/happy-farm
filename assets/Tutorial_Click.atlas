@@ -1,0 +1,19 @@
+
+Tutorial_Click.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 2, 2
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+hand2
+  rotate: false
+  xy: 132, 71
+  size: 64, 59
+  orig: 64, 59
+  offset: 0, 0
+  index: -1

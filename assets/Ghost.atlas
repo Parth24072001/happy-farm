@@ -1,0 +1,61 @@
+
+Ghost.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Png/Ball
+  rotate: false
+  xy: 2, 10
+  size: 96, 97
+  orig: 96, 97
+  offset: 0, 0
+  index: -1
+Png/Guang
+  rotate: true
+  xy: 100, 14
+  size: 35, 56
+  orig: 35, 56
+  offset: 0, 0
+  index: -1
+Png/Muzhuang
+  rotate: true
+  xy: 189, 85
+  size: 22, 28
+  orig: 22, 28
+  offset: 0, 0
+  index: -1
+Png/Shengzi
+  rotate: true
+  xy: 2, 2
+  size: 6, 16
+  orig: 6, 16
+  offset: 0, 0
+  index: -1
+Png/bi
+  rotate: false
+  xy: 190, 42
+  size: 18, 14
+  orig: 18, 14
+  offset: 0, 0
+  index: -1
+Png/yan_1
+  rotate: false
+  xy: 158, 13
+  size: 30, 36
+  orig: 30, 36
+  offset: 0, 0
+  index: -1
+Png/yan_2
+  rotate: false
+  xy: 189, 58
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1
+Png/zui
+  rotate: false
+  xy: 100, 51
+  size: 87, 56
+  orig: 87, 56
+  offset: 0, 0
+  index: -1

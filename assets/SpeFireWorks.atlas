@@ -1,0 +1,138 @@
+
+SpeFireWorks.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Png/An1
+  rotate: true
+  xy: 426, 142
+  size: 123, 93
+  orig: 125, 94
+  offset: 1, 0
+  index: -1
+Png/An2
+  rotate: false
+  xy: 244, 2
+  size: 93, 79
+  orig: 93, 82
+  offset: 0, 2
+  index: -1
+Png/Hua1
+  rotate: false
+  xy: 525, 460
+  size: 26, 61
+  orig: 29, 64
+  offset: 1, 2
+  index: -1
+Png/Hua2
+  rotate: false
+  xy: 525, 397
+  size: 26, 61
+  orig: 29, 64
+  offset: 1, 2
+  index: -1
+Png/Hua3
+  rotate: false
+  xy: 525, 334
+  size: 26, 61
+  orig: 31, 64
+  offset: 3, 2
+  index: -1
+Png/Hua4
+  rotate: false
+  xy: 525, 271
+  size: 26, 61
+  orig: 30, 64
+  offset: 2, 2
+  index: -1
+Png/Huo
+  rotate: true
+  xy: 270, 252
+  size: 13, 154
+  orig: 14, 156
+  offset: 0, 2
+  index: -1
+Png/Huo1
+  rotate: true
+  xy: 521, 151
+  size: 23, 25
+  orig: 27, 25
+  offset: 2, 0
+  index: -1
+Png/Huo2
+  rotate: true
+  xy: 521, 176
+  size: 24, 31
+  orig: 28, 32
+  offset: 2, 1
+  index: -1
+Png/Huo3
+  rotate: true
+  xy: 525, 238
+  size: 31, 26
+  orig: 35, 31
+  offset: 2, 3
+  index: -1
+Png/Sheng1
+  rotate: true
+  xy: 521, 202
+  size: 34, 29
+  orig: 36, 31
+  offset: 1, 1
+  index: -1
+Png/Sheng2
+  rotate: true
+  xy: 403, 233
+  size: 17, 19
+  orig: 19, 22
+  offset: 1, 2
+  index: -1
+Png/Y1
+  rotate: false
+  xy: 2, 250
+  size: 266, 271
+  orig: 274, 274
+  offset: 3, 1
+  index: -1
+Png/Y2
+  rotate: false
+  xy: 270, 267
+  size: 253, 254
+  orig: 254, 256
+  offset: 0, 1
+  index: -1
+Png/Y3
+  rotate: false
+  xy: 2, 7
+  size: 240, 241
+  orig: 240, 241
+  offset: 0, 0
+  index: -1
+Png/Y4
+  rotate: false
+  xy: 244, 83
+  size: 157, 165
+  orig: 172, 167
+  offset: 15, 0
+  index: -1
+Png/Y5
+  rotate: true
+  xy: 403, 9
+  size: 131, 129
+  orig: 131, 129
+  offset: 0, 0
+  index: -1
+Png/Ying1
+  rotate: true
+  xy: 339, 12
+  size: 69, 32
+  orig: 69, 33
+  offset: 0, 1
+  index: -1
+Png/Ying2
+  rotate: false
+  xy: 403, 223
+  size: 13, 8
+  orig: 14, 9
+  offset: 0, 0
+  index: -1

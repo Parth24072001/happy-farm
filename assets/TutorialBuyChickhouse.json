@@ -1,0 +1,180 @@
+{
+"bones": [
+	{ "name": "TutorialBuyChickhouse" },
+	{ "name": "Hand", "parent": "TutorialBuyChickhouse", "x": 41.89, "y": 73.03 },
+	{ "name": "Shop", "parent": "TutorialBuyChickhouse", "x": -244.72, "y": 191.83 },
+	{ "name": "Store-panel", "parent": "TutorialBuyChickhouse", "x": -138.52, "y": 108.39, "scaleX": 1.1, "scaleY": 1.1 },
+	{ "name": "House2", "parent": "Store-panel", "x": -7.13, "y": 93.32, "scaleX": 0.666, "scaleY": 0.666 }
+],
+"slots": [
+	{ "name": "Shop", "bone": "Shop" },
+	{ "name": "Store-panel1", "bone": "Store-panel", "attachment": "Png/Store-panel1" },
+	{ "name": "House", "bone": "House2" },
+	{ "name": "Hand", "bone": "Hand" }
+],
+"skins": {
+	"default": {
+		"Hand": {
+			"Png/Hand": { "x": 37.23, "y": -31.65, "scaleX": 1.25, "scaleY": 1.25, "width": 73, "height": 68 }
+		},
+		"House": {
+			"Png/House": { "width": 113, "height": 81 }
+		},
+		"Shop": {
+			"Png/Shop": { "scaleX": 1.2, "scaleY": 1.2, "width": 115, "height": 120 }
+		},
+		"Store-panel1": {
+			"Png/Store-panel1": { "width": 210, "height": 192 }
+		}
+	}
+},
+"animations": {
+	"TutorialBuyChickhouse": {
+		"bones": {
+			"Hand": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1333, "angle": 0 },
+					{ "time": 0.3, "angle": 357 },
+					{ "time": 0.4666, "angle": 0, "curve": "stepped" },
+					{ "time": 0.8333, "angle": 0 },
+					{ "time": 0.9333, "angle": 3.5 },
+					{ "time": 1, "angle": 0, "curve": "stepped" },
+					{ "time": 1.5333, "angle": 0 },
+					{ "time": 1.6666, "angle": 5 },
+					{ "time": 1.8, "angle": 0, "curve": "stepped" },
+					{ "time": 2.1666, "angle": 0 },
+					{ "time": 2.2666, "angle": 3.5, "curve": "stepped" },
+					{ "time": 3.3, "angle": 3.5 },
+					{ "time": 3.4666, "angle": 0, "curve": "stepped" },
+					{ "time": 3.5, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1333, "x": 0, "y": 0 },
+					{ "time": 0.3, "x": -132.76, "y": 71.45 },
+					{ "time": 0.4666, "x": -279.9, "y": 122.37, "curve": "stepped" },
+					{ "time": 1.5333, "x": -279.9, "y": 122.37 },
+					{ "time": 1.8, "x": -176.39, "y": 124.24, "curve": "stepped" },
+					{ "time": 2.2666, "x": -176.39, "y": 124.24 },
+					{ "time": 2.3333, "x": -166.32, "y": 132.67, "curve": "stepped" },
+					{ "time": 2.6, "x": -166.32, "y": 132.67 },
+					{ "time": 3.0333, "x": 91.55, "y": 158.65, "curve": "stepped" },
+					{ "time": 3.3, "x": 91.55, "y": 158.65 },
+					{ "time": 3.4666, "x": 144.47, "y": 43.98, "curve": "stepped" },
+					{ "time": 3.5, "x": 144.47, "y": 43.98 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.8333, "x": 1, "y": 1 },
+					{ "time": 0.9333, "x": 0.85, "y": 0.85 },
+					{ "time": 1, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 2.1666, "x": 1, "y": 1 },
+					{ "time": 2.2666, "x": 0.85, "y": 0.85, "curve": "stepped" },
+					{ "time": 3.5, "x": 0.85, "y": 0.85 }
+				]
+			},
+			"Shop": {
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.9333, "x": 1, "y": 1 },
+					{ "time": 0.9666, "x": 0.95, "y": 0.95 },
+					{ "time": 1, "x": 1.05, "y": 1.05 }
+				]
+			},
+			"Store-panel": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": -103.72, "curve": "stepped" },
+					{ "time": 1, "x": 0, "y": -103.72 },
+					{ "time": 1.1, "x": 0, "y": 9.24 },
+					{ "time": 1.1333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 3.5, "x": 0, "y": 0 }
+				]
+			},
+			"House2": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.1666, "x": 0, "y": 0 },
+					{ "time": 1.3333, "x": 0.58, "y": 6.42 },
+					{ "time": 1.5, "x": 0, "y": 0 },
+					{ "time": 1.6666, "x": 0.58, "y": 6.42 },
+					{ "time": 1.8333, "x": 0, "y": 0 },
+					{ "time": 2, "x": 0.58, "y": 6.42 },
+					{ "time": 2.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 2.2666, "x": 0, "y": 0 },
+					{ "time": 2.3333, "x": 5.65, "y": 7.91, "curve": "stepped" },
+					{ "time": 2.6, "x": 5.65, "y": 7.91 },
+					{ "time": 3.0333, "x": 243.09, "y": 31.75, "curve": "stepped" },
+					{ "time": 3.5, "x": 243.09, "y": 31.75 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.1666, "x": 1, "y": 1 },
+					{ "time": 1.3333, "x": 1.099, "y": 1.099 },
+					{ "time": 1.5, "x": 1, "y": 1 },
+					{ "time": 1.6666, "x": 1.099, "y": 1.099 },
+					{ "time": 1.8333, "x": 1, "y": 1 },
+					{ "time": 2, "x": 1.099, "y": 1.099 },
+					{ "time": 2.1666, "x": 1, "y": 1 },
+					{ "time": 2.2666, "x": 1.06, "y": 1.06 },
+					{ "time": 2.3333, "x": 1.124, "y": 1.124, "curve": "stepped" },
+					{ "time": 2.6, "x": 1.124, "y": 1.124 },
+					{ "time": 2.8666, "x": 1.469, "y": 1.469, "curve": "stepped" },
+					{ "time": 3.5, "x": 1.469, "y": 1.469 }
+				]
+			}
+		},
+		"slots": {
+			"Hand": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.0666, "name": "Png/Hand" },
+					{ "time": 3.5, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.0666, "color": "ffffff00" },
+					{ "time": 0.1666, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 3.3, "color": "ffffffff" },
+					{ "time": 3.4666, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 3.5, "color": "ffffff00" }
+				]
+			},
+			"House": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 1, "name": "Png/House" },
+					{ "time": 3.5, "name": null }
+				],
+				"color": [
+					{ "time": 1, "color": "ffffff00" },
+					{ "time": 1.1, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 3.3, "color": "ffffffff" },
+					{ "time": 3.4666, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 3.5, "color": "ffffff00" }
+				]
+			},
+			"Shop": {
+				"attachment": [
+					{ "time": 0, "name": "Png/Shop" },
+					{ "time": 1.1, "name": null },
+					{ "time": 3.5, "name": null }
+				]
+			},
+			"Store-panel1": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 1, "name": "Png/Store-panel1" },
+					{ "time": 2.7666, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 1, "color": "ffffff00" },
+					{ "time": 1.1, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 3.5, "color": "ffffffff" }
+				]
+			}
+		}
+	}
+}
+}

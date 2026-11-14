@@ -1,0 +1,1527 @@
+{
+"skeleton": { "hash": "0oWjvqPkJaDcF7Z9ulKZrLkyDII", "spine": "2.1.03", "width": 449.31, "height": 619.72 },
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone", "parent": "root", "x": 35.85, "y": 23.66 },
+	{ "name": "bone16", "parent": "root", "x": 575.45, "y": 266.71 },
+	{ "name": "bone17", "parent": "root", "x": 575.45, "y": 184.7 },
+	{ "name": "bone21", "parent": "root", "x": 575.45, "y": 100.39 },
+	{ "name": "bone2", "parent": "bone", "x": -9.24, "y": 209.09, "rotation": -88.2 },
+	{ "name": "bone22", "parent": "bone", "x": 948.4, "y": 561.94 },
+	{ "name": "bone4", "parent": "bone", "x": -0.47, "y": -21.61, "rotation": -0.46 },
+	{ "name": "bone5", "parent": "bone", "x": -78.48, "y": 104.81 },
+	{ "name": "bone6", "parent": "bone", "x": -144.47, "y": 105.06 },
+	{ "name": "bone7", "parent": "bone", "x": -206.31, "y": 103.87 },
+	{ "name": "bone8", "parent": "bone", "x": 375.83, "y": 5.37 },
+	{ "name": "di", "parent": "bone", "x": -173.42, "y": 80.7, "scaleX": 2.729, "scaleY": 2.729 },
+	{ "name": "bone10", "parent": "bone8", "x": 99.98, "y": 132.2 },
+	{ "name": "bone11", "parent": "bone8", "x": -62.34, "y": 240.15 },
+	{ "name": "bone12", "parent": "bone8", "x": 151.98, "y": 163.72 },
+	{ "name": "bone13", "parent": "bone8", "x": -141.14, "y": 61.28 },
+	{ "name": "bone14", "parent": "bone8", "x": 182.72, "y": 36.06 },
+	{ "name": "bone15", "parent": "bone8", "x": -93.07, "y": 103.04 },
+	{ "name": "bone18", "parent": "bone8", "x": 12.51, "y": -71.1 },
+	{ "name": "bone19", "parent": "bone8", "x": -320.47, "y": 25.53 },
+	{ "name": "bone20", "parent": "di", "x": 60.93, "y": -29.61 },
+	{ "name": "bone3", "parent": "bone2", "x": -112.67, "y": 190.33, "rotation": 87.54 },
+	{ "name": "bone9", "parent": "bone8", "x": 42.45, "y": 211.79 },
+	{ "name": "images/xue1_1", "parent": "bone22", "x": -109.51, "y": -426.37 },
+	{ "name": "images/xue1_2", "parent": "bone22", "x": -36.79, "y": -90.24 },
+	{ "name": "images/xue1_3", "parent": "bone22", "x": -99.81, "y": -88.63 },
+	{ "name": "images/xue1_6", "parent": "bone22", "x": 63.39, "y": -92.67 },
+	{ "name": "images/xue1_7", "parent": "bone22", "x": -137.79, "y": -66.81 },
+	{ "name": "images/xue1_8", "parent": "bone22", "x": 4.41, "y": -68.43 },
+	{ "name": "images/xue2_1", "parent": "bone22", "x": 141.77, "y": -95.09 },
+	{ "name": "images/xue2_2", "parent": "bone22", "x": 128.03, "y": -67.62 },
+	{ "name": "images/xue2_3", "parent": "bone22", "x": 6.03, "y": -143.57 },
+	{ "name": "images/xue2_4", "parent": "bone22", "x": 155.51, "y": -162.96 },
+	{ "name": "images/xue2_5", "parent": "bone22", "x": -70.72, "y": -224.37 },
+	{ "name": "images/xue2_6", "parent": "bone22", "x": 102.18, "y": -95.09 },
+	{ "name": "images/xue2_8", "parent": "bone22", "x": -96.58, "y": -65.19 },
+	{ "name": "images/xue2_9", "parent": "bone22", "x": -46.48, "y": -66 },
+	{ "name": "images/xue_1", "parent": "bone22", "x": 110.26, "y": -267.19 },
+	{ "name": "images/xue_2", "parent": "bone22", "x": -132.13, "y": -133.07 },
+	{ "name": "images/xue_4", "parent": "bone22", "x": 177.32, "y": -65.19 },
+	{ "name": "images/xue_6", "parent": "bone22", "x": 78.75, "y": -62.77 },
+	{ "name": "images/xue_7", "parent": "bone22", "x": -173.34, "y": -62.77 },
+	{ "name": "images/xue_8", "parent": "bone22", "x": 210.45, "y": -66 }
+],
+"slots": [
+	{ "name": "di", "bone": "bone20" },
+	{ "name": "LiangCang_47", "bone": "bone13" },
+	{ "name": "LiangCang_72", "bone": "di" },
+	{ "name": "bone83", "bone": "bone19" },
+	{ "name": "bone832", "bone": "bone19", "color": "9c9c9cff" },
+	{ "name": "bone8322", "bone": "bone19" },
+	{ "name": "LiangCang_87", "bone": "bone7" },
+	{ "name": "LiangCang_90", "bone": "bone7" },
+	{ "name": "LiangCang_107", "bone": "bone4" },
+	{ "name": "LiangCang_109", "bone": "bone4" },
+	{ "name": "LiangCang_112", "bone": "bone4" },
+	{ "name": "LiangCang_09", "bone": "bone" },
+	{ "name": "LiangCang_53", "bone": "bone2" },
+	{ "name": "bone2", "bone": "bone2" },
+	{ "name": "LiangCang_12", "bone": "bone2" },
+	{ "name": "LiangCang_15", "bone": "bone3" },
+	{ "name": "LiangCang_18", "bone": "bone9" },
+	{ "name": "LiangCang_28", "bone": "bone10" },
+	{ "name": "LiangCang_33", "bone": "bone11" },
+	{ "name": "LiangCang_41", "bone": "bone12" },
+	{ "name": "LiangCang_44", "bone": "bone6" },
+	{ "name": "LiangCang_442", "bone": "bone6" },
+	{ "name": "LiangCang_50", "bone": "bone2" },
+	{ "name": "LiangCang_58", "bone": "bone14" },
+	{ "name": "LiangCang_63", "bone": "bone15" },
+	{ "name": "bone82", "bone": "bone18" },
+	{ "name": "LiangCang_30", "bone": "bone5" },
+	{ "name": "LiangCang_20", "bone": "bone16" },
+	{ "name": "LiangCang_202", "bone": "bone17" },
+	{ "name": "LiangCang_2022", "bone": "bone21" },
+	{ "name": "images/xue1_1", "bone": "images/xue1_1" },
+	{ "name": "images/xue1_2", "bone": "images/xue1_2" },
+	{ "name": "images/xue1_3", "bone": "images/xue1_3" },
+	{ "name": "images/xue1_6", "bone": "images/xue1_6" },
+	{ "name": "images/xue1_7", "bone": "images/xue1_7" },
+	{ "name": "images/xue1_8", "bone": "images/xue1_8" },
+	{ "name": "images/xue2_1", "bone": "images/xue2_1" },
+	{ "name": "images/xue2_2", "bone": "images/xue2_2" },
+	{ "name": "images/xue2_3", "bone": "images/xue2_3" },
+	{ "name": "images/xue2_4", "bone": "images/xue2_4" },
+	{ "name": "images/xue2_5", "bone": "images/xue2_5" },
+	{ "name": "images/xue2_6", "bone": "images/xue2_6" },
+	{ "name": "images/xue2_8", "bone": "images/xue2_8" },
+	{ "name": "images/xue2_9", "bone": "images/xue2_9" },
+	{ "name": "images/xue_1", "bone": "images/xue_1" },
+	{ "name": "images/xue_2", "bone": "images/xue_2" },
+	{ "name": "images/xue_4", "bone": "images/xue_4" },
+	{ "name": "images/xue_6", "bone": "images/xue_6" },
+	{ "name": "images/xue_7", "bone": "images/xue_7" },
+	{ "name": "images/xue_8", "bone": "images/xue_8" }
+],
+"skins": {
+	"default": {
+		"LiangCang_09": {
+			"images/LiangCang_09": { "x": -8.35, "y": 172.52, "width": 375, "height": 347 }
+		},
+		"LiangCang_107": {
+			"images/LiangCang_98": { "x": 21.04, "y": 24.84, "rotation": 25.86, "width": 64, "height": 27 },
+			"images/LiangCang_107": { "x": 25.73, "y": 19.86, "rotation": 23.98, "width": 76, "height": 46 }
+		},
+		"LiangCang_109": {
+			"images/LiangCang_93": { "x": 122.12, "y": 79.71, "rotation": 23.82, "width": 66, "height": 26 },
+			"images/LiangCang_109": { "x": 119.61, "y": 64.14, "rotation": 23.72, "width": 80, "height": 44 }
+		},
+		"LiangCang_112": {
+			"images/LiangCang_96": { "x": -89.95, "y": 55.82, "rotation": -24.47, "width": 203, "height": 35 },
+			"images/LiangCang_112": { "x": -88.34, "y": 48.36, "rotation": -25.94, "width": 215, "height": 34 }
+		},
+		"LiangCang_12": {
+			"images/LiangCang_12": { "x": -72.2, "y": -9.06, "rotation": 62.62, "width": 188, "height": 126 },
+			"images/LiangCang_84": { "x": -60.07, "y": 12.64, "rotation": 62.62, "width": 326, "height": 142 }
+		},
+		"LiangCang_15": {
+			"images/LiangCang_15": { "x": -4.92, "y": 29.11, "rotation": 0.65, "width": 70, "height": 56 },
+			"images/LiangCang_25": { "x": 1.1, "y": 20.68, "rotation": 0.65, "width": 41, "height": 44 },
+			"images/LiangCang_67": { "x": -1.95, "y": 27.82, "rotation": 0.65, "width": 67, "height": 76 }
+		},
+		"LiangCang_18": {
+			"images/LiangCang_18": { "x": 1.39, "y": -16.18, "width": 22, "height": 41 }
+		},
+		"LiangCang_20": {
+			"images/LiangCang_20": { "width": 55, "height": 63 }
+		},
+		"LiangCang_202": {
+			"images/LiangCang_20": { "width": 55, "height": 63 }
+		},
+		"LiangCang_2022": {
+			"images/LiangCang_20": { "width": 55, "height": 63 }
+		},
+		"LiangCang_28": {
+			"images/LiangCang_28": { "x": -7.63, "y": 8.9, "width": 61, "height": 54 }
+		},
+		"LiangCang_30": {
+			"images/LiangCang_30": { "x": -26.69, "y": -7.58, "rotation": 75.74, "width": 173, "height": 43 }
+		},
+		"LiangCang_33": {
+			"images/LiangCang_33": { "x": -2.3, "y": 0.44, "width": 45, "height": 29 }
+		},
+		"LiangCang_41": {
+			"images/LiangCang_41": { "x": 3.86, "y": -22.61, "width": 56, "height": 54 }
+		},
+		"LiangCang_44": {
+			"images/LiangCang_44": { "x": 85.07, "y": -29.54, "width": 32, "height": 33 }
+		},
+		"LiangCang_442": {
+			"images/LiangCang_44": { "x": 14.34, "y": 5.06, "width": 32, "height": 33 }
+		},
+		"LiangCang_47": {
+			"images/LiangCang_47": { "x": 8.99, "y": 18.82, "width": 40, "height": 58 }
+		},
+		"LiangCang_50": {
+			"images/LiangCang_50": { "x": -197.52, "y": 14.93, "rotation": 87.28, "width": 131, "height": 174 }
+		},
+		"LiangCang_53": {
+			"images/LiangCang_53": { "x": -52.38, "y": -32.48, "scaleX": 2.921, "scaleY": 3.026, "rotation": 88.2, "width": 72, "height": 46 }
+		},
+		"LiangCang_58": {
+			"images/LiangCang_58": { "x": -14.37, "y": 33.03, "width": 41, "height": 80 }
+		},
+		"LiangCang_63": {
+			"images/LiangCang_63": { "x": 12.42, "y": -27.44, "width": 53, "height": 67 }
+		},
+		"LiangCang_72": {
+			"images/LiangCang_72": { "x": 67.37, "y": 3.96, "scaleX": 0.822, "scaleY": 0.822, "width": 120, "height": 73 }
+		},
+		"LiangCang_87": {
+			"images/LiangCang_87": { "x": 35.55, "y": 135.01, "width": 81, "height": 285 },
+			"images/LiangCang_104": { "x": 25.95, "y": 86.5, "width": 66, "height": 200 }
+		},
+		"LiangCang_90": {
+			"images/LiangCang_80": { "x": -2.33, "y": 155.25, "width": 93, "height": 105 },
+			"images/LiangCang_90": { "x": -2.33, "y": 228.88, "width": 89, "height": 109 }
+		},
+		"bone2": {
+			"images/LiangCang_03": { "x": 40.22, "y": 78.48, "rotation": 88.2, "width": 85, "height": 136 }
+		},
+		"bone82": {
+			"images/LiangCang_06": { "x": -12.51, "y": 24.6, "width": 119, "height": 79 }
+		},
+		"bone83": {
+			"images/LiangCang_20": { "color": "9e9e9eff", "x": 22.39, "y": 58.99, "width": 55, "height": 63 }
+		},
+		"bone832": {
+			"images/LiangCang_20": { "color": "c7c7c7ff", "x": -26.63, "y": 50.62, "width": 55, "height": 63 }
+		},
+		"bone8322": {
+			"images/LiangCang_20": { "x": -0.5, "y": 26.3, "width": 55, "height": 63 }
+		},
+		"di": {
+			"images/LiangCang_01": { "x": -3.69, "y": 16.53, "scaleX": 1.319, "scaleY": 1.319, "width": 108, "height": 42 }
+		},
+		"images/xue1_1": {
+			"images/xue1_1": { "x": 3.64, "y": -17.8, "width": 211, "height": 205 }
+		},
+		"images/xue1_2": {
+			"images/xue1_2": { "x": 3.92, "y": -0.93, "width": 53, "height": 23 }
+		},
+		"images/xue1_3": {
+			"images/xue1_3": { "x": 3.44, "y": -1.54, "width": 64, "height": 21 }
+		},
+		"images/xue1_6": {
+			"images/xue1_6": { "x": -0.76, "y": -1, "width": 44, "height": 28 }
+		},
+		"images/xue1_7": {
+			"images/xue1_7": { "x": -3.07, "y": 2.13, "width": 39, "height": 14 }
+		},
+		"images/xue1_8": {
+			"images/xue1_8": { "x": -3.78, "y": 3.25, "width": 46, "height": 15 }
+		},
+		"images/xue2_1": {
+			"images/xue2_1": { "x": -0.14, "y": 0.91, "width": 32, "height": 29 }
+		},
+		"images/xue2_2": {
+			"images/xue2_2": { "x": -3.4, "y": 1.44, "width": 60, "height": 17 }
+		},
+		"images/xue2_3": {
+			"images/xue2_3": { "x": 2.1, "y": 6.89, "width": 77, "height": 46 }
+		},
+		"images/xue2_4": {
+			"images/xue2_4": { "x": 0.62, "y": 16.28, "width": 107, "height": 66 }
+		},
+		"images/xue2_5": {
+			"images/xue2_5": { "x": 5.36, "y": -3.3, "width": 116, "height": 86 }
+		},
+		"images/xue2_6": {
+			"images/xue2_6": { "x": 2.94, "y": 1.41, "width": 31, "height": 28 }
+		},
+		"images/xue2_8": {
+			"images/xue2_8": { "x": -0.78, "y": 0.52, "width": 38, "height": 14 }
+		},
+		"images/xue2_9": {
+			"images/xue2_9": { "x": -3.87, "y": 1.32, "width": 46, "height": 14 }
+		},
+		"images/xue_1": {
+			"images/xue_1": { "x": 17.36, "y": 6.52, "width": 260, "height": 152 }
+		},
+		"images/xue_2": {
+			"images/xue_2": { "x": 8.76, "y": 0.89, "width": 176, "height": 37 }
+		},
+		"images/xue_4": {
+			"images/xue_4": { "x": -1.69, "y": -0.97, "width": 32, "height": 17 }
+		},
+		"images/xue_6": {
+			"images/xue_6": { "x": -0.61, "y": -2.9, "width": 23, "height": 16 }
+		},
+		"images/xue_7": {
+			"images/xue_7": { "x": -2.52, "y": -0.4, "width": 21, "height": 11 }
+		},
+		"images/xue_8": {
+			"images/xue_8": { "x": -2.82, "y": -0.17, "width": 22, "height": 17 }
+		}
+	}
+},
+"animations": {
+	"MaterialStorage_1": {
+		"slots": {
+			"LiangCang_09": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_09" }
+				]
+			},
+			"LiangCang_12": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"LiangCang_15": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_25" }
+				]
+			},
+			"LiangCang_18": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"LiangCang_28": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_28" }
+				]
+			},
+			"LiangCang_30": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"LiangCang_33": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_33" }
+				]
+			},
+			"LiangCang_41": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_41" }
+				]
+			},
+			"LiangCang_44": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"LiangCang_47": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"LiangCang_50": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"LiangCang_53": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"LiangCang_58": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"LiangCang_63": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"LiangCang_72": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_72" }
+				]
+			},
+			"LiangCang_87": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"LiangCang_90": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"LiangCang_107": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"LiangCang_109": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"LiangCang_112": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"LiangCang_442": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_44" }
+				]
+			},
+			"bone2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"bone82": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"bone83": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_20" }
+				]
+			},
+			"bone8322": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_20" }
+				]
+			},
+			"di": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_01" }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffb8" }
+				]
+			},
+			"images/xue1_1": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue1_2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue1_3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue1_6": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue1_6" }
+				]
+			},
+			"images/xue1_7": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue1_8": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue1_8" }
+				]
+			},
+			"images/xue2_1": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue2_2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue2_3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue2_4": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue2_5": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue2_6": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue2_8": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue2_9": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue_1": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue_1" }
+				]
+			},
+			"images/xue_2": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue_2" }
+				]
+			},
+			"images/xue_4": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue_6": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue_6" }
+				]
+			},
+			"images/xue_7": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue_7" }
+				]
+			},
+			"images/xue_8": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue_8" }
+				]
+			}
+		},
+		"bones": {
+			"bone2": {
+				"translate": [
+					{ "time": 0, "x": 5.08, "y": 13.06 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.02, "y": 1.02 }
+				]
+			},
+			"bone": {
+				"translate": [
+					{ "time": 0, "x": -5.17, "y": -7.1 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.98, "y": 0.98 }
+				]
+			},
+			"bone3": {
+				"translate": [
+					{ "time": 0, "x": 85.76, "y": -103.7 }
+				]
+			},
+			"bone5": {
+				"translate": [
+					{ "time": 0, "x": -9.49, "y": 10.93 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.02, "y": 1.02 }
+				]
+			},
+			"bone6": {
+				"translate": [
+					{ "time": 0, "x": 2.32, "y": -3.13 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.02, "y": 1.02 }
+				]
+			},
+			"di": {
+				"translate": [
+					{ "time": 0, "x": -14.02, "y": -2.16 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.02, "y": 1.02 }
+				]
+			},
+			"bone7": {
+				"translate": [
+					{ "time": 0, "x": -3.73, "y": -8.64 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.02, "y": 1.02 }
+				]
+			},
+			"bone4": {
+				"translate": [
+					{ "time": 0, "x": 5.26, "y": 8.35 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.02, "y": 1.02 }
+				]
+			},
+			"bone18": {
+				"translate": [
+					{ "time": 0, "x": -429.93, "y": 45.64 }
+				]
+			},
+			"bone15": {
+				"translate": [
+					{ "time": 0, "x": -154.13, "y": -18.64 }
+				]
+			},
+			"bone8": {
+				"translate": [
+					{ "time": 0, "x": 12.95, "y": 8.9 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.02, "y": 1.02 }
+				]
+			},
+			"bone12": {
+				"translate": [
+					{ "time": 0, "x": -405.8, "y": -73.56 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.95, "y": 0.95 }
+				]
+			},
+			"bone10": {
+				"translate": [
+					{ "time": 0, "x": -589.28, "y": -103.71 }
+				]
+			},
+			"bone11": {
+				"translate": [
+					{ "time": 0, "x": -470.21, "y": -187.68 }
+				]
+			},
+			"bone19": {
+				"translate": [
+					{ "time": 0, "x": -8.63, "y": -3.67 }
+				]
+			},
+			"bone20": {
+				"translate": [
+					{ "time": 0, "x": 4.33, "y": 0.57 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.94, "y": 0.94 }
+				]
+			},
+			"bone21": {
+				"translate": [
+					{ "time": 0, "x": -603.73, "y": -31.18 }
+				]
+			},
+			"bone16": {
+				"translate": [
+					{ "time": 0, "x": -619.66, "y": -222.91 }
+				]
+			},
+			"bone17": {
+				"translate": [
+					{ "time": 0, "x": -584.1, "y": -157.07 }
+				]
+			},
+			"images/xue_1": {
+				"translate": [
+					{ "time": 0, "x": -1072.42, "y": -57.19 }
+				]
+			},
+			"images/xue_2": {
+				"rotate": [
+					{ "time": 0, "angle": -18.29 }
+				],
+				"translate": [
+					{ "time": 0, "x": -900.83, "y": -327.28 }
+				]
+			},
+			"images/xue1_8": {
+				"translate": [
+					{ "time": 0, "x": -1102.61, "y": -414.67 }
+				]
+			},
+			"images/xue_6": {
+				"translate": [
+					{ "time": 0, "x": -896.06, "y": -389.24 }
+				]
+			},
+			"images/xue_7": {
+				"translate": [
+					{ "time": 0, "x": -641.86, "y": -411.49 }
+				]
+			},
+			"images/xue_8": {
+				"translate": [
+					{ "time": 0, "x": -989.8, "y": -332.05 }
+				]
+			},
+			"images/xue1_6": {
+				"translate": [
+					{ "time": 0, "x": -1121.85, "y": -397.28 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.539, "y": 0.539 }
+				]
+			}
+		}
+	},
+	"MaterialStorage_2": {
+		"slots": {
+			"LiangCang_09": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_09" }
+				]
+			},
+			"LiangCang_12": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_12" }
+				]
+			},
+			"LiangCang_15": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_15" }
+				]
+			},
+			"LiangCang_30": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_30" }
+				]
+			},
+			"LiangCang_44": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_44" }
+				]
+			},
+			"LiangCang_50": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"LiangCang_53": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_53" }
+				]
+			},
+			"LiangCang_63": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_63" }
+				]
+			},
+			"LiangCang_72": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_72" }
+				]
+			},
+			"LiangCang_87": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_104" }
+				]
+			},
+			"LiangCang_90": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_80" }
+				]
+			},
+			"LiangCang_107": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_98" }
+				]
+			},
+			"LiangCang_109": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_93" }
+				]
+			},
+			"LiangCang_112": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_96" }
+				]
+			},
+			"LiangCang_442": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_44" }
+				]
+			},
+			"bone2": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_03" }
+				]
+			},
+			"bone82": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_06" }
+				]
+			},
+			"bone83": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_20" }
+				]
+			},
+			"bone832": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_20" }
+				]
+			},
+			"bone8322": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_20" }
+				]
+			},
+			"di": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_01" }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffbd" }
+				]
+			},
+			"images/xue1_1": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue1_1" }
+				]
+			},
+			"images/xue1_2": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue1_2" }
+				]
+			},
+			"images/xue1_3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue1_6": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue1_6" }
+				]
+			},
+			"images/xue1_7": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue1_8": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue1_8" }
+				]
+			},
+			"images/xue2_1": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue2_2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue2_3": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue2_4": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue2_5": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue2_6": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue2_8": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue2_9": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue_1": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue_2": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue_2" }
+				]
+			},
+			"images/xue_4": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue_6": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue_7": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue_8": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue_8" }
+				]
+			}
+		},
+		"bones": {
+			"bone2": {
+				"translate": [
+					{ "time": 0, "x": -0.09, "y": 2.11 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.01, "y": 1.01 }
+				]
+			},
+			"bone": {
+				"translate": [
+					{ "time": 0, "x": -6.99, "y": 5.53 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.99, "y": 0.99 }
+				]
+			},
+			"bone3": {
+				"translate": [
+					{ "time": 0, "x": 5.5, "y": -148.07 }
+				]
+			},
+			"bone5": {
+				"translate": [
+					{ "time": 0, "x": -52.21, "y": 33.64 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.01, "y": 1.01 }
+				]
+			},
+			"bone6": {
+				"translate": [
+					{ "time": 0, "x": -1.45, "y": 1.06 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.01, "y": 1.01 }
+				]
+			},
+			"di": {
+				"translate": [
+					{ "time": 0, "x": -1.75, "y": 0.81 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.01, "y": 1.01 }
+				]
+			},
+			"bone7": {
+				"translate": [
+					{ "time": 0, "x": -3.67, "y": -18.31 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.01, "y": 1.01 }
+				]
+			},
+			"bone4": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": -0.21 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.01, "y": 1.01 }
+				]
+			},
+			"bone18": {
+				"translate": [
+					{ "time": 0, "x": -495.18, "y": 82.21 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.7, "y": 0.7 }
+				]
+			},
+			"bone15": {
+				"translate": [
+					{ "time": 0, "x": -154.13, "y": -14.47 }
+				]
+			},
+			"bone8": {
+				"translate": [
+					{ "time": 0, "x": 3.79, "y": 0.05 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.01, "y": 1.01 }
+				]
+			},
+			"bone20": {
+				"translate": [
+					{ "time": 0, "x": -0.86, "y": -6.35 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.024, "y": 1.024 }
+				]
+			},
+			"bone17": {
+				"translate": [
+					{ "time": 0, "x": -578.65, "y": -155.92 }
+				]
+			},
+			"bone21": {
+				"translate": [
+					{ "time": 0, "x": -597.13, "y": -27.72 }
+				]
+			},
+			"bone16": {
+				"translate": [
+					{ "time": 0, "x": -615.61, "y": -222.91 }
+				]
+			},
+			"images/xue1_1": {
+				"translate": [
+					{ "time": 0, "x": -833.36, "y": 155.43 }
+				]
+			},
+			"images/xue1_2": {
+				"translate": [
+					{ "time": 0, "x": -1134.87, "y": -183.52 }
+				]
+			},
+			"images/xue1_6": {
+				"translate": [
+					{ "time": 0, "x": -1116.14, "y": -417.61 }
+				]
+			},
+			"images/xue1_8": {
+				"rotate": [
+					{ "time": 0, "angle": 13.76 }
+				],
+				"translate": [
+					{ "time": 0, "x": -861.45, "y": -367.05 }
+				]
+			},
+			"images/xue_8": {
+				"translate": [
+					{ "time": 0, "x": -992.54, "y": -335.21 }
+				]
+			},
+			"images/xue_2": {
+				"rotate": [
+					{ "time": 0, "angle": -15.69 }
+				],
+				"translate": [
+					{ "time": 0, "x": -908.27, "y": -322.1 }
+				]
+			}
+		}
+	},
+	"MaterialStorage_3": {
+		"slots": {
+			"LiangCang_09": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_09" }
+				]
+			},
+			"LiangCang_12": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_84" }
+				]
+			},
+			"LiangCang_15": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_67" }
+				]
+			},
+			"LiangCang_18": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_18" }
+				]
+			},
+			"LiangCang_28": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"LiangCang_30": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"LiangCang_33": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"LiangCang_41": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_41" }
+				],
+				"color": [
+					{ "time": 0, "color": "d4d4d4ff" }
+				]
+			},
+			"LiangCang_44": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_44" }
+				]
+			},
+			"LiangCang_47": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_47" }
+				]
+			},
+			"LiangCang_50": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_50" }
+				]
+			},
+			"LiangCang_53": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_53" }
+				]
+			},
+			"LiangCang_58": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_58" }
+				]
+			},
+			"LiangCang_63": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"LiangCang_72": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_72" }
+				]
+			},
+			"LiangCang_87": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_87" }
+				]
+			},
+			"LiangCang_90": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_90" }
+				]
+			},
+			"LiangCang_107": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_107" }
+				]
+			},
+			"LiangCang_109": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_109" }
+				]
+			},
+			"LiangCang_112": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_112" }
+				]
+			},
+			"LiangCang_442": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_44" }
+				]
+			},
+			"bone2": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_03" }
+				]
+			},
+			"bone82": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"bone83": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_20" }
+				]
+			},
+			"bone832": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_20" }
+				]
+			},
+			"bone8322": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_20" }
+				]
+			},
+			"di": {
+				"attachment": [
+					{ "time": 0, "name": "images/LiangCang_01" }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffbd" }
+				]
+			},
+			"images/xue1_1": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue1_2": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue1_2" }
+				]
+			},
+			"images/xue1_3": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue1_3" }
+				]
+			},
+			"images/xue1_6": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue1_6" }
+				]
+			},
+			"images/xue1_7": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue1_7" }
+				]
+			},
+			"images/xue1_8": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue1_8" }
+				]
+			},
+			"images/xue2_1": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue2_1" }
+				]
+			},
+			"images/xue2_2": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue2_2" }
+				]
+			},
+			"images/xue2_3": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue2_3" }
+				]
+			},
+			"images/xue2_4": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue2_4" }
+				]
+			},
+			"images/xue2_5": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue2_5" }
+				]
+			},
+			"images/xue2_6": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue2_6" }
+				]
+			},
+			"images/xue2_8": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue2_8" }
+				]
+			},
+			"images/xue2_9": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue2_9" }
+				]
+			},
+			"images/xue_1": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue_2": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue_2" }
+				]
+			},
+			"images/xue_4": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue_4" }
+				]
+			},
+			"images/xue_6": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"images/xue_7": {
+				"attachment": [
+					{ "time": 0, "name": "images/xue_7" }
+				]
+			},
+			"images/xue_8": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"bone2": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone": {
+				"translate": [
+					{ "time": 0, "x": -13.78, "y": 17.21 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone3": {
+				"translate": [
+					{ "time": 0, "x": -166.19, "y": -179.75 }
+				]
+			},
+			"bone5": {
+				"translate": [
+					{ "time": 0, "x": -12.9, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone6": {
+				"translate": [
+					{ "time": 0, "x": -4.7, "y": -1.17 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.2, "y": 1.2 }
+				]
+			},
+			"di": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone7": {
+				"translate": [
+					{ "time": 0, "x": -13.12, "y": -50.26 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone4": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 3.81 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone18": {
+				"translate": [
+					{ "time": 0, "x": -524.89, "y": 86.51 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.864, "y": 0.864 }
+				]
+			},
+			"bone15": {
+				"translate": [
+					{ "time": 0, "x": -154.13, "y": -18.64 }
+				]
+			},
+			"bone8": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			},
+			"bone19": {
+				"translate": [
+					{ "time": 0, "x": 3.52, "y": 0 }
+				]
+			},
+			"bone14": {
+				"translate": [
+					{ "time": 0, "x": -410.32, "y": -6.67 }
+				]
+			},
+			"bone13": {
+				"translate": [
+					{ "time": 0, "x": -87.74, "y": -15.62 }
+				]
+			},
+			"bone12": {
+				"translate": [
+					{ "time": 0, "x": -673.08, "y": -88.94 }
+				],
+				"scale": [
+					{ "time": 0, "x": -1.043, "y": 1.082 }
+				]
+			},
+			"bone9": {
+				"translate": [
+					{ "time": 0, "x": -593.78, "y": -91.35 }
+				]
+			},
+			"bone20": {
+				"translate": [
+					{ "time": 0, "x": -2.6, "y": -11.27 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.069, "y": 1.069 }
+				]
+			},
+			"bone16": {
+				"translate": [
+					{ "time": 0, "x": -636.4, "y": -219.44 }
+				]
+			},
+			"bone17": {
+				"translate": [
+					{ "time": 0, "x": -592.51, "y": -157.07 }
+				]
+			},
+			"bone21": {
+				"translate": [
+					{ "time": 0, "x": -612.14, "y": -26.56 }
+				]
+			},
+			"images/xue2_4": {
+				"translate": [
+					{ "time": 0, "x": -1105.47, "y": -29.58 }
+				]
+			},
+			"images/xue2_2": {
+				"translate": [
+					{ "time": 0, "x": -1080.21, "y": 3.73 }
+				]
+			},
+			"images/xue2_1": {
+				"translate": [
+					{ "time": 0, "x": -1107.71, "y": 73.9 }
+				]
+			},
+			"images/xue2_5": {
+				"rotate": [
+					{ "time": 0, "angle": -24.04 }
+				],
+				"translate": [
+					{ "time": 0, "x": -816.52, "y": -61.83 }
+				]
+			},
+			"images/xue2_6": {
+				"translate": [
+					{ "time": 0, "x": -926.05, "y": -224.5 }
+				]
+			},
+			"images/xue_4": {
+				"translate": [
+					{ "time": 0, "x": -957.04, "y": -333.38 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.781, "y": 0.781 }
+				]
+			},
+			"images/xue2_3": {
+				"rotate": [
+					{ "time": 0, "angle": -22.53 }
+				],
+				"translate": [
+					{ "time": 0, "x": -1041.76, "y": -54.09 }
+				]
+			},
+			"images/xue2_9": {
+				"rotate": [
+					{ "time": 0, "angle": 15.82 }
+				],
+				"translate": [
+					{ "time": 0, "x": -812.85, "y": -326.31 }
+				]
+			},
+			"images/xue1_8": {
+				"rotate": [
+					{ "time": 0, "angle": 18.53 }
+				],
+				"translate": [
+					{ "time": 0, "x": -841.71, "y": -355.96 }
+				]
+			},
+			"images/xue_2": {
+				"rotate": [
+					{ "time": 0, "angle": -18.21 }
+				],
+				"translate": [
+					{ "time": 0, "x": -893.62, "y": -331.86 }
+				]
+			},
+			"images/xue2_8": {
+				"rotate": [
+					{ "time": 0, "angle": -34.02 }
+				],
+				"translate": [
+					{ "time": 0, "x": -1032.67, "y": -350.4 }
+				]
+			},
+			"images/xue1_2": {
+				"rotate": [
+					{ "time": 0, "angle": -3.99 }
+				],
+				"translate": [
+					{ "time": 0, "x": -1149.47, "y": -140.9 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.041, "y": 1.021 }
+				]
+			},
+			"images/xue1_3": {
+				"rotate": [
+					{ "time": 0, "angle": -21.09 }
+				],
+				"translate": [
+					{ "time": 0, "x": -993.74, "y": -259.56 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.195, "y": 1.574 }
+				]
+			},
+			"images/xue1_7": {
+				"rotate": [
+					{ "time": 0, "angle": -30.35 }
+				],
+				"translate": [
+					{ "time": 0, "x": -849.13, "y": -304.05 }
+				]
+			},
+			"images/xue_7": {
+				"translate": [
+					{ "time": 0, "x": -767.55, "y": -357.82 }
+				]
+			},
+			"images/xue1_6": {
+				"translate": [
+					{ "time": 0, "x": -1160.6, "y": -385.63 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.698, "y": 0.698 }
+				]
+			}
+		},
+		"drawOrder": [
+			{ "time": 0 }
+		]
+	}
+}
+}

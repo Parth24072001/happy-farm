@@ -1,0 +1,337 @@
+{
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone1", "parent": "root", "x": -7.79, "y": 80.81 },
+	{ "name": "bone3", "parent": "bone1", "x": 29.42, "y": 71.98 },
+	{ "name": "bone4", "parent": "bone1", "x": 29.03, "y": 89.07 },
+	{ "name": "bone4-copy", "parent": "bone1", "x": 39.51, "y": 83.13, "scaleX": 0.84 },
+	{ "name": "bone4-copy2", "parent": "bone1", "x": 19.24, "y": 88.96, "scaleX": 0.673 },
+	{ "name": "bone5", "parent": "bone1", "x": 27.49, "y": 89.42 },
+	{ "name": "bone6", "parent": "bone1", "x": -19.38, "y": 65.06, "scaleX": 2.644, "scaleY": 1.419 },
+	{ "name": "bone6-copy", "parent": "bone1", "x": -49.66, "y": 51.18, "scaleX": 2.566, "scaleY": 1.411 },
+	{ "name": "bone6-copy2", "parent": "bone1", "x": -43.21, "y": 67.5, "scaleX": 2.574, "scaleY": 1.476 },
+	{ "name": "bone6-copy3", "parent": "bone1", "x": -30.6, "y": 53.93, "scaleX": 2.446, "scaleY": 1.275 },
+	{ "name": "bone7", "parent": "bone1", "x": -14.98, "y": 13.06, "scaleX": 0.645, "scaleY": 0.645 }
+],
+"slots": [
+	{ "name": "thanksgivingtable01", "bone": "bone1", "attachment": "ThanksgivingTable_png/thanksgivingtable" },
+	{ "name": "candle00", "bone": "bone4", "attachment": "ThanksgivingTable_png/candle02" },
+	{ "name": "candle00-copy", "bone": "bone4-copy", "attachment": "ThanksgivingTable_png/candle03" },
+	{ "name": "candle00-copy2", "bone": "bone4-copy2", "attachment": "ThanksgivingTable_png/candle02" },
+	{ "name": "candle", "bone": "bone3", "attachment": "ThanksgivingTable_png/candle" },
+	{ "name": "Light", "bone": "bone5", "attachment": "ThanksgivingTable_png/Light" },
+	{ "name": "Yan0001", "bone": "bone6", "attachment": "ThanksgivingTable_png/Yan0005" },
+	{ "name": "Yan0001-copy3", "bone": "bone6-copy3", "attachment": "ThanksgivingTable_png/Yan0005" },
+	{ "name": "Yan0001-copy2", "bone": "bone6-copy2", "attachment": "ThanksgivingTable_png/Yan0005" },
+	{ "name": "Yan0001-copy", "bone": "bone6-copy", "attachment": "ThanksgivingTable_png/Yan0005" },
+	{ "name": "star", "bone": "bone7", "attachment": "ThanksgivingTable_png/star" }
+],
+"skins": {
+	"default": {
+		"Light": {
+			"ThanksgivingTable_png/Light": { "path": "ThanksgivingTable_png/Light", "x": 1.36, "y": -1.36, "width": 39, "height": 45 }
+		},
+		"Yan0001": {
+			"ThanksgivingTable_png/Yan0001": { "path": "ThanksgivingTable_png/Yan0001", "x": -0.4, "y": 13.29, "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0002": { "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0003": { "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0004": { "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0005": { "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0006": { "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0007": { "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0008": { "width": 4, "height": 38 }
+		},
+		"Yan0001-copy": {
+			"ThanksgivingTable_png/Yan0001": { "path": "ThanksgivingTable_png/Yan0001", "x": -0.4, "y": 13.29, "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0002": { "path": "ThanksgivingTable_png/Yan0002", "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0003": { "path": "ThanksgivingTable_png/Yan0003", "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0004": { "path": "ThanksgivingTable_png/Yan0004", "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0005": { "path": "ThanksgivingTable_png/Yan0005", "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0006": { "path": "ThanksgivingTable_png/Yan0006", "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0007": { "path": "ThanksgivingTable_png/Yan0007", "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0008": { "path": "ThanksgivingTable_png/Yan0008", "width": 4, "height": 38 }
+		},
+		"Yan0001-copy2": {
+			"ThanksgivingTable_png/Yan0001": { "path": "ThanksgivingTable_png/Yan0001", "x": -0.4, "y": 13.29, "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0002": { "path": "ThanksgivingTable_png/Yan0002", "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0003": { "path": "ThanksgivingTable_png/Yan0003", "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0004": { "path": "ThanksgivingTable_png/Yan0004", "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0005": { "path": "ThanksgivingTable_png/Yan0005", "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0006": { "path": "ThanksgivingTable_png/Yan0006", "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0007": { "path": "ThanksgivingTable_png/Yan0007", "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0008": { "path": "ThanksgivingTable_png/Yan0008", "width": 4, "height": 38 }
+		},
+		"Yan0001-copy3": {
+			"ThanksgivingTable_png/Yan0001": { "path": "ThanksgivingTable_png/Yan0001", "x": -0.4, "y": 13.29, "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0002": { "path": "ThanksgivingTable_png/Yan0002", "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0003": { "path": "ThanksgivingTable_png/Yan0003", "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0004": { "path": "ThanksgivingTable_png/Yan0004", "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0005": { "path": "ThanksgivingTable_png/Yan0005", "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0006": { "path": "ThanksgivingTable_png/Yan0006", "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0007": { "path": "ThanksgivingTable_png/Yan0007", "width": 4, "height": 38 },
+			"ThanksgivingTable_png/Yan0008": { "path": "ThanksgivingTable_png/Yan0008", "width": 4, "height": 38 }
+		},
+		"candle": {
+			"ThanksgivingTable_png/candle": { "path": "ThanksgivingTable_png/candle", "x": 0.61, "y": -2.65, "width": 27, "height": 31 }
+		},
+		"candle00": {
+			"ThanksgivingTable_png/candle00": { "path": "ThanksgivingTable_png/candle00", "x": 0.45, "y": 0.84, "width": 9, "height": 20 },
+			"ThanksgivingTable_png/candle01": { "x": 1.71, "y": 0.42, "width": 14, "height": 23 },
+			"ThanksgivingTable_png/candle02": { "x": 1.71, "width": 11, "height": 18 },
+			"ThanksgivingTable_png/candle03": { "y": -1.07, "width": 7, "height": 15 },
+			"ThanksgivingTable_png/candle04": { "y": 1.28, "width": 10, "height": 20 }
+		},
+		"candle00-copy": {
+			"ThanksgivingTable_png/candle00": { "path": "ThanksgivingTable_png/candle00", "x": 0.45, "y": 0.84, "width": 9, "height": 20 },
+			"ThanksgivingTable_png/candle01": { "path": "ThanksgivingTable_png/candle01", "x": 1.71, "y": 0.42, "width": 14, "height": 23 },
+			"ThanksgivingTable_png/candle02": { "path": "ThanksgivingTable_png/candle02", "x": 1.71, "width": 11, "height": 18 },
+			"ThanksgivingTable_png/candle03": { "path": "ThanksgivingTable_png/candle03", "y": -1.07, "width": 7, "height": 15 },
+			"ThanksgivingTable_png/candle04": { "path": "ThanksgivingTable_png/candle04", "y": 1.28, "width": 10, "height": 20 }
+		},
+		"candle00-copy2": {
+			"ThanksgivingTable_png/candle00": { "path": "ThanksgivingTable_png/candle00", "x": 0.45, "y": 0.84, "width": 9, "height": 20 },
+			"ThanksgivingTable_png/candle01": { "path": "ThanksgivingTable_png/candle01", "x": 1.71, "y": 0.42, "width": 14, "height": 23 },
+			"ThanksgivingTable_png/candle02": { "path": "ThanksgivingTable_png/candle02", "x": 1.71, "width": 11, "height": 18 },
+			"ThanksgivingTable_png/candle03": { "path": "ThanksgivingTable_png/candle03", "y": -1.07, "width": 7, "height": 15 },
+			"ThanksgivingTable_png/candle04": { "path": "ThanksgivingTable_png/candle04", "y": 1.28, "width": 10, "height": 20 }
+		},
+		"star": {
+			"ThanksgivingTable_png/star": { "width": 10, "height": 10 }
+		},
+		"thanksgivingtable01": {
+			"ThanksgivingTable_png/thanksgivingtable": { "width": 242, "height": 187 }
+		}
+	}
+},
+"animations": {
+	"ThanksgivingTable": {
+		"bones": {
+			"bone6": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"bone4": {
+				"scale": [
+					{ "time": 0, "x": 0.88, "y": 1 },
+					{ "time": 0.1333, "x": 0.796, "y": 1.181, "curve": "stepped" },
+					{ "time": 0.2666, "x": 0.796, "y": 1.181, "curve": "stepped" },
+					{ "time": 0.4, "x": 0.796, "y": 1.181 },
+					{ "time": 0.5333, "x": 0.88, "y": 1 },
+					{ "time": 0.6666, "x": 0.796, "y": 1.181, "curve": "stepped" },
+					{ "time": 0.8, "x": 0.796, "y": 1.181, "curve": "stepped" },
+					{ "time": 0.9333, "x": 0.796, "y": 1.181 },
+					{ "time": 1.0666, "x": 0.88, "y": 1 },
+					{ "time": 1.2, "x": 0.796, "y": 1.181, "curve": "stepped" },
+					{ "time": 1.3333, "x": 0.796, "y": 1.181, "curve": "stepped" },
+					{ "time": 1.4666, "x": 0.796, "y": 1.181 },
+					{ "time": 1.6, "x": 0.88, "y": 1 },
+					{ "time": 1.7333, "x": 0.796, "y": 1.181, "curve": "stepped" },
+					{ "time": 1.8666, "x": 0.796, "y": 1.181, "curve": "stepped" },
+					{ "time": 2.1333, "x": 0.796, "y": 1.181 }
+				]
+			},
+			"bone4-copy2": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 2.13 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1.128, "curve": "stepped" },
+					{ "time": 2.1333, "x": 1, "y": 1.128 }
+				]
+			},
+			"bone5": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1333, "x": 0.8, "y": 1.06 },
+					{ "time": 0.2666, "x": 1.33, "y": 0.8 },
+					{ "time": 0.4, "x": 0, "y": 0 },
+					{ "time": 0.5333, "x": 0.8, "y": 1.06 },
+					{ "time": 0.6666, "x": 1.33, "y": 0.8 },
+					{ "time": 0.8, "x": 0, "y": 0 },
+					{ "time": 0.9333, "x": 0.8, "y": 1.06 },
+					{ "time": 1.0666, "x": 1.33, "y": 0.8 },
+					{ "time": 1.2, "x": 0, "y": 0 },
+					{ "time": 1.3333, "x": 0.8, "y": 1.06 },
+					{ "time": 1.4666, "x": 1.33, "y": 0.8 },
+					{ "time": 1.6, "x": 0, "y": 0 },
+					{ "time": 1.7333, "x": 0.8, "y": 1.06 },
+					{ "time": 1.8666, "x": 1.33, "y": 0.8 },
+					{ "time": 2, "x": 0.4, "y": 1.46 },
+					{ "time": 2.1333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.157, "y": 1.157 },
+					{ "time": 0.1333, "x": 1.176, "y": 1.157 },
+					{ "time": 0.2666, "x": 1.176, "y": 1.126 },
+					{ "time": 0.4, "x": 1.157, "y": 1.157 },
+					{ "time": 0.5333, "x": 1.176, "y": 1.157 },
+					{ "time": 0.6666, "x": 1.176, "y": 1.126 },
+					{ "time": 0.8, "x": 1.157, "y": 1.157 },
+					{ "time": 0.9333, "x": 1.176, "y": 1.157 },
+					{ "time": 1.0666, "x": 1.176, "y": 1.126 },
+					{ "time": 1.2, "x": 1.157, "y": 1.157 },
+					{ "time": 1.3333, "x": 1.176, "y": 1.157 },
+					{ "time": 1.4666, "x": 1.176, "y": 1.126 },
+					{ "time": 1.6, "x": 1.157, "y": 1.157 },
+					{ "time": 1.7333, "x": 1.176, "y": 1.157 },
+					{ "time": 1.8666, "x": 1.176, "y": 1.126 },
+					{ "time": 2, "x": 1.092, "y": 1.069 },
+					{ "time": 2.1333, "x": 1.157, "y": 1.157 }
+				]
+			},
+			"bone7": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1333, "angle": 90 },
+					{ "time": 0.4333, "angle": -98.18 },
+					{ "time": 0.5666, "angle": 360 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1, "x": 4.86, "y": -3.66 },
+					{ "time": 0.2666, "x": 11.11, "y": -2.94, "curve": "stepped" },
+					{ "time": 0.3333, "x": 11.11, "y": -2.94 },
+					{ "time": 0.6333, "x": 14.14, "y": -0.63 },
+					{ "time": 0.8, "x": 13.73, "y": 2.61 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.0333, "x": 0.767, "y": 0.767 },
+					{ "time": 0.3333, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"slots": {
+			"Yan0001": {
+				"attachment": [
+					{ "time": 0, "name": "ThanksgivingTable_png/Yan0003" },
+					{ "time": 0.2666, "name": "ThanksgivingTable_png/Yan0004" },
+					{ "time": 0.5333, "name": "ThanksgivingTable_png/Yan0005" },
+					{ "time": 0.8, "name": "ThanksgivingTable_png/Yan0006" },
+					{ "time": 1.0666, "name": "ThanksgivingTable_png/Yan0007" },
+					{ "time": 1.3333, "name": "ThanksgivingTable_png/Yan0008" },
+					{ "time": 1.6, "name": "ThanksgivingTable_png/Yan0001" },
+					{ "time": 1.8666, "name": "ThanksgivingTable_png/Yan0002" },
+					{ "time": 2.1333, "name": "ThanksgivingTable_png/Yan0003" }
+				]
+			},
+			"Yan0001-copy": {
+				"attachment": [
+					{ "time": 0, "name": "ThanksgivingTable_png/Yan0002" },
+					{ "time": 0.2666, "name": "ThanksgivingTable_png/Yan0003" },
+					{ "time": 0.5333, "name": "ThanksgivingTable_png/Yan0004" },
+					{ "time": 0.8, "name": "ThanksgivingTable_png/Yan0005" },
+					{ "time": 1.0666, "name": "ThanksgivingTable_png/Yan0006" },
+					{ "time": 1.3333, "name": "ThanksgivingTable_png/Yan0007" },
+					{ "time": 1.6, "name": "ThanksgivingTable_png/Yan0008" },
+					{ "time": 1.8666, "name": "ThanksgivingTable_png/Yan0001" },
+					{ "time": 2.1333, "name": "ThanksgivingTable_png/Yan0002" }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffcf" }
+				]
+			},
+			"Yan0001-copy2": {
+				"attachment": [
+					{ "time": 0, "name": "ThanksgivingTable_png/Yan0006" },
+					{ "time": 0.2666, "name": "ThanksgivingTable_png/Yan0007" },
+					{ "time": 0.5333, "name": "ThanksgivingTable_png/Yan0008" },
+					{ "time": 0.8, "name": "ThanksgivingTable_png/Yan0001" },
+					{ "time": 1.0666, "name": "ThanksgivingTable_png/Yan0002" },
+					{ "time": 1.3333, "name": "ThanksgivingTable_png/Yan0003" },
+					{ "time": 1.6, "name": "ThanksgivingTable_png/Yan0004" },
+					{ "time": 1.8666, "name": "ThanksgivingTable_png/Yan0005" },
+					{ "time": 2.1333, "name": "ThanksgivingTable_png/Yan0006" }
+				]
+			},
+			"Yan0001-copy3": {
+				"attachment": [
+					{ "time": 0, "name": "ThanksgivingTable_png/Yan0004" },
+					{ "time": 0.2666, "name": "ThanksgivingTable_png/Yan0005" },
+					{ "time": 0.5333, "name": "ThanksgivingTable_png/Yan0006" },
+					{ "time": 0.8, "name": "ThanksgivingTable_png/Yan0007" },
+					{ "time": 1.0666, "name": "ThanksgivingTable_png/Yan0008" },
+					{ "time": 1.3333, "name": "ThanksgivingTable_png/Yan0001" },
+					{ "time": 1.6, "name": "ThanksgivingTable_png/Yan0002" },
+					{ "time": 1.8666, "name": "ThanksgivingTable_png/Yan0003" },
+					{ "time": 2.1333, "name": "ThanksgivingTable_png/Yan0004" }
+				]
+			},
+			"candle00": {
+				"attachment": [
+					{ "time": 0, "name": "ThanksgivingTable_png/candle00" },
+					{ "time": 0.1333, "name": "ThanksgivingTable_png/candle03" },
+					{ "time": 0.2666, "name": "ThanksgivingTable_png/candle04" },
+					{ "time": 0.4, "name": "ThanksgivingTable_png/candle00" },
+					{ "time": 0.5333, "name": "ThanksgivingTable_png/candle00" },
+					{ "time": 0.6666, "name": "ThanksgivingTable_png/candle03" },
+					{ "time": 0.8, "name": "ThanksgivingTable_png/candle04" },
+					{ "time": 0.9333, "name": "ThanksgivingTable_png/candle00" },
+					{ "time": 1.0666, "name": "ThanksgivingTable_png/candle00" },
+					{ "time": 1.2, "name": "ThanksgivingTable_png/candle03" },
+					{ "time": 1.3333, "name": "ThanksgivingTable_png/candle04" },
+					{ "time": 1.4666, "name": "ThanksgivingTable_png/candle00" },
+					{ "time": 1.6, "name": "ThanksgivingTable_png/candle00" },
+					{ "time": 1.7333, "name": "ThanksgivingTable_png/candle03" },
+					{ "time": 1.8666, "name": "ThanksgivingTable_png/candle04" },
+					{ "time": 2, "name": "ThanksgivingTable_png/candle03" },
+					{ "time": 2.1333, "name": "ThanksgivingTable_png/candle00" }
+				]
+			},
+			"candle00-copy": {
+				"attachment": [
+					{ "time": 0, "name": "ThanksgivingTable_png/candle03" },
+					{ "time": 0.1333, "name": "ThanksgivingTable_png/candle00" },
+					{ "time": 0.2666, "name": "ThanksgivingTable_png/candle04" },
+					{ "time": 0.4, "name": "ThanksgivingTable_png/candle00" },
+					{ "time": 0.5333, "name": "ThanksgivingTable_png/candle03" },
+					{ "time": 0.6666, "name": "ThanksgivingTable_png/candle04" },
+					{ "time": 0.8, "name": "ThanksgivingTable_png/candle00" },
+					{ "time": 0.9333, "name": "ThanksgivingTable_png/candle03" },
+					{ "time": 1.0666, "name": "ThanksgivingTable_png/candle04" },
+					{ "time": 1.2, "name": "ThanksgivingTable_png/candle00" },
+					{ "time": 1.3333, "name": "ThanksgivingTable_png/candle03" },
+					{ "time": 1.4666, "name": "ThanksgivingTable_png/candle04" },
+					{ "time": 1.6, "name": "ThanksgivingTable_png/candle00" },
+					{ "time": 1.7333, "name": "ThanksgivingTable_png/candle03" },
+					{ "time": 1.8666, "name": "ThanksgivingTable_png/candle04" },
+					{ "time": 2, "name": "ThanksgivingTable_png/candle00" },
+					{ "time": 2.1333, "name": "ThanksgivingTable_png/candle04" }
+				]
+			},
+			"candle00-copy2": {
+				"attachment": [
+					{ "time": 0, "name": "ThanksgivingTable_png/candle00" },
+					{ "time": 0.1333, "name": "ThanksgivingTable_png/candle04" },
+					{ "time": 0.2666, "name": "ThanksgivingTable_png/candle03" },
+					{ "time": 0.4, "name": "ThanksgivingTable_png/candle00" },
+					{ "time": 0.5333, "name": "ThanksgivingTable_png/candle04" },
+					{ "time": 0.6666, "name": "ThanksgivingTable_png/candle03" },
+					{ "time": 0.8, "name": "ThanksgivingTable_png/candle04" },
+					{ "time": 0.9333, "name": "ThanksgivingTable_png/candle00" },
+					{ "time": 1.0666, "name": "ThanksgivingTable_png/candle04" },
+					{ "time": 1.2, "name": "ThanksgivingTable_png/candle03" },
+					{ "time": 1.3333, "name": "ThanksgivingTable_png/candle00" },
+					{ "time": 1.4666, "name": "ThanksgivingTable_png/candle04" },
+					{ "time": 1.6, "name": "ThanksgivingTable_png/candle03" },
+					{ "time": 1.7333, "name": "ThanksgivingTable_png/candle00" },
+					{ "time": 1.8666, "name": "ThanksgivingTable_png/candle04" },
+					{ "time": 2, "name": "ThanksgivingTable_png/candle03" },
+					{ "time": 2.1333, "name": "ThanksgivingTable_png/candle00" }
+				]
+			},
+			"star": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.0666, "color": "ffffffe5", "curve": "stepped" },
+					{ "time": 0.3333, "color": "ffffffe5" },
+					{ "time": 0.4333, "color": "ffffff89" },
+					{ "time": 0.5, "color": "ffffff00" }
+				]
+			}
+		}
+	}
+}
+}

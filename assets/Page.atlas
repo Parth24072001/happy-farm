@@ -1,0 +1,40 @@
+
+Page.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tu/1
+  rotate: true
+  xy: 447, 125
+  size: 160, 137
+  orig: 160, 146
+  offset: 0, 8
+  index: -1
+tu/2
+  rotate: false
+  xy: 233, 8
+  size: 212, 277
+  orig: 212, 277
+  offset: 0, 0
+  index: -1
+tu/3
+  rotate: false
+  xy: 2, 287
+  size: 247, 277
+  orig: 247, 278
+  offset: 0, 1
+  index: -1
+tu/4
+  rotate: false
+  xy: 2, 2
+  size: 229, 283
+  orig: 229, 285
+  offset: 0, 0
+  index: -1
+tu/5
+  rotate: false
+  xy: 251, 287
+  size: 228, 277
+  orig: 228, 277
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,68 @@
+
+Flag_ch.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Png/Flag1
+  rotate: true
+  xy: 2, 8
+  size: 80, 57
+  orig: 81, 59
+  offset: 1, 2
+  index: -1
+Png/Flag2
+  rotate: true
+  xy: 61, 13
+  size: 75, 60
+  orig: 78, 61
+  offset: 2, 1
+  index: -1
+Png/Flag3
+  rotate: true
+  xy: 237, 2
+  size: 71, 63
+  orig: 73, 64
+  offset: 1, 0
+  index: -1
+Png/Flag4
+  rotate: true
+  xy: 302, 4
+  size: 69, 60
+  orig: 72, 61
+  offset: 3, 0
+  index: -1
+Png/Flag5
+  rotate: true
+  xy: 123, 14
+  size: 74, 57
+  orig: 76, 59
+  offset: 1, 1
+  index: -1
+Png/Flag6
+  rotate: true
+  xy: 182, 16
+  size: 72, 53
+  orig: 75, 53
+  offset: 1, 0
+  index: -1
+Png/Flagpole1
+  rotate: false
+  xy: 364, 48
+  size: 32, 25
+  orig: 34, 27
+  offset: 1, 1
+  index: -1
+Png/Flagpole2
+  rotate: true
+  xy: 237, 75
+  size: 13, 161
+  orig: 15, 163
+  offset: 1, 1
+  index: -1
+Png/Shadow
+  rotate: false
+  xy: 61, 2
+  size: 13, 9
+  orig: 14, 11
+  offset: 0, 0
+  index: -1

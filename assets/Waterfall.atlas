@@ -1,0 +1,40 @@
+
+Waterfall-1.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/Shui
+  rotate: true
+  xy: 198, 43
+  size: 98, 198
+  orig: 109, 204
+  offset: 0, 6
+  index: -1
+images/Shui1
+  rotate: true
+  xy: 198, 2
+  size: 39, 198
+  orig: 47, 204
+  offset: 8, 6
+  index: -1
+images/Shui2
+  rotate: true
+  xy: 2, 35
+  size: 106, 194
+  orig: 107, 194
+  offset: 0, 0
+  index: -1
+images/Shui3
+  rotate: false
+  xy: 2, 16
+  size: 89, 17
+  orig: 89, 17
+  offset: 0, 0
+  index: -1
+images/Yan
+  rotate: true
+  xy: 398, 84
+  size: 57, 43
+  orig: 60, 46
+  offset: 0, 3
+  index: -1

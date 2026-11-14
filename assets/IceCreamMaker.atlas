@@ -1,0 +1,138 @@
+
+IceCreamMaker.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+IceCreamMakerPng/Bu1
+  rotate: true
+  xy: 130, 2
+  size: 29, 39
+  orig: 29, 39
+  offset: 0, 0
+  index: -1
+IceCreamMakerPng/Bu2
+  rotate: false
+  xy: 342, 23
+  size: 32, 35
+  orig: 32, 35
+  offset: 0, 0
+  index: -1
+IceCreamMakerPng/Bu3
+  rotate: true
+  xy: 300, 18
+  size: 32, 34
+  orig: 32, 34
+  offset: 0, 0
+  index: -1
+IceCreamMakerPng/Bu4
+  rotate: false
+  xy: 260, 51
+  size: 35, 36
+  orig: 35, 36
+  offset: 0, 0
+  index: -1
+IceCreamMakerPng/Bu5
+  rotate: false
+  xy: 335, 100
+  size: 32, 38
+  orig: 32, 38
+  offset: 0, 0
+  index: -1
+IceCreamMakerPng/Bu6
+  rotate: false
+  xy: 237, 89
+  size: 44, 49
+  orig: 44, 49
+  offset: 0, 0
+  index: -1
+IceCreamMakerPng/Che
+  rotate: false
+  xy: 2, 9
+  size: 126, 129
+  orig: 126, 129
+  offset: 0, 0
+  index: -1
+IceCreamMakerPng/Crown
+  rotate: true
+  xy: 283, 99
+  size: 39, 50
+  orig: 40, 55
+  offset: 1, 0
+  index: -1
+IceCreamMakerPng/Deng
+  rotate: false
+  xy: 297, 52
+  size: 43, 45
+  orig: 43, 45
+  offset: 0, 0
+  index: -1
+IceCreamMakerPng/Di
+  rotate: true
+  xy: 130, 33
+  size: 105, 47
+  orig: 105, 48
+  offset: 0, 1
+  index: -1
+IceCreamMakerPng/Gai
+  rotate: false
+  xy: 218, 42
+  size: 23, 16
+  orig: 23, 16
+  offset: 0, 0
+  index: -1
+IceCreamMakerPng/Jia
+  rotate: false
+  xy: 179, 41
+  size: 37, 17
+  orig: 37, 17
+  offset: 0, 0
+  index: -1
+IceCreamMakerPng/LunD
+  rotate: true
+  xy: 248, 8
+  size: 41, 50
+  orig: 41, 50
+  offset: 0, 0
+  index: -1
+IceCreamMakerPng/LunX
+  rotate: false
+  xy: 342, 60
+  size: 31, 38
+  orig: 31, 38
+  offset: 0, 0
+  index: -1
+IceCreamMakerPng/Qi
+  rotate: false
+  xy: 243, 51
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+IceCreamMakerPng/San
+  rotate: true
+  xy: 179, 60
+  size: 78, 56
+  orig: 78, 56
+  offset: 0, 0
+  index: -1
+IceCreamMakerPng/Shan
+  rotate: false
+  xy: 237, 63
+  size: 21, 24
+  orig: 21, 24
+  offset: 0, 0
+  index: -1
+IceCreamMakerPng/ShanW
+  rotate: false
+  xy: 209, 2
+  size: 37, 37
+  orig: 37, 37
+  offset: 0, 0
+  index: -1
+IceCreamMakerPng/Tong
+  rotate: true
+  xy: 171, 6
+  size: 25, 36
+  orig: 26, 36
+  offset: 1, 0
+  index: -1

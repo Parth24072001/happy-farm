@@ -1,0 +1,208 @@
+
+PerfumeMaker.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+PerfumeMakerPng/Crown
+  rotate: true
+  xy: 2, 38
+  size: 34, 35
+  orig: 34, 39
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/Di
+  rotate: false
+  xy: 2, 74
+  size: 147, 65
+  orig: 147, 65
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/Ding
+  rotate: true
+  xy: 354, 38
+  size: 101, 51
+  orig: 101, 51
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/Feng1
+  rotate: true
+  xy: 98, 22
+  size: 50, 22
+  orig: 50, 22
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/Feng2
+  rotate: false
+  xy: 2, 12
+  size: 29, 24
+  orig: 30, 24
+  offset: 1, 0
+  index: -1
+PerfumeMakerPng/Feng3
+  rotate: false
+  xy: 122, 4
+  size: 44, 25
+  orig: 44, 25
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/Gai
+  rotate: false
+  xy: 151, 31
+  size: 67, 48
+  orig: 67, 48
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/Guan
+  rotate: true
+  xy: 220, 4
+  size: 75, 29
+  orig: 75, 29
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/GuanD
+  rotate: true
+  xy: 407, 45
+  size: 25, 66
+  orig: 25, 66
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/Guang
+  rotate: false
+  xy: 331, 58
+  size: 20, 26
+  orig: 20, 26
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/Hhua
+  rotate: false
+  xy: 348, 3
+  size: 57, 33
+  orig: 57, 33
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/Hua1
+  rotate: false
+  xy: 39, 7
+  size: 42, 30
+  orig: 42, 30
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/Hua2
+  rotate: true
+  xy: 122, 31
+  size: 41, 27
+  orig: 41, 27
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/Hua3
+  rotate: true
+  xy: 448, 2
+  size: 41, 28
+  orig: 41, 28
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/Huo
+  rotate: true
+  xy: 251, 2
+  size: 13, 16
+  orig: 13, 16
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/Kuang
+  rotate: false
+  xy: 452, 79
+  size: 34, 60
+  orig: 34, 60
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/Qi
+  rotate: false
+  xy: 475, 67
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/Qiang
+  rotate: false
+  xy: 151, 81
+  size: 126, 58
+  orig: 127, 58
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/Sai
+  rotate: false
+  xy: 407, 5
+  size: 39, 38
+  orig: 39, 38
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/ShuiM
+  rotate: false
+  xy: 251, 17
+  size: 19, 9
+  orig: 20, 9
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/SuiH
+  rotate: true
+  xy: 331, 8
+  size: 13, 12
+  orig: 13, 12
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/TDi
+  rotate: true
+  xy: 407, 72
+  size: 67, 43
+  orig: 69, 43
+  offset: 2, 0
+  index: -1
+PerfumeMakerPng/Tong
+  rotate: true
+  xy: 279, 86
+  size: 53, 73
+  orig: 53, 73
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/Xiang
+  rotate: true
+  xy: 279, 9
+  size: 75, 50
+  orig: 75, 50
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/XiangS
+  rotate: true
+  xy: 475, 50
+  size: 15, 8
+  orig: 15, 8
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/YanC1
+  rotate: false
+  xy: 251, 28
+  size: 26, 51
+  orig: 26, 51
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/YanC2
+  rotate: true
+  xy: 331, 23
+  size: 33, 15
+  orig: 33, 15
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/YanC3
+  rotate: true
+  xy: 168, 7
+  size: 22, 48
+  orig: 22, 48
+  offset: 0, 0
+  index: -1
+PerfumeMakerPng/ZHua
+  rotate: false
+  xy: 39, 39
+  size: 57, 33
+  orig: 57, 33
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,383 @@
+{
+"bones": [
+	{ "name": "shu" },
+	{ "name": "bone1", "parent": "shu", "length": 40.47, "x": 0.3, "y": 0.59, "rotation": 90 },
+	{ "name": "bone2", "parent": "shu", "x": 141.46, "y": 45.24 },
+	{ "name": "huaguo", "parent": "bone2", "x": -142.89, "y": 66.21, "scaleX": 0.785, "scaleY": 0.785, "rotation": 0.01 },
+	{ "name": "huaguo-copy", "parent": "bone2", "x": -60.71, "y": 115.36, "scaleX": 0.963, "scaleY": 0.963, "rotation": 0.01 },
+	{ "name": "huaguo-copy2", "parent": "bone2", "x": -195.11, "y": 87.71, "scaleX": 0.866, "scaleY": 0.866, "rotation": 0.01 },
+	{ "name": "huaguo-copy3", "parent": "bone2", "x": -110.63, "y": 87.71, "scaleX": 0.963, "scaleY": 0.963, "rotation": 0.01 },
+	{ "name": "huaguo-copy4", "parent": "bone2", "x": -9.25, "y": 140.18, "scaleX": 0.785, "scaleY": 0.785, "rotation": 0.01 },
+	{ "name": "huaguo-copy5", "parent": "bone2", "x": -77.61, "y": 60.07, "scaleX": 0.866, "scaleY": 0.866, "rotation": 0.01 }
+],
+"slots": [
+	{ "name": "apple-1", "bone": "bone1" },
+	{ "name": "apple6", "bone": "huaguo" },
+	{ "name": "apple6-copy2", "bone": "huaguo-copy2" },
+	{ "name": "apple6-copy23", "bone": "huaguo-copy4" },
+	{ "name": "apple6-copy232", "bone": "huaguo-copy5" },
+	{ "name": "apple6-copy22", "bone": "huaguo-copy3" },
+	{ "name": "apple6-copy", "bone": "huaguo-copy" }
+],
+"skins": {
+	"default": {
+		"apple-1": {
+			"tu/GrapeTree": { "x": 64.89, "y": 2.86, "rotation": -90, "width": 126, "height": 187 },
+			"tu/GrapeTree1": { "x": 66.14, "y": 5.69, "rotation": -90, "width": 213, "height": 226 },
+			"tu/GrapeTree2": { "x": 76.84, "y": 2.54, "rotation": -90, "width": 253, "height": 273 }
+		},
+		"apple6": {
+			"tu/GrapeTree3": { "rotation": -4.97, "width": 37, "height": 48 }
+		},
+		"apple6-copy": {
+			"tu/GrapeTree3": { "rotation": -4.97, "width": 37, "height": 48 }
+		},
+		"apple6-copy2": {
+			"tu/GrapeTree3": { "rotation": -4.97, "width": 37, "height": 48 }
+		},
+		"apple6-copy22": {
+			"tu/GrapeTree3": { "rotation": -4.97, "width": 37, "height": 48 }
+		},
+		"apple6-copy23": {
+			"tu/GrapeTree3": { "rotation": -4.97, "width": 37, "height": 48 }
+		},
+		"apple6-copy232": {
+			"tu/GrapeTree3": { "rotation": -4.97, "width": 37, "height": 48 }
+		}
+	}
+},
+"animations": {
+	"GrapeTree_1": {
+		"slots": {
+			"apple6": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu/GrapeTree" }
+				]
+			},
+			"apple6-copy": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy22": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy23": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy232": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			}
+		}
+	},
+	"GrapeTree_2": {
+		"bones": {
+			"huaguo-copy4": {
+				"translate": [
+					{ "time": 0, "x": -3.44, "y": 15.15 }
+				]
+			},
+			"huaguo-copy3": {
+				"translate": [
+					{ "time": 0, "x": -9.64, "y": 8.95 }
+				]
+			},
+			"huaguo-copy": {
+				"translate": [
+					{ "time": 0, "x": 4.82, "y": 13.09 }
+				]
+			},
+			"huaguo-copy2": {
+				"translate": [
+					{ "time": 0, "x": 2.06, "y": -0.68 }
+				]
+			}
+		},
+		"slots": {
+			"apple6": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu/GrapeTree1" }
+				]
+			},
+			"apple6-copy": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy22": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy23": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy232": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			}
+		}
+	},
+	"GrapeTree_3": {
+		"slots": {
+			"apple6": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu/GrapeTree2" }
+				]
+			},
+			"apple6-copy": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy22": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy23": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy232": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			}
+		}
+	},
+	"GrapeTree_1HALF": {
+		"bones": {
+			"huaguo": {
+				"translate": [
+					{ "time": 0, "x": 18.26, "y": -6.14 }
+				]
+			},
+			"huaguo-copy2": {
+				"translate": [
+					{ "time": 0, "x": 31.07, "y": -77.53 }
+				]
+			}
+		},
+		"slots": {
+			"apple6": {
+				"attachment": [
+					{ "time": 0, "name": "tu/GrapeTree3" }
+				]
+			},
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu/GrapeTree" }
+				]
+			},
+			"apple6-copy": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy2": {
+				"attachment": [
+					{ "time": 0, "name": "tu/GrapeTree3" }
+				]
+			},
+			"apple6-copy22": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy23": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy232": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			}
+		}
+	},
+	"GrapeTree_2HALF": {
+		"bones": {
+			"huaguo": {
+				"translate": [
+					{ "time": 0, "x": -113.59, "y": 62.35 }
+				]
+			},
+			"huaguo-copy2": {
+				"translate": [
+					{ "time": 0, "x": -18.04, "y": -61.88 }
+				]
+			},
+			"huaguo-copy": {
+				"translate": [
+					{ "time": 0, "x": 0.73, "y": 8.08 }
+				]
+			},
+			"huaguo-copy4": {
+				"translate": [
+					{ "time": 0, "x": -2.2, "y": -3.67 }
+				]
+			},
+			"huaguo-copy5": {
+				"translate": [
+					{ "time": 0, "x": -32.13, "y": -20.22 }
+				]
+			},
+			"huaguo-copy3": {
+				"translate": [
+					{ "time": 0, "x": 34.08, "y": -9.06 }
+				]
+			}
+		},
+		"slots": {
+			"apple6": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu/GrapeTree1" }
+				]
+			},
+			"apple6-copy": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy2": {
+				"attachment": [
+					{ "time": 0, "name": "tu/GrapeTree3" }
+				]
+			},
+			"apple6-copy22": {
+				"attachment": [
+					{ "time": 0, "name": "tu/GrapeTree3" }
+				]
+			},
+			"apple6-copy23": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"apple6-copy232": {
+				"attachment": [
+					{ "time": 0, "name": "tu/GrapeTree3" }
+				]
+			}
+		}
+	},
+	"GrapeTree_3HALF": {
+		"bones": {
+			"huaguo-copy5": {
+				"translate": [
+					{ "time": 0, "x": -32.3, "y": -53.84 }
+				]
+			},
+			"huaguo-copy4": {
+				"translate": [
+					{ "time": 0, "x": -32.3, "y": -53.84 }
+				]
+			},
+			"huaguo-copy3": {
+				"translate": [
+					{ "time": 0, "x": -32.3, "y": -53.84 }
+				]
+			},
+			"huaguo-copy2": {
+				"translate": [
+					{ "time": 0, "x": -32.3, "y": -53.84 }
+				]
+			},
+			"huaguo-copy": {
+				"translate": [
+					{ "time": 0, "x": -32.3, "y": -53.84 }
+				]
+			},
+			"huaguo": {
+				"translate": [
+					{ "time": 0, "x": -32.3, "y": -53.84 }
+				]
+			}
+		},
+		"slots": {
+			"apple6": {
+				"attachment": [
+					{ "time": 0, "name": "tu/GrapeTree3" }
+				]
+			},
+			"apple-1": {
+				"attachment": [
+					{ "time": 0, "name": "tu/GrapeTree2" }
+				]
+			},
+			"apple6-copy": {
+				"attachment": [
+					{ "time": 0, "name": "tu/GrapeTree3" }
+				]
+			},
+			"apple6-copy2": {
+				"attachment": [
+					{ "time": 0, "name": "tu/GrapeTree3" }
+				]
+			},
+			"apple6-copy22": {
+				"attachment": [
+					{ "time": 0, "name": "tu/GrapeTree3" }
+				]
+			},
+			"apple6-copy23": {
+				"attachment": [
+					{ "time": 0, "name": "tu/GrapeTree3" }
+				]
+			},
+			"apple6-copy232": {
+				"attachment": [
+					{ "time": 0, "name": "tu/GrapeTree3" }
+				]
+			}
+		}
+	}
+}
+}

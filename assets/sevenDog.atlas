@@ -1,0 +1,187 @@
+
+sevenDog.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DogPNG/Body
+  rotate: false
+  xy: 2, 59
+  size: 125, 195
+  orig: 132, 205
+  offset: 3, 4
+  index: -1
+DogPNG/EarL
+  rotate: false
+  xy: 307, 41
+  size: 41, 62
+  orig: 50, 66
+  offset: 3, 3
+  index: -1
+DogPNG/EarR
+  rotate: false
+  xy: 94, 2
+  size: 39, 50
+  orig: 43, 54
+  offset: 2, 2
+  index: -1
+DogPNG/Eye
+  rotate: false
+  xy: 417, 53
+  size: 20, 20
+  orig: 24, 24
+  offset: 2, 2
+  index: -1
+DogPNG/EyeballL
+  rotate: false
+  xy: 350, 35
+  size: 40, 39
+  orig: 44, 43
+  offset: 2, 2
+  index: -1
+DogPNG/EyelidL1
+  rotate: true
+  xy: 480, 150
+  size: 40, 30
+  orig: 44, 34
+  offset: 2, 2
+  index: -1
+DogPNG/EyelidL2
+  rotate: true
+  xy: 204, 14
+  size: 40, 32
+  orig: 44, 36
+  offset: 2, 2
+  index: -1
+DogPNG/EyelidL3
+  rotate: false
+  xy: 238, 13
+  size: 40, 39
+  orig: 44, 43
+  offset: 2, 2
+  index: -1
+DogPNG/EyelidR1
+  rotate: true
+  xy: 280, 2
+  size: 16, 23
+  orig: 20, 27
+  offset: 2, 2
+  index: -1
+DogPNG/EyelidR2
+  rotate: false
+  xy: 392, 49
+  size: 23, 24
+  orig: 27, 28
+  offset: 2, 2
+  index: -1
+DogPNG/EyelidR3
+  rotate: true
+  xy: 480, 122
+  size: 26, 30
+  orig: 30, 34
+  offset: 2, 2
+  index: -1
+DogPNG/Head
+  rotate: false
+  xy: 129, 119
+  size: 126, 135
+  orig: 130, 139
+  offset: 2, 2
+  index: -1
+DogPNG/LegB
+  rotate: false
+  xy: 257, 150
+  size: 87, 104
+  orig: 91, 108
+  offset: 2, 2
+  index: -1
+DogPNG/LegL
+  rotate: true
+  xy: 346, 187
+  size: 67, 117
+  orig: 71, 121
+  offset: 2, 2
+  index: -1
+DogPNG/LegR
+  rotate: true
+  xy: 2, 17
+  size: 40, 90
+  orig: 44, 94
+  offset: 2, 2
+  index: -1
+DogPNG/Mouth
+  rotate: false
+  xy: 350, 76
+  size: 59, 39
+  orig: 63, 43
+  offset: 2, 2
+  index: -1
+DogPNG/Neck
+  rotate: false
+  xy: 129, 56
+  size: 111, 61
+  orig: 115, 65
+  offset: 2, 2
+  index: -1
+DogPNG/Nose
+  rotate: false
+  xy: 257, 105
+  size: 72, 43
+  orig: 76, 47
+  offset: 2, 2
+  index: -1
+DogPNG/S1
+  rotate: false
+  xy: 242, 54
+  size: 63, 49
+  orig: 67, 53
+  offset: 2, 2
+  index: -1
+DogPNG/S2
+  rotate: false
+  xy: 346, 117
+  size: 132, 32
+  orig: 141, 40
+  offset: 5, 3
+  index: -1
+DogPNG/S3
+  rotate: true
+  xy: 346, 151
+  size: 34, 131
+  orig: 38, 135
+  offset: 2, 2
+  index: -1
+DogPNG/Tail1
+  rotate: false
+  xy: 135, 16
+  size: 67, 38
+  orig: 71, 42
+  offset: 2, 2
+  index: -1
+DogPNG/Tail2
+  rotate: false
+  xy: 465, 192
+  size: 45, 62
+  orig: 49, 66
+  offset: 2, 2
+  index: -1
+DogPNG/Tail3
+  rotate: false
+  xy: 411, 75
+  size: 42, 40
+  orig: 47, 44
+  offset: 3, 2
+  index: -1
+DogPNG/Tail4
+  rotate: true
+  xy: 455, 79
+  size: 36, 20
+  orig: 40, 24
+  offset: 2, 2
+  index: -1
+DogPNG/Tongue
+  rotate: false
+  xy: 280, 20
+  size: 20, 32
+  orig: 24, 36
+  offset: 2, 2
+  index: -1

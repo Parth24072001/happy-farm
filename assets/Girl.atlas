@@ -1,0 +1,229 @@
+
+Girl.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+GirlPng/Body
+  rotate: true
+  xy: 71, 2
+  size: 20, 27
+  orig: 20, 27
+  offset: 0, 0
+  index: -1
+GirlPng/Eyebrow
+  rotate: false
+  xy: 2, 2
+  size: 9, 3
+  orig: 11, 5
+  offset: 0, 0
+  index: -1
+GirlPng/Eyes1
+  rotate: true
+  xy: 130, 2
+  size: 25, 14
+  orig: 25, 14
+  offset: 0, 0
+  index: -1
+GirlPng/Eyes2
+  rotate: false
+  xy: 100, 7
+  size: 25, 15
+  orig: 25, 15
+  offset: 0, 0
+  index: -1
+GirlPng/Eyes3
+  rotate: true
+  xy: 146, 2
+  size: 25, 14
+  orig: 25, 14
+  offset: 0, 0
+  index: -1
+GirlPng/Eyes4
+  rotate: true
+  xy: 162, 2
+  size: 25, 14
+  orig: 25, 14
+  offset: 0, 0
+  index: -1
+GirlPng/FootL
+  rotate: false
+  xy: 246, 2
+  size: 12, 11
+  orig: 12, 11
+  offset: 0, 0
+  index: -1
+GirlPng/FootR
+  rotate: true
+  xy: 270, 4
+  size: 9, 12
+  orig: 9, 12
+  offset: 0, 0
+  index: -1
+GirlPng/Hair
+  rotate: false
+  xy: 2, 7
+  size: 67, 69
+  orig: 67, 69
+  offset: 0, 0
+  index: -1
+GirlPng/Hand
+  rotate: false
+  xy: 260, 2
+  size: 8, 11
+  orig: 8, 11
+  offset: 0, 0
+  index: -1
+GirlPng/HandL
+  rotate: true
+  xy: 267, 15
+  size: 8, 9
+  orig: 8, 9
+  offset: 0, 0
+  index: -1
+GirlPng/HandR
+  rotate: false
+  xy: 278, 15
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+GirlPng/Head
+  rotate: false
+  xy: 71, 24
+  size: 57, 52
+  orig: 57, 52
+  offset: 0, 0
+  index: -1
+GirlPng/LArmL
+  rotate: true
+  xy: 237, 15
+  size: 8, 14
+  orig: 8, 14
+  offset: 0, 0
+  index: -1
+GirlPng/LArmR
+  rotate: true
+  xy: 227, 2
+  size: 9, 17
+  orig: 9, 17
+  offset: 0, 0
+  index: -1
+GirlPng/Lan
+  rotate: false
+  xy: 223, 35
+  size: 31, 41
+  orig: 31, 41
+  offset: 0, 0
+  index: -1
+GirlPng/LegL
+  rotate: false
+  xy: 289, 36
+  size: 7, 21
+  orig: 7, 21
+  offset: 0, 0
+  index: -1
+GirlPng/LegR
+  rotate: true
+  xy: 256, 34
+  size: 8, 27
+  orig: 8, 27
+  offset: 0, 0
+  index: -1
+GirlPng/LingD
+  rotate: true
+  xy: 256, 44
+  size: 13, 31
+  orig: 13, 31
+  offset: 0, 0
+  index: -1
+GirlPng/LingL
+  rotate: false
+  xy: 227, 13
+  size: 8, 20
+  orig: 8, 20
+  offset: 0, 0
+  index: -1
+GirlPng/LingR
+  rotate: false
+  xy: 190, 5
+  size: 17, 22
+  orig: 17, 22
+  offset: 0, 0
+  index: -1
+GirlPng/Mouth
+  rotate: false
+  xy: 253, 15
+  size: 12, 8
+  orig: 12, 8
+  offset: 0, 0
+  index: -1
+GirlPng/Mouth2
+  rotate: true
+  xy: 276, 25
+  size: 7, 5
+  orig: 7, 5
+  offset: 0, 0
+  index: -1
+GirlPng/Neck
+  rotate: false
+  xy: 288, 26
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+GirlPng/Nose
+  rotate: true
+  xy: 209, 2
+  size: 6, 12
+  orig: 6, 12
+  offset: 0, 0
+  index: -1
+GirlPng/Qun
+  rotate: true
+  xy: 130, 29
+  size: 47, 55
+  orig: 47, 55
+  offset: 0, 0
+  index: -1
+GirlPng/Shadow
+  rotate: false
+  xy: 256, 59
+  size: 37, 17
+  orig: 37, 17
+  offset: 0, 0
+  index: -1
+GirlPng/UArmL
+  rotate: true
+  xy: 256, 25
+  size: 7, 18
+  orig: 7, 18
+  offset: 0, 0
+  index: -1
+GirlPng/UArmR
+  rotate: false
+  xy: 178, 2
+  size: 10, 25
+  orig: 10, 25
+  offset: 0, 0
+  index: -1
+GirlPng/WQ
+  rotate: false
+  xy: 187, 29
+  size: 34, 47
+  orig: 34, 47
+  offset: 0, 0
+  index: -1
+GirlPng/Xiong
+  rotate: true
+  xy: 209, 10
+  size: 17, 16
+  orig: 17, 16
+  offset: 0, 0
+  index: -1
+GirlPng/Yao
+  rotate: false
+  xy: 237, 25
+  size: 17, 8
+  orig: 17, 8
+  offset: 0, 0
+  index: -1

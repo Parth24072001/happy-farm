@@ -1,0 +1,152 @@
+
+fuliqiqiu.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Balloonpng/bow-1
+  rotate: false
+  xy: 157, 12
+  size: 33, 21
+  orig: 33, 21
+  offset: 0, 0
+  index: -1
+Balloonpng/bow-2
+  rotate: true
+  xy: 198, 107
+  size: 32, 19
+  orig: 33, 20
+  offset: 0, 0
+  index: -1
+Balloonpng/diamonds
+  rotate: false
+  xy: 157, 35
+  size: 31, 42
+  orig: 33, 44
+  offset: 2, 1
+  index: -1
+Balloonpng/ear-1
+  rotate: false
+  xy: 190, 54
+  size: 18, 23
+  orig: 20, 25
+  offset: 1, 1
+  index: -1
+Balloonpng/ear-2
+  rotate: true
+  xy: 198, 90
+  size: 15, 19
+  orig: 17, 21
+  offset: 1, 1
+  index: -1
+Balloonpng/gaoguang
+  rotate: true
+  xy: 106, 8
+  size: 10, 31
+  orig: 12, 32
+  offset: 2, 0
+  index: -1
+Balloonpng/lemon-yellow
+  rotate: false
+  xy: 2, 2
+  size: 50, 54
+  orig: 53, 56
+  offset: 1, 1
+  index: -1
+Balloonpng/line-1
+  rotate: false
+  xy: 190, 42
+  size: 2, 10
+  orig: 4, 11
+  offset: 1, 1
+  index: -1
+Balloonpng/line-2
+  rotate: true
+  xy: 140, 74
+  size: 3, 15
+  orig: 5, 17
+  offset: 1, 1
+  index: -1
+Balloonpng/line-3
+  rotate: true
+  xy: 106, 3
+  size: 3, 15
+  orig: 5, 17
+  offset: 1, 1
+  index: -1
+Balloonpng/line-4
+  rotate: true
+  xy: 139, 15
+  size: 3, 16
+  orig: 5, 17
+  offset: 1, 1
+  index: -1
+Balloonpng/line-5
+  rotate: true
+  xy: 198, 86
+  size: 2, 15
+  orig: 4, 17
+  offset: 1, 1
+  index: -1
+Balloonpng/line-6
+  rotate: false
+  xy: 215, 76
+  size: 2, 12
+  orig: 4, 14
+  offset: 1, 1
+  index: -1
+Balloonpng/line-7
+  rotate: true
+  xy: 139, 11
+  size: 2, 10
+  orig: 4, 12
+  offset: 1, 1
+  index: -1
+Balloonpng/line-8
+  rotate: true
+  xy: 123, 4
+  size: 2, 9
+  orig: 4, 11
+  offset: 1, 1
+  index: -1
+Balloonpng/orange
+  rotate: false
+  xy: 79, 74
+  size: 59, 65
+  orig: 62, 68
+  offset: 2, 2
+  index: -1
+Balloonpng/pig
+  rotate: false
+  xy: 2, 58
+  size: 75, 81
+  orig: 77, 83
+  offset: 1, 1
+  index: -1
+Balloonpng/powder
+  rotate: false
+  xy: 140, 79
+  size: 56, 60
+  orig: 58, 62
+  offset: 1, 1
+  index: -1
+Balloonpng/red
+  rotate: false
+  xy: 54, 3
+  size: 50, 53
+  orig: 53, 55
+  offset: 1, 1
+  index: -1
+Balloonpng/rose-red
+  rotate: false
+  xy: 106, 20
+  size: 49, 52
+  orig: 52, 55
+  offset: 2, 2
+  index: -1
+Balloonpng/shadow
+  rotate: false
+  xy: 79, 58
+  size: 24, 14
+  orig: 25, 15
+  offset: 1, 0
+  index: -1

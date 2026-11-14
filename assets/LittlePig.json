@@ -1,0 +1,143 @@
+{
+"bones": [
+	{ "name": "root" },
+	{ "name": "Body", "parent": "root", "length": 33.34, "x": -24.34, "y": 16.59, "rotation": 23.01 },
+	{ "name": "Head", "parent": "Body", "length": 38.84, "x": 79.19, "y": 33.41, "rotation": -117.46 },
+	{ "name": "Uleg", "parent": "Body", "length": 16.88, "x": 38.09, "y": -12.83, "rotation": -28.23 },
+	{ "name": "EarL", "parent": "Head", "length": 18.61, "x": 8.72, "y": 13.46, "rotation": 145.89 },
+	{ "name": "EarR", "parent": "Head", "length": 27.56, "x": 4.7, "y": -16.77, "rotation": -133.37 },
+	{ "name": "EyelidL", "parent": "Head", "x": 24.97, "y": 16.64, "rotation": -3.84 },
+	{ "name": "LLeg", "parent": "Uleg", "length": 7.75, "x": 21.05, "y": 0.33, "rotation": 7.18 },
+	{ "name": "Hoof", "parent": "LLeg", "x": 7.93, "y": -0.04 }
+],
+"slots": [
+	{ "name": "ULeg", "bone": "Uleg", "attachment": "LittlePigPng/ULeg" },
+	{ "name": "LLeg", "bone": "LLeg", "attachment": "LittlePigPng/LLeg" },
+	{ "name": "Hoof", "bone": "Hoof", "attachment": "LittlePigPng/Hoof" },
+	{ "name": "Body", "bone": "Body", "attachment": "LittlePigPng/Body" },
+	{ "name": "EarL", "bone": "EarL", "attachment": "LittlePigPng/EarL" },
+	{ "name": "Head", "bone": "Head", "attachment": "LittlePigPng/Head" },
+	{ "name": "EarR", "bone": "EarR", "attachment": "LittlePigPng/EarR" }
+],
+"skins": {
+	"default": {
+		"Body": {
+			"LittlePigPng/Body": { "x": 33.98, "scaleX": 1.119, "rotation": -21.5, "width": 33, "height": 56 }
+		},
+		"EarL": {
+			"LittlePigPng/EarL": { "x": 6.43, "y": -1.97, "rotation": -108.07, "width": 19, "height": 34 }
+		},
+		"EarR": {
+			"LittlePigPng/EarR": { "x": 12.68, "y": 1.29, "rotation": -96.27, "width": 22, "height": 31 }
+		},
+		"Head": {
+			"LittlePigPng/Head": { "x": 23.88, "y": -7.41, "rotation": 62.78, "width": 69, "height": 68 }
+		},
+		"Hoof": {
+			"LittlePigPng/Hoof": { "x": 0.16, "y": -0.8, "rotation": -23.91, "width": 5, "height": 8 }
+		},
+		"LLeg": {
+			"LittlePigPng/LLeg": { "x": 2.77, "y": -0.48, "rotation": -23.91, "width": 13, "height": 13 }
+		},
+		"ULeg": {
+			"LittlePigPng/ULeg": { "x": 11.43, "y": -0.12, "scaleX": 1.251, "rotation": -2.79, "width": 31, "height": 16 }
+		}
+	}
+},
+"animations": {
+	"LittlePig": {
+		"bones": {
+			"Uleg": {
+				"rotate": [
+					{ "time": 0, "angle": 8.22 },
+					{ "time": 0.1, "angle": -36.26 },
+					{ "time": 0.2, "angle": -65.66 },
+					{ "time": 0.3, "angle": -26.51 },
+					{ "time": 0.4, "angle": 8.22 }
+				],
+				"translate": [
+					{ "time": 0, "x": -0.46, "y": 0.54 },
+					{ "time": 0.1, "x": 0.24, "y": 3.02 },
+					{ "time": 0.2, "x": 0.94, "y": 5.5 },
+					{ "time": 0.3, "x": 0.64, "y": 2.86 },
+					{ "time": 0.4, "x": -0.46, "y": 0.54 }
+				]
+			},
+			"Body": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2, "angle": -3.17 },
+					{ "time": 0.4, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 0 }
+				]
+			},
+			"Head": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2, "angle": -0.77 },
+					{ "time": 0.4, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2, "x": 0.08, "y": -0.71 },
+					{ "time": 0.4, "x": 0, "y": 0 }
+				]
+			},
+			"LLeg": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1, "angle": 21.56 },
+					{ "time": 0.2, "angle": 0 },
+					{ "time": 0.3, "angle": -8.88 },
+					{ "time": 0.4, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1, "x": -1.32, "y": 0.95 },
+					{ "time": 0.2, "x": 0, "y": 0 },
+					{ "time": 0.3, "x": -0.33, "y": -0.63 },
+					{ "time": 0.4, "x": 0, "y": 0 }
+				]
+			},
+			"Hoof": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1, "angle": 11.44 },
+					{ "time": 0.2, "angle": 0 },
+					{ "time": 0.3, "angle": -2.65 },
+					{ "time": 0.4, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1, "x": -0.23, "y": 0.93 },
+					{ "time": 0.2, "x": 0, "y": 0 },
+					{ "time": 0.3, "x": -0.23, "y": -1.58 },
+					{ "time": 0.4, "x": 0, "y": 0 }
+				]
+			},
+			"EarR": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1, "angle": -5.43 },
+					{ "time": 0.2, "angle": 0 },
+					{ "time": 0.3, "angle": 5.71 },
+					{ "time": 0.4, "angle": 0 }
+				]
+			},
+			"EarL": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1, "angle": 8.98 },
+					{ "time": 0.2, "angle": 0 },
+					{ "time": 0.3, "angle": -7.16 },
+					{ "time": 0.4, "angle": 0 }
+				]
+			}
+		}
+	}
+}
+}

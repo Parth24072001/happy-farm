@@ -1,0 +1,61 @@
+
+CitruslimonTree.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tu/CitruslimonTree1
+  rotate: false
+  xy: 500, 2
+  size: 58, 56
+  orig: 58, 56
+  offset: 0, 0
+  index: -1
+tu/CitruslimonTree2
+  rotate: false
+  xy: 500, 150
+  size: 145, 115
+  orig: 145, 115
+  offset: 0, 0
+  index: -1
+tu/CitruslimonTree3
+  rotate: true
+  xy: 500, 60
+  size: 88, 79
+  orig: 88, 79
+  offset: 0, 0
+  index: -1
+tu/CitruslimonTree4
+  rotate: true
+  xy: 300, 35
+  size: 230, 198
+  orig: 230, 198
+  offset: 0, 0
+  index: -1
+tu/CitruslimonTree5
+  rotate: false
+  xy: 581, 75
+  size: 75, 73
+  orig: 75, 73
+  offset: 0, 0
+  index: -1
+tu/CitruslimonTree6
+  rotate: false
+  xy: 2, 4
+  size: 296, 261
+  orig: 296, 261
+  offset: 0, 0
+  index: -1
+tu/CitruslimonTree7
+  rotate: false
+  xy: 560, 2
+  size: 56, 56
+  orig: 63, 59
+  offset: 2, 0
+  index: -1
+tu/YinYing
+  rotate: true
+  xy: 618, 14
+  size: 59, 37
+  orig: 59, 37
+  offset: 0, 0
+  index: -1

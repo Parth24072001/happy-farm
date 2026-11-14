@@ -1,0 +1,306 @@
+
+BloodBMW.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+HorsePng/Bell
+  rotate: true
+  xy: 467, 7
+  size: 8, 15
+  orig: 11, 18
+  offset: 1, 2
+  index: -1
+HorsePng/Body1
+  rotate: true
+  xy: 74, 6
+  size: 54, 59
+  orig: 56, 66
+  offset: 2, 4
+  index: -1
+HorsePng/Body2
+  rotate: true
+  xy: 2, 6
+  size: 54, 70
+  orig: 59, 74
+  offset: 2, 2
+  index: -1
+HorsePng/Body3
+  rotate: false
+  xy: 177, 17
+  size: 45, 43
+  orig: 49, 46
+  offset: 2, 2
+  index: -1
+HorsePng/Bug
+  rotate: false
+  xy: 560, 16
+  size: 5, 12
+  orig: 5, 13
+  offset: 0, 1
+  index: -1
+HorsePng/BugWing
+  rotate: false
+  xy: 548, 13
+  size: 10, 15
+  orig: 10, 15
+  offset: 0, 0
+  index: -1
+HorsePng/EarL
+  rotate: false
+  xy: 349, 3
+  size: 14, 21
+  orig: 18, 25
+  offset: 2, 2
+  index: -1
+HorsePng/EarR
+  rotate: false
+  xy: 365, 2
+  size: 12, 19
+  orig: 16, 23
+  offset: 2, 2
+  index: -1
+HorsePng/Eye
+  rotate: false
+  xy: 498, 7
+  size: 8, 8
+  orig: 12, 12
+  offset: 2, 2
+  index: -1
+HorsePng/EyeballL
+  rotate: true
+  xy: 210, 10
+  size: 5, 12
+  orig: 9, 16
+  offset: 2, 2
+  index: -1
+HorsePng/EyeballR
+  rotate: true
+  xy: 435, 2
+  size: 15, 14
+  orig: 19, 18
+  offset: 2, 2
+  index: -1
+HorsePng/EyelidL1
+  rotate: true
+  xy: 210, 3
+  size: 5, 12
+  orig: 9, 16
+  offset: 2, 2
+  index: -1
+HorsePng/EyelidL2
+  rotate: true
+  xy: 484, 10
+  size: 5, 12
+  orig: 9, 16
+  offset: 2, 2
+  index: -1
+HorsePng/EyelidR1
+  rotate: false
+  xy: 519, 2
+  size: 15, 14
+  orig: 19, 18
+  offset: 2, 2
+  index: -1
+HorsePng/EyelidR2
+  rotate: false
+  xy: 548, 2
+  size: 15, 9
+  orig: 19, 13
+  offset: 2, 2
+  index: -1
+HorsePng/Hair
+  rotate: true
+  xy: 517, 30
+  size: 14, 25
+  orig: 18, 29
+  offset: 2, 2
+  index: -1
+HorsePng/Hair2
+  rotate: true
+  xy: 282, 2
+  size: 22, 26
+  orig: 26, 30
+  offset: 2, 2
+  index: -1
+HorsePng/Head
+  rotate: false
+  xy: 365, 23
+  size: 37, 37
+  orig: 39, 41
+  offset: 0, 2
+  index: -1
+HorsePng/HoofB
+  rotate: false
+  xy: 418, 2
+  size: 15, 15
+  orig: 19, 19
+  offset: 2, 2
+  index: -1
+HorsePng/HoofF
+  rotate: false
+  xy: 544, 30
+  size: 16, 14
+  orig: 20, 18
+  offset: 2, 2
+  index: -1
+HorsePng/HoofF2
+  rotate: false
+  xy: 399, 2
+  size: 17, 15
+  orig: 21, 19
+  offset: 2, 2
+  index: -1
+HorsePng/LLegB
+  rotate: true
+  xy: 404, 19
+  size: 14, 40
+  orig: 18, 44
+  offset: 2, 2
+  index: -1
+HorsePng/LLegF
+  rotate: true
+  xy: 519, 18
+  size: 10, 27
+  orig: 14, 31
+  offset: 2, 2
+  index: -1
+HorsePng/Lian1
+  rotate: true
+  xy: 177, 5
+  size: 10, 31
+  orig: 12, 31
+  offset: 0, 0
+  index: -1
+HorsePng/Lian2
+  rotate: true
+  xy: 467, 17
+  size: 9, 18
+  orig: 10, 18
+  offset: 1, 0
+  index: -1
+HorsePng/MLegB
+  rotate: true
+  xy: 248, 2
+  size: 22, 32
+  orig: 26, 36
+  offset: 2, 2
+  index: -1
+HorsePng/Moutn
+  rotate: false
+  xy: 542, 46
+  size: 20, 14
+  orig: 24, 18
+  offset: 2, 2
+  index: -1
+HorsePng/Neck1
+  rotate: false
+  xy: 135, 11
+  size: 40, 49
+  orig: 44, 53
+  offset: 2, 2
+  index: -1
+HorsePng/Neck2
+  rotate: true
+  xy: 324, 26
+  size: 34, 39
+  orig: 38, 43
+  offset: 2, 2
+  index: -1
+HorsePng/Nose
+  rotate: false
+  xy: 224, 2
+  size: 22, 27
+  orig: 26, 31
+  offset: 2, 2
+  index: -1
+HorsePng/NoseL
+  rotate: false
+  xy: 536, 2
+  size: 10, 14
+  orig: 14, 18
+  offset: 2, 2
+  index: -1
+HorsePng/NoseR
+  rotate: false
+  xy: 379, 5
+  size: 18, 16
+  orig: 22, 20
+  offset: 2, 2
+  index: -1
+HorsePng/Shadow
+  rotate: true
+  xy: 487, 30
+  size: 14, 28
+  orig: 15, 29
+  offset: 0, 0
+  index: -1
+HorsePng/Sleep
+  rotate: false
+  xy: 508, 7
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+HorsePng/Tail1
+  rotate: true
+  xy: 451, 2
+  size: 24, 14
+  orig: 28, 18
+  offset: 2, 2
+  index: -1
+HorsePng/Tail2
+  rotate: true
+  xy: 452, 28
+  size: 16, 33
+  orig: 20, 37
+  offset: 2, 2
+  index: -1
+HorsePng/Tail3
+  rotate: true
+  xy: 310, 4
+  size: 20, 37
+  orig: 24, 41
+  offset: 2, 2
+  index: -1
+HorsePng/ULegBL
+  rotate: true
+  xy: 278, 26
+  size: 34, 44
+  orig: 38, 48
+  offset: 2, 2
+  index: -1
+HorsePng/ULegBR
+  rotate: true
+  xy: 404, 35
+  size: 25, 46
+  orig: 29, 50
+  offset: 2, 2
+  index: -1
+HorsePng/ULegF
+  rotate: true
+  xy: 224, 31
+  size: 29, 52
+  orig: 33, 56
+  offset: 2, 2
+  index: -1
+HorsePng/Zong1
+  rotate: true
+  xy: 452, 46
+  size: 14, 45
+  orig: 18, 49
+  offset: 2, 2
+  index: -1
+HorsePng/Zong2
+  rotate: true
+  xy: 499, 46
+  size: 14, 41
+  orig: 18, 45
+  offset: 2, 2
+  index: -1
+HorsePng/Zong3
+  rotate: true
+  xy: 487, 17
+  size: 11, 30
+  orig: 15, 34
+  offset: 2, 2
+  index: -1

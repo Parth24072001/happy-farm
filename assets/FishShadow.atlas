@@ -1,0 +1,47 @@
+
+FishShadow-1.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/yuqi
+  rotate: false
+  xy: 19, 34
+  size: 17, 9
+  orig: 18, 10
+  offset: 0, 1
+  index: -1
+images/yuqi1
+  rotate: false
+  xy: 9, 35
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+images/yuqi2
+  rotate: false
+  xy: 2, 39
+  size: 5, 4
+  orig: 8, 6
+  offset: 1, 1
+  index: -1
+images/yushen
+  rotate: true
+  xy: 31, 2
+  size: 30, 28
+  orig: 33, 29
+  offset: 1, 0
+  index: -1
+images/yutou
+  rotate: false
+  xy: 2, 5
+  size: 27, 27
+  orig: 31, 29
+  offset: 2, 1
+  index: -1
+images/yuwei
+  rotate: true
+  xy: 38, 34
+  size: 9, 15
+  orig: 10, 16
+  offset: 1, 1
+  index: -1

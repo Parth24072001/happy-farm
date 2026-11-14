@@ -1,0 +1,222 @@
+
+Gentlemanalpaca.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+AlpacaPng/Bo
+  rotate: true
+  xy: 57, 20
+  size: 55, 48
+  orig: 55, 48
+  offset: 0, 0
+  index: -1
+AlpacaPng/Bo1
+  rotate: true
+  xy: 151, 4
+  size: 26, 32
+  orig: 26, 32
+  offset: 0, 0
+  index: -1
+AlpacaPng/Body1
+  rotate: false
+  xy: 53, 84
+  size: 51, 55
+  orig: 55, 59
+  offset: 2, 2
+  index: -1
+AlpacaPng/Body2
+  rotate: false
+  xy: 2, 19
+  size: 53, 56
+  orig: 57, 60
+  offset: 2, 2
+  index: -1
+AlpacaPng/Body3
+  rotate: false
+  xy: 107, 24
+  size: 39, 51
+  orig: 43, 55
+  offset: 2, 2
+  index: -1
+AlpacaPng/EarL
+  rotate: false
+  xy: 149, 113
+  size: 20, 26
+  orig: 30, 30
+  offset: 5, 4
+  index: -1
+AlpacaPng/EarR
+  rotate: true
+  xy: 194, 120
+  size: 19, 23
+  orig: 26, 23
+  offset: 3, 0
+  index: -1
+AlpacaPng/Eye
+  rotate: false
+  xy: 220, 18
+  size: 8, 8
+  orig: 11, 11
+  offset: 1, 2
+  index: -1
+AlpacaPng/EyeBall
+  rotate: false
+  xy: 220, 127
+  size: 13, 12
+  orig: 16, 13
+  offset: 1, 1
+  index: -1
+AlpacaPng/Eyelid
+  rotate: false
+  xy: 218, 99
+  size: 14, 10
+  orig: 16, 10
+  offset: 0, 0
+  index: -1
+AlpacaPng/Eyelid2
+  rotate: true
+  xy: 92, 4
+  size: 14, 13
+  orig: 16, 13
+  offset: 1, 0
+  index: -1
+AlpacaPng/FaceL
+  rotate: true
+  xy: 185, 6
+  size: 24, 33
+  orig: 25, 37
+  offset: 1, 2
+  index: -1
+AlpacaPng/FaceR
+  rotate: false
+  xy: 60, 2
+  size: 15, 16
+  orig: 19, 20
+  offset: 2, 2
+  index: -1
+AlpacaPng/Hair
+  rotate: false
+  xy: 107, 2
+  size: 42, 20
+  orig: 42, 24
+  offset: 0, 2
+  index: -1
+AlpacaPng/Hair2
+  rotate: true
+  xy: 32, 5
+  size: 12, 26
+  orig: 16, 30
+  offset: 2, 2
+  index: -1
+AlpacaPng/Head
+  rotate: true
+  xy: 2, 77
+  size: 62, 49
+  orig: 72, 51
+  offset: 4, 2
+  index: -1
+AlpacaPng/Hoof
+  rotate: false
+  xy: 220, 28
+  size: 9, 9
+  orig: 13, 13
+  offset: 2, 2
+  index: -1
+AlpacaPng/LLegB
+  rotate: false
+  xy: 220, 111
+  size: 11, 14
+  orig: 15, 19
+  offset: 2, 3
+  index: -1
+AlpacaPng/LLegF
+  rotate: false
+  xy: 77, 2
+  size: 13, 16
+  orig: 16, 19
+  offset: 2, 2
+  index: -1
+AlpacaPng/Mouth
+  rotate: true
+  xy: 53, 77
+  size: 5, 8
+  orig: 13, 12
+  offset: 4, 3
+  index: -1
+AlpacaPng/MouthL
+  rotate: false
+  xy: 218, 88
+  size: 10, 9
+  orig: 13, 12
+  offset: 1, 2
+  index: -1
+AlpacaPng/MouthR
+  rotate: true
+  xy: 63, 78
+  size: 4, 8
+  orig: 9, 10
+  offset: 2, 1
+  index: -1
+AlpacaPng/Neck1
+  rotate: true
+  xy: 106, 85
+  size: 54, 41
+  orig: 58, 45
+  offset: 2, 2
+  index: -1
+AlpacaPng/Neck2
+  rotate: true
+  xy: 148, 32
+  size: 51, 39
+  orig: 55, 43
+  offset: 2, 2
+  index: -1
+AlpacaPng/Neck3
+  rotate: true
+  xy: 189, 39
+  size: 47, 35
+  orig: 51, 39
+  offset: 2, 2
+  index: -1
+AlpacaPng/Nose
+  rotate: false
+  xy: 106, 77
+  size: 7, 6
+  orig: 9, 8
+  offset: 0, 2
+  index: -1
+AlpacaPng/Shadow
+  rotate: true
+  xy: 2, 3
+  size: 14, 28
+  orig: 15, 29
+  offset: 0, 0
+  index: -1
+AlpacaPng/Sleep
+  rotate: false
+  xy: 220, 8
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+AlpacaPng/Tail
+  rotate: false
+  xy: 171, 118
+  size: 21, 21
+  orig: 24, 23
+  offset: 2, 1
+  index: -1
+AlpacaPng/ULegB
+  rotate: true
+  xy: 149, 85
+  size: 24, 33
+  orig: 28, 37
+  offset: 2, 2
+  index: -1
+AlpacaPng/ULegF
+  rotate: true
+  xy: 184, 88
+  size: 21, 32
+  orig: 25, 36
+  offset: 2, 2
+  index: -1

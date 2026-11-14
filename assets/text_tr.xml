@@ -1,0 +1,2527 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root locale="text_tr" revision="1">
+<module name="All">
+  <key id="gameName" value="Mutlu Çiftlik"/>
+  <key id="workshopIsFull" value="Üretim kuyruğu dolu"/>
+  <key id="workshopRipeFull" value="Ürünler üst sınıra ulaştı, lütfen önce hasat edin"/>
+  <key id="energyTooltip" value="{0}/{1}"/>
+  <key id="levelTooltip" value="{0}/{1}"/>
+  <key id="coinTooltip" value="Altın jeton: {0}"/>
+  <key id="essenceTooltip" value="Yemek: {0}"/>
+  <key id="zoomInTooltip" value="Büyüt"/>
+  <key id="zoomOutTooltip" value="Küçült"/>
+  <key id="fullscreenTooltip" value="Tam ekran"/>
+  <key id="settingsTooltip" value="Ayarlar"/>
+  <key id="musicTooltip" value="Müzik"/>
+  <key id="soundTooltip" value="Müzik efekti"/>
+  <key id="populationText" value="{0}/{1}"/>
+  <key id="points" value="Elmas"/>
+  <key id="coin" value="Altın"/>
+  <key id="Farm" value="Tarla"/>
+  <key id="CowHouse" value="Mandıra"/>
+  <key id="ChickHouse" value="Tavuk kümesi"/>
+  <key id="PigHouse" value="Domuz ahırı"/>
+  <key id="SheepHouse" value="Koyun ahırı"/>
+  <key id="GoatHouse" value="Keçi ahırı"/>
+  <key id="SwanHouse" value="Kuğu gölü"/>
+  <key id="FeedMill" value="Yem makinesi"/>
+  <key id="Bakery" value="Ekmek makinesi"/>
+  <key id="Dairy" value="Süt ürünleri atölyesi"/>
+  <key id="SugarMill" value="Şeker makinesi"/>
+  <key id="PopcornPot" value="Patlamış mısır makinesi"/>
+  <key id="BBQGrill" value="Barbekü ızgarası"/>
+  <key id="PieOven" value="Pasta işleme makinesi"/>
+  <key id="Loom" value="Tekstil makinesi"/>
+  <key id="Ore" value="Mineral mağarası"/>
+  <key id="CakeOven" value="Kek işleme makinesi"/>
+  <key id="PerfumeMaker" value="Parfüm İşleme makinesi"/>
+  <key id="Smelter" value="Cevher işleme makinesi"/>
+  <key id="BeerMaker" value="Bira makinesi"/>
+  <key id="CandyMaker" value="Şeker makinesi"/>
+  <key id="GreenHaystack" value="Yeşil saman"/>
+  <key id="Box" value="Sandık"/>
+  <key id="YellowHaystack" value="Sarı saman"/>
+  <key id="Garden" value="Fidanlık"/>
+  <key id="Scarecrow" value="Korkuluk"/>
+  <key id="Bucket" value="Kova"/>
+  <key id="StoreRoad" value="Çakıl yol"/>
+  <key id="Wheelbarrow" value="El arabası"/>
+  <key id="Cactus" value="Kaktüs"/>
+  <key id="StoreWall" value="Taş çit"/>
+  <key id="StoreWallRight" value="Taş çit"/>
+  <key id="StreetLamp" value="Sokak lambası"/>
+  <key id="FountainPool" value="Çeşme"/>
+  <key id="FlowerPot" value="Saksı"/>
+  <key id="BambooFence" value="Bambu çit"/>
+  <key id="BambooFenceRight" value="Bambu çit"/>
+  <key id="FreshHay" value="Taze saman"/>
+  <key id="Pavilion" value="Köşk"/>
+  <key id="Bench" value="Bank"/>
+  <key id="Sunflower" value="Ayçiçekleri"/>
+  <key id="Streetlight" value="Antik avize"/>
+  <key id="BirdNest" value="Kuş yuvası"/>
+  <key id="WheelbarrowFlower" value="Süslü araba"/>
+  <key id="Cow" value="İnek"/>
+  <key id="Chick" value="Tavuk"/>
+  <key id="Pig" value="Pig"/>
+  <key id="Sheep" value="Koyun"/>
+  <key id="Goat" value="Keçi"/>
+  <key id="Swan" value="Kuğu"/>
+  <key id="cowfood" value="İnek yemi"/>
+  <key id="chickfood" value="Tavuk yemi"/>
+  <key id="pigfood" value="Domuz yemi"/>
+  <key id="sheepfood" value="Koyun yemi"/>
+  <key id="goatfood" value="Keçi yemi"/>
+  <key id="swanfood" value="Kuğu yemi"/>
+  <key id="egg" value="Yumurta"/>
+  <key id="milk" value="Süt"/>
+  <key id="GoatMilk" value="Keçi sütü"/>
+  <key id="feather" value="Kuğu tüyü"/>
+  <key id="bacon" value="Biftek"/>
+  <key id="wool" value="Yün"/>
+  <key id="Bread" value="Ekmek"/>
+  <key id="Cream" value="Krem"/>
+  <key id="Tortillas" value="Mısırlı ekmek"/>
+  <key id="Cookies" value="Bisküviler"/>
+  <key id="BrownSugar" value="Kahverengi şeker"/>
+  <key id="WhiteSugar" value="Beyaz şeker"/>
+  <key id="Syrup" value="Şurup"/>
+  <key id="CarrotPie" value="Havuç turtası"/>
+  <key id="PumpkinPie" value="Balkabağı pastası"/>
+  <key id="BaconPie" value="Pastırmalı börek"/>
+  <key id="ApplePie" value="Elmalı turta"/>
+  <key id="GoatPie" value="Keçi peyniri keki"/>
+  <key id="Hamburger" value="Hamburger"/>
+  <key id="Pizza" value="Krep"/>
+  <key id="BaconEgg" value="Biftek yumurta"/>
+  <key id="Popcorn" value="Patlamış mısır"/>
+  <key id="ButterPopcorn" value="Tereyağlı patlamış mısır"/>
+  <key id="Butter" value="Tereyağı"/>
+  <key id="Cheese" value="Peynir"/>
+  <key id="GoatCheese" value="Keçi peyniri"/>
+  <key id="Sweater" value="Beyaz kazak"/>
+  <key id="BlueWoollyHat" value="Mavi kadife şapka"/>
+  <key id="BlueSweater" value="Mavi kazak"/>
+  <key id="Gloves" value="Eldiven"/>
+  <key id="Scarf" value="Atkı"/>
+  <key id="CarrotCake" value="Havuç pastası"/>
+  <key id="CreamCake" value="Tereyağı keki"/>
+  <key id="CherryCake" value="Kirazlı kek"/>
+  <key id="CheeseCake" value="Peynirli kek"/>
+  <key id="RosePerfume" value="Gül parfümü"/>
+  <key id="SilverBar" value="Gümüş çubuk"/>
+  <key id="GoldBar" value="Atlın çubuk"/>
+  <key id="PlatinumBar" value="Platinyum çubuk"/>
+  <key id="SilverOre" value="Gümüş cevher"/>
+  <key id="GoldOre" value="Altın cevheri"/>
+  <key id="PlatinumOre" value="Platinyum cevheri"/>
+  <key id="Beer" value="Bira"/>
+  <key id="BakedTomato" value="Fırında domates"/>
+  <key id="ChilliPopcorn" value="Acılı patlamış mısır"/>
+  <key id="Caramel" value="Sütlü şeker"/>
+  <key id="Sugus" value="İsviçre şekeri"/>
+  <key id="RainbowCandy" value="Gök kuşağı şekeri"/>
+  <key id="Wheat" value="Buğday"/>
+  <key id="Corn" value="Mısır"/>
+  <key id="Carrot" value="Havuç"/>
+  <key id="Soybean" value="Yeşil soya fasulyesi"/>
+  <key id="Cane" value="Şeker kamışı"/>
+  <key id="Lavender" value="Lavanta çiçeği"/>
+  <key id="Pumpkin" value="Balkabağı"/>
+  <key id="Rose" value="Gül"/>
+  <key id="Lupulus" value="Şerbetçi otu"/>
+  <key id="Capsicum" value="Biber"/>
+  <key id="Tomato" value="Domates"/>
+  <key id="Apple" value="Elma"/>
+  <key id="Raspberry" value="Ahududu"/>
+  <key id="Cherry" value="Kiraz ağacı"/>
+  <key id="Blackberry" value="Böğürtlen"/>
+  <key id="AppleTree" value="Elma ağacı"/>
+  <key id="RaspberryTree" value="Ahududu tartı"/>
+  <key id="CherryTree" value="Kiraz ağacı"/>
+  <key id="BlackberryTree" value="Böğürtlenli tartı"/>
+  <key id="CocoaTree" value="Kakao ağacı"/>
+  <key id="Farm_desc" value="Bitki ekme"/>
+  <key id="CowHouse_desc" value="5 tane günlük ineklere izin verir"/>
+  <key id="ChickHouse_desc" value="6 tavuğa izin verir"/>
+  <key id="PigHouse_desc" value="5 domuza izin verir"/>
+  <key id="SheepHouse_desc" value="5 koyuna izin verir"/>
+  <key id="GoatHouse_desc" value="4 keçi yetiştirebilir"/>
+  <key id="cowfood_desc" value="Günlük ineği besle"/>
+  <key id="chickfood_desc" value="Tavuğu besle"/>
+  <key id="FeedMill_desc" value="Hayvan yemi üret"/>
+  <key id="Bakery_desc" value="Hamur işleri"/>
+  <key id="Dairy_desc" value="Günlük ürün üretir"/>
+  <key id="SugarMill_desc" value="Şeker ürünlerini üretir"/>
+  <key id="PopcornPot_desc" value="Patlamış mısır yapar"/>
+  <key id="BBQGrill_desc" value="Mangal ürünü yapar"/>
+  <key id="PieOven_desc" value="Fırında pasta"/>
+  <key id="Loom_desc" value="Elbise ör"/>
+  <key id="CakeOven_desc" value="Kek pişirir"/>
+  <key id="PerfumeMaker_desc" value="Parfüm yapar"/>
+  <key id="Smelter_desc" value="Cevher oluşturur"/>
+  <key id="BeerMaker_desc" value="Bira üretir"/>
+  <key id="CandyMaker_desc" value="Şeker üretir"/>
+  <key id="Bench_desc" value="Çiftliğini süsler"/>
+  <key id="Cow_desc" value="Süt/1 saat"/>
+  <key id="Chick_desc" value="Yumurta/ 20 dakika"/>
+  <key id="Pig_desc" value="Biftek/ 4 saat"/>
+  <key id="Sheep_desc" value="Yün/ 6 saat"/>
+  <key id="Goat_desc" value="Keçi sütü/ 6 saat"/>
+  <key id="Bread_desc" value="Satılabilir"/>
+  <key id="Cream_desc" value="Satılabilir"/>
+  <key id="AppleTree_desc" value="3 defa al"/>
+  <key id="GrapeTree_desc" value="3 defa toplanabilir"/>
+  <key id="RaspberryTree_desc" value="3 defa toplanabilir"/>
+  <key id="CherryTree_desc" value="3 defa toplanabilir"/>
+  <key id="BlackberryTree_desc" value="3 defa toplanabilir"/>
+  <key id="CocoaTree_desc" value="3 defa toplanabilir"/>
+  <key id="nail" value="Raptiye"/>
+  <key id="screw" value="Küçük vida"/>
+  <key id="plank" value="Tahta"/>
+  <key id="wood" value="Kereste"/>
+  <key id="bolt" value="Büyük vida"/>
+  <key id="tape" value="Yapışkan bant"/>
+  <key id="axe" value="Balta"/>
+  <key id="saw" value="Testere"/>
+  <key id="explosive" value="Patlayıcı"/>
+  <key id="bomb" value="Bomba"/>
+  <key id="shovel" value="Kürek"/>
+  <key id="SeedStorage" value="Tahıl ambarı"/>
+  <key id="MaterialStorage" value="Depo"/>
+  <key id="crop" value="Ekin"/>
+  <key id="facebook-CONNECT" value="Facebook'a bağlan."/>
+  <key id="CHANGE FARM NAME" value="Adını değiştir"/>
+  <key id="HELP AND FEEDBACK" value="Yardım ve Destek"/>
+  <key id="setting" value="Ayarlar"/>
+  <key id="About" value="Hakkımızda"/>
+  <key id="Language" value="Dil seç"/>
+  <key id="AboutContent" value="ELEX hakları saklıdır.\ Higame takımı tarafından geliştirilmiştir."/>
+  <key id="friends" value="Arkadaş"/>
+  <key id="follows" value="Partner"/>
+  <key id="Follow Count" value="Partner sayısı"/>
+  <key id="Here you will find people following you!" value="Takipçilerinizi burada bulacaksınız!"/>
+  <key id="marketPopupCreateTip" value="Yeni ürünleri ekleyin."/>
+  <key id="marketPopupPriceTip" value="Ücret"/>
+  <key id="marketPopupNewsButton" value="Ekle"/>
+  <key id="marketPopupAd" value="Reklam: 3 saat"/>
+  <key id="marketPopupAdCool" value="Reklam açılacak:"/>
+  <key id="marketPopupNewsTip" value="Reklamları gazetede yayınla"/>
+  <key id="marketTradeInfoTitle" value="Düzenle"/>
+  <key id="Sold" value="Sat"/>
+  <key id="levelNotEnough" value="Sv.{0} gerekli"/>
+  <key id="openLevel" value="Bu özelliği aktifleştirmek için Sv.{0} gerekli"/>
+  <key id="exp" value="Tecrübe"/>
+  <key id="levelUp" value="Yükselt"/>
+  <key id="levelUpInfo" value="Tebrikler, Sv. {0} seviyesine yükseldin"/>
+  <key id="levelUpUnlock" value="Şuradaki ödülleri kazanın."/>
+  <key id="comingSoon" value="Yakın zamanda açılacak."/>
+  <key id="energyall" value="Enerji dolu"/>
+  <key id="achievement1" value="Yumurtayı çok severim."/>
+  <key id="achievement2" value="Sütü çok severim."/>
+  <key id="achievement3" value="Süper sipariş adamı"/>
+  <key id="achievement4" value="Tavuklarımı çok seviyorum"/>
+  <key id="achievement5" value="İnek yetiştirmeyi çok seviyorum."/>
+  <key id="achievement6" value="Süper buğday adam"/>
+  <key id="achievement7" value="Patlamış mısır bombası"/>
+  <key id="achievement8" value="Havuç kafalıyım."/>
+  <key id="achievement9" value="Er ya da geç ekmek gelecek."/>
+  <key id="achievement10" value="Lezzetli tereyağı"/>
+  <key id="achievement11" value="Tüm çiftlik"/>
+  <key id="achievement12" value="Arkadaş canlısı çiftlik sahibi"/>
+  <key id="achievement13" value="Tüccar"/>
+  <key id="achievement14" value="Sayın çiftçi arkadaşlar"/>
+  <key id="achievement15" value="Çok yumurta"/>
+  <key id="achievement16" value="Çok süt"/>
+  <key id="achievement17" value="Çok sayıda biftek"/>
+  <key id="achievement18" value="Çok hasat"/>
+  <key id="collect_action" value="{1} {0} toplayın."/>
+  <key id="make_action" value="{1} {0} yapın."/>
+  <key id="steal_action" value="{1} {0} alın"/>
+  <key id="order_action" value="{0} defa sipariş tamamlayın."/>
+  <key id="buyMachine_action" value="{0} makine inşa et"/>
+  <key id="deal_action" value="Ziyaret eden NPC ile {0} ticareti tamamlayın."/>
+  <key id="earn_action" value="Yol kenarı marketinden {0} altın jeton kazanın."/>
+  <key id="own_action" value="{1} {0}'e sahip."/>
+  <key id="completed" value="Bitti: "/>
+  <key id="farm_score" value="Başarı puanı: "/>
+  <key id="get_reward" value="Ödül alımı"/>
+  <key id="canReward" value="Tebrikler, başarı ödülünü elde edebilirsin"/>
+  <key id="building_click_collect" value="Topla"/>
+  <key id="building_click_finish" value="Hemen bitir"/>
+  <key id="building_click_move" value="Taşınabilir"/>
+  <key id="building_click_upgrade" value="Yükselt"/>
+  <key id="skillBuySkillButton" value="Satın al"/>
+  <key id="levelUpButton" value="Kapasite genişlet"/>
+  <key id="guiBuildButton" value="Satın al/ İnşa et"/>
+  <key id="guiInviteFriendButton" value="Arkadaş davet et"/>
+  <key id="guiReturnhomeButton" value="Eve dön"/>
+  <key id="guiBagButton" value="Envanter"/>
+  <key id="guiHandleButton" value="İşlem"/>
+  <key id="guiCancelButton" value="İptal et"/>
+  <key id="stopWorkButton" value="Çalışmayı durdur"/>
+  <key id="askForhelpButton" value="Yardım iste"/>
+  <key id="finishButton" value="{0} gerekir."/>
+  <key id="govermentUseMoneyButton" value="{0} kullan"/>
+  <key id="govermentShareReminderButton" value="Arkadaşına hatırlat"/>
+  <key id="dontStopWorkButton" value="Durma"/>
+  <key id="StopBuildingWorkButton" value="Üretimi durdur"/>
+  <key id="finishConstructButton" value="Hemen tamamla"/>
+  <key id="visitFriendButton" value="Ziyaret et"/>
+  <key id="collectButton" value="Topla"/>
+  <key id="need_resource" value="Daha fazla kaynak gerekir."/>
+  <key id="need_resource_explain" value="Arkadaşlardan yardım iste veya doğrudan al."/>
+  <key id="need_resource_dynic" value="Arkadaşlarınıza anlatın."/>
+  <key id="need_resource_buy" value="Maliyet {0}"/>
+  <key id="total" value="Toplam"/>
+  <key id="buyEnergyBtn" value="{energy} al."/>
+  <key id="pillageBuff" value="Binanın üretimini {0}% artır."/>
+  <key id="chooseCardWin" value="1 defa çekme şansınız vardır."/>
+  <key id="chooseCardLose" value="0 defa çekme şansınız vardır."/>
+  <key id="clickToCollectTip" value="Hasat etmek için tıklayın {0}{1}."/>
+  <key id="clickToMoveTip" value="Taşımaya tıklayın"/>
+  <key id="clickToDestroyTip" value="Yok etmek için tıklayın."/>
+  <key id="clickToPlantTip" value="Ekim için tıklayın."/>
+  <key id="clickToEsTip" value="{essence} üretmek için tıklayın"/>
+  <key id="clickToWoodTip" value="Kereste kesmek için tıklayın."/>
+  <key id="clickToGemTip" value="Cevher üretmek için tıklayın."/>
+  <key id="clickToRepairTip" value="Tamir etmek için tıklayın."/>
+  <key id="clickToSpeedupTip" value="Hızlandırmak için tıklayın."/>
+  <key id="clickToCleanupTip" value="Solmuş hasatları temizlemek için tıklayın."/>
+  <key id="clickToSellTip" value="Satılacak ürünleri seçmek için tıklayın."/>
+  <key id="clickToCleanTip" value="Yeri temizlemek için tıklayın."/>
+  <key id="clickToStartProtectTip" value="Koruma zamanını başlatmak veya uzatmak için tıklayın."/>
+  <key id="moveOnfriendinvadeiconTip" value="Yardım gerekir"/>
+  <key id="gohomeTip" value="Eve dön"/>
+  <key id="buildingNotReadyToClick" value="Bu bina inşa halinde."/>
+  <key id="industryBuildingTips" value="Daha fazla işlem için tıklayın."/>
+  <key id="clickToHelpbuildTip" value="İnşa etmeye yardım etmek için tıklayın."/>
+  <key id="clickToHelpSpeedupTip" value="Hızlandırmak için tıklayın."/>
+  <key id="clickToHelpCollectTip" value="Hasat için tıklayın."/>
+  <key id="clickToHelpReviveTip" value="Canlandırmak için tıklayın."/>
+  <key id="clickToHelpCleanTip" value="Temizlemeye yardım etmek için tıklayın."/>
+  <key id="marketPopupForSale" value="Sat"/>
+  <key id="marketPopupForBuy" value="Alışveriş arabası"/>
+  <key id="marketPopupRemove" value="Kaldır"/>
+  <key id="marketPopupQuantity" value="Miktar"/>
+  <key id="marketPopupAddAll" value="Hepsini ekle"/>
+  <key id="marketPopupConfirm" value="Onayla"/>
+  <key id="marketPopupTotalCost" value="Toplam ücret"/>
+  <key id="marketPopupMyItems" value="Ürünlerim"/>
+  <key id="marketPopupSelectItem" value="Bir ürün seçin"/>
+  <key id="mymarket" value="Maden"/>
+  <key id="friendmarket" value="Arkadaşın"/>
+  <key id="marketPopupTitle" value=" Yol üstündeki market"/>
+  <key id="newShopPopupTitle" value="Mağaza"/>
+  <key id="marketPopupSelectedButton" value="Seç"/>
+  <key id="govermentPopupUnfinishTitle" value="Bina için işçileri işe al."/>
+  <key id="expasionPopupBond" value="Seviye {0} olması gerekir."/>
+  <key id="PvePopupProgress" value="{0}/{1}"/>
+  <key id="buyAllUseMoney" value="{0}'ın tamamını al."/>
+  <key id="close" value="Kapat"/>
+  <key id="finished" value="Bitti"/>
+  <key id="accept" value="Kabul et"/>
+  <key id="islandDetail" value="Detaylar"/>
+  <key id="continue" value="Devam et"/>
+  <key id="move" value="Taşınabilir"/>
+  <key id="clear" value="Sil"/>
+  <key id="cancel" value="İptal et"/>
+  <key id="ok" value="Onayla"/>
+  <key id="and" value="ve"/>
+  <key id="requireExitGame" value="Oyundan çıkmaya emin misiniz?"/>
+  <key id="next" value="Sonraki"/>
+  <key id="select" value="Seç"/>
+  <key id="invite" value="Davet et"/>
+  <key id="inviteTooltip" value="Arkadaş davet et"/>
+  <key id="friend" value="Arkadaş"/>
+  <key id="back" value="Geri dön"/>
+  <key id="ask_help" value="Arkadaşların yardımı"/>
+  <key id="buy" value="Mağaza"/>
+  <key id="packTitle" value="Envanter"/>
+  <key id="not_placeable" value="Buraya konulamaz."/>
+  <key id="loading" value="Yükleniyor, lütfen bekleyin."/>
+  <key id="access_waring" value="Kullanıcılar dolu!"/>
+  <key id="defensingHours" value="+6 saat"/>
+  <key id="canNotHelpToday" value="Bugün daha fazla yardım edemezsiniz."/>
+  <key id="buildingStatusGetting" value="Yakalanıyor"/>
+  <key id="buildingStatusHarvesting" value="Hasat ediliyor."/>
+  <key id="buildingStatusClearing" value="Çalışıyor"/>
+  <key id="buildingStatusPouring" value="İnşa ediliyor"/>
+  <key id="buildingStatusFinishing" value="İnşaat tamamlanıyor."/>
+  <key id="buildingStatusProducting" value="Hazır"/>
+  <key id="helpStatusbuild" value="İnşa ediliyor"/>
+  <key id="helpStatusspeedup" value="Hızlandırılıyor"/>
+  <key id="helpStatusharvest" value="Hasat ediliyor."/>
+  <key id="helpStatusrevive" value="Sulanıyor"/>
+  <key id="helpStatusclean" value="Temizleniyor"/>
+  <key id="friendPanelVisitText" value="Ziyaret etmek için tıklayın"/>
+  <key id="produce" value="Üret"/>
+  <key id="produceing" value="Üretiliyor"/>
+  <key id="producePannelProduceTime" value="Üretim zamanı"/>
+  <key id="petProducePannelResource" value="Kaynak tükemini"/>
+  <key id="industryProducePannelResource" value="Koy"/>
+  <key id="industryProducePannelProduce" value="Gelir"/>
+  <key id="timeSencond" value="saniye"/>
+  <key id="timeMinute" value="dakika"/>
+  <key id="timeHour" value="Saat"/>
+  <key id="timeDay" value="Gün"/>
+  <key id="default" value="Varsayılan"/>
+  <key id="reward" value="Ödül"/>
+  <key id="server_error" value="Üzgünüm, İnternet hatası, lütfen oyunu yenileyin."/>
+  <key id="needNewVersions" value="Versiyonun güncellenmesi gerekir"/>
+  <key id="refresh_game" value="Lütfen oyunu yenileyin."/>
+  <key id="getfromfriend" value="Arkadaşına istekte bulun"/>
+  <key id="buyformoney" value="Ücret"/>
+  <key id="extendButton" value="Genişlet"/>
+  <key id="buyforresource" value="Satın al"/>
+  <key id="unLockformoney" value="Kilit açma ücreti"/>
+  <key id="requires" value="Gerekli"/>
+  <key id="population" value="Nüfus"/>
+  <key id="requiresLevel" value="Gereken seviye"/>
+  <key id="ownCount" value="Sahip olunanlar:"/>
+  <key id="discardConfirm" value="{0}'dan vazgeçmeye emin misiniz? Eğer vazgeçerseniz geri iade yapılmayacak."/>
+  <key id="discard" value="Düşür"/>
+  <key id="buyMineConfirm" value="Patlayıcılar, bomba ve kürek madende cevher kazmak için kullanılabilir! Bir maden açmak için 26,000 altın jeton gerekir."/>
+  <key id="unlockTrainConfirm" value="Küçük tren büyük fayda sağlayabilir, git ve onu tamir et! 16,000 altın jeton gerekir"/>
+  <key id="giveUpTrainOrder" value="Bu seferki tren siparişinden vazgeçmek istediğinizden emin misiniz?"/>
+  <key id="needToRepairTrain" value="Alanı kullanmadan önce treni tamir etmeniz gerekir!"/>
+  <key id="nextTrainOrder" value="Sonraki tren siparişi"/>
+  <key id="TrainLeave" value="Tren ayrıldı"/>
+  <key id="TrainRepair" value="Tamir et"/>
+  <key id="AskForHelp" value="Yardım iste"/>
+  <key id="GetNow" value="Şimdi al"/>
+  <key id="LoadCargo" value="Malları yükle"/>
+  <key id="CompleteOrder" value="Tamamlama Ödülleri"/>
+  <key id="startGrub" value="Madeni aktifleştir"/>
+  <key id="requiresBuildingLevel" value="Seviye {1} {0} gerekir."/>
+  <key id="maxLevelError" value="Zaten en yüksek seviyede."/>
+  <key id="hasBeenBuilded" value="Zaten inşa edildi."/>
+  <key id="requiresOwn" value="Sahip olmanız gerekir."/>
+  <key id="place" value="Yerleştir"/>
+  <key id="allalreayplaced" value="Zaten hepsi yerleştirildi."/>
+  <key id="mei" value="Her"/>
+  <key id="needmore" value="Daha çok $$ gerekir."/>
+  <key id="require_explain" value="Daha fazla $$ gerekir, arkadaşlardan isteyebilirsiniz veya {points} satın alma ile elde edebilirsiniz ."/>
+  <key id="askforfriend" value="Arkadaşına istekte bulun"/>
+  <key id="requesttofriend" value="Arkadaşların yardımı"/>
+  <key id="buyForSomeMoney" value="{0}"/>
+  <key id="buySomeResource" value="{0}{1} satın al"/>
+  <key id="moneyNotEnoughTips" value="Yetersiz {points}, lütfen {points} satın almak için tıklayın."/>
+  <key id="finishedQuest" value="Amaca ulaşıldı!"/>
+  <key id="addPet" value="Yeni ekle"/>
+  <key id="max_energy_tips" value="{energy} üst sınırı aşıldı."/>
+  <key id="build" value="Mağaza"/>
+  <key id="orderBuild" value="Sipariş"/>
+  <key id="achievements" value="Başarı"/>
+  <key id="friendReq" value="Arkadaş isteği"/>
+  <key id="myGameUid" value="Oyun ID'niz:{0}"/>
+  <key id="friendUid" value="Arkadaşın Oyun ID'si"/>
+  <key id="friAlready" value="Bu kişi zaten arkadaşınız"/>
+  <key id="agree" value="Kabul et"/>
+  <key id="refuse" value="Reddet"/>
+  <key id="addFriendSuccess" value="Arkadaş isteği başarıyla gönderildi."/>
+  <key id="addFriendfail" value="Bu arkadaş ID'si yok."/>
+  <key id="addFriend" value="Arkadaş olarak ekle"/>
+  <key id="MyFarm" value="Çiftliğim"/>
+  <key id="noAdvertisement" value="Güncelleme yok, lütfen sonra kontrol edin."/>
+  <key id="buildSheetText_0" value="Çiftlik/ Hayvan ahırı"/>
+  <key id="buildSheetText_1" value="Tohum/ Küçük hayvanlar"/>
+  <key id="buildSheetText_2" value="Depo/ İşleme makinesi"/>
+  <key id="buildSheetText_3" value="Meyve ağacı"/>
+  <key id="buildSheetText_4" value="Dekorasyon"/>
+  <key id="bagsheet_1" value="Yapı"/>
+  <key id="bagsheet_2" value="Dekorasyon"/>
+  <key id="bagsheet_6" value="Maden"/>
+  <key id="bagsheet_7" value="Malzeme"/>
+  <key id="bagsheet_8" value="Envanter"/>
+  <key id="bonusCoinText" value="Ödüller: +{0}{coin}!"/>
+  <key id="cleanupText" value="{0}'i kazmak {1}{coin} kazandıracak."/>
+  <key id="buycash" value="Üzgünüm, yeterli {points}'ınız yok, şimdi biraz yüklemek ister misiniz?"/>
+  <key id="friendGiftTitle" value="Hediye"/>
+  <key id="friendGiftInfo" value="Şuradaki hediyeleri aldınız."/>
+  <key id="quest_remind" value="Gerçekten iyi yapıyorsun."/>
+  <key id="quest_get" value="Yeni görev uygun"/>
+  <key id="expansion_info" value="Genişletmek için tıklayın."/>
+  <key id="battleMapInition" value="Hazırlanıyor"/>
+  <key id="gohome" value="Eve dön"/>
+  <key id="Paycash" value="{0}{points} ödeyin."/>
+  <key id="Paycash1" value="Malzeme yapım ücreti {0}."/>
+  <key id="ArenaTime" value="Zaman alın"/>
+  <key id="TheArenaRewards" value="Sıralama ödülleri"/>
+  <key id="CurrentRank" value="Şimdiki sıralama"/>
+  <key id="ArenaTop" value="Sıralama"/>
+  <key id="Level" value="Seviye"/>
+  <key id="ArenaStart" value="Meydan oku"/>
+  <key id="UnitConfiguration_1" value="Ayarı kaydet"/>
+  <key id="ArenaStart2" value="Daha çok şans"/>
+  <key id="ArenaStart3" value="Zamanı kısalt"/>
+  <key id="Name" value="Oyuncunun adı"/>
+  <key id="Receive" value="Al"/>
+  <key id="Received" value="Alınmış"/>
+  <key id="Page up" value="Önceki sayfa"/>
+  <key id="Next page" value="Sonraki sayfa"/>
+  <key id="exchange" value="Takas et"/>
+  <key id="TOPlevel" value="En iyi 20"/>
+  <key id="logindays" value="{0}. gün"/>
+  <key id="upgradeToLevel" value="{0}.seviyeye ulaş"/>
+  <key id="ReceiveSuc" value="Başarıyla alındı"/>
+  <key id="ActivityPay3" value="{0} {points}"/>
+  <key id="errorCode1201" value="Seviyeniz yetersiz"/>
+  <key id="errorCode1202" value="{coin} yetersiz"/>
+  <key id="errorCode1203" value="{points} yetersiz"/>
+  <key id="errorCode1204" value="{energy} yetersiz"/>
+  <key id="errorCode1205" value="{essence} yetersiz"/>
+  <key id="errorCode1210" value="Bugün zaten toplandı."/>
+  <key id="errorCode1301" value="Kilit henüz açılmamış."/>
+  <key id="errorCode1302" value="Bina sayısı üst sınıra ulaştı."/>
+  <key id="errorCode1303" value="Bina yok."/>
+  <key id="errorCode1304" value="Bina yok."/>
+  <key id="errorCode1308" value="Bu hasat zamanı değil."/>
+  <key id="errorCode1309" value="Zaten koruma altında."/>
+  <key id="errorCode1311" value="Ürün yok."/>
+  <key id="sell" value="Sat"/>
+  <key id="sell_confirm" value="Satışı onayla"/>
+  <key id="sell_coin" value="Elde et"/>
+  <key id="recharge" value="Doldur"/>
+  <key id="jinxu" value="Sadece gereken"/>
+  <key id="xinshoutitle" value="Acemi hediye paketi"/>
+  <key id="shouchongtitle" value="Birinci yükleme hediye paketi"/>
+  <key id="seedStorageFullInfo" value="Tahıl ambarı dolu, tahıl ambarını yükselterek kapasitesini artırabilirsin."/>
+  <key id="materialStorageFullInfo" value="Depo dolu, yükselterek depo kapasitesini artırabilirsiniz"/>
+  <key id="seedStorageMaxInfo" value="Tahıl ambarı dolu, lütfen depoyu temizledikten sonra ürünü al."/>
+  <key id="materialStorageMaxInfo" value="Depo dolu, lütfen depoyu temizledikten sonra ürünü al."/>
+  <key id="seedStorageFullToClick" value="Tahıl ambarı dolu"/>
+  <key id="materialStorageFullToClick" value="Depo dolu."/>
+  <key id="FoodNotEnoughTip" value="Yem yetersiz, beslenemez."/>
+  <key id="hungry" value="Acıkmış"/>
+  <key id="ready to collect" value="Hasat için hazırlan."/>
+  <key id="need expanded" value="Genişletmek gerekir."/>
+  <key id="clickToPlantTip" value="Bitkiye sürükleyin."/>
+  <key id="empty" value="Boş"/>
+  <key id="waiting" value="Bekleniyor..."/>
+  <key id="speedtext" value="Hızlandır"/>
+  <key id="cowfood" value="İnek yemi"/>
+  <key id="days" value="Gün"/>
+  <key id="hours" value="Saat"/>
+  <key id="minutes" value="dakika"/>
+  <key id="secondes" value="saniye"/>
+  <key id="coinNotEnough" value="Altın yetersiz"/>
+  <key id="moneyNotEnough" value="Elmas yetersiz"/>
+  <key id="resourceNotEnough" value="Kaynak yetersiz, satın alarak işlemi tamamlayabilirsiniz."/>
+  <key id="resourceIsLast" value="Sadece son ürün kaldı, üretmeye emin misin?"/>
+  <key id="startAction" value="Uygula"/>
+  <key id="warn" value="Uyarı"/>
+  <key id="resource not enough" value="{0} yetersiz"/>
+  <key id="not enough storage" value="Depodaki alan yetersiz"/>
+  <key id="storageCapacity" value="Deponun kapasitesi: {0}/{1}"/>
+  <key id="increase_storage_to" value="Kapasiteyi {0}'e genişletin."/>
+  <key id="cashChestAction" value="Hazine kutusunu aç"/>
+  <key id="locked" value="Kilitlendi!"/>
+  <key id="lockedAction" value="Bulduğunuz gizemli sandık kilitli, elmas kullanarak onu açabilirsiniz."/>
+  <key id="onStartPay" value="Ödeniyor..."/>
+  <key id="onCheckingPay" value="Ödeme doğrulaması..."/>
+  <key id="recharge_title_coin" value="Altın jeton için takas edin"/>
+  <key id="recharge_coin0" value="Altın jeton yığını"/>
+  <key id="recharge_coin1" value="Altın jeton dolu bir çanta"/>
+  <key id="recharge_coin2" value="Altın jeton dolu bir çuval"/>
+  <key id="recharge_coin3" value="Bir paket altın jeton"/>
+  <key id="recharge_coin4" value="Bir kabin altın jeton"/>
+  <key id="recharge_coin5" value="Altın jeton dolu bir sandık"/>
+  <key id="recharge_title_cash" value="Elmas yüklemesi"/>
+  <key id="recharge_cash0" value="Elmas yığını"/>
+  <key id="recharge_cash1" value="Elmas dolu bir çanta"/>
+  <key id="recharge_cash2" value="Elmas dolu bir çuval"/>
+  <key id="recharge_cash3" value="Bir paket elmas"/>
+  <key id="recharge_cash4" value="Bir kabin elmas"/>
+  <key id="recharge_cash5" value="Elmas dolu bir sandık"/>
+  <key id="order_waitTime" value="Lütfen bekleyin..."/>
+  <key id="order_waitInfo" value="Bu sipariş şu anda verilemez, lütfen bekleyin veya hızlandırın!"/>
+  <key id="g_order_title" value="Biraz malzeme almak istiyorum."/>
+  <key id="g_order_info" value="Şuna sahipsin:"/>
+  <key id="g_order_yes" value="İyi, burada"/>
+  <key id="g_order_no" value="Üzgünüm"/>
+  <key id="g_order_wait" value="Lütfen bekleyin."/>
+  <key id="peddlersBeginInfoText" value="Howdy, Ben Tom. En kısa zamanda istediğin her şeyi en iyi fiyattan bulabilirim. Denemek ister misin?"/>
+  <key id="peddlersBeginBtnText" value="Tamam, deneyeceğim."/>
+  <key id="peddlersBackInfoText" value="Neler bulduğumu kontrol et, hangisini satın almak istersin?"/>
+  <key id="peddlersBackCntText" value="Kullanmak için kalan  zaman: {0}"/>
+  <key id="peddlersBackBtntext" value="Seçme"/>
+  <key id="peddlersBuyTimesInfoText" value="Tekrar beni işe almak ister misiniz?"/>
+  <key id="peddlersBuyTimesbuyCellText" value="{0} gün"/>
+  <key id="peddlersBuyTimesThankCellText" value="Hayır, teşekkürler"/>
+  <key id="peddlersChooseTitleText" value="Ne aramamı istersiniz?"/>
+  <key id="peddlersChooseBtnText" value="Aramayı başlat"/>
+  <key id="peddlersRestInfoText" value="Zzz...Gerçekten dinlenmeye ihtiyacım var."/>
+  <key id="peddlersRestTimeText" value="Yeniden kullanım zamanı:{0}"/>
+  <key id="notFriend" value="Henüz arkadaş değilsiniz, şimdi arkadaş isteği gönderin!"/>
+  <key id="energyNotEnough" value="HP yetersiz!"/>
+  <key id="cantThief" value="Bana kalan fazla değil, biraz bana ver!"/>
+  <key id="stateNot" value="İnsanlar defalarca benden birşeyler çalıyorlar, buna artık dayanamam!"/>
+  <key id="thiefLevel" value="Sadece {0}.seviyeye ulaştıktan sonra alınabilir, hemen seviyeyi yükselt!"/>
+  <key id="thiefTitle" value="Oyuncu iletisi"/>
+  <key id="thiefItemTitle" value="{0}'ın çiftliği"/>
+  <key id="thiefItemBtnTF" value="Arkadaşının çiftliğine git"/>
+  <key id="thiefItemTimeTF" value="Alınacak Zaman: {0}"/>
+  <key id="farmBeThief" value="Bu çiftlik alanı zaten hasat edilmiş."/>
+  <key id="patureBeThief" value="Hayvanlar hasat edildi."/>
+  <key id="subtext01" value="Sorun bildirimi"/>
+  <key id="subtext02" value="Öneri: Lütfen oyundaki sorunu kısaca tarif edin, kontrol edip düzeltelim. Teşekkürler!"/>
+  <key id="subtext03" value="Sorun türü"/>
+  <key id="subtext04" value="Sorunun açıklaması"/>
+  <key id="subtext05" value="E-posta"/>
+  <key id="subtext06" value="Teslim et"/>
+  <key id="subtext07" value="Lütfen buraya sorunun açıklamasını girin"/>
+  <key id="subtext09" value="E-posta biçimi hatalı"/>
+  <key id="subtext10" value="Sorunun açıklaması boş olamaz"/>
+  <key id="inviteFriendTitle" value="Arkadaş davet et"/>
+  <key id="inviteFriendinfo1" value="Arkadaşlarınıza bize katılmaları için davet et! Ne kadar çok arkadaş davet ederseniz o kadar çok ödül alırsınız!"/>
+  <key id="inviteFriendinfo2" value="Davet kodunuz:"/>
+  <key id="inviteFriendinfo4" value="Dostlarınızı şuradaki yöntemlerle davet edebilirsiniz"/>
+  <key id="friendRewardinfo1" value="Koşullar"/>
+  <key id="friendRewardinfo2" value="Davet eden"/>
+  <key id="friendRewardinfo3" value="Davetli"/>
+  <key id="friendRewardinfo4" value="Başarıyla {0} arkadaş davet et"/>
+  <key id="friendRewardinfo5" value="{0} arkadaş var"/>
+  <key id="deleteFriendConfirm" value="Arkadaşı silmeyi onaylıyor musun?"/>
+  <key id="cocAdInfo" value="Dünyaca ünlü Ejder İmparatorluğu bugün geliyor! Gel ve bize katılarak imparator olmanın onuru için dövüş! Bu senin şanın olacak! Oyuna katıl ve 10 çiftlik elması kazan!"/>
+  <key id="rewardgain" value="Tebrikler, ödülü başarıyla aldınız!"/>
+  <key id="StartRoll" value="Başlat"/>
+  <key id="LotteryDrawAgain" value="Bir daha çek"/>
+  <key id="maintenance" value="Sistem bakım altındadır, lütfen bekleyiniz..."/>
+  <key id="noChanceToGain" value="Bugün tüm şanslarını kullandın, lütfen yarın tekrar deneyin"/>
+  <key id="evaluateInfo" value="Mutlu Çiftlik'e hoşgeldin! Lütfen bize derece verin, desteğiniz bizi cesaretlendirecek, teşekkürler!"/>
+  <key id="renameYourFarm" value="Çiftliğini isimlendir"/>
+  <key id="unLockatlevel" value="Seviye {0}'da kilidini aç"/>
+  <key id="codeActTitle" value="Ödülleri al"/>
+  <key id="codeActinfo0" value="Arkadaşların tarafından paylaşılan davetiye kodunu gir ve şunu elde et:"/>
+  <key id="codeActinfo1" value="Davetiye kodunu gir:"/>
+  <key id="getReward" value="Al"/>
+  <key id="textError" value="Yanlış yazı formatı"/>
+  <key id="twiceToQuit" value="Çıkmak için tekrar geri butonuna tıkla"/>
+  <key id="Ale" value="Malt şarabı"/>
+  <key id="Strawberry" value="Çilek"/>
+  <key id="CitruslimonTree" value="Limon ağacı"/>
+  <key id="CitruslimonTree_desc" value="3 defa al"/>
+  <key id="IceCreamMaker" value="Dondurma makinesi"/>
+  <key id="IceCreamMaker_desc" value="Dondurma üretir"/>
+  <key id="Citruslimon" value="Limon"/>
+  <key id="VanillaIceCream" value="Vanilyalı dondurma"/>
+  <key id="LemonPopsicle" value="Limonlu buz çubuk"/>
+  <key id="StrawberryIceCream" value="Çilekli dondurma"/>
+  <key id="LavenderPerfume" value="Lavanta parfümü"/>
+  <key id="StrawberryCake" value="Çilekli kek"/>
+  <key id="RaspberryBread" value="Ahududu ekmeği"/>
+  <key id="BlackberryBread" value="Böğürtlen ekmeği"/>
+  <key id="feedshop1" value="Mallarını arkadaşlarına satış yaptığını ilan et!"/>
+  <key id="feedshop2" value="Yol kenarı marketinde "/>
+  <key id="feedshop3" value="satıyorum, gel ve al!"/>
+  <key id="invistFriendTitle" value="Arkadaş davet et"/>
+  <key id="invistFriend" value="Davet et"/>
+  <key id="InviteFriendTip" value="Her yeni arkadaş eklediğinde ödül olarak 1 elmas alacaksın. Arkadaşların arttıkça daha fazla elmas alırsın!50 elmas kadar alın!"/>
+  <key id="FriendGameIDTip" value="Arkadaşının Oyun ID'si"/>
+  <key id="MyGameIDTip" value="Benim Oyun ID"/>
+  <key id="addFriendBtnText" value="Arkadaş olarak ekle"/>
+  <key id="copyGameIDBtnText" value="ID kopyala"/>
+  <key id="getRewardBtnText" value="Al"/>
+  <key id="InviteMethodTip" value="Şuradaki yöntemlerle arkadaş edinebilirsin"/>
+  <key id="copyGameID" value="Mutlu Çiftlik oynuyorum ve samimi olarak katılmanı ve yardımını bekliyorum. Hadi oyunu beraber oynayalım! Benim Oyun ID:{0}. Seninle arkadaş olmak istiyorum"/>
+  <key id="agreeAddFriendTip" value="Arkadaş eklemenin ödülü: Elmas * {0}"/>
+  <key id="inputFriendUidTip" value="Lütfen arkadaş ID'sini doğru girin"/>
+  <key id="giveRewardTip" value="Tebrikler, alabileceğin değerli taş sayısı 1 arttı"/>
+  <key id="FriendListFullTip" value="Arkadaş listen dolu"/>
+  <key id="OldFriendTip" value="Bu oyuncu arkadaşındı, bu yüzden sana daha fazla elmas gönderemez"/>
+  <key id="BlackberryCake" value="Böğürtlenli kek"/>
+  <key id="visitingChest" value="Ayrıca arkadaşlarının çiftliğindeki hazine sandıklarını açabilirsiniz"/>
+  <key id="DailyDeal" value="İndirim"/>
+  <key id="Offers" value="20%-İndirim"/>
+  <key id="BuyAtimes" value="Sadece 1 kere alıma izin var"/>
+  <key id="Timeleft" value="İndirimin bitiş tarihi"/>
+  <key id="msg0" value="Bu arada Mutlu Çiftlik için öneriniz veya yorumunuz için çok teşekkür ederiz. Onlar hakkında düşüneceğiz."/>
+  <key id="msg1" value="Mutlu Çiftlik'in ulaşım bilgileri şunlardır:"/>
+  <key id="msg2" value="Facebook hayran duvarı: https://www.facebook.com/pocketfarm.hd"/>
+  <key id="msg3" value="Müşteri hizmetleri postası: cs4happyfarm@gmail.com"/>
+  <key id="msg4" value="Moderatör alımı:  http://tiny.cc/aa5y4w"/>
+  <key id="type" value="Tür seçimi"/>
+  <key id="payment" value="Ödeme sorunları"/>
+  <key id="report" value="Bug geri beslemesi"/>
+  <key id="comment" value="Öneride bulun"/>
+  <key id="issues" value="Diğer sorunlar"/>
+  <key id="GotoVisitFri" value="Arkadaşın çiftliğini ziyaret etti, git ve kötü birşey yapıp yapmadığına bak!"/>
+  <key id="AllCropRipe" value="Tüm hasatlar olgunlaştı, şimdi hasat edebilirsin."/>
+  <key id="AllMachineProReady" value="Tüm makinelerin üretimi bitirdi, git ve çiftliğini kontrol et."/>
+  <key id="AllGoogsSelled" value="Tüm malların markette satıldı, git ve çiftliğinden altın jeton al."/>
+  <key id="ThreeDaysNoLogin" value="Çiftliğin çok karışık, git ve temizle."/>
+  <key id="AnimalProAllReady" value="{0} tamamı üretildi, şimdi hasat edebilirsin."/>
+  <key id="callus" value="Soruları gönder"/>
+  <key id="contact" value="Bizimle iletişime geçin"/>
+  <key id="TrainScoreTitle" value="Puan Sıralama Listesi"/>
+  <key id="TrainScoreFriR" value="Arkadaş Sıralaması"/>
+  <key id="TrainScoreSevR" value="Toplam Sıralama"/>
+  <key id="TrainScoreInfo" value="Ödüller Pazar günü alınabilir"/>
+  <key id="TrainScoreInfo2" value="Sıralama iyileştikçe ödül de artar"/>
+  <key id="DogHouse" value="Köpek kulübesi"/>
+  <key id="DogHouse_desc" value="3 köpeğe sahip olabilirsin"/>
+  <key id="CatHouse" value="Kedi yuvası"/>
+  <key id="CatHouse_desc" value="3 kediye bakabilir"/>
+  <key id="Dog" value="Av köpeği"/>
+  <key id="Dog_desc" value="Tecrübe alınabilir"/>
+  <key id="Cat" value="Tekir kedi"/>
+  <key id="Cat_desc" value="Tecrübe alınabilir"/>
+  <key id="TicketPopouTitle" value="Kupon"/>
+  <key id="TicketPopouInfo" value="Hazine sandığını açarak veya özel sipariş ile kupon alabilirsin. Bunları kullanarak özel ürün takas edebilirsin."/>
+  <key id="ticketNotEnough" value="Yetersiz kupon"/>
+  <key id="SwanHouse_desc" value="4 Kuğu besleyebilirsin"/>
+  <key id="Swan_desc" value="Kuğu kadifesi/7 saat"/>
+  <key id="Well" value="Kuyu"/>
+  <key id="SaikaBank" value="Yakılacak odun"/>
+  <key id="SmallChair" value="Yol kenarındaki sandalye"/>
+  <key id="Bonfire" value="Şenlik ateşi"/>
+  <key id="TelegraphPole" value="Kablo kutbu"/>
+  <key id="RedBrick" value="Kırmızı tuğla duvarı"/>
+  <key id="RoundBed" value="Yuvarlak çiçek yatağı"/>
+  <key id="HopGarden" value="Bira fıçısı fidanı"/>
+  <key id="WisteriaRoseFrame" value="Mor salkım çerçevesi"/>
+  <key id="CarrotJuice" value="Havuç suyu"/>
+  <key id="AppleJuice" value="Elma suyu"/>
+  <key id="CherryJuice" value="Kiraz suyu"/>
+  <key id="TomatoJuice" value="Domates suyu"/>
+  <key id="BerryJuice" value="Böğürtlen suyu"/>
+  <key id="GrapeJuice" value="Şarap (III)"/>
+  <key id="GrapeLemonJuice" value="Üzümlü limon parfümü"/>
+  <key id="Grape" value="Üzüm"/>
+  <key id="GrapeTree" value="Üzüm asması"/>
+  <key id="FruitJuice" value="Meyve suyu makinesi"/>
+  <key id="FruitJuice_desc" value="Meyve suyu üret"/>
+  <key id="LoginAlready" value="Hesabınız başka cihazda oturum açtı, artık bağlantınız kesildi, tekrar bağlanılsın mı?"/>
+  <key id="notFriendOfHe" value="Onun arkadaşı değilsin!"/>
+  <key id="energNotEnough" value="Yetersiz enerjin olduğundan küçük maymunu kovamazsın"/>
+  <key id="stealInfo" value="Çevrimdışı zamanda küçük maymun {0} çaldı"/>
+  <key id="Banana" value="Muz"/>
+  <key id="CageMaker_desc" value="Kafes yap"/>
+  <key id="Cage" value="Kafes"/>
+  <key id="CageMaker" value="Üretim odası"/>
+  <key id="monkeyAimedTip" value="Küçük maymun burada oynarken işlem yapamazsın"/>
+  <key id="monkeyLeftTime" value="Kaçmak için kalan zaman"/>
+  <key id="stealInfoOnline" value="Küçük maymun 1 {0} çaldıktan sonra kaçıyor"/>
+  <key id="Leaving" value="Küçük maymun mallarını çalacak! Git ve onu durdur!"/>
+  <key id="Coming" value="Yaramaz maymun çiftliğine geliyor!"/>
+  <key id="Mint" value="Nane"/>
+  <key id="Mintgrass" value="Nane yaprağı"/>
+  <key id="MintCream" value="Nane jölesi"/>
+  <key id="MintCandy" value="Naneli şeker"/>
+  <key id="Cocktail" value="Kokteyl"/>
+  <key id="Paycash" value="{0} {points} harcamaya emin misiniz?"/>
+  <key id="TryIt" value="Dene"/>
+  <key id="AddProducts" value="Raftaki Mallar"/>
+  <key id="refresh_data" value="Veri hatası, sistem otomatik tamire başlayacak."/>
+  <key id="original" value="Orjinal fiyatı"/>
+  <key id="current" value="Şimdiki fiyatı"/>
+  <key id="SpecialOffer" value="Özel Teklif"/>
+  <key id="discount" value="Şimdi satın al ve büyük indirim elde et!"/>
+  <key id="BuyNow" value="Şimdi satın al"/>
+  <key id="facebook-DISCONNECT" value="Facebook'tan çık"/>
+  <key id="Potato" value="Patates"/>
+  <key id="Coco" value="Kakao"/>
+  <key id="CocoTree" value="Kakao ağacı"/>
+  <key id="Chocolate" value="Çikolata"/>
+  <key id="ChocCream" value="Çikolatalı dondurma"/>
+  <key id="CheesePotato" value="Peynirli ezilmiş patates"/>
+  <key id="PotatoPie" value="Patates keki"/>
+  <key id="DuoShi" value="Kalın tost"/>
+  <key id="HelpDisc" value="Yardıma ihtiyacı olan arkadaşlarını burada kontrol et."/>
+  <key id="enlargelayer_title" value="Çiftliğini genişlet"/>
+  <key id="enlargelayer_msg" value="Yeni alanları genişletmek için şurada öğeleri topla"/>
+  <key id="enlargelayer_confirm" value="Onayla"/>
+  <key id="enlargelayer_errormsg" value="Bu yer şu anda genişletilemez, lütfen bekleyin."/>
+  <key id="BeenSold" value="Bu ürün satıldı."/>
+  <key id="IDCopy" value="ID kopyalandı"/>
+  <key id="MailSend" value="Posta gönderildi. Desteğiniz için teşekkürler!"/>
+  <key id="seedStorageLevelup" value="Tahıl ambarı güncellendi!"/>
+  <key id="materialStorageLevelup" value="Depolama güncellendi!"/>
+  <key id="followInfo" value="Şimdi partner oldunuz. Onun arkadaşı olmak için ID isteğinin önce kabul edilmesi gerekir!"/>
+  <key id="surequitGame" value="Şu anda kaydetme aşamasında, oyundan çıkmaya emin misiniz?"/>
+  <key id="LevelLow" value="Seviyenin 23. seviyeye ulaşması gerekir"/>
+  <key id="NotYet" value="Bu toprak parçası açılamaz."/>
+  <key id="ConnectText" value="Bağlan"/>
+  <key id="ConnectedToFB" value="Zaten Facebook'a bağlı"/>
+  <key id="ResourceDisc" value="Kaynak yetersiz"/>
+  <key id="WantNow" value="Hemen şimdi istiyorum"/>
+  <key id="Tip" value="İpuçları:"/>
+  <key id="LoadingMsg1" value="Kedi için süt gerekir."/>
+  <key id="LoadingMsg2" value="Tavuk üretimi çok hızlıdır, tavuk yemini fazladan hazırlamak gerekir."/>
+  <key id="LoadingMsg3" value="Sincap yemi çilektir."/>
+  <key id="LoadingMsg4" value="Köpek biftek yemeyi sever."/>
+  <key id="LoadingMsg5" value="Maymunu kovmak için 2 hareket değeri gerekir."/>
+  <key id="LoadingMsg6" value="Maymunu yakala, muz elde etme şansın vardır."/>
+  <key id="LoadingMsg7" value="Muz özel siparişi tamamlayabilir."/>
+  <key id="LoadingMsg8" value="Her tavuk kümesi 6 tavuk yetiştirebilir."/>
+  <key id="LoadingMsg9" value="Buğday 1 dakika sonra olgunlaşır, hasatı almayı hatırla."/>
+  <key id="LoadingMsg10" value="Bomba ve kürek ile maden açılabilir."/>
+  <key id="LoadingMsg11" value="Hergün oturum açıp ödül almayı unutmayın."/>
+  <key id="LoadingMsg12" value="Indirim sırasında ortaya Mağaza Satılık işaretleri ürün var demektir!Oh zihin kontrol"/>
+  <key id="LoadingMsg13" value="Öfke, hayvan alpaka geliyor!"/>
+  <key id="LoadingMsg14" value="Eğer Facebook bir arkadaş eklediğinizde, aynı zamanda mutlu çiftlik arkadaş ekleyebilirsiniz!"/>
+  <key id="LoadingMsg15" value="Serbest gezinen hayvan kafa kırpılmış zaman pembe kalp şeklinde kabarcıklar yukarı eş olabilir."/>
+  <key id="LoadingMsg16" value="İki sarı arka bahçesinde domuz da siyah bir domuz Oh bahçesinde doğum verebilir"/>
+  <key id="LoadingMsg17" value="Her 120 dakikada oh az fiziksel değerini cevap verecektir"/>
+  <key id="LoadingMsg18" value="Hayvan sevecen ~ 02:00 fiziksel bir değeri tüketmek gerekiyor"/>
+  <key id="LoadingMsg19" value="Dinamik çiftleşme yo arkadaşınızın arka bahçesinde hayvan arka bahçesinde ~"/>
+  <key id="LoadingMsg20" value="Bağlama Facebook hesabı, oyun bunu ilerleme eksik korkmuyoruz!"/>
+  <key id="LoadingMsg21" value="Son ve en müthiş şimdi çiftlik dekore ile git!"/>
+  <key id="LoadingMsg22" value="Bir domuz ev altı köy damızlık hayvanlara kadar."/>
+  <key id="LoadingMsg23" value="Kalp şeklinde sekmesini tıklatın mağaza, ücretsiz menzilli hayvanları satın alabilirsiniz."/>
+  <key id="LoadingMsg24" value="Oh dostum önce hayvanların tam değer arka bahçesinde okşama"/>
+  <key id="LoadingMsg25" value="Çiftleşme serbest gezinen hayvanların aynı tür tarafından, ~ yeni bir arka bahçe hayvan yo dünyaya verebilir"/>
+  <key id="LoadingMsg26" value="Çitin arka bahçesinde hayvanlar kilitli kullanılabilir, ~ ah, onları etrafında çalıştırmak izin vermeyin"/>
+  <key id="LoadingMsg27" value="Kalan 02:00 fiziksel değeri, fiziksel değerini satın alabilirsiniz."/>
+  <key id="LoadingMsg28" value="Büyük katkısı sevgili Kat sayesinde oyun geliştirmek için yapılmış, ve biz MS.Kat adında yeni bir kedi olacak!"/>
+  <key id="network_error" value="Ağ kullanılamıyor, lütfen ağ durumuna bakın!"/>
+  <key id="compensate_msg" value="Sevgili oyuncu, size dahja kaliteli oyun deneyimi yaşatmak için bu yenilenmeden sonra toprak alanı değişecek, eskiden sahip olduğunuz topdak sistemi geri alınacak, mağazadan tekrar yeni toprak alarak manzara içine koymanız gerekir (eski sahip olduğunuz bitkiler yeni toprakta yetişmeye devam edecek). Aynı zamanda oyuncuya 20 elmas vereceğiz,bu da size verdiğimiz rahatsızlığın telafisidir. Sürekli anlayış ve desteğiniz için teşekkür ederim!"/>
+  <key id="enlargelayer_next" value="Yakında geliyor, lütfen bekleyin"/>
+  <key id="compensate_title" value="Telafi Duyurusu"/>
+  <key id="NumbGuide3" value="Ben ve arkadaşlarım bazen çiftliğine gidip birşeyler alabilir, lütfen çok cimri olma!"/>
+  <key id="NumbGuide4" value="Yol kenarı marketinde giyisilerini satabilirsin, çok aranır."/>
+  <key id="NumbGuide5" value="Gazete ile de komşu çiftlikleri sorabilirsin, onların yol kenarı marketine bakabilirsin, komşunun çiftliğini beğenirsen arkadaş olarak eklemeyi unutma"/>
+  <key id="Plumtree" value="Erik ağacı"/>
+  <key id="Walnuttree" value="Ceviz ağacı"/>
+  <key id="Datepalm" value="Hurma ağacı"/>
+  <key id="Plum" value="Erik"/>
+  <key id="Dates" value="Hurma"/>
+  <key id="Walnuts" value="Ceviz"/>
+  <key id="Datesplumtarts" value="Hurma turtası"/>
+  <key id="Walnutcake" value="Cevizli hurmalı kek"/>
+  <key id="Nucleolusbread" value="Ceviz ekmeği"/>
+  <key id="Plumtree_desc" value="Özel ürünler 3 da toplanabilir"/>
+  <key id="Walnuttree_desc" value="Özel ürünler 3 da toplanabilir"/>
+  <key id="Datepalm_desc" value="Özel ürünler 3 da toplanabilir"/>
+  <key id="peddlersBusyText" value="Tom ürününü bulmana yardım ediyor, lütfen sabırlı şekilde onu bekleyin."/>
+  <key id="exit_game" value="Oyundan çık"/>
+  <key id="needNewVersions" value="Şimdiki versiyon eski, lütfen oyunu güncelleyin"/>
+  <key id="TreeGuaid" value="Ağaç sadece çiftliğinde görünür ve meyvesi seçkindir!"/>
+  <key id="YellowPig" value="Yorkshire Domuzu"/>
+  <key id="BlackPig" value="Duroc Domuzu"/>
+  <key id="MixPig" value="Hampshire Domuzu"/>
+  <key id="Whitealpaca" value="Lekeli Alpaka"/>
+  <key id="Blackalpaca" value="Huariz Alpaka"/>
+  <key id="Brownalpaca" value="Güney Amerika Alpakası"/>
+  <key id="freeRanAnifeed" value="Çiçekler domuz yemi"/>
+  <key id="Alpacafeed" value="Alpaka besleme"/>
+  <key id="Pigpen" value="Benekli kase"/>
+  <key id="Alpacapen" value="Alpaka yemlik"/>
+  <key id="Porksan" value="Domuz sandviç"/>
+  <key id="Roastedham" value="Fırında jambon"/>
+  <key id="Porkpie" value="Kıymalı börek"/>
+  <key id="Alpacashawl" value="Alpaka şal"/>
+  <key id="Snowboots" value="Kar botları"/>
+  <key id="Handkerchief" value="Alpaka Eşarp"/>
+  <key id="Marbledmeat" value="Domuz eti"/>
+  <key id="Ham" value="Salam"/>
+  <key id="Tenderloin" value="Bonfile"/>
+  <key id="Whitealpacafibre" value="Koç deve"/>
+  <key id="newanimal_sell" value="{0} altın satış {1} bu tanınması?"/>
+  <key id="mate" value="Çiftleşme"/>
+  <key id="newanimal_buyerror1" value=" {0} miktarı sınıra ulaşıldığında, satın alamaz."/>
+  <key id="newanimal_buyerror2" value=" {0} miktar sınırı, bebek hayvan arkadaşlar yaşamak için bir yer ulaşılır."/>
+  <key id="newanimal_breedMessage" value=" arkadaşı ile {1} {2} başarı {0}, bir {3} var."/>
+  <key id="achievement19" value="Jambon noktasına"/>
+  <key id="achievement20" value="Yağ değil yemek ... Ben bel duydum"/>
+  <key id="achievement21" value="Ben bunu tıraş sevmiyorum biliyorum."/>
+  <key id="NewsTimeInfo" value="Bir gazete altında: {0}"/>
+  <key id="RefreshNews" value="Şimdi yeni bir gazete satın:"/>
+  <key id="FortumoPay" value="Cep telefonuyla al"/>
+  <key id="FortumoPayCoinDesc" value="Altın satın alıyorsun"/>
+  <key id="FortumoPaySuccess" value="Başarıyla satın alındı!"/>
+  <key id="FortumoPayFail" value="Satın alım başarısız, lütfen cep telefonu hesabınızın satın alabileceğinden emin olun."/>
+  <key id="fruitBeThief" value="Meyve hasat edilmiştir"/>
+  <key id="tutorial_15" value="Sana ait özel bir meyva ağacın olacak,özel ürünler siparişini tamamlaman için kullanacaksın,Eğer başka iki adet meyva ağacı meyvasına sahip olamk istiyorsan küçük bir pazardan satın alarak veya arkadaşlarının ziyaret ederek elde edebilirsin"/>
+  <key id="nameOrPosswrodWrong" value="Kullanıcı ismi veya şifre hatalı"/>
+  <key id="alreadyRegister" value="Bu kullanıcı adı zaten kayıtlı"/>
+  <key id="posswrodCheck" value="Şifre dört karakterden az olamaz"/>
+  <key id="UIDLoginMessage" value="İpucu: Siz hemen UID {0} hesabına girin!"/>
+  <key id="NowUIDMessage" value="Şuanki hesap UID: {0}"/>
+  <key id="AccountAssociation" value="Hesap birleştirme"/>
+  <key id="RegistrationNotes" value="Eğer diğer cihazlarda sizin oyun hesap numaranız ile oturum açmak istiyorsanız,Şimdi kullanıcı ismi ve şifresi oluşturunuz."/>
+  <key id="LoginEmail" value="E-posta"/>
+  <key id="LoginPossword" value="Şifre"/>
+  <key id="CreateAccount" value="Hesap oluşturma"/>
+  <key id="LoginAccount" value="Hesaba girin"/>
+  <key id="OtherMethods" value="Aşağıdaki yönteme göre hesabınızı bağlayabilirsiniz."/>
+  <key id="CreateSucces" value="Hesap oluşturma başarılı,Şimdi bu hesabı kullanarak diğer cihazlarda oturum açabilirsiniz."/>
+  <key id="OldDevice" value="Bu eski cihaz"/>
+  <key id="NewDevice" value="Bu yeni cihaz"/>
+  <key id="loginRegistrationNotesLabel" value="Lütfen eski cihazda üzerinde kurulu hesabı girin"/>
+  <key id="outLogin" value="Çık"/>
+  <key id="SharpPickaxes" value="Gaga ile toplama"/>
+  <key id="Certificate" value="Genişleme yeri tanımlandı"/>
+  <key id="seal" value="Damga izni"/>
+  <key id="rate" value="Eğer oyunumuzu sevdiysen, lütfen bize Google Play'de 5 üzerinden bir puan ver. Desteğin bizim için çok değerli!"/>
+  <key id="codeErrorTip" value="Geçersiz kod"/>
+  <key id="loginGoogleLabel" value="Google+ Giriş Yapın"/>
+  <key id="chooseTipsLabel" value="Eğer bu oyunu iki cihaz üzerinden oynamak ya da oyun verilerini yeni bir cihaza aktarmak istiyorsan, buradan yapabilirsin."/>
+  <key id="clickOneLabel" value="Eğer başlarsanız, birine tıklayın:"/>
+  <key id="choosedeveicelabel" value="Eğer türünü ilişkilendirmek istediğiniz aygıtları seçin:"/>
+  <key id="androidDevicebtn" value="Android cihazla bağlantı kur"/>
+  <key id="otherDevicebtn" value="Diğer cihazlarla bağlantı kur"/>
+  <key id="googleLabel" value="Google hesabı ile senkronize et"/>
+  <key id="googleTips" value="Oyunu çoklu Android cihazlarında oynamak için bu cihaza zaten Google hesabı ile giriş yaptığından emin olmalısın. Ardından bu hesapla diğer cihaza giriş yapabilirsin böylece oyun verilerin otomatik olarak senkronize olacaktır."/>
+  <key id="notTurnOffLabel" value="Şimdi lütfen bu pencereyi kapatmayın. Diğer cihaza gidip bağlantı sayfasını açarak “Bu yeni bir cihaz” butonuna tıklayın."/>
+  <key id="newDeviceEnterLabel" value="Bu kodu yeni cihazınıza girin:"/>
+  <key id="timeTitleLabel" value="Geçerli kod:"/>
+  <key id="warningLabel" value="Uyarı: satın almak için herhangi bir kişiye ifşa etmeyin!Bu kod sadece kişisel kullanım içindir.Bu bağlantıyı kalıcı bir bağlantı olduğuna dikkat edin."/>
+  <key id="entercodeLabel" value="Bağlantı kodu buraya girin:"/>
+  <key id="entercodeTips" value="(Eğer ilgili kodu alırsanız: Büyük cihazlarda, ilgili ekranına gidin, düğmeye “Bu eski bir cihazdır” butonuna tıklayınız)"/>
+  <key id="linkFailureLabel" value="Süresi dolmuş bağlantı kodu"/>
+  <key id="linkFailureTipsLabel" value="Bağlantı kodunun süresi dolmuştur. 5 dakika içinde yeni bir cihazda kullanılmış olmalı. Yeni cihazdaki Bağlantı Kodu sayfasından kolayca yeni bir kod alabilirsin."/>
+  <key id="noLogingoogleLabel" value="Google+ giriş yapılmadı"/>
+  <key id="noLogingoogleTipsLabel" value="Google+ ilişkili bu cihaz gerçekleştirmek için giriş yapın.Bunu yapmak için, cihazın ekran Google+ giriş kontrolü tıklayın.Sonra tekrar deneyin!"/>
+  <key id="timeLable" value="{0} Dakika {1} Saniye"/>
+  <key id="newanimal_nobreedMessage" value="Çiftleşme için uygun hayvan yok"/>
+  <key id="newanimal_waitBreedMessage" value="Bazı hayvanlar çiftleşiyor, lütfen bekle"/>
+  <key id="achievement22" value="Şekerim ve sirkem nerede?"/>
+  <key id="achievement23" value="Bahar geliyor"/>
+  <key id="achievement24" value="Efendim, lütfen beni arkanızda bırakmayın!"/>
+  <key id="doSale_action" value="Hayvanı sat x{1}"/>
+  <key id="doMate_action" value="Hayvanlar başarılı bir şekilde {1} defa çiftleşti"/>
+  <key id="alpacafibre" value="Alpaka yünü"/>
+  <key id="newanimal_chooseTitle" value="Hayvan seçme"/>
+  <key id="SpecialPigHouse_desc" value="Yavru domuzları yetiştirmek için bir yer"/>
+  <key id="SpecialPigHouse" value="Mini Domuz Ahırı"/>
+  <key id="AlpacaHouse_desc" value="Alpakaları artırmak için bir yer"/>
+  <key id="AlpacaHouse" value="Alpaka Evi"/>
+  <key id="BlackPig_desc" value="Jambon/1.5 saat"/>
+  <key id="MixPig_desc" value="Domuz Fileto/2 saat"/>
+  <key id="Whitealpaca_desc" value="Alpaka Yün/2 saat"/>
+  <key id="Brownalpaca_desc" value="Kahverengi Alpaka Yünü/2.5 saat"/>
+  <key id="Blackalpaca_desc" value="Siyah Alpaka Yünü/3 saat"/>
+  <key id="newanimal_inCaressCD" value="Hayvanlarıının dinlenmeye ihtiyacı var"/>
+  <key id="firstRechargeInfo" value="Bugünden 31 Aralık 2013 e kadar , ilk kez yükleme yapan oyuncular 50 elmas kazanacaklar."/>
+  <key id="firstRechargeBtn" value="Şimdi yeniden yükle"/>
+  <key id="firstRechargeTitle" value="Ödülleri Yeniden Yükle!"/>
+  <key id="loginAppleLabel" value="Oyun Merkezine Giriş Yapın"/>
+  <key id="appleDevicebtn" value="Bir IOS aygıtına bağlan"/>
+  <key id="appleLabel" value="Oyun Merkezi hesabı ile senktonize et"/>
+  <key id="appleTips" value="Bu oyunu çoklu IOS aygıtında oynamak için, bu aygıya zaten kendi Oyun Merkezi hesabınla giriş yaptığına emin olmalısın. Ardından diğer aygıta bu hesap bilgileri ile giriş yapabilirsin, oyun verileri otomatik olarak senktonize olacaktır."/>
+  <key id="noLoginappleLabel" value="Oyun Merkezine giriş yapılmadı"/>
+  <key id="noLoginappleTipsLabel" value="Aygıt bağlatısını yönetmek için lütfen Oyun Merkezine giriş yapın. Oyun Merkezine ekrandaki &quot;Giriş Yap&quot; butonuna tıklayarak giriş yapabilirsin ardından bağlantıyı yenide deneyin!"/>
+  <key id="friend_mating_msg" value="Bu sana {0} HP ye ve hayvanlarınıın tüm ilgi değerine mal olacaktır. Devam etmek istediğine emin misin?"/>
+  <key id="newanimal_chooseMsg" value="Çiftleştirmek için lütfen bir hayvan seçin"/>
+  <key id="achievement25" value="Çuuf-Çuuf~~"/>
+  <key id="achievement26" value="Belalı maymunu yakala"/>
+  <key id="achievement27" value="Demir Adamın zırhı mı?"/>
+  <key id="achievement28" value="Emin misin, kendi kendine yardım et"/>
+  <key id="achievement29" value="Onu alabilir miyim?"/>
+  <key id="achievement30" value="Yeni alan"/>
+  <key id="loadAll_action" value="{0} Tren siparişi güzelce tamamlandı"/>
+  <key id="catchMonkey_action" value="Çiftlikteki {0} yaramaz maymunu yakala"/>
+  <key id="oreOrder_action" value="{0} Cevher siparişini tamamla"/>
+  <key id="stealFruit_action" value="Meyvaların {0} kere çalındı"/>
+  <key id="expand_action" value="Yeni alandan {0} parça aç"/>
+  <key id="newanimal_CareValueFull" value="İlgi Değeri doldu"/>
+  <key id="notBelongHere" value="{1} in içine {0} koyamazsın"/>
+  <key id="buildingMaxNum" value="{0} maksimum kapasitesine ulaştı"/>
+  <key id="localVersion" value="Mevcut versiyon"/>
+  <key id="newVersion" value="En son versiyonu"/>
+  <key id="shop_nohouse" value="Satın alamazsın; lütfe önce bir {0} inşa et."/>
+  <key id="newGuest" value="Vay be, çiftliğin yeni bir ziyaretçisi var gibi görünüyor..."/>
+  <key id="petInfo1" value="Evcil hayvanlar ayrıca mağazadan alınabilir. Büyüdükleri zaman  çiftleşme için hazır olacaklar ancak bundan önce onlara yeterince ilgi göstermen gerek!"/>
+  <key id="petInfo2" value="Ayrıca yeni bir evcil hayvan elde etmek için arkadaşlarının hayvanlarıyla seninkileri çiftleştirebilirsin. Ailesi farklı renklerden olduğu zaman senin yeni hayvanında daha fazla farklı renklere sahip olma şansı elde edecektir."/>
+  <key id="petInfo3" value="Ayrıca arkadaşlarının çiftliğinden hayvanların için çiftleşme partneri bulabilirsin. Genellikle bu uygulama biraz HP maliyetine sahiptir ancak bu sefer ücretsiz!"/>
+  <key id="petInfo4" value="Siparişleri tamamlayarak hayvanların yeni özel ürünler üretebilirler. Gelecek sefer onları beslemeyi unutma!"/>
+  <key id="Pig" value="Domestik domuz"/>
+  <key id="SpecialPigHouse" value="Yavru Domuz Evi"/>
+  <key id="newspaper_levelOpen" value="Gazete Seviye 5 te açılacaktır."/>
+  <key id="ach_mar_tra_levelOpen" value="{0} Seviye {1} de açılacaktır."/>
+  <key id="garbage_levelOpen" value="Seviye 5 te yeniden alan talep edebilirsin."/>
+  <key id="order_levelOpen" value="Sipariş tahtası Seviye 4 te açılacaktır."/>
+  <key id="mine_levelOpen" value="Seviye 24 te değerli metaller ve mücevherler keşfedebilirsin."/>
+  <key id="farm_expand_levelOpen" value="Seviye 18 de çiftliğini geliştirebilirsin."/>
+  <key id="newspaperBox" value="Posta Kutusu"/>
+  <key id="roadsideShop" value="Yol kenarı marketi"/>
+  <key id="trianOrder" value="Tren ve Tren Kredisi Tasnifi"/>
+  <key id="achievementsPop" value="Sistema de Realização"/>
+  <key id="loginFail" value="Giriş başarısız, lütfen daha sonra tekrar deneyin"/>
+  <key id="SheepDog" value="Antik Çoban Köpeği"/>
+  <key id="ThanksgivingTable" value="Birleşme Şöleni"/>
+  <key id="StopServer" value="Server güncellendi. Beklenenden daha  fazla fonksiyon..."/>
+  <key id="EnvelopeTitle" value="Afedersin"/>
+  <key id="EnvelopeContent" value="Hey, dostum {0},Sana daha  muhteşem bir oyun deneyimi sunmak için serverı güncelledik ve  oyuna yeni fonksiyonlar ekledik. Aksaklıklar için içtenlikle özür  dileriz. Lütfen bunların telafisi olarak bu parlak mücevherleri  kabul et. Affediciliğin ve anlayışın bizim için gerçekten çok  değerli! Hergün mutlu olmanı dileriz!"/>
+  <key id="EnvelopeRegard" value="Saygılarımızla"/>
+  <key id="GetReward" value="Ödül alımı"/>
+  <key id="SheepDog_desc" value="Tecrübe alınabilir"/>
+  <key id="animalMsg_hunger" value="Mistrzu... Zwierzątko jest głodne, nakarm je!"/>
+  <key id="animalMsg_careless" value="Nie zapominasz o czymś? Zwierzątka czekają na Twoją opiekę!"/>
+  <key id="animalMsg_energy" value="Energia odnowiona. Wróć na Farmę z nową siłą!"/>
+  <key id="notice_settingTitle" value="Ustawienia Powiadomień"/>
+  <key id="farmland_notice" value="Powiadomienia o Uprawach"/>
+  <key id="animal_notice" value="Powiadomienia o Zwierzętach"/>
+  <key id="market_notice" value="Powiadomienia o Przydrożnym Targu"/>
+  <key id="building_notice" value="Powiadomienia o Budynkach"/>
+  <key id="truckOrder_notice" value="Powiadomienia o Zamówieniach na Ciężarówki"/>
+  <key id="peddler_notice" value="Powiadomienia od Toma"/>
+  <key id="active_notice" value="Ustawienia Akcji"/>
+  <key id="trainOrder_notice" value="Powiadomienia o Zamówieniach na Kolei"/>
+  <key id="other_notice" value="Inne Powiadomienia"/>
+  <key id="noticeSettingInfo" value="Jeśli chcesz otrzymywać powiadomienia, wejdź w ustawieniach do centrum powiadomień i aktywuj Happy Farm."/>
+  <key id="enlarge_success" value="Tebrikler! Alan geliştirme başarılı bir şekilde tamamlandı!"/>
+  <key id="google-DISCONNECT" value="Google+ dan Çıkış"/>
+  <key id="google-CONNECT" value="Google+ ya bağlan"/>
+  <key id="energyAdd_title" value="HP leri yeniden doldur"/>
+  <key id="energyAdd_info" value="Yeterli HP yok mu? Yeniden doldur!"/>
+  <key id="countDown" value="{0} h {1} min"/>
+  <key id="TireSwing" value="Çocukların Salıncağı"/>
+  <key id="AutumnSwing" value="Sonbahar Salıncağı"/>
+  <key id="BonFire" value="Şenlik ateşi"/>
+  <key id="Mole" value="Köstebek Madeni"/>
+  <key id="Frog" value="Küçük Kurbağa"/>
+  <key id="WindBell" value="Zil"/>
+  <key id="FlowWater" value="Akarsu"/>
+  <key id="GreenStack" value="Yeşil Engel"/>
+  <key id="BrownRailings" value="Kahverengi Çit"/>
+  <key id="WhiteRailings" value="Beyaz Çit"/>
+  <key id="PigBall" value="Küçük Domuz Balonu"/>
+  <key id="SheepBall" value="Kuzu Balonu"/>
+  <key id="CowBall" value="Buzağı Balonu"/>
+  <key id="ChickBall" value="Tavuk Balonu"/>
+  <key id="treeFeedTitle" value="Meyva ağacımı yeniden canlandır"/>
+  <key id="treeFeedBody" value="Lütfen meyva ağacıma biraz su ver!"/>
+  <key id="achievementUnlock" value="Yeni Başarı"/>
+  <key id="thanksletter" value="Teşekkür-Et Notu"/>
+  <key id="thanksletter_msg" value="Arkadaşın {0}a teşekkür-et notu gönderdin"/>
+  <key id="thanksletter_littlebox" value="Küçük Gizemli Hediye Paketi"/>
+  <key id="thanksletter_mediumbox" value="Orta Boy Gizemli Hediye Paketi"/>
+  <key id="thanksletter_bigbox" value="Büyük Gizemli Hediye Paketi"/>
+  <key id="thanksletter_hugebox" value="Dev Gizemli Hediye Paketi"/>
+  <key id="thanksletter_exchagetip" value="{2} değiştirmek için {0} {1} harcamak ister misin?"/>
+  <key id="thanksletter_contain" value="Potansiyel İçerikler:"/>
+  <key id="thanksletter_or" value="Veya"/>
+  <key id="thanksletter_content1" value="Çok teşekkürler. Dünyamı gün ışığıyla doldurdun!"/>
+  <key id="thanksletter_content2" value="Yardımın için teşekkürler. İyi Günler!"/>
+  <key id="thanksletter_content3" value="Sen ne muhteşem bir insansın. İstediğin zaman çiftliğime gelip onur verebilirsin."/>
+  <key id="thanksletter_content4" value="İşte mutlu çiftlik, mutlu ol."/>
+  <key id="thanksletter_content5" value="Gelecek sefer buraya geldiğinde, benim bambaşka meyvalarımdan almaktan çekinme."/>
+  <key id="thanksletter_content6" value="Cömertliğin her günü muhteşem yaptı."/>
+  <key id="thanksletter_collect" value="Tümünü Hasat Et"/>
+  <key id="notice_intro" value="Oyun ilerlemeni kaydetmek için, lütfen {0} giriş yap. Oyunu farklı bir cihazda oynamak için, lütfen Facebook ile bağlan."/>
+  <key id="gameCenter-CONNECT" value="GameCenter Bağlan"/>
+  <key id="luckyTurnplate" value="Şans ruleti"/>
+  <key id="tomUnlockLv" value="Seviye 14e ulaştığın zaman Tom hizmetinde olacaktır."/>
+  <key id="petFeedTitle" value="Çok sevimli"/>
+  <key id="petFeedBody" value="Çok nadir ve çok sevimli evcil hayvanlarım var. Gel ve onlara dokun~"/>
+  <key id="IDFeedTitle" value="Komşu sahibi olmak istiyorum!"/>
+  <key id="IDFeedBody" value="Mutlu Çiftlikteki UID sayım {0}, hadi hepsini arkadaş olarak ekle!"/>
+  <key id="shareButton" value="Paylaş"/>
+  <key id="connectionHelp" value="Bağlantı Desteği"/>
+  <key id="connectionReward" value="Ödül olarak 5 mücevher almak için hesabını şimdi bağla!"/>
+  <key id="JewelryFang" value="Takı Atölyesi"/>
+  <key id="JewelryFang_desc" value="Takı Üret"/>
+  <key id="ButterflyBrooch" value="Kelebek Broşu"/>
+  <key id="RoseEarings" value="Vidalı Gül Küpeler"/>
+  <key id="DiamondNecklace" value="Elmas kolye"/>
+  <key id="CloverBracelet" value="Şans Yoncası Kolyesi"/>
+  <key id="BlackCat" value="Bayan Kat"/>
+  <key id="BlackCat_desc" value="Tecrübe alınabilir"/>
+  <key id="Pigballoon" value="Küçük Domuz Balonu"/>
+  <key id="Sheepballoon" value="Küçük Kuzu Balonu"/>
+  <key id="Cowballoon" value="Küçük Buzağı Balonu"/>
+  <key id="Cockballoon" value="Küçük Tavuk Balonu"/>
+  <key id="freegift_selectFriend" value="Arkadaş seç"/>
+  <key id="freegift_canSelect" value="Uygun:"/>
+  <key id="freegift_alreadySelect" value="Seçildi:"/>
+  <key id="freegift_inputName" value="Arkadaşının Adı"/>
+  <key id="freegift_selectAll" value="Tümünü Seç"/>
+  <key id="freegift_askGift" value="Talep Et"/>
+  <key id="freegift_sendGift" value="Hediye et"/>
+  <key id="freegift_sendSuccess" value="Mesaj gönderildi!"/>
+  <key id="freegift_sendFailed" value="Mesaj gönderme başarısız."/>
+  <key id="freegift_giftMsg" value="Almak ya da göndermek istediğin hediyeleri seç"/>
+  <key id="freegift_sendDate" value="{0} gün önce"/>
+  <key id="freegift_giftArrive" value="Hediye şu kadar zamanda gelecek:"/>
+  <key id="freegift_giftTip" value="En fazla 50 hediye kutusu alabilirsin. Bu kutular 5 gün tutulacaktır"/>
+  <key id="freegift_askTip" value="Her arkadaşın günde 1 hediye talep edebilir."/>
+  <key id="freegift_charm" value="Çekici değeri"/>
+  <key id="freegift_comfirmCellMsg" value="Merhaba, dostum. Benim {0}a ihtiyacım var"/>
+  <key id="freegift_askFriend" value="Arkadaşlarının Talepleri"/>
+  <key id="freegift_comfirmTip" value="Arkadaşlarından hediye talebin sadece 3 gün bekletilecektir."/>
+  <key id="freegift_send" value="Gönder"/>
+  <key id="freegift_getreward" value="Al"/>
+  <key id="freegift_box" value="Hediye Kutusu"/>
+  <key id="freegift_sendTip" value="Ne kadar çok ücretsiz hediye gönderirsen, o kadar çok hediye alabilirsin"/>
+  <key id="freegift_sendTitle " value="Hediye et"/>
+  <key id="freegift_sendError" value="Bugün tüm arkadaşlarına hediyeler gönderdin. Lütfen yarın yeniden gel"/>
+  <key id="freegift_sendCellMsg" value="Merhaba, arkadaşlar!Sana bir {0} gönderin!"/>
+  <key id="ExportTitle" value="Öncelikli İade"/>
+  <key id="ExportLogin" value="Belirli günlerde toplamda belirli bir sayıda giriş yaparak, ödülleri alabilirsin!"/>
+  <key id="ExportLevel" value="Belirlenen seviyelere ulaştığında, ödülleri alabilirsin!"/>
+  <key id="Exporttime" value="Bugünden itibaren 31 Aralık 2013 tarihine kadar"/>
+  <key id="bindingSuccess" value="Bağlantı başarılı"/>
+  <key id="getUpdate" value="Güncellemeleri kontrol edin"/>
+  <key id="trianFeedTitle" value="Tren geliyor!"/>
+  <key id="trianFeedTitle" value="Tren geliyor!"/>
+  <key id="trianFeedBody" value="Gel ve bana Tren siparişini tamamlamamda yardımcı ol!"/>
+  <key id="freegift_giftRequestMsg" value="İşte senin için bir {0}."/>
+  <key id="freegift_giftRequestCoinMsg" value="İşte senin için 100 bozuk para."/>
+  <key id="speTreeIntroTitle" value="Özel Meyva Ağacı dikiliyor"/>
+  <key id="specialTree" value="Sihirli Meyva Ağacı"/>
+  <key id="freegift_selectAllandSend" value="Tümünü Seç ve Gönder"/>
+  <key id="freegift_selectAllandAsk" value="Tümünü Seç ve Talep Et"/>
+  <key id="introTip_bgIntro" value="Merhaba, Ben Annie, Mutlu Çiftliğe hoşgeldin, hadi sana etrafı dolaştırayım!"/>
+  <key id="npcTip_harvestIntro" value="Hasat zamanı geldi! Hasatı başlatmak için Buğdayı tıkla."/>
+  <key id="npcTip_plantIntro" value="Şimdi, tohumları ekmek için tarlanın boş alanına buğdayı sürükle."/>
+  <key id="npcTip_feedChick" value="Tavuklar yoruldu, onlara biraz yem ver."/>
+  <key id="npcTip_harvestChick" value="Yumurtaları toplama zamanı geldi!"/>
+  <key id="introTip_truckSoonBack" value="Yakında, kamyon ilk gelirinle beraber geri gelecek."/>
+  <key id="tutorial_displayTip1" value="1. Bir kez ek"/>
+  <key id="tutorial_displayTip2" value="2 Hasat et"/>
+  <key id="tutorial_displayTip3" value="3 İkisini al"/>
+  <key id="tomReady" value="Tom araştırma için hazır!"/>
+  <key id="getGifts" value="Yeni bir hediyen var!"/>
+  <key id="machineIsReady" value="{0} kuruldu"/>
+  <key id="trainIsGoing" value="Tren 3 saat içinde ayrılacak"/>
+  <key id="friendHelped" value="Arkadaşların tren siparişini tamamlamak amacıyla meyva ağaçlarının canlandırılmasına yardım etmeni bekliyor"/>
+  <key id="tradeReadyToCollect" value="Ticaret patlama yaşıyor! Git ve altın paralarını topla!"/>
+  <key id="feedLevel" value="Onu yükseltmek için, lütfen önce {0} seviyesine ulaş"/>
+  <key id="newUserPush1" value="Daha muhteşem bir çiftlik hayatı ve daha fazla arkadaş edinmek için deneyimi artır! Hadi gel!"/>
+  <key id="newUserPush2" value="Yeni bir çiftçi olarak, düzenli olarak çiftliğine ilgi göstermek zorundasın. Geri gel!"/>
+  <key id="oldUserPush" value="Hey, lütfen hayvanlarına bakmak için geri gel!"/>
+  <key id="activityPush" value="Daha fazla mükemmel aktiviteler bekleniyor!"/>
+  <key id="SpecialTitle" value="Günlük Özel Anlaşma"/>
+  <key id="SpecialLbA" value="Her kişi ondan sadece bir kez satın alabilir!"/>
+  <key id="SpecialLbB" value="5 özel anlaşmaya katılmak, ekstra ödüller kazandırabilir!"/>
+  <key id="SpecialLbC" value="10 özel anlaşmaya katılmak, ekstra ödüller kazandırabilir!"/>
+  <key id="thanksletter_exist" value="Zaten bir mail siparişin olduğu için değiştirilemedi."/>
+  <key id="Event_Title" value="Olay Tahtası"/>
+  <key id="EventNo_Title" value="Olay Yok"/>
+  <key id="EventNo_Text" value="Bugünlerde geçerli olay yok. Yeni olaylar yakında geliyor bu nedenle düzenli olarak kontrol et!"/>
+  <key id="EventNpc_Title" value="Ziyaretçi Bonusu"/>
+  <key id="EventNpc_Text" value="Bu sevimli kıza yardım et! Olay boyunca, senin hasatını satın almak için çift altın ödeyecek! Büyük bir hasat için çok çalış!"/>
+  <key id="EventNpc_Award" value="Bonus!"/>
+  <key id="SpecialLbTime" value="Kalan Zaman:"/>
+  <key id="EventFriend_Title" value="Arkadaş davet et"/>
+  <key id="EventFriend_Text" value="Arkadaşlarla kutla! Olay boyunca, Facebook arkadaşlarını davet ederek inanılmaz ödüller alabilirsin."/>
+  <key id="EventFriend_Request" value="Lütfen beni komşun olarak ekle! Yardımına ihtiyacım var!"/>
+  <key id="EventFriend_Button" value="Şimdi Katıl"/>
+  <key id="EventFriend_Number" value="{0} arkadaş"/>
+  <key id="EventGlobal_Title" value="Kişisel Olay Amaçları"/>
+  <key id="EventOver_Title" value="Geçmiş Global Olay"/>
+  <key id="EventOver_Top" value="En Çok Katkı Sağlayanlar"/>
+  <key id="AnimalHandbook" value="Hayvan Almanağı"/>
+  <key id="collect1" value="İlk periyot koleksiyonu"/>
+  <key id="collect2" value="İkinci periyot koleksiyonu"/>
+  <key id="RewardHandbook" value="Ödül"/>
+  <key id="PigHandbook" value="Yavru Domuz"/>
+  <key id="AlpacaHandbook" value="Alpaka"/>
+  <key id="SilveryPig" value="Gümüş Heykel (Yavru Domuz)"/>
+  <key id="PigStatue" value="Onur Heykeli (Yavru Domuz)"/>
+  <key id="SilveryPig_desc" value="Çiftliğini süsler"/>
+  <key id="PigStatue_desc" value="Çiftliğini süsler"/>
+  <key id="GentlemanPig" value="Kişisel Domuzcuk"/>
+  <key id="ModernPig" value="Landrace Domuzu"/>
+  <key id="achievement31" value="Büyü Eksperi"/>
+  <key id="charmExp_action" value="Karizma ulaşmak{0}"/>
+  <key id="CrystalBall" value="Gingerbread house kristal top"/>
+  <key id="CrystalBall_desc" value="Çiftliğini süsler"/>
+  <key id="ChrismasTree" value="Noel ağacı"/>
+  <key id="ChrismasTree_desc" value="Çiftliğini süsler"/>
+  <key id="ChristmasFlower" value="Poinsettia"/>
+  <key id="ChristmasFlower_desc" value="Çiftliğini süsler"/>
+  <key id="Snowdrift" value="Az kar"/>
+  <key id="Snowdrift_desc" value="Çiftliğini süsler"/>
+  <key id="SnowMan" value="Kardan adam"/>
+  <key id="SnowMan_desc" value="Çiftliğini süsler"/>
+  <key id="Sleigh" value="Noel atlı kızak"/>
+  <key id="Sleigh_desc" value="Çiftliğini süsler"/>
+  <key id="RedGiftBox" value="Kırmızı Hediye Kutusu"/>
+  <key id="RedGiftBox_desc" value="Çiftliğini süsler"/>
+  <key id="ColorGiftBox" value="Hediye yığın"/>
+  <key id="ColorGiftBox_desc" value="Çiftliğini süsler"/>
+  <key id="IcePond" value="Dondurulmuş Su birikintisi"/>
+  <key id="IcePond_desc" value="Çiftliğini süsler"/>
+  <key id="ChristmasRailings" value="Noel çit"/>
+  <key id="ChristmasRailings_desc" value="Çiftliğini süsler"/>
+  <key id="ModernPig_desc" value="Ham / 1 saat"/>
+  <key id="Store_levelOpen" value="çekicilik gerekiyor{0}"/>
+  <key id="SilveryAlpaca" value="Gümüş heykeli (alpaka)"/>
+  <key id="SilveryAlpaca_desc" value="Çiftliğini süsler"/>
+  <key id="AlpacaStatue" value="Onur heykel (alpaka)"/>
+  <key id="AlpacaStatue_desc" value="Çiftliğini süsler"/>
+  <key id="fbNeedFriend" value="Kilidi açmak için {0} yeni arkadaşa ihtiyacın var!"/>
+  <key id="frequentuse" value="Bu makineyi sık sık  kullanmak, daha fazla ödül ve yıldız kazandırır"/>
+  <key id="upgradenow" value="Tam şu anda başka bir yıldız daha kazan"/>
+  <key id="allmaster" value="Usta"/>
+  <key id="upgradeconfirm" value="Tam şu anda başka bir Usta Yıldız almak ister misin?"/>
+  <key id="level1" value="{0} tarafından üretilen öğeleri taşımak için kamyon kullanmak %10 bonus altın para kazandırır"/>
+  <key id="level2" value="{0} tarafından üretilen öğeleri taşımak için kamyon kullanmak %10 bonus tecrübe kazandırır."/>
+  <key id="level3" value="{0} üretim zamanı {1}% tarafından azaltılır"/>
+  <key id="presentNoteTitle" value="Şu An Yeniden Hoşgeldin"/>
+  <key id="presentNoteBody" value="Çiftliğe döndüğün için bir teşekkür!"/>
+  <key id="WindMill" value="Rüzgar Değirmeni"/>
+  <key id="Winnower" value="Rüzgar Değirmeni"/>
+  <key id="ShoeFlowerPot" value="Ayakkabı Çiçek Saksısı"/>
+  <key id="SnowTree" value="Karlı Ağaç"/>
+  <key id="WishingPond" value="Dilek Çeşmesi"/>
+  <key id="_forgetinfoLb" value="Hediye kutundaki son ödülü almak için her gün çiftliğine giriş yap!"/>
+  <key id="January" value="Ocak"/>
+  <key id="February" value="Şubat"/>
+  <key id="March" value="Mart"/>
+  <key id="April" value="Nisan"/>
+  <key id="May" value="Mayıs"/>
+  <key id="June" value="Haziran"/>
+  <key id="July" value="Temmuz"/>
+  <key id="August" value="Ağustos"/>
+  <key id="September" value="Eylül"/>
+  <key id="October" value="Ekim"/>
+  <key id="November" value="Kasım"/>
+  <key id="December" value="Aralık"/>
+  <key id="remedyLb" value="Bu günün kilidini açmak ister misin?"/>
+  <key id="fbShareTitle" value="Küresel Olay Paylaşımı"/>
+  <key id="fbShareDetail" value="Sevgili Arkadaşlar, şimdi destek ve paylaşım zamanı. Her biriniz ödül olarak Mücevherler alacaksınız;Olay toplamda 150,000 paylaşıma ulaştığında, Mücevher Hediye Paketleri hazır olacaktır."/>
+  <key id="G__TrainTitle" value="Hız Siparişi!"/>
+  <key id="G__Text" value="Festival için daha fazla çiftlik ürünlerine ihtiyacımız var! Küresel Olay: Lütfen son ana kadar mümkün olduğu kadar çok sipariş tamamla. Siparişin, toplam sipariş miktarında önemli bir katkı yapacak. Lütfen küresel amacı tamamlamak için tüm dünyadan çiftçilerle beraber çalış! Çok iyi ödüllendirileceksin!"/>
+  <key id="G_Title" value="Küresel Olay Hedefi"/>
+  <key id="G_Top" value="En Çok Katkı Sağlayanlar"/>
+  <key id="G_NoTitle" value="KATILIM"/>
+  <key id="G__NoText" value="BU KÜRESEL OLAYA KATILABİLMEK İÇİN DAHA FAZLA KİŞİSEL OLAY AMACI TAMAMLAMA"/>
+  <key id="G_TopTitle" value="Geçmiş Global Olay"/>
+  <key id="G_AwardText" value="Yaptık!"/>
+  <key id="G_AwardTitle" value="Biçerdöverler bizim hızımızdan şaşkına  döndü!"/>
+  <key id="G_AwardGem" value="HERKES TAMAM"/>
+  <key id="PineappleTree" value="Ananas Bitkisi"/>
+  <key id="Pineapple" value="Ananas"/>
+  <key id="Pitaya" value="Pitaya"/>
+  <key id="PitayaTree" value="Pitaya kaktüsü"/>
+  <key id="CoffeeTree" value="Kahve ağacı"/>
+  <key id="CoffeeBeans" value="Kahve çekirdeği"/>
+  <key id="PineappleSugar" value="Ananas şekeri"/>
+  <key id="PitayaWine" value="Pitaya şarabı"/>
+  <key id="CoffeeIcecream" value="Kahve dondurması"/>
+  <key id="specialForest" value="İnanılmaz ağaçlar"/>
+  <key id="SpecialForestPlant" value="Özel ağaçlar büyüt"/>
+  <key id="Modernalpaca" value="Avustralya Alpakası"/>
+  <key id="Mickeyalpaca" value="Miki Alpakası"/>
+  <key id="Gentlemanalpaca" value="Gökkuşağı Alpaka"/>
+  <key id="Modernalpaca_desc" value="Alpaka Yün/2 saat"/>
+  <key id="Gentlemanalpaca_desc" value="Alpaka Yün/2 saat"/>
+  <key id="charmIntroTf" value="Daha fazla Büyü puanı kazanmak için arkadaşlarına meyva ağaçlarında ve tren siparişlerinde yardım edebilir ve evcil hayvanlarını onların hayvanlarıyla çiftleştirebilirsin, bunlardan ücretsiz hediyeler de kazanacaksın. Hadi!"/>
+  <key id="trainOrderFinished" value="Sipariş zaten tamamlandı."/>
+  <key id="putInRightPlace" value="Burada yeterli alan yok!"/>
+  <key id="CanNotClickNow" value="Tıklanamıyor"/>
+  <key id="CanNotMoveNow" value="Taşınamıyor"/>
+  <key id="firstRechargeInfo2" value="İlk şarj 50 ücretsiz elmas alabilirsiniz"/>
+  <key id="worshipTitleLb" value="Çiftlikten Bonus"/>
+  <key id="worshipInfoLb" value="Elmaslarını çiftlik için ayır böylece daha fazla elmas elde edeceksin!"/>
+  <key id="worshipNeedLb" value="Saklaman gerekli"/>
+  <key id="worshipGetLb" value="Alacaksın"/>
+  <key id="worshipbtnLb" value="Sakla"/>
+  <key id="orderLb" value="Kalan deneme:"/>
+  <key id="warnLb" value="Bugünün bonusları paylaştırıldı, lütfen yarın gel"/>
+  <key id="warnLb2" value="Sen artık zengin birisin! Çiftlik gerçekten yardıma ihtiyacı olan oyunculara yardımcı olmak istiyor! (200 den az elması olan oyunculara)"/>
+  <key id="TipsBuy" value="Mağazadan satın al"/>
+  <key id="TipsPair" value="Çiftleştirme yoluyla al"/>
+  <key id="trainGuideFix" value="Treni şimdi tamir edebilirsin. Tren onarıldığı zaman, bir çok sipariş gelecektir."/>
+  <key id="trainGuideOrder" value="Tebrikler! Tren onarıldı. Şimdi tren siparişlerini almaya başlayabilirsin."/>
+  <key id="trainGuideScore" value="Bu, tren skor sıralamasıdır. Senin ve arkadaşlarının performansını görmek için üzerine tıkla."/>
+  <key id="RelaxRoom" value="Dinlenme Evi"/>
+  <key id="RelaxRoom_desc" value="Dinlendirici içecekler yapar"/>
+  <key id="RoseMilk" value="Sütlü Gül Çayı"/>
+  <key id="IcecreamMilk" value="Sütlü Dondurma Çayı"/>
+  <key id="Mocha" value="Moka"/>
+  <key id="CaramelMacchiato" value="Karamel Makiyato"/>
+  <key id="TeaTree" value="Çay Ağacı"/>
+  <key id="train" value="Tren"/>
+  <key id="teaLeaf" value="Çay Yaprakları"/>
+  <key id="taskTitleLb" value="Gereksinimler:"/>
+  <key id="taskLb2" value="{0} defa Kamyon Siparişini Tamamla"/>
+  <key id="taskLb3" value="{0} {1} ek"/>
+  <key id="taskLb4" value="NPCye {0} defa yardım et"/>
+  <key id="taskLb5" value="Tren Siparişini {0} defa tamamla"/>
+  <key id="taskLb6" value="{0} Ağacı Kes"/>
+  <key id="taskLb7" value="{0} kez {1} ek"/>
+  <key id="taskLb8" value="{0} kez {1} yap"/>
+  <key id="taskLb9" value="{0} Arkadaşı Davet Et"/>
+  <key id="taskLb10" value="Yol Kenarı Standında {0} öğe sat"/>
+  <key id="taskRewardsLb" value="Ödüller:"/>
+  <key id="nextTaskLb" value="Sıradaki Görev:"/>
+  <key id="orderCoinLb" value="Altın Jeton x2"/>
+  <key id="experienceLb" value="Tecrübe x2"/>
+  <key id="machiningLb" value="İşlemci üretim zamanı - %15"/>
+  <key id="tiemsMaxLb" value="Bugünün görevini tamamladın; lütfen yarın geri dön."/>
+  <key id="cdKeyInput" value="Aktivasyon Kodunu Gir ve bir ödül kazan!"/>
+  <key id="gemRewardLimited" value="Bugün tüm hediyeler toplandı. Lütfen yarın geri dön."/>
+  <key id="ge_everyone_got" value="{0}, merhaba! Küresel Olaya katılımınız için herkese teşekkürler! Bu başarıyı beraber elde ettik! Lütfen ödülleri kabul et, katkıların için teşekkürler!"/>
+  <key id="ge_ranklist_award" value="{0}, Tebrikler! Son Küresel Olayda sıralaman {1} di, lütfen ödülleri kabul et, katkıların için teşekkürler!"/>
+  <key id="ge_contribute_activity" value="Elmalı Turtalar, tatil için çok gerekli. Yapabileceğin kadar çok Elmalı Turta yapabilmek ve son teslim tarihinden önce katkıda bulunabilmek için Turta Fırınını kullan! Karşılığında harika ödüller alacaksın!"/>
+  <key id="ge_contribute_btn" value="Katkı Sağla"/>
+  <key id="newAniHouseTitle" value="Hayvan Kabin"/>
+  <key id="newAniHouseLevelup" value="Hayvan kabin yükseltme başarılı oldu"/>
+  <key id="Mushroom" value="Yabani mantar"/>
+  <key id="MushroomMeat" value="Izgara mantar"/>
+  <key id="PizzaTrue" value="Pizza"/>
+  <key id="Rabbithair" value="Tavşan"/>
+  <key id="Rabbitshawl" value="Tavşan kürkü şal"/>
+  <key id="HuaPig" value="Mini domuz"/>
+  <key id="HuaPig_desc" value="Jambon/1 saat"/>
+  <key id="WanDouPig" value="Bezelye Pig"/>
+  <key id="WanDouPig_desc" value="Jambon/1 saat"/>
+  <key id="AnglePig" value="Melek Pig"/>
+  <key id="AnglePig_desc" value="Jambon/1 saat"/>
+  <key id="WhiteRabbit" value="Beyaz Çin Tavşanı"/>
+  <key id="WhiteRabbit_desc" value="Tavşan / 2 saat"/>
+  <key id="GrayRabbit" value="Sindrella Tavşanı"/>
+  <key id="GrayRabbit_desc" value="Tavşan / 2 saat"/>
+  <key id="AngoraRabbit" value="Angora Tavşanı"/>
+  <key id="AngoraRabbit_desc" value="Tavşan / 2 saat"/>
+  <key id="BlackRabbit" value="Siyah İnci Tavşanı"/>
+  <key id="BlackRabbit_desc" value="Tavşan / 2 saat"/>
+  <key id="PandaRabbit" value="Himalaya Tavşanı"/>
+  <key id="PandaRabbit_desc" value="Tavşan / 2 saat"/>
+  <key id="ChuiErRabbit" value="Amerikan Fuzzy Lop Tavşanı"/>
+  <key id="YellowRabbit_desc" value="Tavşan / 2 saat"/>
+  <key id="BaGeRabbit" value="Bugs Bunny"/>
+  <key id="BaGeRabbit_desc" value="Tavşan / 2 saat"/>
+  <key id="MiniRabbit" value="Jailbreak tavşan"/>
+  <key id="MiniRabbit_desc" value="Tavşan / 2 saat"/>
+  <key id="secondDayPush" value="Çiftlik bakıma ihtiyacı vardır, ona bakmak için geri dönün."/>
+  <key id="waitTimevalue" value="Circus da şehre gelmek için {0} saat {1} dakika gerekir."/>
+  <key id="showAniChestTip" value="Bu tabii ki, ödemeniz gereken, meydana gelebilecek hayvan, büyülü hayvan sandığı."/>
+  <key id="timeShopping" value="Sınırlı zaman özel satın alma"/>
+  <key id="CircusArriving0" value="Circus çiftlik geldi"/>
+  <key id="CircusArriving" value="Sirk kez tekrar gitmek ve onlara heyecan verici yeni bir bar getirmek, bkz çiftliğe geldi!"/>
+  <key id="YellowPig_desc" value="Jambon/1.5 saat"/>
+  <key id="cdKeyRewardFail" value="Maalesef alamamıştı"/>
+  <key id="gemRewardDetail" value="Tebrikler, bugün bir mücevher hediye almak {0}"/>
+  <key id="firstBuyPackage" value="Değer paketleri"/>
+  <key id="renwumingcheng1" value="İlk şarj"/>
+  <key id="renwumingcheng2" value="Daha fazla arkadaş"/>
+  <key id="renwumingcheng3" value="Sürekli iniş"/>
+  <key id="renwumingcheng4" value="10 ulaşır"/>
+  <key id="renwumingcheng5" value="Hediye göndermek şarj"/>
+  <key id="renwumingcheng6" value="Altın göndermek şarj"/>
+  <key id="renwumingcheng7" value="Günlük şarj"/>
+  <key id="renwumingcheng8" value="Arkadaşlar hediyeler"/>
+  <key id="tiaozhuan" value="atlama"/>
+  <key id="clickHere" value="Sana küçük hediyeler bir sürü vermeye hazırım Ah, kurşun ~ gel"/>
+  <key id="addConcernTrade" value="Happy Farm Facebook fan sayfası 1 Doğrudan log dikkat ekledi"/>
+  <key id="clickPic" value="İlgili Happy Farm Fan Sayfası Beğen altında 2 tıklayın"/>
+  <key id="addConInfo" value="dikkatini ekledikten sonra ödül itfa kod fan sayfası ücretsiz düzenli ödeme alabilirsiniz!Bu konuda endişe gel!"/>
+  <key id="careInfo" value="Durumda 5, itfa kodunu girmek için buraya tıklayın oh dikkat"/>
+  <key id="concerntrate" value="Beğen"/>
+  <key id="recommend" value="Tavsiye"/>
+  <key id="addRecommendFriend" value="Ekle"/>
+  <key id="addRecommendAll" value="Ekle Bütün"/>
+  <key id="OtherFriendListFullTip" value="Each other's friends list is full"/>
+  <key id="tutorial_GuideFinTip" value="Şimdilik sana öğretileceklerin hepsi bu. Buradaki hayatının tadını çıkar ve yakında görüşürüz!"/>
+  <key id="circusOpenTip" value="{0} seviyesine ulaştıktan sonra sirk kasabanı ziyaret edecek."/>
+  <key id="circusNpcMessage" value="Hey oradaki, sirkim kasabaya sevimli hayvanların tüm türünü getirdi. Gel ve bir bak!"/>
+  <key id="ShepherdDogTitle" value="Cep telefonunu salla, Çoban köpeği Bobby hizmetinde olacak!"/>
+  <key id="ShepherdDogInfo1" value="Bütün küçük hayvanları bulmanda yardımcı olacağım."/>
+  <key id="ShepherdDogInfo2" value="Çiftlikte gizlenen hazine sandıklarını bulmanda da yardımcı olabilirim."/>
+  <key id="animalNature_1" value="Enerjik"/>
+  <key id="animalNature_2" value="Cesur"/>
+  <key id="animalNature_3" value="Tembel"/>
+  <key id="animalNature_4" value="Ahmak"/>
+  <key id="animalNature_5" value="Ürkek"/>
+  <key id="ShepherdDogMsg1" value="Hey, bunu göreceksin!"/>
+  <key id="ShepherdDogMsg2" value="Hmm, kilitli..."/>
+  <key id="animalNatureDisc" value="{0} {1}"/>
+  <key id="ShepherdDogInfo3" value="Ah! Üzgünüz! Hiç bir şey bulunamadı..."/>
+  <key id="LoadingMsg29" value="Küçük sevimli tavşan çiftliğine ulaştı! Acele et ve onu eve geri getir!"/>
+  <key id="LoadingMsg30" value="Her 30 dakikada bir 1 HP toplayacaksın~~"/>
+  <key id="LoadingMsg31" value="Facebook sayfamıza dikkat et, orada en son olay bilgilerini bulabilirsin!"/>
+  <key id="LoadingMsg32" value="Tüm hayvanları eve geri çağırmak için, Hayvan Kulübesinı çift tıkla!"/>
+  <key id="LoadingMsg33" value="Sirkte özel ve nadir hayvanlar satın alabilirsin!"/>
+  <key id="LoadingMsg34" value="Arkadaşlara yardım, büyüyü artırmanın hızlı bir yoludur!"/>
+  <key id="LoadingMsg35" value="Hasat boyunca, küçük hayvanlar bulabilirsin. Onları kovala ve hoş bir süpriz bulabilirsin!"/>
+  <key id="LoadingMsg36" value="Facebook hesabınla ilk bağlandığında, ödül olarak 5 Elmas alacaksın!"/>
+  <key id="LoadingMsg37" value="Bir çok Mücevher almak için 1 ay boyunca düzenli olarak giriş yap!"/>
+  <key id="LoadingMsg38" value="Bütün serbest-tür hayvanlar zaten Hayvan Kulübesinde yaşıyorlar~~"/>
+  <key id="LoadingMsg39" value="Sirk her 6 saatte bir görülür!"/>
+  <key id="LoadingMsg40" value="Mantarları kaldırmak için arkadaşlarından yardım iste! Hepiniz birer ödül alacaksınız!"/>
+  <key id="LoadingMsg41" value="Konak, seviyene bağlı olarak değişir!"/>
+  <key id="LoadingMsg42" value="Küçük bir hediye almak için her gün giriş yap!"/>
+  <key id="LoadingMsg43" value="Olay duyurularına dikkat et ve hoş süprizler için gözünü açık tut!"/>
+  <key id="LoadingMsg44" value="Serbest-tür hayvanları satmak için Hayvan Kulübesinı kullanabilirsin!"/>
+  <key id="HeartBalloon" value="Aşıkların Balonu"/>
+  <key id="SweetLamp" value="Sevgili Lambası"/>
+  <key id="LovePool" value="Aşk Pınarı"/>
+  <key id="FBbindtitle0" value="Hesaba Bağla"/>
+  <key id="FBbindinfo0" value="Sevgili dostum, daha harika bir oyun tecrübesi için hesabını bağla~~~"/>
+  <key id="FBbindtitle1" value="Beraber Oyna"/>
+  <key id="FBbindinfo1" value="Vay canına! Oradaki kim? Facebook aracılığıyla oyuna giriş yap ve arkadaşlarınla oyna! Ayrıca mücevherler de kazanabilirsin!~"/>
+  <key id="FBbindtitle2" value="Ücretsiz Gems"/>
+  <key id="FBbindinfo2" value="Mücevherler yeterli mi değil? Facebook aracılığıyla giriş yap, ücretsiz Mücevherler kazan ve arkadaşlarınla oyna~~~"/>
+  <key id="FBbindtitle3" value="Arkadaşları Davet Et"/>
+  <key id="FBbindinfo3" value="Bir çok arkadaşımızın, daha sorunsuz bir oyun! Arkadaş olurlar ve oyun ile birlikte, birbirlerine yardım etmek için mukadder komşunu ekleme!"/>
+  <key id="FBbindforbid" value="Yine Göster etmeyin"/>
+  <key id="7DayDetail" value="Toplamda 7 gün giriş yap ve ben senin olacağım!"/>
+  <key id="7DayTitle" value="Sürpriz!"/>
+  <key id="npcTip_buyChickHouse" value="Alan açmak için sürükle kümese"/>
+  <key id="npcTip_buyChick" value="Kümes üç civciv sürükleyin"/>
+  <key id="facebookLogin" value="Oyunları oturum Facebook hesabını kullanmak"/>
+  <key id="cdkey_error" value="Girilen Redemption kodu yanlışsa, yeniden girin lütfen.~"/>
+  <key id="freeGifttext01" value="Görevi tamamlamak için yeterli kaynak yok mu? Arkadaşlarından yardım isteyebilirsin! Ya da acilen bitirmek için Mücevher kullanabilirsin.~"/>
+  <key id="freeGifttext02" value="Bir arkadaşından yardım iste"/>
+  <key id="circusText1" value="Ha! Şu dışarıdaki de ne?"/>
+  <key id="circusText2" value="Kulağımı çekmeyi bırak~~~"/>
+  <key id="circusText3" value="Bil bakalım ben kimim?"/>
+  <key id="circusText4" value="Yastık olarak Bush Amcanın göbeğini kullanabiliriz~~~"/>
+  <key id="circusText5" value="İçerisi çok karanlık, çok korkuyorum..."/>
+  <key id="circusText6" value="Performansımı seveceksin~~~"/>
+  <key id="circusText7" value="Her gün çok fazla yürümek zorundayım, bu çok yorucu."/>
+  <key id="circusText8" value="Komşunun Melek Domuzu çok sevimli~~~"/>
+  <key id="circusTitleLb" value="Orada eve götürmek isteyebileceğin sevimli hayvanlar olabilir."/>
+  <key id="circusOneLb" value="1.Kutudaki işareti dikkatle kontrol et. Her hayvan kendi kendi kutusuna sahiptir."/>
+  <key id="circusTwoLb" value="2.İstediğin kutuyu bulmak için yenile butonunu tıkla (Her 30 dakikada otomatik olarak yenilenir)"/>
+  <key id="circusThreeLb" value="3.5 kutu satın alarak Hazine Sandığını açmak için bir şans elde edeceksin."/>
+  <key id="seedTip" value="{0} içinde olgunlaşır"/>
+  <key id="foodTip" value="{0} den toplandı"/>
+  <key id="fruitTip" value="{0}dan toplandı"/>
+  <key id="workShopTip" value="{0}da üretildi"/>
+  <key id="seedUpgradeTip" value="Ambarını geliştirmek için kullanıldı"/>
+  <key id="mateUpgradeTip" value="Mağazanı geliştirmek için kullanıldı"/>
+  <key id="expendFarmTip" value="Çiftliğini büyütmek için kullanıldı"/>
+  <key id="100012_tip" value="Küçük taşları patlatmak için kullanıldı"/>
+  <key id="100013_tip" value="Büyük taşları patlatmak için kullanıldı"/>
+  <key id="100016_tip" value="Bir bataklığı doldurmak için kullanıldı"/>
+  <key id="100010_tip" value="Küçük bir ağacı kesmek için kullanıldı"/>
+  <key id="100011_tip" value="Büyük bir ağacı kesmek için kullanıldı"/>
+  <key id="circusGuide1" value="Sirkim burada! Tüm çeşitten sevimli hayvanlarla beraber. Ancak onlar ücretsiz değil."/>
+  <key id="circusGuide2" value="Ama sen şanslı birisin, bu seferlik hala ücretsiz olarak şansını deneyebilirsin."/>
+  <key id="circusGuideButton1" value="Şimdi git"/>
+  <key id="circusGuideButton2" value="Sonra git"/>
+  <key id="forFree" value="Ücretsiz"/>
+  <key id="tutorial_donkeyGuideTip" value="Şu sevimli eşeği gördün mü? Çiftliğinde iyi bir yardımcı! Onun yardımlarıyla beraber, istediğin her şeyi en iyi fiyattan satın alabilirsin!"/>
+  <key id="circusNpcTip" value="Merhaba! Arkadaşım! Sirkim ve Ben bir süreliğine seninle beraber olacağız. Şükranlarımı göstermek için, işte burada senin için küçük bir hediye."/>
+  <key id="mysteriousBoxInfo" value="Oo, zavallı küçük şey. Sanırım düzelmesi için zamana ihtiyacı var. Lütfen ona iyi bak, tamam mı?"/>
+  <key id="mysteriousGift" value="Gizemli bir hediye"/>
+  <key id="pigTitle" value="Beni eve götür"/>
+  <key id="pigOne" value="Domuzlar çiftliği karıştırıyor, yeniden dolumdan sonra onlara ücretsiz sahip ol! Aşağıdaki aşamaları tamamla ardından beni evine götürebilirsin ^_^"/>
+  <key id="pigtwo" value="1. Öncelikle Mücevher Yeniden Dolumunu Yönet"/>
+  <key id="pigthree" value="2. 【Beni eve götür】butonunu tıkla"/>
+  <key id="pigInfo" value="Zaman yakında sona eriyor. Şimdi beni eve götür, lordum ^_^"/>
+  <key id="piggoHome" value="Beni eve götür"/>
+  <key id="acceptAll" value="Hepsini Kabul Et"/>
+  <key id="giftMsg" value="Hediyeler"/>
+  <key id="giftSendMsg" value="Arkadaşlardan Hediyeler"/>
+  <key id="giftRequestMsg" value="Arkadaş Beklentileri"/>
+  <key id="ignore" value="Yoksay"/>
+  <key id="receiveAll" value="Tümünü İste"/>
+  <key id="toExchange" value="Değiştir"/>
+  <key id="interactionMsg" value="Etkileşim"/>
+  <key id="msg_visit" value="{0} çiftliğini ziyarete geldi, etrafta biraz dolaştı ve sonra gitti."/>
+  <key id="msg_findChest" value="{0} çiftlikte bir hazine sandığı buldu!"/>
+  <key id="msg_mate" value="{0} hayvanları için damızlık eşleşmesi buldu ^_^"/>
+  <key id="msg_thief" value="{0} çiftliğinden biraz {1} aldı"/>
+  <key id="visitBack" value="Bir ziyaret öde"/>
+  <key id="reveiveAndSignAll" value="Hepsi için imzala"/>
+  <key id="versionUpdateInfo" value="Oyunun yeni bir güncelleştirmesi mevcut, şimdi indirilsin mi?"/>
+  <key id="BloodBMW" value="Ferghana Atı"/>
+  <key id="BloodBMW_desc" value="Atkıl/3saat"/>
+  <key id="HipHopHorse" value="Hiphop Atı"/>
+  <key id="HipHopHorse_desc" value="Atkıl/3saat"/>
+  <key id="GypsysHorse" value="Gipsy Atı"/>
+  <key id="GypsysHorse_desc" value="Atkıl/2.5saat"/>
+  <key id="Hanoverian" value="Hannoverli At"/>
+  <key id="Hanoverian_desc" value="Atkıl/2.5saat"/>
+  <key id="SnowHorse" value="Kar Çiçeği Atı"/>
+  <key id="SnowHorse_desc" value="Atkıl/2saat"/>
+  <key id="Shadowfax" value="Gölge hastalık"/>
+  <key id="SnowHorse_desc" value="Atkıl/3saat"/>
+  <key id="Stallion" value="Arap Safkan"/>
+  <key id="SnowHorse_desc" value="Atkıl/3saat"/>
+  <key id="HorseHair" value="Atkılı"/>
+  <key id="HorseHair_desc" value="Atkıl/2saat"/>
+  <key id="HorseBag" value="At kürk çanta"/>
+  <key id="HorseBag_desc" value="At kürk çanta/2saat"/>
+  <key id="DailyBuyInfo" value="Benden her gün muhteşem mallar satın alman için bir şansın var."/>
+  <key id="giftTicket" value="Şans Oyunu Bileti"/>
+  <key id="lottery_start" value="Hızlı Kura"/>
+  <key id="lottery_record" value="“{0}” çekilişte şansını denedi ve {1} kazandı"/>
+  <key id="lottery_this_version" value="Bu Turda Alınabilecek En fazla Ödül"/>
+  <key id="lottery_this_time" value="Bu Kurada Alınabilecek En fazla Ödül"/>
+  <key id="congratulations" value="Tebrikler"/>
+  <key id="GoldRabbit" value="Onur Heykeli ( Altın Tavşan)"/>
+  <key id="SilverRabbit" value="Onur Heykeli ( Gümüş Tavşan)"/>
+  <key id="SilverHorse" value="Onur Heykeli ( Gümüş At)"/>
+  <key id="GoldHorse" value="Onur Heykeli ( Altın At)"/>
+  <key id="RainbowHorse" value="Fantasy Rainbow At"/>
+  <key id="RainbowHorse_desc" value="Altın ve deneyim / 8 saat"/>
+  <key id="rainbowHorseAct0" value="Gökkuşağı senin yüzünden parlar"/>
+  <key id="rainbowHorseAct1" value="Üç arkadaş davet, gökkuşağı atı zafer çoğalmasına izin!"/>
+  <key id="rainbowHorseAct2" value="Kabul yeni arkadaşlar Oyun ID ~ Başarı davet girin"/>
+  <key id="rainbowHorseAct3" value="Lütfen adam oyunu uid davet girin, başarılı kimlik Aşağıdaki hediyeler sonra elde edilen, (10 öncesi) bir kez giriş sınırı."/>
+  <key id="rainbowHorseAct4" value="Belki bir dahaki sefere"/>
+  <key id="rainbowHorseAct6" value="Onun iyileşmesi için"/>
+  <key id="rainbowHorseAct7" value="Benim şifa için teşekkür ederiz!Bir ödül olarak, bir çiftlik kurmak için kalmaya karar verdi, ben altın ve deneyim oh ~ üretebilir"/>
+  <key id="rainbowHorseAct8" value="Kullanıcı yok"/>
+  <key id="rainbowHorseAct9" value="Beni çiftlik, atlar yardımcı olmak için bir arkadaşım gökkuşağı görmek alabilirsiniz!"/>
+  <key id="discountIntroInfo" value="Her gün benden premium öğeler satın almak için bir şans var"/>
+  <key id="discountIntroInfo2" value="Her hisse zaman alır {0} özel hediye katılmak zorunda olacak"/>
+  <key id="discountNumInfo" value="Katılımcı Numarası:"/>
+  <key id="nextDiscountLb" value="Sonraki özel satın alma"/>
+  <key id="disCountboxTip" value="{1} elmas - Göğüs rastgele {0} açılabilir"/>
+  <key id="circusText9" value="Ben bin mil tarih olabilir!"/>
+  <key id="circusText10" value="Ben ~ bir kardeş çamur at olduğunu olduğunu duydum"/>
+  <key id="circusText11" value="Anne ~ Ben ejderha olur olduğunu söyledi"/>
+  <key id="circusText12" value="Biz yeni bir grup kurmak!"/>
+  <key id="ge_contribute_activity_two" value="{0} bir festival ihtiyaçları olduğunu.Son {0} göndermek için önce mümkün olduğunca çok da!Kişisel hedeflere ulaşmak için, ödüllendirilir olsun!"/>
+  <key id="EventNpc_Text2" value="Popüler üretmek!Etkinlik sırasında, her bir kamyon siparişleri çift deneyim ve paralar alacaksınız tamamlandı!"/>
+  <key id="ChildSwing" value="Çocuklar için salıncak"/>
+  <key id="Seesaw" value="Tahterevalli"/>
+  <key id="Slides" value="Oyun alanı"/>
+  <key id="exchangeSuccessful" value="Tebrikler! Yakında postacımız sana ödülleri teslim edecek!"/>
+  <key id="EventNpc_Text3" value="İpucu: Geçersiz ile olay sırasında Bush çift özelliği."/>
+  <key id="EventNpc_Text4" value="Siparişler Çift faaliyetleri devam etmektedir, Bush fonksiyon yo satın almak için geçici olarak!"/>
+  <key id="advertise_page1" value="Bugünün özel anlaşması:"/>
+  <key id="advertise_page2" value="Şanslı çarkta bu turun en iyi ödülleri:"/>
+  <key id="rainbowHorseAct10" value="Lütfen bana yardım et! Zaman hızlandığı zaman, sonsuza dek kaybolacağım ve beni bir daha asla göremeyeceksin!"/>
+  <key id="lottery_tip1" value="1. Bu Turda Alınabilecek En fazla Ödül: Şans çarkında görülebilen son derece iyi ödül her seferinde yenilenir."/>
+  <key id="lottery_tip2" value="2. Bu Kurada Alınabilecek En fazla Ödül: En iyi ödüller mevcut şans çarkında görünür."/>
+  <key id="lottery_tip3" value="3. Her gün ücretsiz bir şanslı kuranın tadını çıkar, kontrol etmeyi unutma! Eğer yeterince Şans Oyunu Biletin yoksa, kura için 2 mücevher harcayabilirsin."/>
+  <key id="lottery_tip4" value="4. Kurayı başlatmak için şans çarkını döndür."/>
+  <key id="openbox" value="Aşağıdaki Atlardan birini almak için hazine sandığını aç: "/>
+  <key id="free" value="Ücretsiz"/>
+  <key id="orderCarfirstOpen" value="Soldan bir sipariş seç"/>
+  <key id="attentionText" value="Emin misin dikkatini iptal etmek istiyor?"/>
+  <key id="title_farmHarv" value="Hasat et"/>
+  <key id="title_farmPla" value="Ekmek"/>
+  <key id="title_farmSche" value="Toplamayı bitir"/>
+  <key id="npcTip_caress" value="Domuza tıkla, domuzu sevmek için kalbi üzerine getir. "/>
+  <key id="introTip_mating" value="Domuzlarla sürekli ilgilenmen gerekiyor. Yeterince ilgilenildiğinde, çiftleşip yavrulayabilirler."/>
+  <key id="npcTip_mating" value="Domuza yeniden tıkla, sonra domuzların çiftleşmesi için aşk işaretine tıkla."/>
+  <key id="introTip_nextFarmland" value="Şimdi yeni doğmuş domuzcuk için yemek hazırlayalım. "/>
+  <key id="introTip_nextAnimal" value="Büyümek için tohumların zamana ihtiyacı var. Hadi şimdi hayvanlar hakkında bir şeyler öğrenelim."/>
+  <key id="title_buyChickHouse" value="Tavuk kümesi inşa et"/>
+  <key id="title_buyChick" value="Tavuk satın al"/>
+  <key id="npcTip_buyChick2" value="Bir tavuk daha alalım"/>
+  <key id="npcTip_buyChick3" value="Üçüncü bir tavuğa ne dersin?"/>
+  <key id="title_feedChick" value="Besle"/>
+  <key id="npcTip_speedChick1" value="Üretimi hızlandırmak için tavuğa tıkla"/>
+  <key id="npcTip_speedChick2" value="Aferin! Şimdi diğer tavuğu hızlandırmayı deneyelim."/>
+  <key id="npcTip_speedChick3" value="Şimdi üçüncü tavuğu hızlandır."/>
+  <key id="title_harvestChick" value="Yumurtaları topla"/>
+  <key id="introTip_buyBakery" value="Harika! Şimdi bütün buğdayları yeni bir fırında ekmeğe dönüştürelim!"/>
+  <key id="npcTip_buyBakery" value="Fırın satın almak için solt al köşedeki mağazaya tıkla"/>
+  <key id="npcTip_speedBakery" value="İnşaatın bitmesini bekle yada hızlandırmak için mücevherler kullan."/>
+  <key id="npcTip_toastBread" value="Fırına tıkla ve ekmeği üretim masasına taşı"/>
+  <key id="npcTip_speedBread" value="Aşağıdaki hızlandırma tuşuna bas ve Ekmeği pişirmeyi anında bitir. "/>
+  <key id="introTip_buyFeedMill" value="Harika! Şimdi, hayvanlarının aç kalmasını önle - yem yapma makinası inşa et!"/>
+  <key id="npcTip_buyFeedMill" value="Mağazaya tıkla ve bir yem makinası satın al"/>
+  <key id="npcTip_waitLevel4" value="Seviye atladığında, daha fazla tarımsal gıda satın alıp, yumurta, ekmek ve yem toplayabilirsin!"/>
+  <key id="introTip_truckCome" value="Küçük kamyon burada ~~ Altın ve Tecrübe Puanı almak için siparişleri bitir! Büyük bir sipariş için hazır ol!"/>
+  <key id="npcTip_firstOrder" value="İlk siparişini tamamlamak için sipariş tahtası yada küçük kamyona tıkla!"/>
+  <key id="ORDER" value="Sipariş"/>
+  <key id="introTip_secondOrder" value="Taze tarımsal gıdalarımız talebi karşılamıyor! Başka bir sipariş daha tamamlayalım!"/>
+  <key id="introTip_continue" value="Bu işte çok iyi olmaya başladın! Tarımcılık yapmaya ve sipariş almaya devam et!"/>
+  <key id="npcTip_whoIsHim" value="O adam kim?"/>
+  <key id="npcTip_neighber" value="Selam! Ben Bush, senin komşun! Eğer herhangi bir alete yada tarımsal gıdaya ihtiyacın olursa, sadece söylemen yeterli! "/>
+  <key id="introTip_goFriendHome" value="Onda kaynak varmı diye sorabiliriz. Bush in çiftliğini ziyaret et!"/>
+  <key id="npcTip_clickFriBtn" value="Sağ alt köşedeki arkadaşlar tuşuna bas"/>
+  <key id="introTip_welcome" value="Çiftliğime hoşgeldin! Yol kenarı standıma bakmayı unutma. Satılık güzel şeylerim var!"/>
+  <key id="npcTip_clickTradeShop" value="Bushin yol kenarı standına tıkla ve ne sattığına bak! "/>
+  <key id="introTip_welcomeComeAgain" value="Ziyaret ettiğin için teşekkürler! Unutma, beni yada arkadaşlarını istediğin zaman ziyaret edebilirsin!"/>
+  <key id="introTip_invistFriend" value="Vay canına! Bush çok iyi bir yardımcı! Arkadaşarını arkadaş panosunda bulabilirsin. Oyun merkezinden daha fazla arkadaşı komşu olarak ekleyebilirsin!"/>
+  <key id="orderCarfirstOpen" value="Soldan bir sipariş seç"/>
+  <key id="title_care" value="Sevişme domuz"/>
+  <key id="npcTip_goHome" value="Çiftliğine dönmek için sol alt köşesini tıklayın"/>
+  <key id="notifytip01" value="Sevgili arkadaşım, hayvanların seni özlüyor!"/>
+  <key id="notifytip02" value="Enerji tamamen doldu. Şimdi enerjini köşke harca!"/>
+  <key id="notifytip03" value="Sirk, kasabana geldi"/>
+  <key id="notifytip04" value="Sirk gitmek üzere. Daha fazla hayvan satın almak için son şansın. "/>
+  <key id="notifytip05" value="Tren kalkıyor. Lütfen ısmarlama işlemini hızlandır!"/>
+  <key id="notifytip06" value="Bütün ekinler hasat edilebilir!"/>
+  <key id="notifytip07" value="Tüm makinelerin üretimi bitirdi, git ve çiftliğini kontrol et."/>
+  <key id="notifytip08" value="{0} toplanabilir! "/>
+  <key id="notifytip09" value="Özel ödüllü sınırlı süreli etkinlik başladı!"/>
+  <key id="notifytip10" value="Yol kenarı standın boş. Şimdi ürünlerle yeniden doldur! "/>
+  <key id="notifytip11" value="{0} tamamlandı. Koş ve ürünleri kendi kendine yapmanın tadını çıkar! "/>
+  <key id="notifytip12" value="Tom araştırma için hazır!"/>
+  <key id="notifytip13" value="Arkadaşın çiftliğini ziyaret etti, git ve kötü birşey yapıp yapmadığına bak!"/>
+  <key id="notifytip14" value="Tren Siparişin {0}ın yardımıyla tamamlandı"/>
+  <key id="limitTitle" value="Küresel Sınırlı Satış"/>
+  <key id="limitInfo" value="Benim ailemde de şimdi süpermenler var! Ancak orada sadece dünya çapında {0} var. Hadi bizi alan şanslı kim olacak bir görelim!"/>
+  <key id="limitSold" value="Satıldı:"/>
+  <key id="limitSurplus" value="Kalan:"/>
+  <key id="limitPanicBuy" value="Satış"/>
+  <key id="limitSoldOut" value="Satıldı"/>
+  <key id="WishingTitle1" value="Dilek Çeşmesini Tamir Et"/>
+  <key id="WishingDesc1" value="Bir Dilek Çeşmesi ile beraber tatlı Ünikorn geldi! Tüm dileklerini gerçekleştirebilir- Çeşme biraz hasar gördü. Onu tamir etmek için aşağıdaki malzemeleri topla!"/>
+  <key id="WishingBtn1" value="Hızlı Tamir Et"/>
+  <key id="WishingTitle2" value="Bir Dilek Tut"/>
+  <key id="WishingTips1" value="Dilek Öğeleri"/>
+  <key id="WishingBtn2" value="Dilek"/>
+  <key id="WishingDesc2" value="Dilek Zamanı: {0} saat"/>
+  <key id="WishingDesc3" value="Dilek öğelerini baloncukların içine sürükle"/>
+  <key id="WishingTips2" value="Gerekli Altın Jeton:"/>
+  <key id="WishingDesc4" value="Dilek Çeşmesi Tanıtımı"/>
+  <key id="WishingDesc5" value="1. Dilek öğelerini baloncukların içine sürükle"/>
+  <key id="WishingDesc6" value="2. Bir dilek tutmak için biraz Altın Jeton harca. Bir süre sonra gerçekleşecek."/>
+  <key id="WishingDesc8" value="3. Dilek çeşmesi geliştirilebilir. Her seviye yıldız kazanımıyla beraber dilek zamanı azalır"/>
+  <key id="ChocolateFountain" value="Çikolata Şelalesi"/>
+  <key id="RaspberryPerfume" value="Frambuaz Parfümü"/>
+  <key id="GrapeSugar" value="Üzüm Jölesi"/>
+  <key id="ChocolatePopcorn" value="Çikolatalı Patlamış Mısır"/>
+  <key id="ChocolateApple" value="Çikolatası Elma"/>
+  <key id="ChocolateStrawBreey" value="Çikolatalı Çilek"/>
+  <key id="WishingDesc9" value="Ne kadar çok dilek tutarsan, o kadar yüksek yıldız seviyesi alacaksın. Yıldız seviyen her geliştiğinde, dilek zamanı 4 saat azalacak."/>
+  <key id="WishingDesc10" value="Dilek gerçekleşme süresi: {0} saat"/>
+  <key id="levelInfo_trainRank" value="Ne kadar yüksek Sipariş Sıralaması, o kadar zengin Ödüller demektir!"/>
+  <key id="title_aniSche" value="Domuz üretimi ip ucu"/>
+  <key id="title_proBread" value="Ekmek üretimleri"/>
+  <key id="levelInfo_orderCar" value="Kamyon Siparişi!"/>
+  <key id="levelInfo_achieve" value="Ana Bina"/>
+  <key id="cdkeydlg0" value="Tebrikler! Aldın"/>
+  <key id="cdkeydlg1" value="Al &amp; Paylaş"/>
+  <key id="cdkeydlg2" value="Mutlu Çiftlik'te ücretsiz bir Gizemli Hediye Paketi açtım! Gel ve onu da aç!"/>
+  <key id="levelInfo_soltMachine" value="Neşeli çekiliş! Hergün bir kere ücretsiz! Burdan güzel şeyler kazan! "/>
+  <key id="levelInfo_garbage" value="Çiftliğin gelişiyor! İşi büyütmek için daha fazla yere ihtiyacımız var!"/>
+  <key id="levelInfo_market" value="Para! Para kazan! Arkadaşlarınla iş yap ve Altın Sikke kazan!"/>
+  <key id="levelInfo_news" value="Çok tarımsal gıdaya ihtiyacım var! Tam zamanında bir yardım! "/>
+  <key id="levelInfo_circus" value="Sirkte senin için bir sürü sürpriz var. Tatlı bir hayvana sarılmak istemezmisin? ~~"/>
+  <key id="levelInfo_train" value="Tren bir sürü büyük sipariş getirir ~ Altın Sikke ve güzel hediyeler kazanmak için bütün siparişleri tamamla!"/>
+  <key id="levelInfo_enlargeHome" value="Çiftliğin gelişiyor! İşi büyütmek için daha fazla yere ihtiyacımız var!"/>
+  <key id="levelInfo_mine" value="Orası bizim madenimiz! Demir, Gümüş hattaha Altın bile çıkarabilirsin!"/>
+  <key id="levelInfo_peddler" value="Vay canına ~~ Efendim! Sana ne gerekliyse bulmana yardımcı olabilirim! "/>
+  <key id="level_open" value="Seviye {0}de açılır"/>
+  <key id="WishWell" value="Dilek Çeşmesi"/>
+  <key id="SuperPig" value="Süper-domuz"/>
+  <key id="ChocolateFountain_desc" value="Lezzetli çikolata ürünleri yap"/>
+  <key id="animalBookInfo" value="Sınırlı süper domuz!"/>
+  <key id="Trampoline" value="Trambolin"/>
+  <key id="animal_rides_desc" value="Hayvanlar için eğlence tesisi (Hayvan Parkına konulabilir)"/>
+  <key id="advertise_page3" value="Çok nadir!"/>
+  <key id="Recovery" value="Enerji dolu! Arkadaşlarının hasatını çalmaya git ya da hayvanlarına ilgi göster~"/>
+  <key id="Login" value="Bir çiçeklenme işine sahip olmak ister misin? Diğer çiftliklere arkadaş olmaya git ve onlarla ticaret yap!"/>
+  <key id="Recovery1" value="Kurtarmak"/>
+  <key id="Recovery2" value="{0} sonra {1} HP Kazan"/>
+  <key id="Attention" value="Şimdi Takip Et"/>
+  <key id="Exchange_code" value="Lütfen ödeme kodunu gir"/>
+  <key id="Upgrade" value="Yükselt"/>
+  <key id="Diamonds_Upper_limit" value="Sınır {50}"/>
+  <key id="Attention1" value="Bir CD Anahtarı almak için, Facebook fan sayfası olayına katıl!"/>
+  <key id="exchangeSuccessful" value="Tebrikler! Yakında postacımız sana ödülleri teslim edecek!"/>
+  <key id="Fund_propaganda" value="Yalnızca Sv. 20 üzeri değilsen Acemi Finansal Planı satın alabilirsin. Satın aldıktan sonra, Elmas ödüllerini almak için istenen seviyeye ulaş! Bu planı sadece Seviye 20 ve altındakilere satabilirim. Kârın %600 artacak-daha ne bekliyorsun?"/>
+  <key id="Fund_propaganda2" value="Zaten Acemi Finansal Planı aldın. İstenen seviyeye ulaş ve ödülleri topla."/>
+  <key id="Fund_title" value="Acemi Büyüme Fonu"/>
+  <key id="Fund_lingqu" value="Topla"/>
+  <key id="Fund_buy" value="Satın almak için 9.99$ harca"/>
+  <key id="Wishcoin" value="{0}/{1}Altın"/>
+  <key id="peddlerIntro_npc" value="Bu sevimli eşek senin çiftlik yardımcın~~Çok hızlı bir şekilde ihtiyacın olan her şeyi bulacak!"/>
+  <key id="peddlerIntro_donkey" value="Ben Tom! İhtiyacın olan tüm eşyaları bulabilirim. Arabayla emirlerini bekliyor olacağım."/>
+  <key id="peddlerIntro_title" value="Onu şu şekilde yaptım"/>
+  <key id="npcTip_truckBackGetReward" value="Geri dönmesi için kamyonu bekle ve ardından Ödülleri almak için üzerine tıkla"/>
+  <key id="title_buyChickHouse" value="Bir kümes satın al"/>
+  <key id="farm_info" value="Bilgi"/>
+  <key id="farm_name" value="İsim"/>
+  <key id="choose_portrait" value="Seç"/>
+  <key id="rename" value="Değiştir"/>
+  <key id="change_portraitAndName" value="Resmi &amp; ismi değiştir"/>
+  <key id="WishWellOpen" value="Tek seferde daha çok dilek tutmak için daha fazla baloncuğun kilidini açabilirsin!"/>
+  <key id="facebook_login" value="Giriş"/>
+  <key id="shop_houseFirst" value="{1} satın almadan önce {0} almalısın"/>
+  <key id="advertise_page4" value="Sınırlı sayıda Süper domuz satışta!"/>
+  <key id="HeartTree" value="Kalp-Şeklinde Ağaç"/>
+  <key id="Mischief" value="Muzip Hediye"/>
+  <key id="mating_tip1" value="Hayvan eşleştiriliyor dolayısıyla şimdi satamazsın~"/>
+  <key id="mating_tip2" value="Hayvan oynuyor dolayısıyla şimdi satamazsın~"/>
+  <key id="capacityPercentLb" value="Depolama Kapasitesi:"/>
+  <key id="tasktip1" value="Tamamlanan her 3 görev için bir ödül alacaksın. Daha fazla görev tamamladıkça, daha iyi ödüller alacaksın!"/>
+  <key id="tasktip2" value="Gün ışığı puanları senin siparişlerini ikiye katlar, işlem hızını artırır ve özel dekorasyonları değiştirir"/>
+  <key id="tasktip3" value="Görevler sana Mücevher, Altın, Jeton ve HP'ler kadar Gün ışığı puanı da verecektir."/>
+  <key id="tasktip4" value="İstenmeyen görev iptal edildi. Yenisi bir süre sonra ortaya çıkacaktır."/>
+  <key id="task_complete" value="Görev Tamamlandı"/>
+  <key id="task_point" value="Puanın"/>
+  <key id="task_exp" value="Tecrübe"/>
+  <key id="advertise_frontPage" value="Sirk hazine sandığını açmak geliştirildi！"/>
+  <key id="activityLink" value="Facebook fan sayfasında yapboz yarışmasına katıl! Çiftliğinin fotoğrafını paylaş ve değerli bir ödül kazanmak için arkadaşlarından beğeni topla! Tüm dünyaya seni tanımaları için bir şans ver!"/>
+  <key id="mushroomFeedTitle" value="Çiftlik Temizleme"/>
+  <key id="mushroomFeedBody" value="Dostlarım, lütfen çiftliğimdeki tüm otları ve mantarları sökmeme yardım edin!"/>
+  <key id="taskLb11" value="Arkadaşını ziyaret et ve {0} öğe al"/>
+  <key id="taskLb12" value="{0} kez Şans Çarkını çevir"/>
+  <key id="taskLb13" value="{0} kez Hazine Sandığı aç"/>
+  <key id="taskLb14" value="{0} kez Sirk satın alımları yap"/>
+  <key id="spePrice" value="Sale"/>
+  <key id="exchangeGift_sucTip" value="Değişim başarılı! Postacımız, Bay Kangaroo yakında sana bir paket teslim edecek!"/>
+  <key id="taskLb15" value="{0} kez ağaç ve mantar sök"/>
+  <key id="taskLb16" value="{0} kez arkadaşının hayvanıyla eşleştirmek için hayvanını getir"/>
+  <key id="taskLb17" value="{0} kez arkadaşının meyva ağacını yeniden canlandır"/>
+  <key id="unLockcountatlevel" value=" bir birinci {1} kilidini {0} seviyeleri"/>
+  <key id="HeartBrooch" value="Aşk Broşu"/>
+  <key id="AngelNecklace" value="Melek Kolyesi"/>
+  <key id="Diamondring" value="Elmas Yüzük"/>
+  <key id="setting_voice" value="Ses"/>
+  <key id="setting_music" value="Arkaplan sesi"/>
+  <key id="setting_lang" value="Dil"/>
+  <key id="setting_help" value="Yardım"/>
+  <key id="changeOkTip" value="Değiştirildi!"/>
+  <key id="vipCard" value="Kart"/>
+  <key id="vipCard1" value="Altın VIP"/>
+  <key id="vipCard2" value="Elmas VIP"/>
+  <key id="vipCard3" value="Platin VIP"/>
+  <key id="vipCard4" value="En Üst VIP"/>
+  <key id="vipCard5" value="VIP Deneyimi"/>
+  <key id="vipCard6" value="VIP Hediyeleri"/>
+  <key id="vipMyCard" value="VIP Kartım"/>
+  <key id="vipCardOpen" value="Aç"/>
+  <key id="vipCardReward" value="Ödülü Kabul Et"/>
+  <key id="vipCardUp" value="VIP Geliştir"/>
+  <key id="vipCardTask1" value="Günlük {0} ücretsiz ilerleme makinesi hızlandırma"/>
+  <key id="vipCardTask8" value="Günlük {0} ücretsiz dilek çeşmesi hızlandırma"/>
+  <key id="vipCardTask6" value="Her sütun Tren siparişinin yardım talep sayısı +1"/>
+  <key id="vipCardTask5" value="Kamyon siparişini yenileme zamanı-10 dakika"/>
+  <key id="vipCardTask3" value="Günlük {0} kulüp güvenlik kutusu aç"/>
+  <key id="vipCardTask10" value="Günlük {0} ücretsiz sirk yenileme"/>
+  <key id="vipCardTask2" value="Günlük {0} ücretsiz Mücevher"/>
+  <key id="vipCardTask9" value="Tom kiralama ücreti en fazla 50% azaltılır"/>
+  <key id="vipCardTaskmore" value="Daha fazla ayrıcalık, bizi beklemeye devam edin"/>
+  <key id="eastereggs_t1" value="Mutlu Paskalya"/>
+  <key id="eastereggs_t2" value="Olay boyunca yumurtalar toplandığı zaman Paskalya yumurtası almak mümkündür, Eşsiz bir Çizgili Tavşan için beş tür Paskalya yumurtası elde et! Daha fazla değişim için daha fazla Paskalya yumurtası al!"/>
+  <key id="eastereggs_t3" value="Al {0}"/>
+  <key id="eastereggs_t4" value="İp ucu: Paskalya yumurtası olaydan sonra gidecektir."/>
+  <key id="TigerRabbit" value="Çizgili Tavşan"/>
+  <key id="vipCardTip" value="Zaten {0} var, ona ihtiyacın yok!"/>
+  <key id="fbinfo" value="Facebook'a bağlan"/>
+  <key id="diadetail" value="Detaylar"/>
+  <key id="gift" value="Hediye et"/>
+  <key id="giftagain" value="Yeniden Ödül\n{0}"/>
+  <key id="invitebtn" value="Facebook Arkadaşlarını Davet Et"/>
+  <key id="invitedinfo" value="Davet Edilen Arkadaşlar:"/>
+  <key id="windupgrade" value="Yel değirmenini Geliştir"/>
+  <key id="comingsoon" value="Pek yakında"/>
+  <key id="upinfo" value="Bugün en fazla {0} mücevher toplayabilirsin. Lütfen yel değirmenini daha fazla geliştir."/>
+  <key id="Received" value="Alınmış"/>
+  <key id="OutTime" value="Süresi doldu"/>
+  <key id="ArenaTime1" value="Toplama Zamanı:{0}"/>
+  <key id="mywind" value="Yel Değirmenim"/>
+  <key id="giftdetail2" value="Ödül Detayları"/>
+  <key id="guideend" value="Take a walk and check new buildings!"/>
+  <key id="repaircont" value="Oh, No!Windmill damaged!"/>
+  <key id="repairtitle" value="Repairing windmills"/>
+  <key id="newAniCnt" value="Hayvan Miktarı"/>
+  <key id="canMateAniCnt" value="Beslenebilir Hayvan Miktarı"/>
+  <key id="newItem" value="New"/>
+  <key id="UnLock" value="Kilidi Aç"/>
+  <key id="pia" value="Tokat"/>
+  <key id="AnnouncementTitle" value="İpuçları"/>
+  <key id="AnnouncementDesc1" value="Sayın Çiftçi:\n\n"/>
+  <key id="AnnouncementDesc2" value="Arkadaşlar arasında, içeride biraz fırıldak Diamond ödül fonksiyonu ayarlanmış almak için arkadaş eklemek de her elmas verebilir!Çabuk ~ gidip görmek\n\n"/>
+  <key id="AnnouncementDesc3" value="Buna ek olarak, ~ biz harmanlanmış elmas, onu almak için acele olsun"/>
+  <key id="FreeGet" value="Ücretsiz al"/>
+  <key id="PutNow" value="Şimdi yerleştir"/>
+  <key id="InviteFr" value="Arkadaş davet et"/>
+  <key id="InviGift" value="Davet Ödülü"/>
+  <key id="InviInfo" value="Arkadaş daveti/arkadaş kabulü sana Davet Hediye Paketi getirecektir! \n Davetli Oyun ID'sini yazınca (seviye 10'dan önce geçerli) büyük hediyeler senin olacak!"/>
+  <key id="GetInfo" value="Sadece bir kez alınabilir!"/>
+  <key id="GetNow2" value="Şimdi al"/>
+  <key id="SelectPush" value="Davet etmek istediğin arkadaşları seç:"/>
+  <key id="All" value="Tümünü Seç"/>
+  <key id="PushNote" value="İp uçları: Her seferinde en fazla sadece 50 arkadaş davet edebilirsin."/>
+  <key id="HeadBand" value="Tavşan Kürkü Saç Bandı"/>
+  <key id="Blanket" value="Tavşan Kürkü Battaniye"/>
+  <key id="Bows" value="Yay"/>
+  <key id="Brush" value="Saç Fırçası"/>
+  <key id="FurMachine" value="Kürk İşleyici"/>
+  <key id="GemGet" value="Merhaba, {0}'den Elmas hediyeleri aldım ve karşılığında O da hediye olarak biraz mücevher gönderdi. Teşekkürler!"/>
+  <key id="TimeLimit" value="Elmas-Gönderme Zamanı: {0}"/>
+  <key id="RepairWind" value="Yel değirmeninin tamir edilmesiyle, sen ve Facebook arkadaşların her gün birbirinize ücretsiz hediyeler gönderebilirsiniz! Yel değirmenini geliştirerek daha fazla hediye alabilirsin, bu durum biraz meydan okuma gerektiriyor ancak nihayetinde buna değer!"/>
+  <key id="mailbox_empty" value="Mesaj yok. Arkadaşarını ziyaret et ve belki birşey alırsın!"/>
+  <key id="rewardlost" value="The Gem you sent {0} days ago will expire, please collect it within 24 hours."/>
+  <key id="winnowerInfo4" value="This area displays your Facebook friends, invite your friends to see them here."/>
+  <key id="mailbox_thief" value="Çalınan"/>
+  <key id="mailbox_sendGift" value="İstek kabul edildi"/>
+  <key id="mailbox_thanksLetter" value="Teşekkür-Et Notu"/>
+  <key id="mailbox_askForGift" value="Yardım İsteği"/>
+  <key id="mailbox_breed" value="Eşleşme başarılı"/>
+  <key id="mailbox_GoToFriendHome" value="Ziyaret Et"/>
+  <key id="friendcare" value="{0}Hayranlarına ol~"/>
+  <key id="send_time" value="{0} gün {1} saat önce"/>
+  <key id="rechargeDis_confirTitle" value="Zaman-Sınırlı Süper İndirim!"/>
+  <key id="rechargeDis_chanceLb" value="Bu sadece bir kez olan bir indirim!"/>
+  <key id="rechargeDis_disTip" value="%40 İndirim"/>
+  <key id="rechargeDis_chanceLb2" value="Bunu kaçırma!"/>
+  <key id="rechargeDis_showLb" value="İndirimi yeniden kontrol etmek ister misin?"/>
+  <key id="rechargeDis_btnCan" value="Yoksay"/>
+  <key id="rechargeDis_btnOk" value="Kontrol Et"/>
+  <key id="carnation_t1" value="Aşk Uyanış"/>
+  <key id="carnation_t2" value="Etkinlik boyunca, mahsul hasat ederken karanfil alabilirsin. Bir Karanfil Buketi değişimi yapabilmek için tüm 5 farklı karanfilden topla. Ve bir Bale Domuzu değişimi için 5 Karanfil Buketi topla!"/>
+  <key id="carnation_t3" value="Taktik: Etkinlik bittiği zaman karanfiller gözden kaybolur. Zamanında değiştirmeyi unutma!"/>
+  <key id="carnation_t4" value="Ben çok sevimli bir Bale Domuzuyum. Şimdi senin için dans edeceğim!"/>
+  <key id="Carnation" value="Karanfil Buketi"/>
+  <key id="BalletPig" value="Bale Domuzu"/>
+  <key id="wfriendSelectUITitle" value="Yönlendirici"/>
+  <key id="wfriendSelectUIinfo1" value="Lütfen yönlendiricini seç, ödüllerin:"/>
+  <key id="wfriendSelectUIinfo2" value="Yönlendirici Oyun ID'sini gir"/>
+  <key id="upgradeMaterialTip" value="Sandıktan kazanılabilir, hasat ve ödülleri geliştir."/>
+  <key id="energy" value="Can"/>
+  <key id="vipCardTitle1" value="Satın al"/>
+  <key id="vipCardTitle2" value="Ayrıcalık"/>
+  <key id="vipCardTitle3" value="Benim VIP'm"/>
+  <key id="vipCardTitle4" value="{0} gün"/>
+  <key id="vipCardTitle5" value="Sınırlı"/>
+  <key id="vipCard8" value="{0}"/>
+  <key id="vipCardTask7" value="Her gün ücretsiz 3 piyango"/>
+  <key id="vipCardTask30" value="Her gün beklemeden {0} dilek kazan"/>
+  <key id="vipCardTitle6" value="İstediğin oldu"/>
+  <key id="vipCardTitle7" value="Zaman {0} azalır"/>
+  <key id="vipCardTitle8" value="{0} elmas harcanarak {1} gün VIP ayrıcalığı elde edilsin mi?"/>
+  <key id="vipCardTitle10" value="Tebrikler, VIP üyesi oldunuz, {0} gün VIP ayrıcalığı elde ettiniz!"/>
+  <key id="levelInfo_wishWell" value="Trevi tatmin arzu ~"/>
+  <key id="levelInfo_vip" value="Daha fazla özel VIP ayrıcalıklar ve keyfini çıkarın! ~"/>
+  <key id="smallAniMateTip" value="Yaş altında Oh oldu ~"/>
+  <key id="careAnotherTip" value="Diğer yetişkin {0} okşamak istiyorum ~"/>
+  <key id="carComeFrom" value="Geldiği yer"/>
+  <key id="carNeighbor" value="Komşu"/>
+  <key id="carBank" value="Banka"/>
+  <key id="carCircus" value="Sirk"/>
+  <key id="carSchool" value="Okul"/>
+  <key id="mateActivityIntro" value="Üreme sezonu etkinliği sürüyor, evcil hayvanları okşamak  fiziksel değerini yarıya indirir"/>
+  <key id="mateRandInfo" value="Tüm dünyadaki evcil hayvan üretme sıralaması"/>
+  <key id="mateIntroInfo" value="Yine evcil hayvanların üreme sezonu geldi, bu zamanda evcil hayvanları okşayarak fiziksel değerlerini yarıya indir! Tüm dünyada evcil hayvan üreme yarışması düzenledik, lütfen mutlaka katıl!"/>
+  <key id="mateBoardTitle" value="Evcil hayvan üreme sezonu"/>
+  <key id="matePage" value="Evcil hayvanın için bir eş ara, dahja çok evcil hayvan üret!"/>
+  <key id="mateRewardInfo" value="Lütfen etkinlikten sonraki 48 saat içinde ödülü alın!"/>
+  <key id="mateRewardInfo1" value="Oh, listeyi yenilemek için önce oyunu yeniden girin!"/>
+  <key id="carSchool" value="Okul"/>
+  <key id="allFriends" value="Tüm arkadaşlar"/>
+  <key id="mutualConcern" value="karşılıklı endişe"/>
+  <key id="myAttention" value="Fanlar"/>
+  <key id="givemsg" value="Mesaj bırakmak"/>
+  <key id="comingsoon" value="Bu özellik açık değildir, bu yüzden bizi izlemeye devam edin!"/>
+  <key id="mailbox_GoToFriendHome" value="Ziyaret Et"/>
+  <key id="mailboxMsg_thief" value="Çiftlik {0} bunun çaldınız!"/>
+  <key id="mailboxMsg_sendGift" value="{0} seçmek için!"/>
+  <key id="mailboxMsg_thanksLetter" value="{0} gönderilen bir teşekkür notu için ~"/>
+  <key id="mailboxMsg_breed" value="{0} küçük çiftleşme hayvanların çiftlik arkadaşlar üzerinde ~"/>
+  <key id="friendcare" value="{0}Hayranlarına ol~"/>
+  <key id="headImgSrc" value="Fotoğraf Yükle"/>
+  <key id="takePhotoTip" value="Fotoğraf"/>
+  <key id="choosePhotoTip" value="Mobil Albümü"/>
+  <key id="delete" value="Silmek"/>
+  <key id="setAsHeadImg" value="Set Resim"/>
+  <key id="Hive" value="Arı kovanı"/>
+  <key id="Hive_desc" value="Bal üret"/>
+  <key id="StapleMaker" value="Tahıl makinesi"/>
+  <key id="StapleMaker_desc" value="Tahıl üret"/>
+  <key id="SweetMaker" value="Tatlı makinesi"/>
+  <key id="SweetMaker_desc" value="Tatlı üret"/>
+  <key id="Honey_Lavender" value="Lavanta balı"/>
+  <key id="Honey_Rose" value="Gül balı"/>
+  <key id="Honey_Mix" value="Karışık lavanta ve gül balı"/>
+  <key id="Paste" value="Hamur"/>
+  <key id="Fiber_Bread" value="Lifli ekmek dilimi"/>
+  <key id="Scones_Apple" value="Elmalı çörek"/>
+  <key id="Pie_Mix" value="Gül ballı kabak pastası"/>
+  <key id="Cake_Lowfat" value="Az yağlı meyveli kek"/>
+  <key id="Biscuit_RoseMilk" value="Güllü sütlü bisküvi"/>
+  <key id="Biscuit_Chocolate" value="Çikolatalı bisküvi"/>
+  <key id="IceCream_Honey" value="Lavanta ballı dondurma"/>
+  <key id="Jelly_Raspberry" value="Ahududulu jöle"/>
+  <key id="Cupcakes_Fruitmilk" value="Meyveli sütlü kek"/>
+  <key id="Yogurt_Raspberry" value="Ahududulu yoğurt"/>
+  <key id="Sugar_Switzerland" value="İsviçrenin ananas sütlü şekeri"/>
+  <key id="Cake_Rainbow" value="Gök kuşağı keki"/>
+  <key id="Quiche_Carrot" value="Lezzetli fransız havuç kişi"/>
+  <key id="Tart_Grapes" value="Portekiz yumurta tartısı"/>
+  <key id="friendcare" value="{0} senin hayranın oldu"/>
+  <key id="nearby" value="Yakında"/>
+  <key id="comingsoon" value="Bu özellik aktifleşmedi, durumu koru!"/>
+  <key id="headImgSrc" value="Profil Resimleri Yükle"/>
+  <key id="takePhotoTip" value="Kamera"/>
+  <key id="choosePhotoTip" value="Albüm"/>
+  <key id="delete" value="Sil"/>
+  <key id="setAsHeadImg" value="Profil resmi olarak ayarla"/>
+  <key id="infoTitle" value="Kişisel Bilgi"/>
+  <key id="cancelfollow" value="Takip Etme"/>
+  <key id="pintutitle1" value="Uzmanlık Alanı"/>
+  <key id="pintutitle2" value="Hayvan Bilgisi"/>
+  <key id="pintutitle3" value="İsim"/>
+  <key id="pintutitle4" value="Enderlik"/>
+  <key id="pintutitle5" value="Yıldız-sıralama"/>
+  <key id="pintubook1" value="Bu bölümü aktifleştirmek için {0} Elmas harcamak istediğine emin misin?"/>
+  <key id="pintubook2" value="Şu hayvanı almak için {0} Elmas harcamak istediğine emin misin: {1}?"/>
+  <key id="pintubook3" value="tıkla, Taşımak için Altın Jeton harca"/>
+  <key id="pintuinfo1" value="tıklayarak aktifleştirmek için Elmas harcamak ister misin"/>
+  <key id="allFriends" value="Tüm Arkadaşlar"/>
+  <key id="mutualConcern" value="Karşılıklı Takip"/>
+  <key id="myAttention" value="Hayranlar"/>
+  <key id="farm_info" value="Göz Gezdir"/>
+  <key id="allFriends" value="Tüm Arkadaşlar"/>
+  <key id="mutualConcern" value="Karşılıklı Takip"/>
+  <key id="GemsConfirm1" value="{0} Elmas harcamak istediğinden min misiniz?"/>
+  <key id="GemsConfirm2" value="İpucu"/>
+  <key id="Animal_house_tip" value="Merhaba ~ sevgili küçük arkadaşlarım, bakın!Burada her zamankinden daha eğlenceli"/>
+  <key id="Animal_house_tip1" value="Hayvan resimlerde 1 kalınlığındaki kitap oh;"/>
+  <key id="Animal_house_tip2" value="(2) Yeni bir hayvan elde otomatik olarak gelen kupa olacak, daha çok tür var, kupa güzel olacak;"/>
+  <key id="Animal_house_tip3" value="3 mümkün çiftleşme hayvanlar olarak kullanılan, bebek oh daha mükemmel olacaktır;"/>
+  <key id="Animal_house_tip4" value="4 hayvanlar kirlenirse, evcil bir banyo vermek hatırlıyorum, ah, büyük bir gölet tıklayın hayvanlar bir duş almak için gidecek; Not: Pis hayvanlar çiftleşmek değil;"/>
+  <key id="Animal_house_tip5" value="Bazı küçük hayvanlar koştu kendi bahçesi sevmeyecek; sevgi bahçesinde bir hayvan seç 5, bu arkadaşlar kullanmak ve deneyim ve çekicilik kazanmak için verir olabilir!Bahçede hayvanlar beş kez kirli, oh, bir banyo almak için, aşağı koymak unutmayın kullanılacaktır;"/>
+  <key id="Animal_house_tip6" value="Güzel kapı anahtarı durumunu geçebilirsiniz tıklayın ve hayvanlar kendi oynamak için dışarı koştu zaman açılacak, oh 6;"/>
+  <key id="Animal_house_tip7" value="Sahibi evde onları arayın zil duydum sonra 7 hayvan park giriş sallamak için üzerine tıklayın, bir &quot;çan kümesi&quot; vardır, hayvanlar bilecek;"/>
+  <key id="Animal_house_tip8" value="Bina mobil desteklemiyor 8 hayvan parkı, anlamak lütfen;"/>
+  <key id="Animal_mating_confirm1" value="Onun hayvanlar için bir banyo ve 5 elmas eşini almak istiyorsanız diğer hayvanlar, kirli."/>
+  <key id="Animal_mating_confirm2" value="Sizin hayvan kirli, o bir banyo vermek ve sonra çiftleşmek için lütfen."/>
+  <key id="Animal_mating_button1" value="Evine"/>
+  <key id="Animal_mating_name" value="Benim çiftlik"/>
+  <key id="Animal_mating_tip1" value="1 hayvanlarının sonra boş bir değer okşama, çiftleşme."/>
+  <key id="Animal_mating_tip2" value="2 Friends Animal kirli, onu bir banyo ödemek için inceleme yapabilir, ya da arkadaş on-line olarak ücretsiz banyosunda kendi diyoruz."/>
+  <key id="Animal_mating_tip3" value="3.. Onların hayvanlar ne zaman kirli, onu çiftleşme yıkanmak yardım ilk."/>
+  <key id="Animal_mating_tip4" value="Gidin ve hayvan çiftleşme 4 arkadaş ev, hayvanlar eve bir arkadaş evlerini oynayacak."/>
+  <key id="Animal_house_buy" value="{0} Elmas harcayarak bu güzel dekorasyonu alabilirsin"/>
+  <key id="Animal_house_animal_tip" value="Ben {1}, {0} çiftliğinden geliyorum, çiftliğime ve oyunuma gitmek için bana çift tıkla!"/>
+  <key id="Animal_house_swiming" value="Üzgünüz, sadece 10 hayvan aynı anda beraber yıkanabilir"/>
+  <key id="mating_error_tip" value="Bir banyo veya bir trambolin alarak büyümek değildi hiçbir geçerli çiftleşme hayvan veya hayvan vardır."/>
+  <key id="noOneLeaveMsgTip" value="Kimse ~ oh comments"/>
+  <key id="delConfirmTip" value="Emin Bu mesajı silmek istiyor?"/>
+  <key id="privateSend" value="Özel Gönder"/>
+  <key id="whisper" value="Bir özel mesaj"/>
+  <key id="pintu001" value="Tamamlama derecesi"/>
+  <key id="Animal_sell_error" value="Animals can not now sell (bathing, mating, playing trampoline)"/>
+  <key id="resourceNotEnoughIN" value="{0} altın daha gerekir, elmas harcanarak daha fazla kaynak elde edilebilir."/>
+  <key id="OpenPosition" value="Pozisyonu aç"/>
+  <key id="ClosePosition" value="Pozisyonu kapat"/>
+  <key id="Seek" value="Aranıyor..."/>
+  <key id="mailbox_ignore" value="Yoksay"/>
+  <key id="shareSend" value="Paylaşım başarılı!"/>
+  <key id="pintutext004" value="Her hareket ettirme ücreti {0} Altın"/>
+  <key id="cashconfirm3" value="Onaylamak için yeniden dokun"/>
+  <key id="cashconfirm2" value="Onaylamak için çift dokun"/>
+  <key id="cashconfirm1" value="Onaylamak için mücevher kullan"/>
+  <key id="FootballStatue" value="Futbol heykeli"/>
+  <key id="FootballPigs" value="Futbol domuzu"/>
+  <key id="FootballField" value="Futbol maçı"/>
+  <key id="World_Cup_Guide_1" value="Dünya Kupası sırasında ihmal edilmiş mi hissediyorsun?"/>
+  <key id="World_Cup_Guide_2" value="Şimdi hakemsin. Tüm oyuncuları gönder ki izleyecek Dünya Kupası kalmasın!"/>
+  <key id="World_Cup_Guide_3" value="Futbol manyaklığı başlamak üzere..."/>
+  <key id="Red_Carded_Title" value="Gönder"/>
+  <key id="Red_carded_Text" value="İnsanlar seni futbol maçı için ihmal mı ediyor? O zaman tüm oyuncuları gönder, aha!"/>
+  <key id="Tick_Out" value="Gönderildi"/>
+  <key id="World_Cup_Activity_Help_Text1" value="Kırmızı Kart: Oyuncuları göndermek için kullanılır, hasat toplarken elde etme şansın var"/>
+  <key id="World_Cup_Activity_Help_Text2" value="Oyuncu: Kırmızı kart alabilir. Her 8 oyuncu gönderdiğinde ödül olarak elde etme şansın var"/>
+  <key id="World_Cup_Activity_Help_Text3" value="Ödüller: 4 çeşit ödül seçmeni bekliyor ^_^"/>
+  <key id="Fuleco" value="Kardeş Varlığı"/>
+  <key id="Week_CharmRank_Title" value="Haftalık Büyü Sıralaması"/>
+  <key id="CharmRank_Title" value="Toplam Büyü Sıralaması"/>
+  <key id="Week_Charm" value="Haftalık Büyü "/>
+  <key id="Last_WeekChampion_Reward_Text" value="Geçen haftanın Şampiyon ödülleri  {0}: {1}!"/>
+  <key id="Balance_Time" value="Hesaplar {0} günde dengelenecek"/>
+  <key id="World_Cup" value="2014FIFA WORLD CUP"/>
+  <key id="con_gift0" value="Hediye gönder"/>
+  <key id="con_gift1" value="Hediye seç"/>
+  <key id="con_gift2" value="Butik"/>
+  <key id="con_gift3" value="{0} elde etmek için bu hediyeyi gönder"/>
+  <key id="con_gift4" value="Senin için bir {0}, umarım seversin ^^"/>
+  <key id="con_gift5" value="Başarıyla gönderildi!"/>
+  <key id="con_gift6" value="Hediye arkadaşının e posta adresine gönderildi"/>
+  <key id="con_gift7" value=" &#9;&#10;{0} sana hediye gönderdi"/>
+  <key id="SpeBirdNest" value="Mutlu Yuva"/>
+  <key id="SpeBirdNest_desc" value="Kuş Ailesi"/>
+  <key id="SpeFireWorks" value="Romantik Havai Fişek"/>
+  <key id="SpeFireWorks_desc" value="Göğü Dekore Et"/>
+  <key id="infotip1" value="Mevcut Cazibe"/>
+  <key id="infotip2" value="Cazibeyi artırmak için arkadaşlarına yardım et ve hayvanları eşleştir"/>
+  <key id="infotip3" value="Tecrübe Seviyesi: {0} "/>
+  <key id="infotip4" value="Sıradaki seviyeye ulaşmak için {0} gerekli"/>
+  <key id="infotip5" value="Tecrübeyi artırmak için yeni yapılar kur ve siparişleri tamamla"/>
+  <key id="reward_hint" value="Haftalık Küresel Sıralamasındaki İLK100 ödül alır:"/>
+  <key id="reward_rank" value="No.{0}: "/>
+  <key id="unNeartip" value="Yakında insan yok"/>
+  <key id="unlikeTip" value="Onu henüz takip etmedin"/>
+  <key id="cannotSendNullContext" value="Gönderme içeriği boş olamaz"/>
+  <key id="genderchoose" value="cinsiyet seçimi"/>
+  <key id="wsNotConstructed" value="{0} henüz bitmedi"/>
+  <key id="wsNeedConstruct" value="Lütfen önce {0} inşa et"/>
+  <key id="wsNotUnlocked" value="{0} hala kilitli"/>
+  <key id="exceedTip" value="Girilen harf {0} 'u geçemez"/>
+  <key id="get_pre_reward" value="Bir önceki ödülü almalısın"/>
+  <key id="YellowPig_info" value="Yuvarlak, sarı vücut ve pembe yanaklar."/>
+  <key id="BlackPig_info" value="Koyu tenli, kalın kaşlı, nazik küpeler - bu çocuğun eşsiz bit stili var."/>
+  <key id="MixPig_info" value="Silahı dişleri, taçı durumunu sembolize ediyor. Sık sık, edepsizce etrafa atar. "/>
+  <key id="ModernPig_info" value="Kıvırcık saçları için bilinir. Sadece bak! O kadar uzunki gözlerini kapatıyor!"/>
+  <key id="GentlemanPig_info" value="&quot;Ben bir askerim!&quot; Ama askeri bir kask ve kurşun geçirmez yelek bile tatlılığını saklayamıyor. ~~"/>
+  <key id="HuaPig_info" value="Öylesine tatlı ve güzel bir surat! Bu tatlı çocuk her zaman eşsiz dekorasyonlar arıyor. "/>
+  <key id="WanDouPig_info" value="Garip! Bu çalışan şapkasındaki yeşil çocuğun suratında şapşal bir ifade var!"/>
+  <key id="AnglePig_info" value="Onu uçurabilen kanatları olan ve çok tatlı görünen bir kız!"/>
+  <key id="SuperPig_info" value="Süpermen pelerinini giyen, adaletin savunucusu ve dünya barışının koruyucusudur. "/>
+  <key id="BalletPig_info" value="Bale yapabildiğine inanamıyorum! Dantelli eteği çok tatlı ve baş örtüsünü giyip ufak bir prenses gibi olmuş."/>
+  <key id="FootballPigs_info" value="Bu yakışıklı kıvırcık saçlı oyuncunun iyi bir tekniği var ve topları havaya atıp tutmakta çok iyi!"/>
+  <key id="WhiteRabbit_info" value="Pelüş kulaklı ufak beyaz bir tavşan. Kırmızı gözleri çok şeker!"/>
+  <key id="GrayRabbit_info" value="Cinderellanın güzel olmadığını kim söyledi? Güzel Cinderella tavşanımıza bakın!"/>
+  <key id="AngoraRabbit_info" value="Gözleri tamamen uzun saçlarının arkasında saklı. "/>
+  <key id="BlackRabbit_info" value="Öylesine tatlı bir vücut, tıpkı kıymetli bir inci gibi. "/>
+  <key id="PandaRabbit_info" value="Bir panda gibi gözüküyor, öylesine özel bir post. Gözleri okadar parlakki!"/>
+  <key id="ChuiErRabbit_info" value="Büyük sarkık kulaklar ve kısa yuvarlak bir kuyruk, açıklanamayacak kadar tatlı!"/>
+  <key id="BaGeRabbit_info" value="Roger tavşan ve Bugs Bunny akraba olmalı - çok benziyorlar!"/>
+  <key id="MiniRabbit_info" value="Bu tatlı ve edepsiz çocuk olağandışı kıyafetler giyiyor! Bak, kulakları birbirine bağlı!"/>
+  <key id="TigerRabbit_info" value="O bir kaplanmı yoksa tavşanmı? Bu tatlı çocuk basit olarak bir kaplan derisi giyiyor. "/>
+  <key id="BloodBMW_info" value="Kafasında beyaz benek olan güçlü at hızlı bir koşucudur."/>
+  <key id="HipHopHorse_info" value="Rockmı yoksa hip-hopmu seversin? Bu at kesinlikle seviyor! Hiçbir yere kulaklıkları olmadan gitmez!"/>
+  <key id="GypsysHorse_info" value="Pembe vücut ve uzun yelesi hoş ve güzel."/>
+  <key id="Hanoverian_info" value="Sağam, koyu-kahverengi yaratık. "/>
+  <key id="SnowHorse_info" value="Vücudunu süsleyen beyaz taç yapraklarıyla, karda durmui bir peri gibi gözüküyor. "/>
+  <key id="Shadowfax_info" value="Siyah ve beyaz şeritler? Bu bir zebra olmalı!"/>
+  <key id="Stallion_info" value="Bu saf beyaz çocuk, etkileyici prensin ta kendisi olmalı!"/>
+  <key id="RainbowHorse_info" value="Gök mavisi vücudu, insana hayal hissini verir, Gökkuşağı renkli yele ve kuyruğu gerçekten çok güzel."/>
+  <key id="Whitealpaca_info" value="Bu beyaz vücut, şapşalca bakan çocuk çim yemeyi gerçekten seviyor... "/>
+  <key id="Brownalpaca_info" value="Kocaman gözler, kırmızı yanaklar, lolipop gibi bir kuyruk... ve birde havuç burnu!"/>
+  <key id="Blackalpaca_info" value="Bu çok romantik! Yakışıklı bir saç kesimi ve ağzında bir gül!"/>
+  <key id="Modernalpaca_info" value="Ayırt edici renkli, şapka giyen ve pipo için özel bir çocuk."/>
+  <key id="Gentlemanalpaca_info" value="Gök kuşağı atkısını gördünmü? Alpakanında bir tane var, gök kuşağı çorapları ve kuyruğuda olduğu gibi. "/>
+  <key id="Colorfulalpaca_info" value="Çekici bir pamuk hevası rengi, arkasında bir çift küçük kanat ve kafasında bir melek halesiyle. "/>
+  <key id="Mickeyalpaca_info" value="Eğer Disney'i seviyorsan, Mickey Mouse'u da seviyor olmalısın! Büyük kulakları ve yuvarlak burnu çok muzır gözüküyor!"/>
+  <key id="Barbiealpaca_info" value="Tatlı Barbi prensesi bir taç giymiş. Büyük parlak gözleri süslü kuyruğu kadar güzel. "/>
+  <key id="Clownalpaca_info" value="Etkileyici palyaço şapkası, kırımız burun ve tatlı kıyafetlerin seni kesinlikle mutlu edicektir!"/>
+  <key id="Beach_chair" value="Kumsal Sandalyesi"/>
+  <key id="The_water_slides" value="Su Kaydırağı"/>
+  <key id="Building_the_manor" value="Bir Villa İnşa et"/>
+  <key id="Building_the_manor_tip" value="Bu dekorasyonu yapmak için {0} elmas harcamak istiyormusun?"/>
+  <key id="The_statue_info1" value="Heykeli açmak için 4 tip al"/>
+  <key id="The_statue_info2" value="Heykeli açmak için 8 tip al"/>
+  <key id="Barbiealpaca" value="Alpaka Barbi"/>
+  <key id="Rockalpaca" value="Alpaka Elvis"/>
+  <key id="Clownalpaca" value="Alpaka Palyaço"/>
+  <key id="helpTip" value="Yer servislerin kapatıldı: Cep telefonunda yer servislerinin açık olduğuna emin ol, [Ayarlar]-&gt;[Kişisel]-&gt;[Yer Servisi], &quot;Happy Farm&quot; yer servisine izin ver."/>
+  <key id="MagicScarecrowW" value="Sihirli Korkuluk (Erkek)"/>
+  <key id="MagicScarecrowM" value="Sihirli Korkuluk (Dişi)"/>
+  <key id="DealsSend" value="Süper Anlaşma"/>
+  <key id="DealsSendTest" value="Alpaka Hayalperesti almak için süper hediye paketini satın al"/>
+  <key id="DealsSendTips" value="Satın aldıktan sonra Alpaka Hayalperesti almayı unutma"/>
+  <key id="had_send_msg" value="Mesaj panosuna gönderildi"/>
+  <key id="last_week" value="Geçen hafta"/>
+  <key id="current_week" value="Bu hafta"/>
+  <key id="newAddFriendSuccessMsg" value="Siz ve fanlarınız arkadaş oldu"/>
+  <key id="newAddCareSuccessMsg" value="Ta'nın fanı oldunuz"/>
+  <key id="newFullFriendListMsg" value="Arkadaşlık listeniz doldu (üst sınır 50 kişi)"/>
+  <key id="boy" value="Erkek"/>
+  <key id="girl" value="Bayan"/>
+  <key id="allPeople" value="Hepsine"/>
+  <key id="football_popcorn" value="Futbol Patlamış Mısırı"/>
+  <key id="brazil_beer" value="Brezilya Birası"/>
+  <key id="football_fan_head" value="Fanatik Şapkası"/>
+  <key id="football_jersey" value="Futbol Giyimi"/>
+  <key id="brazil_barbecue" value="Brezilya Barbeküsü"/>
+  <key id="rio_fort_glory" value="Rio Onur Hamburgeri"/>
+  <key id="hot_brazil_drink" value="Ateşli Samba Buzlu İçeceği"/>
+  <key id="worldCup_cake" value="Dünya Kupası Keki"/>
+  <key id="football_ball" value="Futbol Balonu"/>
+  <key id="football_rail" value="Futbol Yolu"/>
+  <key id="color_football_lamp" value="Açık Renkli Futbol Lambası"/>
+  <key id="hot_brazil_flag" value="Ateşli Samba Bayrağı"/>
+  <key id="football_flower" value="Futbol Çiçeği"/>
+  <key id="from_worldCup" value="Dünya Kupası geldi"/>
+  <key id="fooball_baby_tip" value="Dünya Kupasına bakmak önemli değil, mutlu şekilde yiyip içmek önemli!"/>
+  <key id="football_transfer" value="Futbol açıldı"/>
+  <key id="worldCup_2_hint" value="Etkinlik sırasında Dünya Kupası Siparişini tamamla ve küçük futbol topunu kazan, futbol topunu sevdiğin bir öğe ile takas et."/>
+  <key id="go_to_order" value="Siparişe git"/>
+  <key id="server_error2" value="Sunucuya bağlanma sırasında lütfen tekrar deneyin."/>
+  <key id="server_error3" value="Çok çalışıyoruz, galiba sizin bağlantınız güçsüz!"/>
+  <key id="workshopStar_0" value="Hergün {0} arkadaştan dişli talep edildi"/>
+  <key id="workshopStar_1" value="Hergün {0} arkadaşa dişli gönder"/>
+  <key id="workshopStar_2" value="5% ihtimalle rastgele bir öğeden çifte alma şansı var"/>
+  <key id="workshopStar_3" value="Tebrikler, makine başarıyla geliştirildi!"/>
+  <key id="workshopStar_4" value="Hergün en fazla {0} defa istek gönderilebilir!"/>
+  <key id="gear" value="Dişli"/>
+  <key id="pintu004" value="Tekrar oyna"/>
+  <key id="pintu005" value="Lütfen bekle"/>
+  <key id="pintu006" value="Bulmaca başarılı, {0} elde ettin, {1} Elmas harcayarak yeniden başlamak istediğinden emin misin?"/>
+  <key id="Flag_br" value="Brezilya bayrağı"/>
+  <key id="Flag_mx" value="Meksika bayrağı"/>
+  <key id="Flag_cl" value="Şili bayrağı"/>
+  <key id="Flag_nl" value="Hollanda bayrağı"/>
+  <key id="Flag_co" value="Kolombiya bayrağı"/>
+  <key id="Flag_gr" value="Yunanistan bayrağı"/>
+  <key id="Flag_uy" value="Uruguay bayrağı"/>
+  <key id="Flag_cr" value="Kosta Rika bayrağı"/>
+  <key id="Flag_fr" value="Fransa bayrağı"/>
+  <key id="Flag_ch" value="İsviçre bayrağı"/>
+  <key id="Flag_ng" value="Nijerya bayrağı"/>
+  <key id="Flag_ar" value="Arjantin bayrağı"/>
+  <key id="Flag_de" value="Almanya bayrağı"/>
+  <key id="Flag_dz" value="Cezayir bayrağı"/>
+  <key id="Flag_be" value="Belçika bayrağı"/>
+  <key id="Flag_en" value="Amerika bayrağı"/>
+  <key id="news_flag" value="Sevdiğin takımı destekle!"/>
+  <key id="workshopGearInfo" value="Merhaba! Makinenin yıldız geliştirme yöntemi yeniledik, belirli sayıda dişli harcayarak yıldız geliştirebilirsin; Arkadaşından dişli isteyerek elde et; Arkadaşa dişli vermek ücretsizdir."/>
+  <key id="Rockalpaca_info" value="Elvis onun idolü ve rock muziğide ruhu olduğu için, hayatta bütün yaşama amacı ritimle dans etmek! "/>
+  <key id="Farmeralpaca_info" value="Alpaka ailesinde hasır şapka ve gidon bıyık takan biri en gayretli değilmidir?"/>
+  <key id="limittip" value="Her hayvanın günde sadece {0} kere satışı vardır ve {1} gün sürer. Acele edin!"/>
+  <key id="limittip1" value="Çiftçiler dünyada en güzellerdir!"/>
+  <key id="limittip2" value="Rock müziğiyle coşalım!"/>
+  <key id="limitSoldOutIn" value="Tükendi"/>
+  <key id="diaoyuinfo1" value="Fishing will be available very soon, stay tuned!"/>
+  <key id="Decoration_Interaction_tip" value="İpucu: Bu küçük hayvanlarla etkileşim kurabileceğin bir tesistir"/>
+  <key id="Corsair" value="Korsan"/>
+  <key id="Sandpile" value="Kumdan kale"/>
+  <key id="Shakes" value="Sallayıcı "/>
+  <key id="Farmeralpaca" value="Alpaka Çiftçi"/>
+  <key id="Colorfulalpaca" value="Alpaka Hayalperest"/>
+  <key id="sunLimitTip" value="The sun value limit is 100."/>
+  <key id="diaoyu1" value="Harika, {0} aldın!"/>
+  <key id="diaoyu2" value="Ne kadar şanslı! Nadir {0} satın alma şansını yakaladın, kaçırma!"/>
+  <key id="diaoyu3" value="Balık tutma"/>
+  <key id="diaoyu4" value="Tebrikler"/>
+  <key id="diaoyu5" value="Balık oltası"/>
+  <key id="diaoyu_fish1" value="Kırlangıç balığı"/>
+  <key id="diaoyu_fish2" value="Balon balığı"/>
+  <key id="diaoyu_fish3" value="Baltabaş balığı"/>
+  <key id="diaoyu_fish4" value="Levrek"/>
+  <key id="diaoyu_fish5" value="Kapan balığı"/>
+  <key id="diaoyu_fish6" value="Kedi balığı"/>
+  <key id="diaoyuinfo1" value="Balık tutmak yakında mevcut olacak, hazırda bekle!"/>
+  <key id="Fish_library" value="Balık Deposu"/>
+  <key id="Red_lure" value="Kırmızı Yem"/>
+  <key id="Green_lure" value="Yeşil Yem"/>
+  <key id="Blue_lure" value="Mavi Yem"/>
+  <key id="Yellow_lure" value="Sarı Yem"/>
+  <key id="Purple_lure" value="Mor Yem"/>
+  <key id="Bait_machine" value="Yem İşlemcisi"/>
+  <key id="Pearl" value="İnci"/>
+  <key id="BarbedWire" value="Dikenli Tel"/>
+  <key id="Float" value="Yüzmek"/>
+  <key id="Rope" value="Halat"/>
+  <key id="Fisheries1" value="Sığ Su"/>
+  <key id="Fisheries2" value="Sazlık Bölgesi"/>
+  <key id="Fisheries3" value="Derin Su"/>
+  <key id="Fisheries4" value="Nilüfer Havuzu"/>
+  <key id="Fisheriesinfo1" value="Şanssız Balıkçı Göleti"/>
+  <key id="Fisheriesinfo2" value="Yeni gelen cazip balıklar gölette seni bekliyor."/>
+  <key id="diaoyunpcinfo1" value="Nasıl balık avlanır?"/>
+  <key id="diaoyu6" value="Bu sipariş için {0} gerekir. Birkaç mücevher ile satın alabilirsin."/>
+  <key id="diaoyuinfo3" value="Yem İşlemcisi inşa edildi! Şimdi Kırmızı Yem yap"/>
+  <key id="diaoyuinfo4" value="Harika! Kırlangıç balığı aldın ve kamyon siparişini tamamlayabilirsin!"/>
+  <key id="diaoyuinfo5" value="Balıkçılık için yem gerekir. Şimdi Yem İşlemcisi inşa et"/>
+  <key id="diaoyuinfo2" value="Tebrikler! Kırlangıç balığı aldın. Şimdi yeni siparişi tamamlamak için Renkli Balık gerekir, şimdi balıkçılığa git!"/>
+  <key id="rechagrgeNewInfo" value="Yeniden 4,99$ harca, 110 Elmas al!"/>
+  <key id="rechargeNewTitle" value="Yeniden İndirim Al"/>
+  <key id="diaoyuifish_tip" value="Balıkçılıkta balık avlama"/>
+  <key id="diaoyuifish_tip1" value="Senin {0} geliştirilmek için kullanıldı"/>
+  <key id="Pearl_tip" value="{0} yapmak için kullanıldı"/>
+  <key id="levelInfo_fishpond" value="Bazı kıymetli balıklar geldi. İnci almak için onları yakala ve siparişleri tamamla"/>
+  <key id="levelInfo_fishpond1" value="Balıklar balık evinde tutulmalı."/>
+  <key id="levelInfo_fishpond2" value="Koleksiyonun için albümde balıklara yer açıldı."/>
+  <key id="levelInfo_fishpond280001" value="Buraya tuzak kurmak için ödeme yap"/>
+  <key id="diaoyu_fish3" value="Safir Balık"/>
+  <key id="diaoyu_fish5" value="Renkli Balık"/>
+  <key id="diaoyu_fish6" value="Yeşil Dev Balık"/>
+  <key id="windguideinfo" value=" elmas fonksiyon yetmezliği verilmesi, ancak daha fazla bir hediye gibi birbirlerine verebilir, sonra {0} gün!"/>
+  <key id="winnowertips" value="Oyunun Arkadaşlar sürümü çok düşük, sen ~ onların hediyeler, son sürümü ile güncellendi istemi arkadaş veremem"/>
+  <key id="windguide" value="Tebrikler, yeni bir bina olsun - bir yel değirmeni!Bir günlük ücretsiz hediye fırıldak yo alın!Şimdi çiftlik süslemek için kullanabilirsiniz Hızlı!"/>
+  <key id="repaircont2" value="Yel değirmenleri düzgün çalışamaz, fırıldak onarmak için Facebook hesabınıza bağlanmak lütfen!Ayrıca daha günlük ücretsiz hediye almak fırıldak yükseltebilirsiniz!"/>
+  <key id="diano" value="Sahipsiz hediye bugün:"/>
+  <key id="giftedinfo" value="Bugün bir hediye aldı: {0} "/>
+  <key id="giftdetail" value="Arkadaşlarınıza Bugün, hediyeler:"/>
+  <key id="inviteinfo" value="Hey!Ben eğlenceli çiftlik oynamak, müthiş!Benimle serbest döviz hediyeler oyun gel!"/>
+  <key id="UpInfo" value="Bugün, yel değirmeni biraz alırsınız {1} {0} düzeyinde kapağı ulaştı!"/>
+  <key id="UpInfo2" value="Yel değirmeni yükseltmek için deneyin, Ah bir günlük {0} hediye alabilirsiniz!"/>
+  <key id="FreeInfo" value="İpuçları: Huzeng Elmas fonksiyonu doldu, ama arkadaşlar ile dişlilerin arasına birbirlerini verebilir!\ngelecekte daha iyi bir hediye seçeneği olacak!"/>
+  <key id="winnowerInfo2" value=" {0} gün önce hediye doldu göndermek için"/>
+  <key id="winnowerInfo3" value="Oh indirim hatırlıyorum bir hediye göndermek için."/>
+  <key id="levelInfo_winnower" value="Büyük fırıldak ~ Bir arkadaşa bir hediye verebilirsiniz"/>
+  <key id="Guard_Content" value="Beni besle, çiftliğini koruyabilirim ve senden kimse bişey çalamaz! "/>
+  <key id="Guard_Hint" value="Aletini salla, ben hazine sandıklarını aramaya başlayacağım~"/>
+  <key id="No_Steal_Hint" value="Hav~Sahip evde değilken evden birşeyler almak hiç kibarca değil!"/>
+  <key id="News_Guard_Hint" value="Akita sana yeni şaşırtıcı fonksiyonu sunar!"/>
+  <key id="Guarding_State" value="Ben hâlâ nöbetteyim. Devriyem bittiğinde dinlenicem!"/>
+  <key id="mateHouse_Name" value="Aşk Ağacı"/>
+  <key id="mateHouse_Choose" value="Hayvan seçme"/>
+  <key id="mateHouse_dragAnimal" value="Çiftleştirmek için bir hayvanı Aşk Ağacına sürükle"/>
+  <key id="mateHouse_Gain" value="Al"/>
+  <key id="mateHouse_domate" value="Çiftleşme"/>
+  <key id="mateHouse_dospeedup" value="Cevap hemen geliyor"/>
+  <key id="mateHouse_speeduptip" value=" {0}'ın ne tür  {0} bebeklerini üretecek?"/>
+  <key id="mateHouse_nothanks" value="Bırak"/>
+  <key id="mateHouse_productCount" value="Çıkış"/>
+  <key id="mateHouse_one" value="Bir"/>
+  <key id="mateHouse_two" value="İkizler"/>
+  <key id="mateHouse_petratehigh" value="Büyük İhtimal"/>
+  <key id="mateHouse_petratemiddle" value="Muhtemelen"/>
+  <key id="mateHouse_petratelow" value="Pek Mümkün Değil"/>
+  <key id="mateHouse_petaddrate" value="Artır"/>
+  <key id="animaltype_pig" value="Pig"/>
+  <key id="animaltype_rabbit" value="Tavşan"/>
+  <key id="animaltype_horse" value="At"/>
+  <key id="animaltype_alpaca" value="Alpaka"/>
+  <key id="animaltype_chick" value="Rooster"/>
+  <key id="holystone" value="Cupid's heart"/>
+  <key id="holystone_tip" value="The treasure box can get"/>
+  <key id="petAddTopError" value="The probability is very high."/>
+  <key id="Data_Loading_Desc" value="Data synchronization, Please Wait ..."/>
+  <key id="pintuinfo2" value="Tamamlama oranı 50% olduğunda hayvanın ismi görülebilir"/>
+  <key id="pintuinfo3" value="Bir adım her 45 dakikada kurtarma taşımak için tıklayın"/>
+  <key id="pintutips1" value="{0} Elmas harcayarak bir adım hareket etmek istediğinden emin misin?"/>
+  <key id="pintubtn" value="Doğrudan elde et"/>
+  <key id="pintuname" value="İsim: ？50% görülebilir"/>
+  <key id="pintuinfo4" value="Uzmanlık Alanı 100% olduğunda ücretsiz bir tane gri bölge açılabilir"/>
+  <key id="pintuwalk" value="Taşınabilir adım sayısı:"/>
+  <key id="gemsmachine" value="Banka elmaslı ürünleri satın alıcak"/>
+  <key id="buyPet_action" value="Kupon kullanarak {0} adet kedi veya köpek al"/>
+  <key id="pintu002" value="Küçük aptal domuzu kurtar"/>
+  <key id="pintutips3" value="Kaybolan küçük aptal domuzu kurtar, sana en yeni hayvanı vereyim!"/>
+  <key id="newbox_9" value="Sihirli Kutu"/>
+  <key id="newbox_10" value="Yaramaz maymunu yen ve süper ödülleri kazan! En şanslı ol!"/>
+  <key id="marketAdd" value="Reklam"/>
+  <key id="newCircusBox" value="Hayvan hazine sandığı"/>
+  <key id="gotoLb" value="Bak"/>
+  <key id="Exchange1" value="Madalya yakası"/>
+  <key id="newbox_0" value="Kutularda ne olduğunu tahmin edecek misin? Hadi bahse girelim! Son kutuda büyük süpriz bulabilirsin! Eğer bahse girersen senin olur! Gel ve dene-"/>
+  <key id="newbox_1" value="Hmm, cesur dostum! Şimdi kuralları dinle: 1. Eğer iyi birşey bulursan tutabilirsin. 2. Eğer maymun numaralarından birini bulursan tüm buldukların benim olur!"/>
+  <key id="newbox_2" value="Of! Şanın kötü. Şimdi tüm sahip oldukların benim oldu! Üzülme! Yuppi!"/>
+  <key id="newbox_3" value="Harika! Şuradaki öğeleri aldın:"/>
+  <key id="newbox_4" value="Şimdi Aç"/>
+  <key id="newbox_5" value="Hepsini Aç"/>
+  <key id="newbox_6" value="Şimdiki ödülleri al"/>
+  <key id="newbox_8" value="1 rastgele ödülü tut"/>
+  <key id="babyAni" value="Bebek"/>
+  <key id="baby_intro" value="Besine ve dokunulmaya ihtiyacı var!"/>
+  <key id="canmate_title" value="Büyüdü!"/>
+  <key id="canmate_intro_" value="Eşleştirerek, yeni hayvanlar edinebilirsin!"/>
+  <key id="adultAni" value="Olgun"/>
+  <key id="adult_intro" value="Üreyebilir"/>
+  <key id="seniorAni" value="Gelişmiş"/>
+  <key id="senior_intro" value="Uygun"/>
+  <key id="canExchange_title" value="Senin iyi bakımın onu gelişmiş bir hayvan yaptı"/>
+  <key id="canExchange_intro" value="Sirkin eski üyeleri gelişen hayvanları almak ve nadir olanlar için ödeme yapmak için gönüllü oldukları söylenebilir. Git ve bir göz at!"/>
+  <key id="seniorAniTip" value="Gelişmiş {0}"/>
+  <key id="toSeniorTip" value="Geliştirmek için {0} kez besle"/>
+  <key id="noSeniorTip" value="Hiç gelişmişi hayvanın yok~"/>
+  <key id="aniHouseFullTip" value="Hayvan Kulübesi maksimum kapasitesine ulaştı. Lütfen hayvanları serbest bırakmadan önce onu geliştir!"/>
+  <key id="seniorHouseFullTip" value="Depolama maksimum kapasitesine ulaştı. Lütfen hayvanları içeriye biriktirmeden önce onu geliştir!"/>
+  <key id="seniorHouse" value="Depolama"/>
+  <key id="deposit" value="Birikim"/>
+  <key id="myEx" value="Değişimim"/>
+  <key id="getExCoin" value="Değişim Jetonu Al"/>
+  <key id="mySeniorAni" value="Gelişen Hayvanım"/>
+  <key id="mySeniorAni_des" value="Gelişen hayvanları satmak Değişim Jetonları kazandırır."/>
+  <key id="exNewAni" value="Takas et"/>
+  <key id="exNewAni_des" value="Değişim Jetonları nadir hayvanların değişimi için kullanılabilir!"/>
+  <key id="noThisSeniorAni" value="Gelişmiş hayvanın yok!"/>
+  <key id="getInstant" value="Şimdi Al"/>
+  <key id="exAniConfirmTip" value="Bu hayvanı takas etmek için Değişim Jetonu gerekir, değiştirmek istediğinden emin misin?"/>
+  <key id="aniSellConfirmTip" value="Bu küçük hayvan çok nadir, satmak istediğinden emin misin?"/>
+  <key id="cannotBuyTip" value="Hayvanlar doğrudan satın izin verilmez!"/>
+  <key id="ScoutPig" value="Küçük asker domuz"/>
+  <key id="ScoutPig_info" value="Vahşi doğada macera ve su sporlarını seven sağlıklı küçük domuz."/>
+  <key id="NativePig_info" value="Çok hassas görme ve koku duyusu olan sihirli küçük domuz."/>
+  <key id="LionsPig" value="Aslan domuz"/>
+  <key id="LionsPig_info" value="Savaşta doğum, ölüm, aşk, sorumluluk gibi türlü deneyimleri olan cesur kral."/>
+  <key id="PunkPig" value="Serseri domuz"/>
+  <key id="PunkPig_info" value="Sınır tanımayan isyankar domuzun dış görüntüsünün altında çok saf bir kalp vardır."/>
+  <key id="RaccoonsPig" value="Rakun domuz"/>
+  <key id="RaccoonsPig_info" value="Çok güzel bir kürkü vardır ve temizliğine çok düşkündür."/>
+  <key id="ZombiePig" value="Zombi domuz"/>
+  <key id="ZombiePig_info" value="Çinden gelen antik ve gizemli bir domuz."/>
+  <key id="CowsPig" value="İnek domuzu"/>
+  <key id="CowsPig_info" value="Süt üretemez ama sütten daha tatlı bir his verir."/>
+  <key id="HalloweenPig" value="Cadılar bayramı domuzu"/>
+  <key id="HalloweenPig_info" value="Cadılar bayramını sevdiği için sürekli kullanacağı kıyafete kendini adamış küçük domuzdur."/>
+  <key id="ExNewAniNew" value="Takas özelliği yeni açıldı, yeni Sirk gelmeni bekliyor!"/>
+  <key id="openfishtitle" value="Balıkçılık Göletini Aç"/>
+  <key id="openfishinfo1" value="Şuradaki öğeleri toplayarak balıkçılığı geri yükle! Hadi beraber balık tutalım!"/>
+  <key id="getfish" value="Harika, {0} kilo {1} aldın!"/>
+  <key id="fishing" value="Devam et"/>
+  <key id="errorfish" value="Çok yazık. {0} kilo {1} kaçtı! {2}% şans ile tekrar dene!"/>
+  <key id="againfish" value="Tekrar Dene"/>
+  <key id="errorfish2" value="Ne yazık ki, bu balık çok kurnaz, ~ dolaşıp olmuştur"/>
+  <key id="fishorder" value="Balık Satıcısından"/>
+  <key id="FishingZone" value="Balıkçılık Bölgesi: {0}"/>
+  <key id="fishRewarded" value="Ödül Al: {0}"/>
+  <key id="HighestRecord" value="En Yüksek Rekor: {0} kilo"/>
+  <key id="WeightChart" value="Ağırlık Sıralaması"/>
+  <key id="diaoyuinfo11" value="Biraz hazırlık çalışma yapalım!"/>
+  <key id="openfishfinish" value="Balıkçılık bitti! Şimdi balık avlamaya git!"/>
+  <key id="diaoyuinfo7" value="Balık avlamaya başlamak için balık havuzunu tıkla"/>
+  <key id="Boss_lure" value="Wang yem balık"/>
+  <key id="Boss_fish1" value="Wang sığ su balıkları"/>
+  <key id="Boss_fish2" value="Wang kamış balık"/>
+  <key id="Boss_fish3" value="Wang Deepwater balık"/>
+  <key id="Boss_fish4" value="Lotus Fish King"/>
+  <key id="lbsfish" value="{0}kilo"/>
+  <key id="achievement32" value="Balıkçılık Ustası"/>
+  <key id="fish_action" value="Yemlerle toplamda {0} balık al"/>
+  <key id="achievement33" value="Büyük Balık Terminatör"/>
+  <key id="updateFishWeight_action" value="{0} kiloluk bir balık al"/>
+  <key id="achievement34" value="Balıkçının İskelesi"/>
+  <key id="expfish_action" value="Balıkçılık Bölgesini {0} defa genişlet"/>
+  <key id="achievement35" value="En İyi Balıkçı"/>
+  <key id="updateFishDay_action" value="Toplamda  {0} günlük balık"/>
+  <key id="achievement36" value="Boss Terminatör"/>
+  <key id="updateBossFish_action" value="Yemlerle  {0} Boss Balığı Al"/>
+  <key id="sorry" value="Ne yazık ki!"/>
+  <key id="opennewfish" value="Son balık avlama yeri açılmak üzere"/>
+  <key id="oldmantips1" value="Sal hızla sallandığı zaman, balık oltanı çekme zamanı gelmiş demektir"/>
+  <key id="oldmantips2" value="Oltayı ne kadar geç çekersen, o kadar ağır bir balık yakalarsın!"/>
+  <key id="oldmantips3" value="Balık avlama şansı sınırlı bu nedenle kontrol etmeyi unutma~"/>
+  <key id="oldmantips4" value="Kaç tane Balık Kralın var?"/>
+  <key id="oldmantips5" value="Biri 50 paunt'luk balık yakaladı!"/>
+  <key id="diaoyu_fishing3" value="Tam balık tankları, balık yükseltmek için acele tutun!"/>
+  <key id="aniExTip" value="Gelişen Hayvan\n Her seferinde {0} kez beslersen hayvanlar Gelişen Hayvan seviyesine yükselecektir.\n Depolama\nGelişen Hayvanları Ambara koymak için &quot;Depozito&quot; tıkla.\n Ambara koyulan Gelişen Hayvanlar, Hayvan Barınağında yer almayacaktır."/>
+  <key id="NativePig" value="Kırmızı Domuz"/>
+  <key id="alreadySatisfied" value="Mevcut koşulları satisfied"/>
+  <key id="NoChart" value="Listelenmemiş"/>
+  <key id="fishMachine" value="Balık işleme makinesi"/>
+  <key id="makeNumKey" value="Üretim {0}"/>
+  <key id="make" value="Ürün"/>
+  <key id="CannedFish" value="Balık Konservesi"/>
+  <key id="Sashimi" value="Balık Eti"/>
+  <key id="fishMachineNum" value="Balık işleme makinesi zaten en yüksek üretim kapasine ulaştı"/>
+  <key id="fishMachineLess" value="İşlenecek balık yok, önce balık avla!"/>
+  <key id="BarbecueFish" value="Kızarmış Balık"/>
+  <key id="FriedFish" value="Balık Biftek"/>
+  <key id="FishboneFishbone" value="Balık Kılçığı Kolye"/>
+  <key id="FishSoup" value="Balık Çorbası"/>
+  <key id="FishPlatter" value="Balık Tabağı"/>
+  <key id="FishboneBracelet" value="Balık Kılçığı Bilezik"/>
+  <key id="ChangeFishRodTips5" value="Bana tıklayarak balık oltasını değiştirebilirsin"/>
+  <key id="ChangeFishRodTips6" value="{0} Bir defa daha kullanılabilir."/>
+  <key id="ChangeFishRodTitle" value="Çubuğu yer değiştir"/>
+  <key id="FishingLine" value="Balık avlama Halatı"/>
+  <key id="Reel" value="Makara"/>
+  <key id="fish_line_Tips" value="Balık avlama başarı sırasını geliştir:"/>
+  <key id="fish_rod_Tips" value="Avlanan balık ağırlığını artır:"/>
+  <key id="fish_reel_Tips" value="Avlanma süresini artır:"/>
+  <key id="ChangeFishRodTips4" value="Kullanılabilir Zaman:"/>
+  <key id="FishingLine1" value="Şeritli halat"/>
+  <key id="FishingLine2" value="Karbon halat"/>
+  <key id="FishingLine3" value="Sentetik halat"/>
+  <key id="FishingLine4" value="Naylon Halat"/>
+  <key id="FishingLine5" value="Çelik tel"/>
+  <key id="FishingLine6" value="Seramik Halat"/>
+  <key id="Reel1" value="Düzenli Makara"/>
+  <key id="Reel2" value="EVA Çevreci Makara"/>
+  <key id="Reel3" value="Kalay Makara"/>
+  <key id="Reel4" value="Çelik Gövdeli Çark"/>
+  <key id="Reel5" value="Dolu Metal Gövdeli Çark"/>
+  <key id="Reel6" value="Alaşım Gövdeli Çark"/>
+  <key id="FishingRod1" value="Bambu çubuk"/>
+  <key id="FishingRod2" value="Cam çubuk"/>
+  <key id="FishingRod3" value="Karbon çubuk"/>
+  <key id="FishingRod4" value="Fiber çubuk"/>
+  <key id="FishingRod5" value="Nano çubuk"/>
+  <key id="FishingRod6" value="Titanyum çubuk"/>
+  <key id="SaleInfo" value="Çok değerli emtiyaz, sadece bir defa satın alma şansı var!"/>
+  <key id="TotalConsumerTitle" value="Alışveriş Sezonu"/>
+  <key id="TotalConsumerTime" value="Geri sayım:"/>
+  <key id="TotalConsumerDesc1" value="Ücretsiz hediyeler kazanmak için belirli miktarda elmas harca:"/>
+  <key id="TotalConsumerDesc2" value="{0} elmas harcama ödülü"/>
+  <key id="setting_push" value="Komut Tonu"/>
+  <key id="setting_more" value="Dahası"/>
+  <key id="setting_Advanced" value="GELIŞMIŞ AYARLAR"/>
+  <key id="setting_push1" value="ÇIFTLIK BILDIRIMLERI:"/>
+  <key id="setting_push1_1" value="Hasat bildirimleri"/>
+  <key id="setting_push1_2" value="Hayvanlar bildirimleri"/>
+  <key id="setting_push1_3" value="Yol Kenarı Standı bildirimleri"/>
+  <key id="setting_push1_4" value="Makinalar bildirimleri"/>
+  <key id="setting_push1_5" value="Tren Siparişi bildirimleri"/>
+  <key id="setting_push1_6" value="Olaylar bildirimleri"/>
+  <key id="setting_push1_7" value="Tom bildirimleri"/>
+  <key id="setting_push1_8" value="Arkadaşlar bildirimleri"/>
+  <key id="setting_push1_9" value="Sirk bildirimleri"/>
+  <key id="setting_push1_10" value="Diğerleri bildirimleri"/>
+  <key id="setting_push2" value="BALIK TUTMA BILDIRIMLERI"/>
+  <key id="setting_push2_1" value="Balık tutma bildirimleri"/>
+  <key id="setting_pushdesc2_1" value="Şimdi havuzunda balık avlayabilirsin!"/>
+  <key id="setting_pushdesc2_2" value="Biri senin rekorunu kırdı! Kim olduğuna bak!"/>
+  <key id="Cactus" value="Kaktüs"/>
+  <key id="Hammocks" value="Hamak"/>
+  <key id="Stove" value="Soba"/>
+  <key id="Clothesline" value="Çamaşır ipi"/>
+  <key id="StoneRoad" value="Taş yol"/>
+  <key id="CactusJelly" value="Kaktüs Jölesi"/>
+  <key id="CactusWine" value="Kaktüs şarabı"/>
+  <key id="CactusJuice" value="Kaktüs suyu"/>
+  <key id="ChocolateCactus" value="Çikolatalı kaktüs"/>
+  <key id="Rice" value="Pirinç"/>
+  <key id="ProcessorMaker" value="Kürk işleyici"/>
+  <key id="TrainInfo" value="Oyuncuların refahını genişletmek için yakın zamanda tren sıralama Ödülünün alım kurallarını optimize edeceğiz. Lütfen ödülü henüz almayan oyuncular hemen şimdiki ödülleri alsınlar."/>
+  <key id="TrainInfo_1" value="1.Tüm dünyada sıralama ödülüne ilk 1000 kişi eklendi."/>
+  <key id="TrainInfo_2" value="2. Tüm dünya sıralamasına katılım ödülleri iptal edildi."/>
+  <key id="TrainInfo_3" value="Belirlenen ödüller aşağıdadır:"/>
+  <key id="TrainInfo_4" value="{0}inci kişi：{1} Elmas"/>
+  <key id="setting_tipsIOS" value="Bildiriyi almak için Ayarlar->Bildiri Merkezi, Mutlu Çiftlik'i etkinleştirin"/>
+  <key id="setting_tipsAndroid" value="Android2.5.9 sürümünden başlayarak, bildiriyi almak için bunu çalıştırmanız gerekir: Ayarlar->Uygulamalar->Happy Farm->Bildiriyi Göster"/>
+  <key id="Sunflower" value="Ayçiçekleri"/>
+  <key id="SunflowerBiscuits" value="Ayçiçeği bisküvisi"/>
+  <key id="SunflowerPerfume" value="Ayçiçeği Parfümü"/>
+  <key id="SunflowerOil" value="Ayçiçeği Yağı"/>
+  <key id="_forgetinfoLb_Text" value="Tebrikler, devamlı oturum açmanın son büyük ödülünü kazandınız!"/>
+  <key id="Fans_title" value="Hayran toplanma kampı"/>
+  <key id="Fans_desc" value="Son etkinliğe lütfen bakın:"/>
+  <key id="Newcomers_title" value="Büyümene yardımcı ol"/>
+  <key id="Newcomers_desc" value="Olay boyunca, oyuncular Sv.{0}, {1} ve {2} da ödül isteyebilirler!"/>
+  <key id="Newcomers_packs" value="Sv. {0} Hediye Paketi"/>
+  <key id="Treasure_title" value="Arkadaşlarla Hazine Avı"/>
+  <key id="Treasure_info1" value="{0} seni hazine avına davet ediyor!"/>
+  <key id="Treasure_btn2" value="Katılıyorum"/>
+  <key id="Treasure_info2" value="{0} seni hazine avına davet ediyor! Katılmak ister misin?"/>
+  <key id="Treasure_desc2" value="Hazine Haritasını alabilmek için siparişi tamamla!"/>
+  <key id="Treasure_btn3" value="Avlanmaya Başla"/>
+  <key id="Treasure_reconfirmed2" value="Siparişi tamamlamak için kaynak etkinsiz mi? Tek seferde bitirmek için Elmas harca!"/>
+  <key id="Treasure_reconfirmed3" value="Arkadaş değiştirmek sipariş hesabını temizleyecektir, devam edilsin mi?"/>
+  <key id="Treasure_tips1" value="{0} gerekir."/>
+  <key id="Treasure_details1" value="Siparişi tamamlamak hazine haritasının parçasını kazandırır"/>
+  <key id="Treasure_details2" value="Tamamlanmış hazine haritasını elde etmek  Hazine Sandığı ödülünü kazandırır"/>
+  <key id="Treasure_details3" value="Arkadaşını davet ederek beraber hazine avına gidebilirsin"/>
+  <key id="Treasure_details4" value="Arkadaş başarıyla davet edildi, ek ödül alabilirsin"/>
+  <key id="Treasure_haveFriends" value="Bu arkadaş zaten beraber hazine avında! Başka birini bul."/>
+  <key id="Treasure_NoFriends" value="Seçilecek uygun arkadaş yok, önce kendin hazine avına git, belki yolda arkadaşına rastlarsın!"/>
+  <key id="WeekPaiHang" value="1, küresel sıralaması hafta tren sıralamalar arttı.\n2, hafta, tren siparişlerin toplam ilk 1000 sıralamasında ayrılmaz küresel sıralama ödülleri alabilirsiniz.\n3, hafta listede sırasında, sadece, haftalık grafik katılım ödülü beş matkap alabilirsiniz, ikinci bir tren siparişleri tamamlamak.\n4 hafta bu hafta listeyi biten ve boşaltılıyor ödül puan çıkarmaya başlayacak.\n5, bir ödül değil, bir hafta süre, bu hafta yani geçen hafta bir ödül ve böylece döngü yayınladı.\n6, üst bin ödülleri aşağıdaki gibi:\n Birincisi: 100 Elmas \n Bölüm 2: 80 elmas \n 3. Bölüm: 60 elmas \n Bölüm 4-6: 50 elmas \n 7-18 10: 40 elmas \n Bölüm 11-50: 30 elmas \n Bölüm 51-100: 20 elmas \n Bölüm 101-1000 Adı: 10 elmas"/>
+  <key id="had_invite_friend" value="Hazine avı etkinliği artık başladı, arkadaş daveti artık tekrar kabul edilemez!"/>
+  <key id="Fans_desc2" value="Ücretsiz ödül alma numarası:"/>
+  <key id="Scallop" value="Deniz Tarağı"/>
+  <key id="Clams" value="İstiridye"/>
+  <key id="Bangzhu" value="Midye İncisi"/>
+  <key id="Tortoise" value="Kaplumbağa"/>
+  <key id="Crayfish" value="İstakoz"/>
+  <key id="Crab" value="Yengeç"/>
+  <key id="SpicyLobster" value="Baharatlı İstakoz"/>
+  <key id="SteamedCrabs" value="Buğulanmış Yengeç"/>
+  <key id="SteamingClams" value="Buğulanmış İstiridye"/>
+  <key id="SteamedScallops" value="Buğulanmış Deniz Tarağı"/>
+  <key id="TurtleSoup" value="Kaplumbağa Çorbası"/>
+  <key id="PearlNecklace" value="İnci Kolye"/>
+  <key id="LittleNets" value="Küçük Balık Ağı"/>
+  <key id="OrdinaryNets" value="Sıradan Ağ"/>
+  <key id="LuxuryNets" value="Lüks Ağı"/>
+  <key id="NetProcessingMachine" value="Ağ Makinesi"/>
+  <key id="SeafoodProcessingMachines" value="Deniz Ürünleri "/>
+  <key id="CatchOn" value="Harika, yakaladın:"/>
+  <key id="WaitTime" value="Bekleme süresi:"/>
+  <key id="HoneyFish" value="Ballı Balık"/>
+  <key id="FriedFishRow" value="Kızarmış Balık Şeridi"/>
+  <key id="SeafoodNoodles" value="Deniz Eriştesi"/>
+  <key id="FishSoup" value="Balık Çorbası"/>
+  <key id="FishTacos" value="Balıklı Mısır ekmeği"/>
+  <key id="FishBurger" value="Balık Burger"/>
+  <key id="SteamedFish" value="Buğulanmış  Balık "/>
+  <key id="CannedFish" value="Balık Konservesi"/>
+  <key id="Sushi" value="Suşi"/>
+  <key id="Ceviche" value="Portakallı Çiroz"/>
+  <key id="FishScaleCollagenCapsules" value="Balıklı Protein Kapsülü"/>
+  <key id="RetroScaleBracelet" value="Sanatsal Balık Bileği"/>
+  <key id="NobleScaleShoes" value="Yüksek Kaliteli Balık Kadın Ayakkabısı"/>
+  <key id="ToothBoneNecklace" value="Dişli Kemikli Kolye"/>
+  <key id="WSJ_Rules" value="1, olay sırasında, bitkiler Cadılar Bayramı şeker almak için bir şans var.\n2, Cadılar Bayramı şeker ve kabak dönüştürülebilir Exorcism şurup kullanımı.\n3, zombi yok Exorcism iksir kullanımı, zombi seviyelerine göre şeytan çıkarma şurubu farklı miktarlarda tüketmek.\n4, ödüllendirilir zombi ya da sihirli kristali yok.\n5, sihirli kristal kullanımı dekorasyonu için değiş tokuş edilebilir.\n6, ilk üç süslemeleri aldıktan sonra, ücretsiz bir dördüncü dekorasyon alabilirsiniz.\n7, dördüncü dekorasyon sadece bir kez ön üç kez sınırlı konvertibilite dekore alırsınız.\n8, Cadılar Bayramı şeker, şeytan kovma iksirler ve sihirli kristal işlem değildir."/>
+  <key id="WSJ_Candy" value="Cadılar Bayramı Şeker"/>
+  <key id="WSJ_Potion" value="Exorcism şurubu"/>
+  <key id="WSJ_Spar" value="Sihirli Kristal"/>
+  <key id="WSJ_CZombie" value="İlköğretim zombiler"/>
+  <key id="WSJ_ZZombie" value="Intermediate zombiler"/>
+  <key id="WSJ_GZombie" value="Kıdemli zombiler"/>
+  <key id="WSJ_Story" value="Cadılar Bayramı, Zhu Ling laik, zombiler zaten grubundan düz ordu karışık var!"/>
+  <key id="WSJ_Theme" value="Zombi ortadan kaldırmak"/>
+  <key id="WSJ_Pumpkins1" value="Pumpkins"/>
+  <key id="WSJ_Pumpkins2" value="Komik kabaklar"/>
+  <key id="WSJ_Ghost" value="Hayalet Ağaç"/>
+  <key id="WSJ_Witch" value="Wicked cadı"/>
+  <key id="levelInfo_fishpond280002" value="Burası deniz ürünlerini işleyebilir."/>
+  <key id="levelInfo_fishpond280003" value="Burası balık ağı işletebilir."/>
+  <key id="OpenMachine" value="{0} aç"/>
+  <key id="BuildingMachineCoin" value="{0} Altın kullanarak bu makineyi açmak ister misin?"/>
+  <key id="WSJ_Buy" value="Şeytan Çıkarma İksiri başarıyla satın alındı!"/>
+  <key id="WSJ_DuiHuan" value="Takas etme başarılı!"/>
+  <key id="WSJ_NoBuy" value="Sen iksir Exorcism yok!"/>
+  <key id="CaptureNumber" value="Yakalanan miktar: {0}"/>
+  <key id="NumberRankings" value="Miktar sıralaması"/>
+  <key id="Number" value="{0}"/>
+  <key id="Ghost" value="Ruh Balon"/>
+  <key id="Monster" value="Hayalet Çalı"/>
+  <key id="DYFishing" value="Selam! Dostum! Bazı balıkları istif etme zamanı geldi, şimdi gidip balık tut, tuttuğun balıklar ne kadar ağırsa o kadar iyi! Kışın başlangıcından önce fiyatların uçacağını garanti edebilirim! Kişisel hedefe ulaş ve karşılığını zengin şekilde al! Dünyanın her yerindeki çiftçiler ile Küresel Olay hedefini bitir! Pırıl pırıl Elmas seni bekliyor!"/>
+  <key id="Sandcastle" value="Kumdan Kale"/>
+  
+  <key id="ChristmasRepairTitle" value="Kızağı tamir et"/>
+  <key id="ChristmasRepairDesc1" value="Kızağım kırıldı, tamir etmeme yardım et! Karşılığında sana Noel hediyesi vereyim."/>
+  <key id="ChristmasRepairBtn1" value="Tamir et"/>
+  <key id="ChristmasRepairDesc3" value="Meyve ağacı kesilirken elde edilir:"/>
+  <key id="ChristmasRepairDesc4" value="Ekin toplama sırasında elde edilme ihtimali vardır:"/>
+  <key id="ChristmasRepairDesc5" value="Kümes hayvanları ürünleri toplanırken elde edilme ihtimali vardır:"/>
+  <key id="ChristmasRepairDesc6" value="Kızak tamir ederken ki malzeme kullanımı sırasında elde edilir:"/>
+  <key id="ChristmasRepairDesc7" value="Önceki üç ödülü elde ettikten sonra ücretsiz bir tane al."/>
+  
+  <key id="ChristmasPig" value="Noel Domuzu"/>
+  <key id="ElkAlpaca" value="Alpaka Rengeyiği"/>
+  <key id="ChristmasColorfulTree" value="Renkli Noel Ağacı"/>
+  <key id="ChristmasSnowMan" value="Centilmen Kardan Adam"/>
+  <key id="ChristmasSnowWoman" value="Kardan Kadın"/>
+  <key id="Snowmobile" value="Noel Kızağı"/>
+  <key id="ChristmasSantaClaus" value="Noel Baba"/>
+  <key id="IcePool" value="Buz Havuzu"/>
+  <key id="ChristmasFence" value="Noel Çiti"/>
+  <key id="SnowBall" value="Kar Topu"/>
+  <key id="MistletoeTree" value="Ökse Otu"/>
+  <key id="LittleCandyTree" value="Sevimli Ağaç"/>
+  <key id="BigCandyTree" value="Sihirli Sevimli Ağaç"/>
+  <key id="ChristmasStockingSpree" value="Noel Çorabı Hediye Paketi"/>
+  
+  <key id="ChristmasGiftExchange" value="Noel Hediyelerini Değiştir"/>
+  <key id="ChristmasRepairDesc2" value="Makinalardan ürünleri toplarken alabilirsin;"/>
+  <key id="ChristmasRepairTips" value="Yetersiz malzeme, onaramaz"/>
+  <key id="ChristmasBells" value="Noel Çanı"/>
+  
+  <key id="ElkAlpaca_info" value="2014 Yılbaşı özel öğeleri, nadir hayvan var ve kesinlikle sahip olmaya değerler!"/>
+  <key id="Pay_Xmasalpaca_1" value="Cadeau prépayé"/>
+  <key id="Pay_Xmasalpaca_4" value="Recharge gratuite d'une valeur de $9,99 !"/>
+  <key id="Pay_Xmasalpaca_5" value="Après avoir recharger, n'oublie pas de m'emmener chez toi hein !"/>
+  <key id="2ChristmasCard1" value="Noel aralığında sana güzel bir {Sihirli Sevimli Ağaç} verilecek, Noel kutlu olsun!"/>
+  <key id="2ChristmasCard2" value="Mutlu Çiftlik Takımına Saygılar"/>
+  <key id="2ChristmasSnowflake" value="Şimdiki elde edilenler:"/>
+  <key id="2ChristmasTitle" value="Noel Ağacını Süsle"/>
+  <key id="2ChristmasSnowmanTip1" value="Noel Babanın görevini al, Noel Çorapları, Noel Ağacı Süslemesi kazan, ödül al."/>
+  <key id="2ChristmasSnowmanTip2" value="Gel ve görevimi kabul et, Noel Çoraplarını kazan!"/>
+  <key id="2ChristmasBtn1" value="Görevi kabul et"/>
+  <key id="2ChristmasTitle2" value="Etkinlik açıklaması"/>
+  <key id="2ChristmasDesc1" value="Noel Çorapları: Noel Babanın verdiği görevi tamamlayarak elde et"/>
+  <key id="2ChristmasDesc2" value="Noel Ağacı Süsleme Malzemesi: Yeterli Noel Çoraplarını kazanarak Noel Ağacı süslemelerini kullan"/>
+  <key id="2ChristmasDesc3" value="Noel Hediye paketi: Noel Ağacını süsledikten sonra hediye kazan"/>
+  <key id="2ChristmasDesc4" value="Noel Ağacı: Tüm süslemeler bittikten sonra parlak Noel Ağacını elde et "/>
+  <key id="2ChristmasTree" value="Süslediğin Noel Ağacını al:"/>
+  
+  <key id="ChristmasHorse" value="Noel Tayları"/>
+  <key id="ChristmasHorse_info" value="Küçük kırmızı şalı giymiş, kırmızı çorap giymiş, bembeyaz kar üzerinde yürüyor, çok güzel!"/>
+  <key id="ChristmasColorfulTree1" value="Noel Ağacı"/>
+  <key id="ChristmasColorfulTree2" value="Şükran Noel Ağacı"/>
+  
+  <key id="2ChristmasOrder1" value="Çiftlik öğelerinin çok zengin olduğunu duydum, Hediye hazırlamama yardım edebilir misin?"/>
+  <key id="2ChristmasOrder2" value="Gereken zaman: {0} saat"/>
+  <key id="2ChristmasOrder3" value="Noel Baba hediye gönderiyor"/>
+  <key id="2ChristmasOrder4" value="Noel Baba dinleniyor"/>
+  <key id="2ChristmasOrder5" value="Noel Babanın dönmesi için geriye kalan: {0} saat {1} dakika"/>
+  <key id="2ChristmasOrder6" value="Noel Baba hemen geri gel"/>
+  <key id="2ChristmasOrder8" value="Hediye hazırlamalıyım"/>
+  <key id="2ChristmasOrder9" value="Tüm dünya sıralamasındaki ilk 5000 kişi şunu alacak:"/>
+  
+  <key id="TwoYearTitle1" value="2 yaşına geldik!"/>
+  <key id="TwoYearDesc1" value="Sayenizde güzel zaman geçirdik, sessiz zamanlarda uzun zamanlı arkadaşlığımız oldu, Mutlu Çiftlik 2 yıllık karnaval kutlamalarına büyük açılış yaptı!"/>
+  <key id="TwoYearBtn1" value="Yıldönüm hediyesini al "/>
+  <key id="TwoYearBtn2" value="Güzemli hazine sandığını aç"/>
+  <key id="TwoYearBtn3" value="Hatıralar yarı fiyatına kapışılıyor"/>
+  <key id="TwoYearDesc2_1" value="2. yıldönümünde Mutlu Çiftlik sana bir gizemli hayvan hazinesi verecek, şu anda trende gelmek üzere, onu çağıran bir mektup gönder!"/>
+  <key id="TwoYearDesc2_2" value="Not: Mektup Üretim odasından elde edilir"/>
+  <key id="TwoYearDesc3" value="{0} gün {1} saat"/>
+  <key id="TwoYearDesc4" value="Her bir mektup kullanıldığında {0} saat hızlanabiliriz"/>
+  <key id="TwoYearBtn4" value="Çağır"/>
+  <key id="TwoYearDesc5" value="Daha fazla gizemli hazine sandığı gönderildi, fakat açmak için anahtar lazım, anahtar Meyve ağacı veya Mantarın altında, ancak onları ısırman gerekir! Arkadaşına yardım ederek te elde edebilirsin"/>
+  <key id="TwoYearDesc6" value="Küçük not: Her gizemli hazine sandığı açıldığında sonrakini açmak için {0} saat beklemek gerekir"/>
+  <key id="TwoYearDesc7" value="Bitti"/>
+  
+  <key id="Envelope" value="Mektup"/>
+  <key id="Feather_Turkey" value="Tüy"/>
+  <key id="Mask" value="Tüy maskesi"/>
+  <key id="Fan" value="Tüy yelpaze"/>
+  <key id="Shakes_Dolphin" value="Sallanan Yunus"/>
+  <key id="Shakes_Aircraft" value="Sallanan uçak"/>
+  <key id="Turkey_White" value="Bronz Hindi"/>
+  <key id="Turkey_Gray" value="Nicholas Hindi"/>
+  <key id="Turkey_Black" value="Bettina Hindi"/>
+  <key id="Turkey_Red" value="Yaramaz Arkadaş Hindi"/>
+  <key id="Turkey_Color" value="Lagan Yarış Hindisi"/>
+  <key id="SilveryTurkey" value="Gümüş Heykel (Hindi)"/>
+  <key id="TurkeyStatue" value="Onur Heykeli (Hindi)"/>
+  <key id="SilveryTurkey_desc" value="Çiftliğini süsler"/>
+  <key id="TurkeyStatue_desc" value="Çiftliğini süsler"/>
+  <key id="Turkey_White_info" value="Uzaklardan bakıldığında bronz gövdesiyle tıpkı bir heykel gibi!"/>
+  <key id="Turkey_Gray_info" value="Karbeyaz tüy, kocaman kuyruk, aynı yelpaze gibi"/>
+  <key id="Turkey_Black_info" value="Tanrı ona siyah gövde verdi, siyah ruh verdi, bunu kullanarak ışığı arar..."/>
+  <key id="Turkey_Red_info" value="Vücudu festival renginde, ona bakınca yeni yılı hissediyorum!"/>
+  <key id="Turkey_Color_info" value="Gökkuşağı mı? Gökkuşağı bile onun rengini tanımlayamaz mı? Güzel çiçek, gerçekten çok güzel!"/>
+  
+  <key id="diaoyuinfo6" value="2 yaşına geldik!"/>
+</module>
+</root>

@@ -1,0 +1,236 @@
+
+pastureAnimal.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SnakePng/Shadow
+  rotate: true
+  xy: 220, 7
+  size: 9, 4
+  orig: 10, 4
+  offset: 1, 0
+  index: -1
+SnakePng/TailW2
+  rotate: true
+  xy: 135, 2
+  size: 23, 16
+  orig: 23, 16
+  offset: 0, 0
+  index: -1
+SnakePng/TailW3
+  rotate: true
+  xy: 159, 27
+  size: 17, 21
+  orig: 17, 21
+  offset: 0, 0
+  index: -1
+SnakePng/body
+  rotate: false
+  xy: 2, 13
+  size: 42, 31
+  orig: 42, 31
+  offset: 0, 0
+  index: -1
+SnakePng/body1
+  rotate: false
+  xy: 182, 29
+  size: 21, 15
+  orig: 21, 15
+  offset: 0, 0
+  index: -1
+SnakePng/body2
+  rotate: false
+  xy: 205, 30
+  size: 19, 14
+  orig: 19, 14
+  offset: 0, 0
+  index: -1
+SnakePng/body3
+  rotate: false
+  xy: 226, 30
+  size: 18, 14
+  orig: 18, 14
+  offset: 0, 0
+  index: -1
+SnakePng/body4
+  rotate: false
+  xy: 246, 30
+  size: 16, 14
+  orig: 16, 14
+  offset: 0, 0
+  index: -1
+SnakePng/body5
+  rotate: false
+  xy: 115, 2
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+SnakePng/body6
+  rotate: false
+  xy: 153, 4
+  size: 16, 21
+  orig: 16, 21
+  offset: 0, 0
+  index: -1
+SnakePng/eye
+  rotate: false
+  xy: 226, 7
+  size: 4, 5
+  orig: 4, 5
+  offset: 0, 0
+  index: -1
+SnakePng/eyeD
+  rotate: true
+  xy: 187, 2
+  size: 11, 10
+  orig: 13, 12
+  offset: 1, 1
+  index: -1
+SnakePng/eyeballL
+  rotate: true
+  xy: 31, 2
+  size: 9, 10
+  orig: 9, 10
+  offset: 0, 0
+  index: -1
+SnakePng/eyeballR
+  rotate: false
+  xy: 187, 15
+  size: 10, 12
+  orig: 10, 12
+  offset: 0, 0
+  index: -1
+SnakePng/eyelidL1
+  rotate: false
+  xy: 215, 18
+  size: 9, 10
+  orig: 9, 10
+  offset: 0, 0
+  index: -1
+SnakePng/eyelidL2
+  rotate: false
+  xy: 226, 14
+  size: 9, 5
+  orig: 9, 5
+  offset: 0, 0
+  index: -1
+SnakePng/eyelidR1
+  rotate: true
+  xy: 199, 2
+  size: 10, 12
+  orig: 10, 12
+  offset: 0, 0
+  index: -1
+SnakePng/eyelidR2
+  rotate: false
+  xy: 226, 21
+  size: 10, 7
+  orig: 10, 7
+  offset: 0, 0
+  index: -1
+SnakePng/head
+  rotate: false
+  xy: 46, 16
+  size: 36, 28
+  orig: 36, 28
+  offset: 0, 0
+  index: -1
+SnakePng/koushui
+  rotate: false
+  xy: 2, 2
+  size: 27, 9
+  orig: 27, 9
+  offset: 0, 0
+  index: -1
+SnakePng/koushui1
+  rotate: false
+  xy: 252, 21
+  size: 9, 7
+  orig: 9, 7
+  offset: 0, 0
+  index: -1
+SnakePng/mouth1
+  rotate: true
+  xy: 84, 22
+  size: 22, 39
+  orig: 22, 39
+  offset: 0, 0
+  index: -1
+SnakePng/mouth2
+  rotate: true
+  xy: 125, 27
+  size: 17, 32
+  orig: 17, 32
+  offset: 0, 0
+  index: -1
+SnakePng/st1
+  rotate: true
+  xy: 171, 2
+  size: 5, 13
+  orig: 5, 13
+  offset: 0, 0
+  index: -1
+SnakePng/st2
+  rotate: false
+  xy: 171, 9
+  size: 6, 16
+  orig: 6, 16
+  offset: 0, 0
+  index: -1
+SnakePng/st3
+  rotate: false
+  xy: 179, 12
+  size: 6, 13
+  orig: 6, 13
+  offset: 0, 0
+  index: -1
+SnakePng/st4
+  rotate: false
+  xy: 199, 14
+  size: 5, 13
+  orig: 5, 13
+  offset: 0, 0
+  index: -1
+SnakePng/st5
+  rotate: true
+  xy: 238, 23
+  size: 5, 12
+  orig: 5, 12
+  offset: 0, 0
+  index: -1
+SnakePng/star
+  rotate: false
+  xy: 206, 16
+  size: 7, 12
+  orig: 9, 12
+  offset: 1, 0
+  index: -1
+SnakePng/tail1
+  rotate: false
+  xy: 213, 2
+  size: 5, 12
+  orig: 5, 12
+  offset: 0, 0
+  index: -1
+SnakePng/tail2
+  rotate: true
+  xy: 64, 6
+  size: 8, 18
+  orig: 8, 18
+  offset: 0, 0
+  index: -1
+SnakePng/tail3
+  rotate: true
+  xy: 46, 2
+  size: 12, 16
+  orig: 12, 16
+  offset: 0, 0
+  index: -1
+SnakePng/tailW1
+  rotate: true
+  xy: 84, 2
+  size: 18, 29
+  orig: 18, 29
+  offset: 0, 0
+  index: -1

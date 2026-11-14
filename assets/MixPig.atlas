@@ -1,0 +1,271 @@
+
+MixPig.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+PigPng/Body1
+  rotate: false
+  xy: 61, 15
+  size: 46, 45
+  orig: 46, 62
+  offset: 0, 0
+  index: -1
+PigPng/Body2
+  rotate: true
+  xy: 109, 19
+  size: 41, 49
+  orig: 42, 50
+  offset: 0, 1
+  index: -1
+PigPng/EarL
+  rotate: true
+  xy: 334, 37
+  size: 23, 34
+  orig: 23, 34
+  offset: 0, 0
+  index: -1
+PigPng/EarR
+  rotate: true
+  xy: 300, 34
+  size: 26, 32
+  orig: 28, 32
+  offset: 0, 0
+  index: -1
+PigPng/Eye
+  rotate: true
+  xy: 370, 2
+  size: 13, 12
+  orig: 13, 12
+  offset: 0, 0
+  index: -1
+PigPng/EyeballL
+  rotate: false
+  xy: 442, 43
+  size: 12, 17
+  orig: 12, 19
+  offset: 0, 1
+  index: -1
+PigPng/EyeballR
+  rotate: false
+  xy: 370, 39
+  size: 24, 21
+  orig: 26, 22
+  offset: 2, 0
+  index: -1
+PigPng/EyelidL1
+  rotate: false
+  xy: 431, 11
+  size: 11, 11
+  orig: 12, 12
+  offset: 0, 0
+  index: -1
+PigPng/EyelidL2
+  rotate: true
+  xy: 421, 25
+  size: 12, 13
+  orig: 12, 14
+  offset: 0, 0
+  index: -1
+PigPng/EyelidL3
+  rotate: false
+  xy: 442, 24
+  size: 12, 17
+  orig: 12, 19
+  offset: 0, 1
+  index: -1
+PigPng/EyelidL4
+  rotate: false
+  xy: 404, 11
+  size: 12, 12
+  orig: 12, 19
+  offset: 0, 6
+  index: -1
+PigPng/EyelidR1
+  rotate: true
+  xy: 326, 8
+  size: 24, 10
+  orig: 26, 22
+  offset: 2, 11
+  index: -1
+PigPng/EyelidR2
+  rotate: false
+  xy: 219, 8
+  size: 24, 13
+  orig: 26, 22
+  offset: 2, 8
+  index: -1
+PigPng/EyelidR3
+  rotate: false
+  xy: 396, 39
+  size: 24, 21
+  orig: 26, 22
+  offset: 2, 0
+  index: -1
+PigPng/EyelidR4
+  rotate: false
+  xy: 109, 2
+  size: 24, 15
+  orig: 26, 22
+  offset: 2, 6
+  index: -1
+PigPng/FaceL
+  rotate: true
+  xy: 388, 9
+  size: 12, 13
+  orig: 13, 15
+  offset: 1, 0
+  index: -1
+PigPng/FaceR
+  rotate: false
+  xy: 160, 3
+  size: 29, 18
+  orig: 30, 22
+  offset: 1, 0
+  index: -1
+PigPng/Gan
+  rotate: false
+  xy: 257, 2
+  size: 34, 30
+  orig: 36, 32
+  offset: 2, 2
+  index: -1
+PigPng/Head
+  rotate: false
+  xy: 2, 6
+  size: 57, 54
+  orig: 57, 54
+  offset: 0, 0
+  index: -1
+PigPng/Hoof
+  rotate: false
+  xy: 444, 16
+  size: 8, 6
+  orig: 8, 6
+  offset: 0, 0
+  index: -1
+PigPng/HuangGuan
+  rotate: false
+  xy: 388, 23
+  size: 14, 14
+  orig: 14, 14
+  offset: 0, 0
+  index: -1
+PigPng/LLegB
+  rotate: false
+  xy: 374, 20
+  size: 12, 17
+  orig: 12, 18
+  offset: 0, 1
+  index: -1
+PigPng/LLegF
+  rotate: true
+  xy: 86, 2
+  size: 11, 12
+  orig: 11, 13
+  offset: 0, 1
+  index: -1
+PigPng/Mao1
+  rotate: true
+  xy: 160, 23
+  size: 37, 50
+  orig: 37, 50
+  offset: 0, 0
+  index: -1
+PigPng/Mao2
+  rotate: true
+  xy: 257, 34
+  size: 26, 41
+  orig: 26, 41
+  offset: 0, 0
+  index: -1
+PigPng/Mao3
+  rotate: true
+  xy: 293, 5
+  size: 27, 31
+  orig: 27, 31
+  offset: 0, 0
+  index: -1
+PigPng/Mouth
+  rotate: true
+  xy: 355, 17
+  size: 18, 17
+  orig: 18, 17
+  offset: 0, 0
+  index: -1
+PigPng/NaiZui
+  rotate: false
+  xy: 355, 2
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+PigPng/NaiZui2
+  rotate: false
+  xy: 418, 11
+  size: 11, 12
+  orig: 13, 13
+  offset: 1, 1
+  index: -1
+PigPng/Neck
+  rotate: true
+  xy: 212, 23
+  size: 37, 43
+  orig: 47, 47
+  offset: 0, 0
+  index: -1
+PigPng/Nose1
+  rotate: false
+  xy: 422, 39
+  size: 18, 21
+  orig: 18, 21
+  offset: 0, 0
+  index: -1
+PigPng/Nose2
+  rotate: true
+  xy: 191, 3
+  size: 18, 26
+  orig: 18, 27
+  offset: 0, 0
+  index: -1
+PigPng/Shadow
+  rotate: false
+  xy: 100, 10
+  size: 7, 3
+  orig: 9, 5
+  offset: 1, 1
+  index: -1
+PigPng/Sleep
+  rotate: false
+  xy: 338, 13
+  size: 15, 22
+  orig: 16, 22
+  offset: 1, 0
+  index: -1
+PigPng/Tail
+  rotate: true
+  xy: 61, 2
+  size: 11, 23
+  orig: 11, 26
+  offset: 0, 0
+  index: -1
+PigPng/ULegB
+  rotate: true
+  xy: 135, 2
+  size: 15, 23
+  orig: 15, 23
+  offset: 0, 0
+  index: -1
+PigPng/ULegF
+  rotate: true
+  xy: 404, 25
+  size: 12, 15
+  orig: 12, 15
+  offset: 0, 0
+  index: -1
+PigPng/Ya
+  rotate: false
+  xy: 245, 13
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1

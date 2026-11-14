@@ -1,0 +1,103 @@
+
+farmlandAnimal.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+MoleTu/Yan2
+  rotate: false
+  xy: 177, 101
+  size: 9, 9
+  orig: 9, 9
+  offset: 0, 0
+  index: -1
+MoleTu/maozi
+  rotate: false
+  xy: 2, 2
+  size: 30, 17
+  orig: 30, 17
+  offset: 0, 0
+  index: -1
+MoleTu/shen
+  rotate: true
+  xy: 143, 45
+  size: 42, 25
+  orig: 42, 25
+  offset: 0, 0
+  index: -1
+MoleTu/shen1
+  rotate: false
+  xy: 117, 89
+  size: 49, 50
+  orig: 49, 50
+  offset: 0, 0
+  index: -1
+MoleTu/tou
+  rotate: false
+  xy: 143, 13
+  size: 37, 30
+  orig: 37, 30
+  offset: 0, 0
+  index: -1
+MoleTu/tou1
+  rotate: true
+  xy: 105, 32
+  size: 48, 36
+  orig: 48, 36
+  offset: 0, 0
+  index: -1
+MoleTu/tu2
+  rotate: true
+  xy: 168, 120
+  size: 19, 14
+  orig: 19, 14
+  offset: 0, 0
+  index: -1
+MoleTu/tudi
+  rotate: false
+  xy: 2, 21
+  size: 101, 59
+  orig: 101, 59
+  offset: 0, 0
+  index: -1
+MoleTu/tudi1
+  rotate: false
+  xy: 2, 82
+  size: 113, 57
+  orig: 115, 59
+  offset: 1, 0
+  index: -1
+MoleTu/xing
+  rotate: false
+  xy: 168, 99
+  size: 7, 11
+  orig: 7, 11
+  offset: 0, 0
+  index: -1
+MoleTu/yan
+  rotate: false
+  xy: 168, 112
+  size: 18, 6
+  orig: 21, 6
+  offset: 1, 0
+  index: -1
+MoleTu/yan1
+  rotate: false
+  xy: 105, 22
+  size: 19, 8
+  orig: 19, 8
+  offset: 0, 0
+  index: -1
+MoleTu/zhuazi
+  rotate: false
+  xy: 34, 3
+  size: 15, 16
+  orig: 16, 16
+  offset: 1, 0
+  index: -1
+MoleTu/zui
+  rotate: false
+  xy: 51, 8
+  size: 14, 11
+  orig: 16, 12
+  offset: 0, 0
+  index: -1

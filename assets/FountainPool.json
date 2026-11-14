@@ -1,0 +1,152 @@
+{
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone1", "parent": "root", "x": 5.3, "y": 85.2 },
+	{ "name": "bone13", "parent": "bone1", "x": -5.91, "y": 9.01, "scaleX": 1.3, "scaleY": 1.3 },
+	{ "name": "bone2", "parent": "bone1", "x": -5.48, "y": 6.2 },
+	{ "name": "bone3", "parent": "bone1", "x": -4.94, "y": 3.02 },
+	{ "name": "bone4", "parent": "bone1", "x": -3.78, "y": -41.12 },
+	{ "name": "bone5", "parent": "bone1", "x": -2.73, "y": 9.53, "scaleX": 0.845, "scaleY": 0.448 },
+	{ "name": "bone6", "parent": "bone1", "x": -6.94, "y": 57.26 },
+	{ "name": "bone9", "parent": "bone1", "x": -6.69, "y": 51.75 }
+],
+"slots": [
+	{ "name": "funtain1", "bone": "bone1", "attachment": "funtain1" },
+	{ "name": "scdh1", "bone": "bone4", "attachment": "scdh1" },
+	{ "name": "sl", "bone": "bone6", "attachment": "sl" },
+	{ "name": "lsdh1", "bone": "bone2", "attachment": "lsdh1" },
+	{ "name": "lsdh2", "bone": "bone3", "attachment": "lsdh2" },
+	{ "name": "scdh2", "bone": "bone5", "attachment": "scdh2" },
+	{ "name": "s-light-wb-01", "bone": "bone9", "attachment": "s-light-wb-01" },
+	{ "name": "bone13", "bone": "bone13", "attachment": "wind_oura_01_inver" }
+],
+"skins": {
+	"default": {
+		"bone13": {
+			"wind_oura_01_inver": { "scaleX": 0.769, "scaleY": 0.769, "width": 75, "height": 49 }
+		},
+		"funtain1": {
+			"funtain1": { "path": "funtain1", "x": -2.5, "y": -20.5, "width": 99, "height": 143 }
+		},
+		"lsdh1": {
+			"lsdh1": { "path": "lsdh1", "x": -0.49, "y": -4.5, "width": 62, "height": 109 }
+		},
+		"lsdh2": {
+			"lsdh2": { "path": "lsdh2", "x": -1.5, "y": -2.5, "width": 63, "height": 108 }
+		},
+		"s-light-wb-01": {
+			"s-light-wb-01": { "path": "s-light-wb-01", "x": 0.83, "y": 2.13, "width": 20, "height": 20 }
+		},
+		"scdh1": {
+			"scdh1": { "path": "scdh1", "x": 2.02, "y": -2.07, "width": 52, "height": 30 }
+		},
+		"scdh2": {
+			"scdh2": { "path": "scdh2", "x": -0.41, "y": -1.79, "width": 46, "height": 31 }
+		},
+		"sl": {
+			"sl": { "path": "sl", "x": 1.14, "y": -28.52, "width": 33, "height": 58 }
+		}
+	}
+},
+"animations": {
+	"FountainPool": {
+		"bones": {
+			"bone4": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.5333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2666, "x": 4.94, "y": 0 },
+					{ "time": 0.5333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.906, "y": 0.922 },
+					{ "time": 0.2, "x": 1.055, "y": 1.251 },
+					{ "time": 0.2666, "x": 0.906, "y": 0.922 },
+					{ "time": 0.4666, "x": 1.055, "y": 1.251 },
+					{ "time": 0.5333, "x": 0.906, "y": 0.922 }
+				]
+			},
+			"bone6": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1333, "x": 0, "y": 0.98 },
+					{ "time": 0.2666, "x": 0, "y": 0 },
+					{ "time": 0.4, "x": 0, "y": 0.98 },
+					{ "time": 0.5333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 2, "y": 2 },
+					{ "time": 0.1333, "x": 2, "y": 2.06 },
+					{ "time": 0.2666, "x": 2, "y": 2 },
+					{ "time": 0.4, "x": 2, "y": 2.06 },
+					{ "time": 0.5333, "x": 2, "y": 2 }
+				]
+			},
+			"bone5": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2666, "x": 6.42, "y": 0 },
+					{ "time": 0.5333, "x": 0, "y": 0 }
+				]
+			},
+			"bone13": {
+				"translate": [
+					{ "time": 0, "x": 2.57, "y": -2.3 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.558, "y": 0.189 },
+					{ "time": 0.2666, "x": 0.628, "y": 0.218 },
+					{ "time": 0.4666, "x": 0.558, "y": 0.189 }
+				]
+			},
+			"bone9": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.2666, "angle": 180 },
+					{ "time": 0.5333, "angle": 360 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 3.45 }
+				]
+			}
+		},
+		"slots": {
+			"lsdh1": {
+				"attachment": [
+					{ "time": 0, "name": "lsdh1" },
+					{ "time": 0.1333, "name": null },
+					{ "time": 0.2666, "name": "lsdh1" },
+					{ "time": 0.4, "name": null },
+					{ "time": 0.5333, "name": "lsdh1" }
+				]
+			},
+			"lsdh2": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.1333, "name": "lsdh2" },
+					{ "time": 0.2666, "name": null },
+					{ "time": 0.4, "name": "lsdh2" },
+					{ "time": 0.5333, "name": null }
+				]
+			},
+			"scdh1": {
+				"color": [
+					{ "time": 0, "color": "ffffff9e" },
+					{ "time": 0.2, "color": "ffffff11" },
+					{ "time": 0.2666, "color": "ffffff8b" },
+					{ "time": 0.4666, "color": "ffffff11" },
+					{ "time": 0.5333, "color": "ffffff9e" }
+				]
+			},
+			"scdh2": {
+				"color": [
+					{ "time": 0, "color": "ffffff9a" }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,54 @@
+
+Well.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SwanWater0001
+  rotate: false
+  xy: 241, 131
+  size: 135, 23
+  orig: 152, 25
+  offset: 9, 1
+  index: -1
+SwanWater0002
+  rotate: true
+  xy: 216, 11
+  size: 143, 23
+  orig: 152, 25
+  offset: 5, 1
+  index: -1
+SwanWater0003
+  rotate: true
+  xy: 27, 5
+  size: 149, 25
+  orig: 152, 25
+  offset: 2, 0
+  index: -1
+SwanWater0004
+  rotate: true
+  xy: 2, 2
+  size: 152, 23
+  orig: 152, 25
+  offset: 0, 2
+  index: -1
+flower
+  rotate: true
+  xy: 359, 107
+  size: 22, 13
+  orig: 24, 13
+  offset: 1, 0
+  index: -1
+sj
+  rotate: false
+  xy: 54, 9
+  size: 160, 145
+  orig: 161, 147
+  offset: 0, 2
+  index: -1
+sjb
+  rotate: true
+  xy: 241, 8
+  size: 121, 116
+  orig: 161, 147
+  offset: 6, 13
+  index: -1
