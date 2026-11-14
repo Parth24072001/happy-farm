@@ -1,0 +1,17 @@
+{
+  "name": "LittlePig",
+  "anims": {
+    "LittlePig": {
+      "frames": [
+        "assets/scene/anims/LittlePig/LittlePig/000.png",
+        "assets/scene/anims/LittlePig/LittlePig/001.png",
+        "assets/scene/anims/LittlePig/LittlePig/002.png",
+        "assets/scene/anims/LittlePig/LittlePig/003.png",
+        "assets/scene/anims/LittlePig/LittlePig/004.png",
+        "assets/scene/anims/LittlePig/LittlePig/005.png"
+      ],
+      "fps": 12.0,
+      "duration": 0.4
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "name": "Cat",
+  "anims": {
+    "Idle": {
+      "frames": [
+        "assets/scene/anims/Cat/Idle/000.png",
+        "assets/scene/anims/Cat/Idle/001.png",
+        "assets/scene/anims/Cat/Idle/002.png",
+        "assets/scene/anims/Cat/Idle/003.png",
+        "assets/scene/anims/Cat/Idle/004.png",
+        "assets/scene/anims/Cat/Idle/005.png",
+        "assets/scene/anims/Cat/Idle/006.png",
+        "assets/scene/anims/Cat/Idle/007.png",
+        "assets/scene/anims/Cat/Idle/008.png",
+        "assets/scene/anims/Cat/Idle/009.png",
+        "assets/scene/anims/Cat/Idle/010.png",
+        "assets/scene/anims/Cat/Idle/011.png",
+        "assets/scene/anims/Cat/Idle/012.png",
+        "assets/scene/anims/Cat/Idle/013.png",
+        "assets/scene/anims/Cat/Idle/014.png",
+        "assets/scene/anims/Cat/Idle/015.png",
+        "assets/scene/anims/Cat/Idle/016.png",
+        "assets/scene/anims/Cat/Idle/017.png",
+        "assets/scene/anims/Cat/Idle/018.png",
+        "assets/scene/anims/Cat/Idle/019.png",
+        "assets/scene/anims/Cat/Idle/020.png",
+        "assets/scene/anims/Cat/Idle/021.png",
+        "assets/scene/anims/Cat/Idle/022.png",
+        "assets/scene/anims/Cat/Idle/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 4.0
+    },
+    "Walk": {
+      "frames": [
+        "assets/scene/anims/Cat/Walk/000.png",
+        "assets/scene/anims/Cat/Walk/001.png",
+        "assets/scene/anims/Cat/Walk/002.png",
+        "assets/scene/anims/Cat/Walk/003.png",
+        "assets/scene/anims/Cat/Walk/004.png",
+        "assets/scene/anims/Cat/Walk/005.png",
+        "assets/scene/anims/Cat/Walk/006.png",
+        "assets/scene/anims/Cat/Walk/007.png",
+        "assets/scene/anims/Cat/Walk/008.png",
+        "assets/scene/anims/Cat/Walk/009.png",
+        "assets/scene/anims/Cat/Walk/010.png"
+      ],
+      "fps": 12.0,
+      "duration": 0.8
+    },
+    "Run": {
+      "frames": [
+        "assets/scene/anims/Cat/Run/000.png",
+        "assets/scene/anims/Cat/Run/001.png",
+        "assets/scene/anims/Cat/Run/002.png",
+        "assets/scene/anims/Cat/Run/003.png",
+        "assets/scene/anims/Cat/Run/004.png",
+        "assets/scene/anims/Cat/Run/005.png"
+      ],
+      "fps": 12.0,
+      "duration": 0.4
+    },
+    "Eat": {
+      "frames": [
+        "assets/scene/anims/Cat/Eat/000.png",
+        "assets/scene/anims/Cat/Eat/001.png",
+        "assets/scene/anims/Cat/Eat/002.png",
+        "assets/scene/anims/Cat/Eat/003.png",
+        "assets/scene/anims/Cat/Eat/004.png",
+        "assets/scene/anims/Cat/Eat/005.png",
+        "assets/scene/anims/Cat/Eat/006.png",
+        "assets/scene/anims/Cat/Eat/007.png",
+        "assets/scene/anims/Cat/Eat/008.png",
+        "assets/scene/anims/Cat/Eat/009.png",
+        "assets/scene/anims/Cat/Eat/010.png",
+        "assets/scene/anims/Cat/Eat/011.png",
+        "assets/scene/anims/Cat/Eat/012.png",
+        "assets/scene/anims/Cat/Eat/013.png",
+        "assets/scene/anims/Cat/Eat/014.png",
+        "assets/scene/anims/Cat/Eat/015.png",
+        "assets/scene/anims/Cat/Eat/016.png",
+        "assets/scene/anims/Cat/Eat/017.png",
+        "assets/scene/anims/Cat/Eat/018.png",
+        "assets/scene/anims/Cat/Eat/019.png",
+        "assets/scene/anims/Cat/Eat/020.png",
+        "assets/scene/anims/Cat/Eat/021.png",
+        "assets/scene/anims/Cat/Eat/022.png",
+        "assets/scene/anims/Cat/Eat/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 3.9333
+    },
+    "Sleep": {
+      "frames": [
+        "assets/scene/anims/Cat/Sleep/000.png",
+        "assets/scene/anims/Cat/Sleep/001.png",
+        "assets/scene/anims/Cat/Sleep/002.png",
+        "assets/scene/anims/Cat/Sleep/003.png",
+        "assets/scene/anims/Cat/Sleep/004.png",
+        "assets/scene/anims/Cat/Sleep/005.png",
+        "assets/scene/anims/Cat/Sleep/006.png",
+        "assets/scene/anims/Cat/Sleep/007.png",
+        "assets/scene/anims/Cat/Sleep/008.png",
+        "assets/scene/anims/Cat/Sleep/009.png",
+        "assets/scene/anims/Cat/Sleep/010.png"
+      ],
+      "fps": 12.0,
+      "duration": 0.8
+    }
+  }
+}

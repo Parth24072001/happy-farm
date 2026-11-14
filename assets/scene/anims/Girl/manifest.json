@@ -1,0 +1,111 @@
+{
+  "name": "Girl",
+  "anims": {
+    "Idle": {
+      "frames": [
+        "assets/scene/anims/Girl/Idle/000.png",
+        "assets/scene/anims/Girl/Idle/001.png",
+        "assets/scene/anims/Girl/Idle/002.png",
+        "assets/scene/anims/Girl/Idle/003.png",
+        "assets/scene/anims/Girl/Idle/004.png",
+        "assets/scene/anims/Girl/Idle/005.png",
+        "assets/scene/anims/Girl/Idle/006.png",
+        "assets/scene/anims/Girl/Idle/007.png",
+        "assets/scene/anims/Girl/Idle/008.png",
+        "assets/scene/anims/Girl/Idle/009.png",
+        "assets/scene/anims/Girl/Idle/010.png",
+        "assets/scene/anims/Girl/Idle/011.png",
+        "assets/scene/anims/Girl/Idle/012.png",
+        "assets/scene/anims/Girl/Idle/013.png",
+        "assets/scene/anims/Girl/Idle/014.png",
+        "assets/scene/anims/Girl/Idle/015.png",
+        "assets/scene/anims/Girl/Idle/016.png",
+        "assets/scene/anims/Girl/Idle/017.png",
+        "assets/scene/anims/Girl/Idle/018.png",
+        "assets/scene/anims/Girl/Idle/019.png",
+        "assets/scene/anims/Girl/Idle/020.png",
+        "assets/scene/anims/Girl/Idle/021.png",
+        "assets/scene/anims/Girl/Idle/022.png",
+        "assets/scene/anims/Girl/Idle/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 2.0
+    },
+    "Walk": {
+      "frames": [
+        "assets/scene/anims/Girl/Walk/000.png",
+        "assets/scene/anims/Girl/Walk/001.png",
+        "assets/scene/anims/Girl/Walk/002.png",
+        "assets/scene/anims/Girl/Walk/003.png",
+        "assets/scene/anims/Girl/Walk/004.png",
+        "assets/scene/anims/Girl/Walk/005.png",
+        "assets/scene/anims/Girl/Walk/006.png",
+        "assets/scene/anims/Girl/Walk/007.png",
+        "assets/scene/anims/Girl/Walk/008.png",
+        "assets/scene/anims/Girl/Walk/009.png",
+        "assets/scene/anims/Girl/Walk/010.png",
+        "assets/scene/anims/Girl/Walk/011.png",
+        "assets/scene/anims/Girl/Walk/012.png",
+        "assets/scene/anims/Girl/Walk/013.png",
+        "assets/scene/anims/Girl/Walk/014.png",
+        "assets/scene/anims/Girl/Walk/015.png",
+        "assets/scene/anims/Girl/Walk/016.png",
+        "assets/scene/anims/Girl/Walk/017.png",
+        "assets/scene/anims/Girl/Walk/018.png",
+        "assets/scene/anims/Girl/Walk/019.png",
+        "assets/scene/anims/Girl/Walk/020.png",
+        "assets/scene/anims/Girl/Walk/021.png",
+        "assets/scene/anims/Girl/Walk/022.png",
+        "assets/scene/anims/Girl/Walk/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 3.2
+    },
+    "Cheer": {
+      "frames": [
+        "assets/scene/anims/Girl/Cheer/000.png",
+        "assets/scene/anims/Girl/Cheer/001.png",
+        "assets/scene/anims/Girl/Cheer/002.png",
+        "assets/scene/anims/Girl/Cheer/003.png",
+        "assets/scene/anims/Girl/Cheer/004.png",
+        "assets/scene/anims/Girl/Cheer/005.png",
+        "assets/scene/anims/Girl/Cheer/006.png",
+        "assets/scene/anims/Girl/Cheer/007.png",
+        "assets/scene/anims/Girl/Cheer/008.png",
+        "assets/scene/anims/Girl/Cheer/009.png"
+      ],
+      "fps": 12.0,
+      "duration": 0.7666
+    },
+    "Wait": {
+      "frames": [
+        "assets/scene/anims/Girl/Wait/000.png",
+        "assets/scene/anims/Girl/Wait/001.png",
+        "assets/scene/anims/Girl/Wait/002.png",
+        "assets/scene/anims/Girl/Wait/003.png",
+        "assets/scene/anims/Girl/Wait/004.png",
+        "assets/scene/anims/Girl/Wait/005.png",
+        "assets/scene/anims/Girl/Wait/006.png",
+        "assets/scene/anims/Girl/Wait/007.png",
+        "assets/scene/anims/Girl/Wait/008.png",
+        "assets/scene/anims/Girl/Wait/009.png",
+        "assets/scene/anims/Girl/Wait/010.png",
+        "assets/scene/anims/Girl/Wait/011.png",
+        "assets/scene/anims/Girl/Wait/012.png",
+        "assets/scene/anims/Girl/Wait/013.png",
+        "assets/scene/anims/Girl/Wait/014.png",
+        "assets/scene/anims/Girl/Wait/015.png",
+        "assets/scene/anims/Girl/Wait/016.png",
+        "assets/scene/anims/Girl/Wait/017.png",
+        "assets/scene/anims/Girl/Wait/018.png",
+        "assets/scene/anims/Girl/Wait/019.png",
+        "assets/scene/anims/Girl/Wait/020.png",
+        "assets/scene/anims/Girl/Wait/021.png",
+        "assets/scene/anims/Girl/Wait/022.png",
+        "assets/scene/anims/Girl/Wait/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 4.0
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "sevenDog",
+  "anims": {
+    "sevenDog": {
+      "frames": [
+        "assets/scene/anims/sevenDog/sevenDog/000.png",
+        "assets/scene/anims/sevenDog/sevenDog/001.png",
+        "assets/scene/anims/sevenDog/sevenDog/002.png",
+        "assets/scene/anims/sevenDog/sevenDog/003.png",
+        "assets/scene/anims/sevenDog/sevenDog/004.png",
+        "assets/scene/anims/sevenDog/sevenDog/005.png",
+        "assets/scene/anims/sevenDog/sevenDog/006.png",
+        "assets/scene/anims/sevenDog/sevenDog/007.png",
+        "assets/scene/anims/sevenDog/sevenDog/008.png",
+        "assets/scene/anims/sevenDog/sevenDog/009.png",
+        "assets/scene/anims/sevenDog/sevenDog/010.png",
+        "assets/scene/anims/sevenDog/sevenDog/011.png",
+        "assets/scene/anims/sevenDog/sevenDog/012.png",
+        "assets/scene/anims/sevenDog/sevenDog/013.png",
+        "assets/scene/anims/sevenDog/sevenDog/014.png",
+        "assets/scene/anims/sevenDog/sevenDog/015.png",
+        "assets/scene/anims/sevenDog/sevenDog/016.png",
+        "assets/scene/anims/sevenDog/sevenDog/017.png",
+        "assets/scene/anims/sevenDog/sevenDog/018.png",
+        "assets/scene/anims/sevenDog/sevenDog/019.png",
+        "assets/scene/anims/sevenDog/sevenDog/020.png",
+        "assets/scene/anims/sevenDog/sevenDog/021.png",
+        "assets/scene/anims/sevenDog/sevenDog/022.png",
+        "assets/scene/anims/sevenDog/sevenDog/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 2.0
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Girl_Blue",
+  "anims": {
+    "Idle": {
+      "frames": [
+        "assets/scene/anims/Girl_Blue/Idle/000.png",
+        "assets/scene/anims/Girl_Blue/Idle/001.png",
+        "assets/scene/anims/Girl_Blue/Idle/002.png",
+        "assets/scene/anims/Girl_Blue/Idle/003.png",
+        "assets/scene/anims/Girl_Blue/Idle/004.png",
+        "assets/scene/anims/Girl_Blue/Idle/005.png",
+        "assets/scene/anims/Girl_Blue/Idle/006.png",
+        "assets/scene/anims/Girl_Blue/Idle/007.png",
+        "assets/scene/anims/Girl_Blue/Idle/008.png",
+        "assets/scene/anims/Girl_Blue/Idle/009.png",
+        "assets/scene/anims/Girl_Blue/Idle/010.png",
+        "assets/scene/anims/Girl_Blue/Idle/011.png",
+        "assets/scene/anims/Girl_Blue/Idle/012.png",
+        "assets/scene/anims/Girl_Blue/Idle/013.png",
+        "assets/scene/anims/Girl_Blue/Idle/014.png",
+        "assets/scene/anims/Girl_Blue/Idle/015.png",
+        "assets/scene/anims/Girl_Blue/Idle/016.png",
+        "assets/scene/anims/Girl_Blue/Idle/017.png",
+        "assets/scene/anims/Girl_Blue/Idle/018.png",
+        "assets/scene/anims/Girl_Blue/Idle/019.png",
+        "assets/scene/anims/Girl_Blue/Idle/020.png",
+        "assets/scene/anims/Girl_Blue/Idle/021.png",
+        "assets/scene/anims/Girl_Blue/Idle/022.png",
+        "assets/scene/anims/Girl_Blue/Idle/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 3.9666
+    }
+  }
+}

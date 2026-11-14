@@ -1,525 +1,81 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Happy Farm · Spine Character Player</title>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Farm · Animated Characters</title>
 <style>
-  :root {
-    --bg: #1a2418;
-    --panel: #243022;
-    --line: #3a4d36;
-    --text: #e8f0df;
-    --muted: #9bb08a;
-    --accent: #c6e89a;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background:
-      radial-gradient(ellipse at 30% 10%, #2a3a28 0%, transparent 50%),
-      radial-gradient(ellipse at 80% 80%, #1e2a1c 0%, transparent 45%),
-      var(--bg);
-    color: var(--text);
-    font-family: "Trebuchet MS", sans-serif;
-    min-height: 100vh;
-  }
-  header {
-    padding: 14px 18px;
-    border-bottom: 1px solid var(--line);
-    background: rgba(31,44,31,.92);
-    position: sticky; top: 0; z-index: 2;
-  }
-  h1 { margin: 0; font-size: 20px; }
-  h1 small { display: block; margin-top: 4px; font-size: 12px; color: var(--muted); font-weight: 400; }
-  a { color: var(--accent); }
-  .wrap {
-    display: grid;
-    grid-template-columns: 220px 1fr;
-    gap: 0;
-    min-height: calc(100vh - 70px);
-  }
-  .side {
-    border-right: 1px solid var(--line);
-    background: var(--panel);
-    padding: 12px;
-    overflow: auto;
-  }
-  .side h2 { margin: 8px 0 6px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
-  .char-btn, .anim-btn {
-    display: block; width: 100%;
-    text-align: left;
-    margin: 0 0 6px;
-    padding: 8px 10px;
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    background: #1c271a;
-    color: var(--text);
-    cursor: pointer;
-    font: inherit;
-  }
-  .char-btn.active, .anim-btn.active {
-    border-color: var(--accent);
-    background: #2c3d28;
-    color: var(--accent);
-  }
-  .stage {
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background:
-      linear-gradient(45deg, #222e20 25%, transparent 25%) 0 0 / 24px 24px,
-      linear-gradient(-45deg, #222e20 25%, transparent 25%) 0 0 / 24px 24px,
-      #172016;
-  }
-  canvas {
-    max-width: 96%;
-    max-height: 86vh;
-    image-rendering: auto;
-  }
-  .hud {
-    position: absolute; left: 16px; bottom: 14px;
-    background: rgba(20,28,18,.85);
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    padding: 10px 12px;
-    font-size: 12px;
-    color: var(--muted);
-    max-width: min(420px, 90%);
-  }
-  .hud strong { color: var(--text); }
-  .note {
-    margin-top: 10px;
-    padding: 10px;
-    border-radius: 10px;
-    background: #1c271a;
-    border: 1px solid var(--line);
-    font-size: 11px;
-    color: var(--muted);
-    line-height: 1.45;
-  }
-  @media (max-width: 760px) {
-    .wrap { grid-template-columns: 1fr; }
-    .side { border-right: 0; border-bottom: 1px solid var(--line); max-height: 220px; }
-  }
-</style>
-</head>
-<body>
-<header>
-  <h1>Spine Character Player
-    <small>Same pipeline as the APK: <code>Name.png</code> + <code>Name.atlas</code> + <code>Name.json</code> → bone pose + animation timelines ·
-      <a href="assembled_characters.html">Static gallery</a> ·
-      <a href="candy_day_farm.html">Farm</a>
-    </small>
-  </h1>
-</header>
+:root{--bg:#1a2418;--panel:#243022;--line:#3a4d36;--text:#e8f0df;--muted:#9bb08a;--accent:#c6e89a}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 30% 10%,#2a3a28,transparent 50%),var(--bg);color:var(--text);font-family:Trebuchet MS,sans-serif;min-height:100vh}
+header{padding:14px 18px;border-bottom:1px solid var(--line);background:rgba(31,44,31,.92);position:sticky;top:0;z-index:2}
+h1{margin:0;font-size:20px} h1 small{display:block;margin-top:4px;font-size:12px;color:var(--muted);font-weight:400}
+a{color:var(--accent)}
+.wrap{display:grid;grid-template-columns:220px 1fr;min-height:calc(100vh - 70px)}
+.side{border-right:1px solid var(--line);background:var(--panel);padding:12px;overflow:auto}
+.side h2{margin:8px 0 6px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+button{display:block;width:100%;text-align:left;margin:0 0 6px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:#1c271a;color:var(--text);cursor:pointer;font:inherit}
+button.active{border-color:var(--accent);background:#2c3d28;color:var(--accent)}
+.stage{position:relative;display:flex;align-items:center;justify-content:center;background:linear-gradient(45deg,#222e20 25%,transparent 25%) 0 0/24px 24px,#172016;padding:24px}
+#view{width:min(420px,80vw);height:min(520px,70vh);object-fit:contain;image-rendering:auto}
+.hud{position:absolute;left:16px;bottom:14px;background:rgba(20,28,18,.85);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:12px;color:var(--muted)}
+.hud strong{color:var(--text)}
+.note{margin-top:10px;padding:10px;border-radius:10px;background:#1c271a;border:1px solid var(--line);font-size:11px;color:var(--muted);line-height:1.45}
+@media(max-width:760px){.wrap{grid-template-columns:1fr}.side{max-height:220px;border-right:0;border-bottom:1px solid var(--line)}}
+</style></head><body>
+<header><h1>Animated Characters <small>Pre-rendered from APK Spine bones/atlas (proper Walk/Run/Idle) · <a href="assembled_characters.html">Still gallery</a> · <a href="candy_day_farm.html">Farm</a></small></h1></header>
 <div class="wrap">
-  <aside class="side">
-    <h2>Characters</h2>
-    <div id="chars"></div>
-    <h2>Animations</h2>
-    <div id="anims"></div>
-    <div class="note">
-      APK native code (<code>libfarm.so</code>) is encrypted, but every character ships as a Spine 2.x triad.
-      Game logic picks an anim by state (Idle / Walk / Eat / Sleep / Big_* / Little_*) and the runtime
-      parents atlas regions onto bones each frame.
-    </div>
-  </aside>
-  <main class="stage">
-    <canvas id="cv" width="720" height="720"></canvas>
-    <div class="hud" id="hud">Loading…</div>
-  </main>
+<aside class="side">
+<h2>Characters</h2><div id="chars"></div>
+<h2>Animations</h2><div id="anims"></div>
+<div class="note">Frames are baked with the same Spine 2.x bone math the game uses (shortest-path rotate, slot attachment swaps). Canvas live runtime was skipped because it kept warping parts.</div>
+</aside>
+<main class="stage"><img id="view" alt=""><div class="hud" id="hud">Loading…</div></main>
 </div>
 <script>
-const CHARACTERS = [
-  "Girl", "Girl_Blue", "Dog", "Cat", "Pig", "LittlePig", "YellowPig", "BalletPig",
-  "AngoraRabbit", "WhiteRabbit", "PandaRabbit", "Barbiealpaca", "Brownalpaca",
-  "ChristmasHorse", "Unicorn", "Sheep", "Cow", "Goat", "Swan", "sevenDog", "man", "Peddler"
-];
+const CATALOG = [{"name": "Girl", "src": "assets/scene/anims/Girl/manifest.json", "anims": ["Idle", "Walk", "Cheer", "Wait"]}, {"name": "Girl_Blue", "src": "assets/scene/anims/Girl_Blue/manifest.json", "anims": ["Idle"]}, {"name": "Dog", "src": "assets/scene/anims/Dog/manifest.json", "anims": ["Idle", "Walk", "Run", "Eat", "Sleep"]}, {"name": "Cat", "src": "assets/scene/anims/Cat/manifest.json", "anims": ["Idle", "Walk", "Run", "Eat", "Sleep"]}, {"name": "Pig", "src": "assets/scene/anims/Pig/manifest.json", "anims": ["Walk", "Grow", "Hungry", "Harvest", "Harvesting"]}, {"name": "LittlePig", "src": "assets/scene/anims/LittlePig/manifest.json", "anims": ["LittlePig"]}, {"name": "YellowPig", "src": "assets/scene/anims/YellowPig/manifest.json", "anims": ["Big_Idle_1", "Big_Walk", "Big_Run", "Big_Eat", "Big_Sleep", "Big_Caress"]}, {"name": "BalletPig", "src": "assets/scene/anims/BalletPig/manifest.json", "anims": ["Big_Idle_1", "Big_Walk", "Big_Run", "Big_Eat", "Big_Sleep", "Big_Caress"]}, {"name": "HuaPig", "src": "assets/scene/anims/HuaPig/manifest.json", "anims": ["Big_Idle_1", "Big_Walk", "Big_Run", "Big_Eat", "Big_Sleep", "Big_Caress"]}, {"name": "GentlemanPig", "src": "assets/scene/anims/GentlemanPig/manifest.json", "anims": ["Big_Idle_1", "Big_Walk", "Big_Run", "Big_Eat", "Big_Sleep", "Big_Caress"]}, {"name": "FootballPigs", "src": "assets/scene/anims/FootballPigs/manifest.json", "anims": ["Big_Idle_1", "Big_Walk", "Big_Run", "Big_Eat", "Big_Sleep", "Big_Caress"]}, {"name": "WanDouPig", "src": "assets/scene/anims/WanDouPig/manifest.json", "anims": ["Big_Idle_1", "Big_Walk", "Big_Run", "Big_Eat", "Big_Sleep", "Big_Caress"]}, {"name": "AngoraRabbit", "src": "assets/scene/anims/AngoraRabbit/manifest.json", "anims": ["Big_Idle_1", "Big_Walk", "Big_Run", "Big_Eat", "Big_Sleep", "Big_Caress"]}, {"name": "WhiteRabbit", "src": "assets/scene/anims/WhiteRabbit/manifest.json", "anims": ["Big_Idle_1", "Big_Walk", "Big_Run", "Big_Eat", "Big_Sleep", "Big_Caress"]}, {"name": "PandaRabbit", "src": "assets/scene/anims/PandaRabbit/manifest.json", "anims": ["Big_Idle_1", "Big_Walk", "Big_Run", "Big_Eat", "Big_Sleep", "Big_Caress"]}, {"name": "GrayRabbit", "src": "assets/scene/anims/GrayRabbit/manifest.json", "anims": ["Big_Idle_1", "Big_Walk", "Big_Run", "Big_Eat", "Big_Sleep", "Big_Caress"]}, {"name": "BaGeRabbit", "src": "assets/scene/anims/BaGeRabbit/manifest.json", "anims": ["Big_Idle_1", "Big_Walk", "Big_Run", "Big_Eat", "Big_Sleep", "Big_Caress"]}, {"name": "MiniRabbit", "src": "assets/scene/anims/MiniRabbit/manifest.json", "anims": ["Big_Idle_1", "Big_Walk", "Big_Run", "Big_Eat", "Big_Sleep", "Big_Caress"]}, {"name": "Barbiealpaca", "src": "assets/scene/anims/Barbiealpaca/manifest.json", "anims": ["Big_Idle_1", "Big_Walk", "Big_Run", "Big_Eat", "Big_Sleep", "Big_Caress"]}, {"name": "Brownalpaca", "src": "assets/scene/anims/Brownalpaca/manifest.json", "anims": ["Big_Idle_1", "Big_Walk", "Big_Run", "Big_Eat", "Big_Sleep", "Big_Caress"]}, {"name": "Gentlemanalpaca", "src": "assets/scene/anims/Gentlemanalpaca/manifest.json", "anims": ["Big_Idle_1", "Big_Walk", "Big_Run", "Big_Eat", "Big_Sleep", "Big_Caress"]}, {"name": "Farmeralpaca", "src": "assets/scene/anims/Farmeralpaca/manifest.json", "anims": ["Big_Idle_1", "Big_Walk", "Big_Run", "Big_Eat", "Big_Sleep", "Big_Caress"]}, {"name": "Mickeyalpaca", "src": "assets/scene/anims/Mickeyalpaca/manifest.json", "anims": ["Big_Idle_1", "Big_Walk", "Big_Run", "Big_Eat", "Big_Sleep", "Big_Caress"]}, {"name": "ChristmasHorse", "src": "assets/scene/anims/ChristmasHorse/manifest.json", "anims": ["Big_Idle_1", "Big_Walk", "Big_Run", "Big_Eat", "Big_Sleep", "Big_Caress"]}, {"name": "RainbowHorse", "src": "assets/scene/anims/RainbowHorse/manifest.json", "anims": ["Big_Idle_1", "Big_Walk", "Big_Run", "Big_Eat", "Big_Sleep", "Big_Caress"]}, {"name": "Unicorn", "src": "assets/scene/anims/Unicorn/manifest.json", "anims": ["Little_Idle_1", "Little_Idle_2", "Little_Idle_3", "Little_Idle_4"]}, {"name": "Shadowfax", "src": "assets/scene/anims/Shadowfax/manifest.json", "anims": ["Big_Idle_1", "Big_Walk", "Big_Run", "Big_Eat", "Big_Sleep", "Big_Caress"]}, {"name": "HipHopHorse", "src": "assets/scene/anims/HipHopHorse/manifest.json", "anims": ["Big_Idle_1", "Big_Walk", "Big_Run", "Big_Eat", "Big_Sleep", "Big_Caress"]}, {"name": "Sheep", "src": "assets/scene/anims/Sheep/manifest.json", "anims": ["Walk", "Grow", "Hungry", "Harvest", "Harvesting"]}, {"name": "Cow", "src": "assets/scene/anims/Cow/manifest.json", "anims": ["Walk", "Grow", "Hungry", "Harvest", "Harvesting"]}, {"name": "Goat", "src": "assets/scene/anims/Goat/manifest.json", "anims": ["Walk", "Grow", "Hungry", "Harvest", "Harvesting"]}, {"name": "Swan", "src": "assets/scene/anims/Swan/manifest.json", "anims": ["Walk", "Grow", "Hungry", "Harvest", "Harvesting"]}, {"name": "sevenDog", "src": "assets/scene/anims/sevenDog/manifest.json", "anims": ["sevenDog"]}, {"name": "SheepDog", "src": "assets/scene/anims/SheepDog/manifest.json", "anims": ["Idle", "Walk", "Run", "Eat", "Sleep"]}, {"name": "man", "src": "assets/scene/anims/man/manifest.json", "anims": ["man"]}, {"name": "Peddler", "src": "assets/scene/anims/Peddler/manifest.json", "anims": ["Walk", "Wait", "Back", "Back_Sale", "Down", "Down_Sale"]}, {"name": "Banker", "src": "assets/scene/anims/Banker/manifest.json", "anims": ["Idle", "Walk"]}, {"name": "FootballBaby", "src": "assets/scene/anims/FootballBaby/manifest.json", "anims": ["Idle", "Walk"]}, {"name": "Kangaroo", "src": "assets/scene/anims/Kangaroo/manifest.json", "anims": ["Go", "Put_GiftBox", "Put_Letter", "Send_GiftBox", "Send_Letter"]}, {"name": "Turkey_Color", "src": "assets/scene/anims/Turkey_Color/manifest.json", "anims": ["Big_Idle_1", "Big_Walk", "Big_Run", "Big_Eat", "Big_Sleep", "Big_Caress"]}];
+let cur = null, anim = null, frames = [], fps = 12, idx = 0, last = 0;
+const charsEl = document.getElementById('chars');
+const animsEl = document.getElementById('anims');
+const view = document.getElementById('view');
+const hud = document.getElementById('hud');
 
-const cv = document.getElementById("cv");
-const ctx = cv.getContext("2d");
-const hud = document.getElementById("hud");
-const charsEl = document.getElementById("chars");
-const animsEl = document.getElementById("anims");
-
-let state = {
-  name: "Girl",
-  anim: "Idle",
-  time: 0,
-  skeleton: null,
-  atlas: null,
-  page: null,
-  scale: 2.4,
+charsEl.innerHTML = CATALOG.map(c => `<button data-n="${c.name}">${c.name}</button>`).join('');
+charsEl.onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  loadChar(b.dataset.n);
 };
 
-function parseAtlas(text) {
-  const lines = text.split(/\r?\n/);
-  const regions = {};
-  let page = null;
-  let i = 0;
-  while (i < lines.length) {
-    const line = lines[i];
-    if (!line.trim()) { i++; continue; }
-    if (!line.startsWith(" ") && line.endsWith(".png")) {
-      page = line.trim(); i++; continue;
-    }
-    if (!line.startsWith(" ") && page && !line.includes(":")) {
-      const name = line.trim();
-      const props = {};
-      i++;
-      while (i < lines.length && lines[i].startsWith(" ")) {
-        const [k, v] = lines[i].trim().split(":");
-        props[k.trim()] = v.trim();
-        i++;
-      }
-      const [x, y] = props.xy.split(",").map(Number);
-      const [w, h] = props.size.split(",").map(Number);
-      regions[name] = { x, y, w, h, rotate: String(props.rotate).toLowerCase() === "true", page };
-      continue;
-    }
-    i++;
-  }
-  return regions;
+async function loadChar(name) {
+  [...charsEl.querySelectorAll('button')].forEach(b => b.classList.toggle('active', b.dataset.n === name));
+  hud.textContent = 'Loading ' + name + '…';
+  const m = await fetch('assets/scene/anims/' + name + '/manifest.json').then(r => r.json());
+  cur = m;
+  const prefer = ['Idle','Big_Idle_1','Walk','Big_Walk','Run','Big_Run'];
+  anim = prefer.find(a => m.anims[a]) || Object.keys(m.anims)[0];
+  animsEl.innerHTML = Object.keys(m.anims).map(a => `<button data-a="${a}">${a}</button>`).join('');
+  animsEl.onclick = e => {
+    const b = e.target.closest('button'); if (!b) return;
+    playAnim(b.dataset.a);
+  };
+  playAnim(anim);
 }
 
-function findRegion(regions, attName) {
-  if (regions[attName]) return regions[attName];
-  const base = attName.split("/").pop();
-  if (regions[base]) return regions[base];
-  for (const k of Object.keys(regions)) {
-    if (k.endsWith("/" + base) || k.endsWith(base)) return regions[k];
-  }
-  return null;
+function playAnim(name) {
+  anim = name;
+  const a = cur.anims[name];
+  frames = a.frames; fps = a.fps || 12; idx = 0; last = performance.now();
+  [...animsEl.querySelectorAll('button')].forEach(b => b.classList.toggle('active', b.dataset.a === name));
+  hud.innerHTML = `<strong>${cur.name}</strong> · <strong>${name}</strong> · ${frames.length} frames @ ${fps}fps`;
+  if (frames[0]) view.src = frames[0];
 }
 
-function loadImage(src) {
-  return new Promise((resolve, reject) => {
-    const img = new Image();
-    img.onload = () => resolve(img);
-    img.onerror = reject;
-    img.src = src;
-  });
-}
-
-function buildBones(bonesData) {
-  const bones = {};
-  const order = [];
-  for (const bd of bonesData) {
-    const b = {
-      name: bd.name,
-      parent: bd.parent || null,
-      x: bd.x || 0, y: bd.y || 0,
-      rotation: bd.rotation || 0,
-      scaleX: bd.scaleX == null ? 1 : bd.scaleX,
-      scaleY: bd.scaleY == null ? 1 : bd.scaleY,
-      setup: {
-        x: bd.x || 0, y: bd.y || 0,
-        rotation: bd.rotation || 0,
-        scaleX: bd.scaleX == null ? 1 : bd.scaleX,
-        scaleY: bd.scaleY == null ? 1 : bd.scaleY,
-      },
-      a: 1, b: 0, c: 0, d: 1,
-      worldX: 0, worldY: 0, worldRotation: 0,
-      worldScaleX: 1, worldScaleY: 1,
-    };
-    bones[b.name] = b;
-    order.push(b);
-  }
-  return { bones, order };
-}
-
-function resetToSetup(skel) {
-  for (const b of skel.order) {
-    b.x = b.setup.x; b.y = b.setup.y;
-    b.rotation = b.setup.rotation;
-    b.scaleX = b.setup.scaleX; b.scaleY = b.setup.scaleY;
-  }
-  for (const s of skel.slots) {
-    s.attachment = s.setupAttachment;
-  }
-}
-
-function updateWorld(skel) {
-  for (const b of skel.order) {
-    const rad = b.rotation * Math.PI / 180;
-    const cos = Math.cos(rad), sin = Math.sin(rad);
-    const la = cos * b.scaleX;
-    const lb = -sin * b.scaleY;
-    const lc = sin * b.scaleX;
-    const ld = cos * b.scaleY;
-    if (!b.parent || !skel.bones[b.parent]) {
-      b.a = la; b.b = lb; b.c = lc; b.d = ld;
-      b.worldX = b.x; b.worldY = b.y;
-      b.worldRotation = b.rotation;
-      b.worldScaleX = b.scaleX; b.worldScaleY = b.scaleY;
-    } else {
-      const p = skel.bones[b.parent];
-      b.a = p.a * la + p.b * lc;
-      b.b = p.a * lb + p.b * ld;
-      b.c = p.c * la + p.d * lc;
-      b.d = p.c * lb + p.d * ld;
-      b.worldX = p.a * b.x + p.b * b.y + p.worldX;
-      b.worldY = p.c * b.x + p.d * b.y + p.worldY;
-      b.worldRotation = p.worldRotation + b.rotation;
-      b.worldScaleX = p.worldScaleX * b.scaleX;
-      b.worldScaleY = p.worldScaleY * b.scaleY;
-    }
-  }
-}
-
-function lerp(a, b, t) { return a + (b - a) * t; }
-
-function sampleKeys(keys, time, fields) {
-  if (!keys || !keys.length) return null;
-  if (time <= keys[0].time) {
-    const out = {};
-    for (const f of fields) out[f] = keys[0][f] == null ? 0 : keys[0][f];
-    return out;
-  }
-  let i = 0;
-  while (i < keys.length - 1 && keys[i + 1].time < time) i++;
-  const a = keys[i], b = keys[Math.min(i + 1, keys.length - 1)];
-  if (a.curve === "stepped" || a.time === b.time) {
-    const out = {};
-    for (const f of fields) out[f] = a[f] == null ? 0 : a[f];
-    return out;
-  }
-  const t = (time - a.time) / Math.max(1e-6, b.time - a.time);
-  const out = {};
-  for (const f of fields) {
-    const av = a[f] == null ? 0 : a[f];
-    const bv = b[f] == null ? av : b[f];
-    out[f] = lerp(av, bv, t);
-  }
-  return out;
-}
-
-function animDuration(anim) {
-  let t = 0;
-  for (const timelines of Object.values(anim.bones || {})) {
-    for (const keys of Object.values(timelines)) {
-      if (keys && keys.length) t = Math.max(t, keys[keys.length - 1].time || 0);
-    }
-  }
-  for (const timelines of Object.values(anim.slots || {})) {
-    for (const keys of Object.values(timelines)) {
-      if (keys && keys.length) t = Math.max(t, keys[keys.length - 1].time || 0);
-    }
-  }
-  return Math.max(t, 0.01);
-}
-
-function applyAnimation(skel, animName, time) {
-  resetToSetup(skel);
-  const anim = skel.data.animations[animName];
-  if (!anim) { updateWorld(skel); return; }
-  const dur = animDuration(anim);
-  const t = time % dur;
-
-  for (const [boneName, timelines] of Object.entries(anim.bones || {})) {
-    const bone = skel.bones[boneName];
-    if (!bone) continue;
-    if (timelines.rotate) {
-      const s = sampleKeys(timelines.rotate, t, ["angle"]);
-      if (s) bone.rotation = bone.setup.rotation + s.angle;
-    }
-    if (timelines.translate) {
-      const s = sampleKeys(timelines.translate, t, ["x", "y"]);
-      if (s) { bone.x = bone.setup.x + s.x; bone.y = bone.setup.y + s.y; }
-    }
-    if (timelines.scale) {
-      const s = sampleKeys(timelines.scale, t, ["x", "y"]);
-      if (s) {
-        bone.scaleX = bone.setup.scaleX * (s.x == null ? 1 : s.x);
-        bone.scaleY = bone.setup.scaleY * (s.y == null ? 1 : s.y);
-      }
-    }
-  }
-
-  for (const [slotName, timelines] of Object.entries(anim.slots || {})) {
-    const slot = skel.slotMap[slotName];
-    if (!slot || !timelines.attachment) continue;
-    const keys = timelines.attachment;
-    let name = slot.setupAttachment;
-    for (const k of keys) {
-      if (k.time <= t) name = k.name;
-      else break;
-    }
-    slot.attachment = name;
-  }
-  updateWorld(skel);
-}
-
-function getAttachment(skel, slot) {
-  const attName = slot.attachment;
-  if (!attName) return null;
-  const skin = skel.skin;
-  const slotAtts = skin[slot.name] || {};
-  let att = slotAtts[attName];
-  let usedName = attName;
-  if (!att) {
-    for (const [k, v] of Object.entries(slotAtts)) {
-      if (k === attName || k.endsWith("/" + attName.split("/").pop())) {
-        att = v; usedName = k; break;
-      }
-    }
-  }
-  if (!att) return null;
-  return { name: usedName, data: att };
-}
-
-function cropRegion(page, reg) {
-  const c = document.createElement("canvas");
-  if (reg.rotate) {
-    c.width = reg.h; c.height = reg.w;
-    const cctx = c.getContext("2d");
-    cctx.translate(0, reg.w);
-    cctx.rotate(-Math.PI / 2);
-    cctx.drawImage(page, reg.x, reg.y, reg.h, reg.w, 0, 0, reg.h, reg.w);
-  } else {
-    c.width = reg.w; c.height = reg.h;
-    c.getContext("2d").drawImage(page, reg.x, reg.y, reg.w, reg.h, 0, 0, reg.w, reg.h);
-  }
-  return c;
-}
-
-const regionCache = new Map();
-function getRegionCanvas(page, reg, key) {
-  if (regionCache.has(key)) return regionCache.get(key);
-  const c = cropRegion(page, reg);
-  regionCache.set(key, c);
-  return c;
-}
-
-function drawSkeleton(skel) {
-  ctx.clearRect(0, 0, cv.width, cv.height);
-  const scale = state.scale;
-  const ox = cv.width / 2;
-  const oy = cv.height * 0.82;
-
-  for (const slot of skel.slots) {
-    if (/effect|particle|sd_/i.test(slot.name)) continue;
-    const got = getAttachment(skel, slot);
-    if (!got) continue;
-    const att = got.data;
-    const reg = findRegion(state.atlas, got.name);
-    if (!reg) continue;
-    const bone = skel.bones[slot.bone];
-    if (!bone) continue;
-
-    const ax = att.x || 0, ay = att.y || 0;
-    const arot = att.rotation || 0;
-    const asx = att.scaleX == null ? 1 : att.scaleX;
-    const asy = att.scaleY == null ? 1 : att.scaleY;
-    const aw = att.width || reg.w;
-    const ah = att.height || reg.h;
-
-    const wx = bone.a * ax + bone.b * ay + bone.worldX;
-    const wy = bone.c * ax + bone.d * ay + bone.worldY;
-    const wrot = bone.worldRotation + arot;
-    const wsx = bone.worldScaleX * asx;
-    const wsy = bone.worldScaleY * asy;
-
-    const img = getRegionCanvas(state.page, reg, got.name + (reg.rotate ? ":r" : ""));
-    const tw = Math.abs(aw * wsx) * scale;
-    const th = Math.abs(ah * wsy) * scale;
-
-    ctx.save();
-    // Spine Y-up → canvas Y-down
-    ctx.translate(ox + wx * scale, oy - wy * scale);
-    ctx.rotate(-wrot * Math.PI / 180);
-    ctx.scale(wsx < 0 ? -1 : 1, wsy < 0 ? -1 : 1);
-    ctx.drawImage(img, -tw / 2, -th / 2, tw, th);
-    ctx.restore();
-  }
-}
-
-async function loadCharacter(name) {
-  hud.textContent = `Loading ${name}…`;
-  regionCache.clear();
-  const base = `assets/${name}`;
-  const [atlasText, json, page] = await Promise.all([
-    fetch(base + ".atlas").then(r => r.text()),
-    fetch(base + ".json").then(r => r.json()),
-    loadImage(base + ".png"),
-  ]);
-  const atlas = parseAtlas(atlasText);
-  const { bones, order } = buildBones(json.bones || []);
-  const skin = (json.skins && (json.skins.default || Object.values(json.skins)[0])) || {};
-  const slots = (json.slots || []).map(s => ({
-    name: s.name,
-    bone: s.bone,
-    setupAttachment: s.attachment || null,
-    attachment: s.attachment || null,
-  }));
-  // Fill missing default attachments from skin first entry
-  for (const s of slots) {
-    if (!s.setupAttachment && skin[s.name]) {
-      s.setupAttachment = Object.keys(skin[s.name])[0];
-      s.attachment = s.setupAttachment;
-    }
-  }
-  const slotMap = Object.fromEntries(slots.map(s => [s.name, s]));
-  state.skeleton = { data: json, bones, order, slots, slotMap, skin };
-  state.atlas = atlas;
-  state.page = page;
-  state.name = name;
-  state.time = 0;
-
-  const animNames = Object.keys(json.animations || {});
-  state.anim = animNames.includes("Idle") ? "Idle"
-    : animNames.includes("Big_Idle_1") ? "Big_Idle_1"
-    : animNames.includes("Walk") ? "Walk"
-    : animNames[0];
-
-  renderCharButtons();
-  renderAnimButtons(animNames);
-  hud.innerHTML = `<strong>${name}</strong> · Spine bones ${order.length} · slots ${slots.length} · atlas regions ${Object.keys(atlas).length}<br>Playing <strong>${state.anim}</strong> (bone rotate/translate + slot attachment swaps)`;
-}
-
-function renderCharButtons() {
-  charsEl.innerHTML = CHARACTERS.map(n =>
-    `<button class="char-btn ${n === state.name ? "active" : ""}" data-c="${n}">${n}</button>`
-  ).join("");
-  charsEl.querySelectorAll(".char-btn").forEach(btn => {
-    btn.onclick = () => loadCharacter(btn.dataset.c).catch(err => {
-      hud.textContent = `Failed ${btn.dataset.c}: ${err.message}`;
-    });
-  });
-}
-
-function renderAnimButtons(names) {
-  animsEl.innerHTML = names.map(n =>
-    `<button class="anim-btn ${n === state.anim ? "active" : ""}" data-a="${n}">${n}</button>`
-  ).join("");
-  animsEl.querySelectorAll(".anim-btn").forEach(btn => {
-    btn.onclick = () => {
-      state.anim = btn.dataset.a;
-      state.time = 0;
-      renderAnimButtons(names);
-      hud.innerHTML = `<strong>${state.name}</strong> · playing <strong>${state.anim}</strong>`;
-    };
-  });
-}
-
-let last = performance.now();
 function tick(now) {
-  const dt = Math.min(0.05, (now - last) / 1000);
-  last = now;
-  if (state.skeleton) {
-    state.time += dt;
-    applyAnimation(state.skeleton, state.anim, state.time);
-    drawSkeleton(state.skeleton);
-  }
   requestAnimationFrame(tick);
+  if (!frames.length) return;
+  if (now - last >= 1000 / fps) {
+    last = now;
+    idx = (idx + 1) % frames.length;
+    view.src = frames[idx];
+  }
 }
-
-renderCharButtons();
-loadCharacter("Girl").then(() => requestAnimationFrame(tick)).catch(err => {
-  hud.textContent = "Load failed: " + err.message;
-});
-</script>
-</body>
-</html>
+requestAnimationFrame(tick);
+if (CATALOG.length) loadChar(CATALOG[0].name);
+</script></body></html>

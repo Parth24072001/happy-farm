@@ -199,9 +199,9 @@ body{
       <div class="hearts">💖</div>
     </div>
 
-    <!-- farm girl walking/bobbing -->
+    <!-- farm girl walking (Spine Walk frames) -->
     <div class="obj anim-walk clickable" id="girl" style="width:7%; left:16%; top:24%" title="Farm girl">
-      <img class="anim-bob" src="assets/scene/characters/Girl_Gameplay.png" alt="Girl" style="width:100%">
+      <img id="girlImg" src="assets/scene/anims/Girl/Walk/000.png" alt="Girl" style="width:100%">
     </div>
 
     <div class="obj" style="width:4%; left:25%; top:15%"><img src="assets/scene/mailbox.png" alt=""></div>
@@ -254,7 +254,7 @@ body{
 
   <footer class="footer">
     <span>Machinery spinning · happy puppy frames · hearts · girl walk · hop rabbit</span>
-    <span><a href="loading_screen.html">Loading</a> · <a href="assembled_characters.html">Characters</a> · <a href="aloot_farm_visual_preview.html">Assets</a></span>
+    <span><a href="loading_screen.html">Loading</a> · <a href="spine_character_player.html">Characters</a> · <a href="aloot_farm_visual_preview.html">Assets</a></span>
   </footer>
 </div>
 
@@ -301,12 +301,14 @@ function cycleFrames(imgEl, urls, fps){
 }
 
 const spinFrames = [1,2,3,4].map(n=>`assets/scene/machine_spin/frame${n}.png`);
-const puppyFrames = [1,2,3,4,5,6].map(n=>`assets/scene/puppy_anim/p${n}.png`);
+const puppyFrames = Array.from({length:6},(_,i)=>`assets/scene/anims/Dog/Run/${String(i).padStart(3,'0')}.png`);
+const girlFrames = Array.from({length:24},(_,i)=>`assets/scene/anims/Girl/Walk/${String(i).padStart(3,'0')}.png`);
 const fireFrames = [1,2,3,4,5,6].map(n=>`assets/scene/bakery_fire/fire${n}.png`);
 
 let spinTimer1 = cycleFrames($('pad1'), spinFrames, 8);
 let spinTimer2 = cycleFrames($('pad2'), spinFrames.slice().reverse(), 7);
-let puppyTimer = cycleFrames($('puppyImg'), puppyFrames, 6);
+let puppyTimer = cycleFrames($('puppyImg'), puppyFrames, 10);
+let girlTimer = cycleFrames($('girlImg'), girlFrames, 10);
 let fireTimer = cycleFrames($('fireImg'), fireFrames, 10);
 
 // keep feed SFX looping softly while machines run

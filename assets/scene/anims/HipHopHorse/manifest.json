@@ -1,0 +1,151 @@
+{
+  "name": "HipHopHorse",
+  "anims": {
+    "Big_Idle_1": {
+      "frames": [
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/000.png",
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/001.png",
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/002.png",
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/003.png",
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/004.png",
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/005.png",
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/006.png",
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/007.png",
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/008.png",
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/009.png",
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/010.png",
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/011.png",
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/012.png",
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/013.png",
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/014.png",
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/015.png",
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/016.png",
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/017.png",
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/018.png",
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/019.png",
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/020.png",
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/021.png",
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/022.png",
+        "assets/scene/anims/HipHopHorse/Big_Idle_1/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 4.0
+    },
+    "Big_Walk": {
+      "frames": [
+        "assets/scene/anims/HipHopHorse/Big_Walk/000.png",
+        "assets/scene/anims/HipHopHorse/Big_Walk/001.png",
+        "assets/scene/anims/HipHopHorse/Big_Walk/002.png",
+        "assets/scene/anims/HipHopHorse/Big_Walk/003.png",
+        "assets/scene/anims/HipHopHorse/Big_Walk/004.png",
+        "assets/scene/anims/HipHopHorse/Big_Walk/005.png",
+        "assets/scene/anims/HipHopHorse/Big_Walk/006.png",
+        "assets/scene/anims/HipHopHorse/Big_Walk/007.png",
+        "assets/scene/anims/HipHopHorse/Big_Walk/008.png",
+        "assets/scene/anims/HipHopHorse/Big_Walk/009.png",
+        "assets/scene/anims/HipHopHorse/Big_Walk/010.png",
+        "assets/scene/anims/HipHopHorse/Big_Walk/011.png",
+        "assets/scene/anims/HipHopHorse/Big_Walk/012.png",
+        "assets/scene/anims/HipHopHorse/Big_Walk/013.png"
+      ],
+      "fps": 12.0,
+      "duration": 1.0666
+    },
+    "Big_Run": {
+      "frames": [
+        "assets/scene/anims/HipHopHorse/Big_Run/000.png",
+        "assets/scene/anims/HipHopHorse/Big_Run/001.png",
+        "assets/scene/anims/HipHopHorse/Big_Run/002.png",
+        "assets/scene/anims/HipHopHorse/Big_Run/003.png",
+        "assets/scene/anims/HipHopHorse/Big_Run/004.png",
+        "assets/scene/anims/HipHopHorse/Big_Run/005.png",
+        "assets/scene/anims/HipHopHorse/Big_Run/006.png"
+      ],
+      "fps": 12.0,
+      "duration": 0.5333
+    },
+    "Big_Eat": {
+      "frames": [
+        "assets/scene/anims/HipHopHorse/Big_Eat/000.png",
+        "assets/scene/anims/HipHopHorse/Big_Eat/001.png",
+        "assets/scene/anims/HipHopHorse/Big_Eat/002.png",
+        "assets/scene/anims/HipHopHorse/Big_Eat/003.png",
+        "assets/scene/anims/HipHopHorse/Big_Eat/004.png",
+        "assets/scene/anims/HipHopHorse/Big_Eat/005.png",
+        "assets/scene/anims/HipHopHorse/Big_Eat/006.png",
+        "assets/scene/anims/HipHopHorse/Big_Eat/007.png",
+        "assets/scene/anims/HipHopHorse/Big_Eat/008.png",
+        "assets/scene/anims/HipHopHorse/Big_Eat/009.png",
+        "assets/scene/anims/HipHopHorse/Big_Eat/010.png",
+        "assets/scene/anims/HipHopHorse/Big_Eat/011.png",
+        "assets/scene/anims/HipHopHorse/Big_Eat/012.png",
+        "assets/scene/anims/HipHopHorse/Big_Eat/013.png",
+        "assets/scene/anims/HipHopHorse/Big_Eat/014.png",
+        "assets/scene/anims/HipHopHorse/Big_Eat/015.png",
+        "assets/scene/anims/HipHopHorse/Big_Eat/016.png",
+        "assets/scene/anims/HipHopHorse/Big_Eat/017.png",
+        "assets/scene/anims/HipHopHorse/Big_Eat/018.png",
+        "assets/scene/anims/HipHopHorse/Big_Eat/019.png",
+        "assets/scene/anims/HipHopHorse/Big_Eat/020.png",
+        "assets/scene/anims/HipHopHorse/Big_Eat/021.png",
+        "assets/scene/anims/HipHopHorse/Big_Eat/022.png",
+        "assets/scene/anims/HipHopHorse/Big_Eat/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 4.0
+    },
+    "Big_Sleep": {
+      "frames": [
+        "assets/scene/anims/HipHopHorse/Big_Sleep/000.png",
+        "assets/scene/anims/HipHopHorse/Big_Sleep/001.png",
+        "assets/scene/anims/HipHopHorse/Big_Sleep/002.png",
+        "assets/scene/anims/HipHopHorse/Big_Sleep/003.png",
+        "assets/scene/anims/HipHopHorse/Big_Sleep/004.png",
+        "assets/scene/anims/HipHopHorse/Big_Sleep/005.png",
+        "assets/scene/anims/HipHopHorse/Big_Sleep/006.png",
+        "assets/scene/anims/HipHopHorse/Big_Sleep/007.png",
+        "assets/scene/anims/HipHopHorse/Big_Sleep/008.png",
+        "assets/scene/anims/HipHopHorse/Big_Sleep/009.png",
+        "assets/scene/anims/HipHopHorse/Big_Sleep/010.png",
+        "assets/scene/anims/HipHopHorse/Big_Sleep/011.png",
+        "assets/scene/anims/HipHopHorse/Big_Sleep/012.png",
+        "assets/scene/anims/HipHopHorse/Big_Sleep/013.png",
+        "assets/scene/anims/HipHopHorse/Big_Sleep/014.png",
+        "assets/scene/anims/HipHopHorse/Big_Sleep/015.png",
+        "assets/scene/anims/HipHopHorse/Big_Sleep/016.png"
+      ],
+      "fps": 12.0,
+      "duration": 1.3333
+    },
+    "Big_Caress": {
+      "frames": [
+        "assets/scene/anims/HipHopHorse/Big_Caress/000.png",
+        "assets/scene/anims/HipHopHorse/Big_Caress/001.png",
+        "assets/scene/anims/HipHopHorse/Big_Caress/002.png",
+        "assets/scene/anims/HipHopHorse/Big_Caress/003.png",
+        "assets/scene/anims/HipHopHorse/Big_Caress/004.png",
+        "assets/scene/anims/HipHopHorse/Big_Caress/005.png",
+        "assets/scene/anims/HipHopHorse/Big_Caress/006.png",
+        "assets/scene/anims/HipHopHorse/Big_Caress/007.png",
+        "assets/scene/anims/HipHopHorse/Big_Caress/008.png",
+        "assets/scene/anims/HipHopHorse/Big_Caress/009.png",
+        "assets/scene/anims/HipHopHorse/Big_Caress/010.png",
+        "assets/scene/anims/HipHopHorse/Big_Caress/011.png",
+        "assets/scene/anims/HipHopHorse/Big_Caress/012.png",
+        "assets/scene/anims/HipHopHorse/Big_Caress/013.png",
+        "assets/scene/anims/HipHopHorse/Big_Caress/014.png",
+        "assets/scene/anims/HipHopHorse/Big_Caress/015.png",
+        "assets/scene/anims/HipHopHorse/Big_Caress/016.png",
+        "assets/scene/anims/HipHopHorse/Big_Caress/017.png",
+        "assets/scene/anims/HipHopHorse/Big_Caress/018.png",
+        "assets/scene/anims/HipHopHorse/Big_Caress/019.png",
+        "assets/scene/anims/HipHopHorse/Big_Caress/020.png",
+        "assets/scene/anims/HipHopHorse/Big_Caress/021.png",
+        "assets/scene/anims/HipHopHorse/Big_Caress/022.png",
+        "assets/scene/anims/HipHopHorse/Big_Caress/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 2.1666
+    }
+  }
+}

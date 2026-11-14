@@ -1,0 +1,61 @@
+{
+  "name": "Banker",
+  "anims": {
+    "Idle": {
+      "frames": [
+        "assets/scene/anims/Banker/Idle/000.png",
+        "assets/scene/anims/Banker/Idle/001.png",
+        "assets/scene/anims/Banker/Idle/002.png",
+        "assets/scene/anims/Banker/Idle/003.png",
+        "assets/scene/anims/Banker/Idle/004.png",
+        "assets/scene/anims/Banker/Idle/005.png",
+        "assets/scene/anims/Banker/Idle/006.png",
+        "assets/scene/anims/Banker/Idle/007.png",
+        "assets/scene/anims/Banker/Idle/008.png",
+        "assets/scene/anims/Banker/Idle/009.png",
+        "assets/scene/anims/Banker/Idle/010.png",
+        "assets/scene/anims/Banker/Idle/011.png",
+        "assets/scene/anims/Banker/Idle/012.png",
+        "assets/scene/anims/Banker/Idle/013.png",
+        "assets/scene/anims/Banker/Idle/014.png",
+        "assets/scene/anims/Banker/Idle/015.png",
+        "assets/scene/anims/Banker/Idle/016.png",
+        "assets/scene/anims/Banker/Idle/017.png",
+        "assets/scene/anims/Banker/Idle/018.png",
+        "assets/scene/anims/Banker/Idle/019.png",
+        "assets/scene/anims/Banker/Idle/020.png",
+        "assets/scene/anims/Banker/Idle/021.png",
+        "assets/scene/anims/Banker/Idle/022.png",
+        "assets/scene/anims/Banker/Idle/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 4.0
+    },
+    "Walk": {
+      "frames": [
+        "assets/scene/anims/Banker/Walk/000.png",
+        "assets/scene/anims/Banker/Walk/001.png",
+        "assets/scene/anims/Banker/Walk/002.png",
+        "assets/scene/anims/Banker/Walk/003.png",
+        "assets/scene/anims/Banker/Walk/004.png",
+        "assets/scene/anims/Banker/Walk/005.png",
+        "assets/scene/anims/Banker/Walk/006.png",
+        "assets/scene/anims/Banker/Walk/007.png",
+        "assets/scene/anims/Banker/Walk/008.png",
+        "assets/scene/anims/Banker/Walk/009.png",
+        "assets/scene/anims/Banker/Walk/010.png",
+        "assets/scene/anims/Banker/Walk/011.png",
+        "assets/scene/anims/Banker/Walk/012.png",
+        "assets/scene/anims/Banker/Walk/013.png",
+        "assets/scene/anims/Banker/Walk/014.png",
+        "assets/scene/anims/Banker/Walk/015.png",
+        "assets/scene/anims/Banker/Walk/016.png",
+        "assets/scene/anims/Banker/Walk/017.png",
+        "assets/scene/anims/Banker/Walk/018.png",
+        "assets/scene/anims/Banker/Walk/019.png"
+      ],
+      "fps": 12.0,
+      "duration": 1.6
+    }
+  }
+}

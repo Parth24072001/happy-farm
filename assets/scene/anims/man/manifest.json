@@ -1,0 +1,35 @@
+{
+  "name": "man",
+  "anims": {
+    "man": {
+      "frames": [
+        "assets/scene/anims/man/man/000.png",
+        "assets/scene/anims/man/man/001.png",
+        "assets/scene/anims/man/man/002.png",
+        "assets/scene/anims/man/man/003.png",
+        "assets/scene/anims/man/man/004.png",
+        "assets/scene/anims/man/man/005.png",
+        "assets/scene/anims/man/man/006.png",
+        "assets/scene/anims/man/man/007.png",
+        "assets/scene/anims/man/man/008.png",
+        "assets/scene/anims/man/man/009.png",
+        "assets/scene/anims/man/man/010.png",
+        "assets/scene/anims/man/man/011.png",
+        "assets/scene/anims/man/man/012.png",
+        "assets/scene/anims/man/man/013.png",
+        "assets/scene/anims/man/man/014.png",
+        "assets/scene/anims/man/man/015.png",
+        "assets/scene/anims/man/man/016.png",
+        "assets/scene/anims/man/man/017.png",
+        "assets/scene/anims/man/man/018.png",
+        "assets/scene/anims/man/man/019.png",
+        "assets/scene/anims/man/man/020.png",
+        "assets/scene/anims/man/man/021.png",
+        "assets/scene/anims/man/man/022.png",
+        "assets/scene/anims/man/man/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 4.0
+    }
+  }
+}

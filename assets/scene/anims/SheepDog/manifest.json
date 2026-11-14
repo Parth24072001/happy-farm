@@ -1,0 +1,122 @@
+{
+  "name": "SheepDog",
+  "anims": {
+    "Idle": {
+      "frames": [
+        "assets/scene/anims/SheepDog/Idle/000.png",
+        "assets/scene/anims/SheepDog/Idle/001.png",
+        "assets/scene/anims/SheepDog/Idle/002.png",
+        "assets/scene/anims/SheepDog/Idle/003.png",
+        "assets/scene/anims/SheepDog/Idle/004.png",
+        "assets/scene/anims/SheepDog/Idle/005.png",
+        "assets/scene/anims/SheepDog/Idle/006.png",
+        "assets/scene/anims/SheepDog/Idle/007.png",
+        "assets/scene/anims/SheepDog/Idle/008.png",
+        "assets/scene/anims/SheepDog/Idle/009.png",
+        "assets/scene/anims/SheepDog/Idle/010.png",
+        "assets/scene/anims/SheepDog/Idle/011.png",
+        "assets/scene/anims/SheepDog/Idle/012.png",
+        "assets/scene/anims/SheepDog/Idle/013.png",
+        "assets/scene/anims/SheepDog/Idle/014.png",
+        "assets/scene/anims/SheepDog/Idle/015.png",
+        "assets/scene/anims/SheepDog/Idle/016.png",
+        "assets/scene/anims/SheepDog/Idle/017.png",
+        "assets/scene/anims/SheepDog/Idle/018.png",
+        "assets/scene/anims/SheepDog/Idle/019.png",
+        "assets/scene/anims/SheepDog/Idle/020.png",
+        "assets/scene/anims/SheepDog/Idle/021.png",
+        "assets/scene/anims/SheepDog/Idle/022.png",
+        "assets/scene/anims/SheepDog/Idle/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 4.0
+    },
+    "Walk": {
+      "frames": [
+        "assets/scene/anims/SheepDog/Walk/000.png",
+        "assets/scene/anims/SheepDog/Walk/001.png",
+        "assets/scene/anims/SheepDog/Walk/002.png",
+        "assets/scene/anims/SheepDog/Walk/003.png",
+        "assets/scene/anims/SheepDog/Walk/004.png",
+        "assets/scene/anims/SheepDog/Walk/005.png",
+        "assets/scene/anims/SheepDog/Walk/006.png",
+        "assets/scene/anims/SheepDog/Walk/007.png",
+        "assets/scene/anims/SheepDog/Walk/008.png",
+        "assets/scene/anims/SheepDog/Walk/009.png",
+        "assets/scene/anims/SheepDog/Walk/010.png"
+      ],
+      "fps": 12.0,
+      "duration": 0.8
+    },
+    "Run": {
+      "frames": [
+        "assets/scene/anims/SheepDog/Run/000.png",
+        "assets/scene/anims/SheepDog/Run/001.png",
+        "assets/scene/anims/SheepDog/Run/002.png",
+        "assets/scene/anims/SheepDog/Run/003.png",
+        "assets/scene/anims/SheepDog/Run/004.png",
+        "assets/scene/anims/SheepDog/Run/005.png",
+        "assets/scene/anims/SheepDog/Run/006.png"
+      ],
+      "fps": 12.0,
+      "duration": 0.5
+    },
+    "Eat": {
+      "frames": [
+        "assets/scene/anims/SheepDog/Eat/000.png",
+        "assets/scene/anims/SheepDog/Eat/001.png",
+        "assets/scene/anims/SheepDog/Eat/002.png",
+        "assets/scene/anims/SheepDog/Eat/003.png",
+        "assets/scene/anims/SheepDog/Eat/004.png",
+        "assets/scene/anims/SheepDog/Eat/005.png",
+        "assets/scene/anims/SheepDog/Eat/006.png",
+        "assets/scene/anims/SheepDog/Eat/007.png",
+        "assets/scene/anims/SheepDog/Eat/008.png",
+        "assets/scene/anims/SheepDog/Eat/009.png",
+        "assets/scene/anims/SheepDog/Eat/010.png",
+        "assets/scene/anims/SheepDog/Eat/011.png",
+        "assets/scene/anims/SheepDog/Eat/012.png",
+        "assets/scene/anims/SheepDog/Eat/013.png",
+        "assets/scene/anims/SheepDog/Eat/014.png",
+        "assets/scene/anims/SheepDog/Eat/015.png",
+        "assets/scene/anims/SheepDog/Eat/016.png",
+        "assets/scene/anims/SheepDog/Eat/017.png",
+        "assets/scene/anims/SheepDog/Eat/018.png",
+        "assets/scene/anims/SheepDog/Eat/019.png",
+        "assets/scene/anims/SheepDog/Eat/020.png",
+        "assets/scene/anims/SheepDog/Eat/021.png",
+        "assets/scene/anims/SheepDog/Eat/022.png",
+        "assets/scene/anims/SheepDog/Eat/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 3.7666
+    },
+    "Sleep": {
+      "frames": [
+        "assets/scene/anims/SheepDog/Sleep/000.png",
+        "assets/scene/anims/SheepDog/Sleep/001.png",
+        "assets/scene/anims/SheepDog/Sleep/002.png",
+        "assets/scene/anims/SheepDog/Sleep/003.png",
+        "assets/scene/anims/SheepDog/Sleep/004.png",
+        "assets/scene/anims/SheepDog/Sleep/005.png",
+        "assets/scene/anims/SheepDog/Sleep/006.png",
+        "assets/scene/anims/SheepDog/Sleep/007.png",
+        "assets/scene/anims/SheepDog/Sleep/008.png",
+        "assets/scene/anims/SheepDog/Sleep/009.png",
+        "assets/scene/anims/SheepDog/Sleep/010.png",
+        "assets/scene/anims/SheepDog/Sleep/011.png",
+        "assets/scene/anims/SheepDog/Sleep/012.png",
+        "assets/scene/anims/SheepDog/Sleep/013.png",
+        "assets/scene/anims/SheepDog/Sleep/014.png",
+        "assets/scene/anims/SheepDog/Sleep/015.png",
+        "assets/scene/anims/SheepDog/Sleep/016.png",
+        "assets/scene/anims/SheepDog/Sleep/017.png",
+        "assets/scene/anims/SheepDog/Sleep/018.png",
+        "assets/scene/anims/SheepDog/Sleep/019.png",
+        "assets/scene/anims/SheepDog/Sleep/020.png"
+      ],
+      "fps": 12.0,
+      "duration": 1.6666
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "name": "Swan",
+  "anims": {
+    "Walk": {
+      "frames": [
+        "assets/scene/anims/Swan/Walk/000.png",
+        "assets/scene/anims/Swan/Walk/001.png",
+        "assets/scene/anims/Swan/Walk/002.png",
+        "assets/scene/anims/Swan/Walk/003.png",
+        "assets/scene/anims/Swan/Walk/004.png",
+        "assets/scene/anims/Swan/Walk/005.png",
+        "assets/scene/anims/Swan/Walk/006.png",
+        "assets/scene/anims/Swan/Walk/007.png",
+        "assets/scene/anims/Swan/Walk/008.png"
+      ],
+      "fps": 12.0,
+      "duration": 0.6666
+    },
+    "Grow": {
+      "frames": [
+        "assets/scene/anims/Swan/Grow/000.png",
+        "assets/scene/anims/Swan/Grow/001.png",
+        "assets/scene/anims/Swan/Grow/002.png",
+        "assets/scene/anims/Swan/Grow/003.png",
+        "assets/scene/anims/Swan/Grow/004.png",
+        "assets/scene/anims/Swan/Grow/005.png",
+        "assets/scene/anims/Swan/Grow/006.png",
+        "assets/scene/anims/Swan/Grow/007.png",
+        "assets/scene/anims/Swan/Grow/008.png",
+        "assets/scene/anims/Swan/Grow/009.png",
+        "assets/scene/anims/Swan/Grow/010.png",
+        "assets/scene/anims/Swan/Grow/011.png",
+        "assets/scene/anims/Swan/Grow/012.png",
+        "assets/scene/anims/Swan/Grow/013.png",
+        "assets/scene/anims/Swan/Grow/014.png",
+        "assets/scene/anims/Swan/Grow/015.png",
+        "assets/scene/anims/Swan/Grow/016.png",
+        "assets/scene/anims/Swan/Grow/017.png",
+        "assets/scene/anims/Swan/Grow/018.png",
+        "assets/scene/anims/Swan/Grow/019.png",
+        "assets/scene/anims/Swan/Grow/020.png",
+        "assets/scene/anims/Swan/Grow/021.png",
+        "assets/scene/anims/Swan/Grow/022.png",
+        "assets/scene/anims/Swan/Grow/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 4.0
+    },
+    "Hungry": {
+      "frames": [
+        "assets/scene/anims/Swan/Hungry/000.png",
+        "assets/scene/anims/Swan/Hungry/001.png",
+        "assets/scene/anims/Swan/Hungry/002.png",
+        "assets/scene/anims/Swan/Hungry/003.png",
+        "assets/scene/anims/Swan/Hungry/004.png",
+        "assets/scene/anims/Swan/Hungry/005.png",
+        "assets/scene/anims/Swan/Hungry/006.png",
+        "assets/scene/anims/Swan/Hungry/007.png",
+        "assets/scene/anims/Swan/Hungry/008.png",
+        "assets/scene/anims/Swan/Hungry/009.png",
+        "assets/scene/anims/Swan/Hungry/010.png",
+        "assets/scene/anims/Swan/Hungry/011.png",
+        "assets/scene/anims/Swan/Hungry/012.png",
+        "assets/scene/anims/Swan/Hungry/013.png",
+        "assets/scene/anims/Swan/Hungry/014.png",
+        "assets/scene/anims/Swan/Hungry/015.png",
+        "assets/scene/anims/Swan/Hungry/016.png",
+        "assets/scene/anims/Swan/Hungry/017.png",
+        "assets/scene/anims/Swan/Hungry/018.png",
+        "assets/scene/anims/Swan/Hungry/019.png",
+        "assets/scene/anims/Swan/Hungry/020.png",
+        "assets/scene/anims/Swan/Hungry/021.png",
+        "assets/scene/anims/Swan/Hungry/022.png"
+      ],
+      "fps": 12.0,
+      "duration": 1.8666
+    },
+    "Harvest": {
+      "frames": [
+        "assets/scene/anims/Swan/Harvest/000.png",
+        "assets/scene/anims/Swan/Harvest/001.png",
+        "assets/scene/anims/Swan/Harvest/002.png",
+        "assets/scene/anims/Swan/Harvest/003.png",
+        "assets/scene/anims/Swan/Harvest/004.png",
+        "assets/scene/anims/Swan/Harvest/005.png",
+        "assets/scene/anims/Swan/Harvest/006.png",
+        "assets/scene/anims/Swan/Harvest/007.png",
+        "assets/scene/anims/Swan/Harvest/008.png",
+        "assets/scene/anims/Swan/Harvest/009.png",
+        "assets/scene/anims/Swan/Harvest/010.png",
+        "assets/scene/anims/Swan/Harvest/011.png",
+        "assets/scene/anims/Swan/Harvest/012.png",
+        "assets/scene/anims/Swan/Harvest/013.png",
+        "assets/scene/anims/Swan/Harvest/014.png",
+        "assets/scene/anims/Swan/Harvest/015.png",
+        "assets/scene/anims/Swan/Harvest/016.png",
+        "assets/scene/anims/Swan/Harvest/017.png",
+        "assets/scene/anims/Swan/Harvest/018.png",
+        "assets/scene/anims/Swan/Harvest/019.png",
+        "assets/scene/anims/Swan/Harvest/020.png",
+        "assets/scene/anims/Swan/Harvest/021.png",
+        "assets/scene/anims/Swan/Harvest/022.png",
+        "assets/scene/anims/Swan/Harvest/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 4.0
+    },
+    "Harvesting": {
+      "frames": [
+        "assets/scene/anims/Swan/Harvesting/000.png",
+        "assets/scene/anims/Swan/Harvesting/001.png",
+        "assets/scene/anims/Swan/Harvesting/002.png",
+        "assets/scene/anims/Swan/Harvesting/003.png",
+        "assets/scene/anims/Swan/Harvesting/004.png",
+        "assets/scene/anims/Swan/Harvesting/005.png",
+        "assets/scene/anims/Swan/Harvesting/006.png",
+        "assets/scene/anims/Swan/Harvesting/007.png",
+        "assets/scene/anims/Swan/Harvesting/008.png",
+        "assets/scene/anims/Swan/Harvesting/009.png",
+        "assets/scene/anims/Swan/Harvesting/010.png",
+        "assets/scene/anims/Swan/Harvesting/011.png",
+        "assets/scene/anims/Swan/Harvesting/012.png",
+        "assets/scene/anims/Swan/Harvesting/013.png"
+      ],
+      "fps": 12.0,
+      "duration": 1.0666
+    }
+  }
+}

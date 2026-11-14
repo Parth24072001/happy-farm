@@ -1,0 +1,65 @@
+{
+  "name": "FootballBaby",
+  "anims": {
+    "Idle": {
+      "frames": [
+        "assets/scene/anims/FootballBaby/Idle/000.png",
+        "assets/scene/anims/FootballBaby/Idle/001.png",
+        "assets/scene/anims/FootballBaby/Idle/002.png",
+        "assets/scene/anims/FootballBaby/Idle/003.png",
+        "assets/scene/anims/FootballBaby/Idle/004.png",
+        "assets/scene/anims/FootballBaby/Idle/005.png",
+        "assets/scene/anims/FootballBaby/Idle/006.png",
+        "assets/scene/anims/FootballBaby/Idle/007.png",
+        "assets/scene/anims/FootballBaby/Idle/008.png",
+        "assets/scene/anims/FootballBaby/Idle/009.png",
+        "assets/scene/anims/FootballBaby/Idle/010.png",
+        "assets/scene/anims/FootballBaby/Idle/011.png",
+        "assets/scene/anims/FootballBaby/Idle/012.png",
+        "assets/scene/anims/FootballBaby/Idle/013.png",
+        "assets/scene/anims/FootballBaby/Idle/014.png",
+        "assets/scene/anims/FootballBaby/Idle/015.png",
+        "assets/scene/anims/FootballBaby/Idle/016.png",
+        "assets/scene/anims/FootballBaby/Idle/017.png",
+        "assets/scene/anims/FootballBaby/Idle/018.png",
+        "assets/scene/anims/FootballBaby/Idle/019.png",
+        "assets/scene/anims/FootballBaby/Idle/020.png",
+        "assets/scene/anims/FootballBaby/Idle/021.png",
+        "assets/scene/anims/FootballBaby/Idle/022.png",
+        "assets/scene/anims/FootballBaby/Idle/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 4.0
+    },
+    "Walk": {
+      "frames": [
+        "assets/scene/anims/FootballBaby/Walk/000.png",
+        "assets/scene/anims/FootballBaby/Walk/001.png",
+        "assets/scene/anims/FootballBaby/Walk/002.png",
+        "assets/scene/anims/FootballBaby/Walk/003.png",
+        "assets/scene/anims/FootballBaby/Walk/004.png",
+        "assets/scene/anims/FootballBaby/Walk/005.png",
+        "assets/scene/anims/FootballBaby/Walk/006.png",
+        "assets/scene/anims/FootballBaby/Walk/007.png",
+        "assets/scene/anims/FootballBaby/Walk/008.png",
+        "assets/scene/anims/FootballBaby/Walk/009.png",
+        "assets/scene/anims/FootballBaby/Walk/010.png",
+        "assets/scene/anims/FootballBaby/Walk/011.png",
+        "assets/scene/anims/FootballBaby/Walk/012.png",
+        "assets/scene/anims/FootballBaby/Walk/013.png",
+        "assets/scene/anims/FootballBaby/Walk/014.png",
+        "assets/scene/anims/FootballBaby/Walk/015.png",
+        "assets/scene/anims/FootballBaby/Walk/016.png",
+        "assets/scene/anims/FootballBaby/Walk/017.png",
+        "assets/scene/anims/FootballBaby/Walk/018.png",
+        "assets/scene/anims/FootballBaby/Walk/019.png",
+        "assets/scene/anims/FootballBaby/Walk/020.png",
+        "assets/scene/anims/FootballBaby/Walk/021.png",
+        "assets/scene/anims/FootballBaby/Walk/022.png",
+        "assets/scene/anims/FootballBaby/Walk/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 2.4
+    }
+  }
+}

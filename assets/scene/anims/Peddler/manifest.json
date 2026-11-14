@@ -1,0 +1,109 @@
+{
+  "name": "Peddler",
+  "anims": {
+    "Walk": {
+      "frames": [
+        "assets/scene/anims/Peddler/Walk/000.png",
+        "assets/scene/anims/Peddler/Walk/001.png",
+        "assets/scene/anims/Peddler/Walk/002.png",
+        "assets/scene/anims/Peddler/Walk/003.png",
+        "assets/scene/anims/Peddler/Walk/004.png",
+        "assets/scene/anims/Peddler/Walk/005.png"
+      ],
+      "fps": 12.0,
+      "duration": 0.4
+    },
+    "Wait": {
+      "frames": [
+        "assets/scene/anims/Peddler/Wait/000.png",
+        "assets/scene/anims/Peddler/Wait/001.png",
+        "assets/scene/anims/Peddler/Wait/002.png",
+        "assets/scene/anims/Peddler/Wait/003.png",
+        "assets/scene/anims/Peddler/Wait/004.png",
+        "assets/scene/anims/Peddler/Wait/005.png",
+        "assets/scene/anims/Peddler/Wait/006.png",
+        "assets/scene/anims/Peddler/Wait/007.png",
+        "assets/scene/anims/Peddler/Wait/008.png",
+        "assets/scene/anims/Peddler/Wait/009.png",
+        "assets/scene/anims/Peddler/Wait/010.png",
+        "assets/scene/anims/Peddler/Wait/011.png",
+        "assets/scene/anims/Peddler/Wait/012.png",
+        "assets/scene/anims/Peddler/Wait/013.png",
+        "assets/scene/anims/Peddler/Wait/014.png",
+        "assets/scene/anims/Peddler/Wait/015.png",
+        "assets/scene/anims/Peddler/Wait/016.png",
+        "assets/scene/anims/Peddler/Wait/017.png",
+        "assets/scene/anims/Peddler/Wait/018.png",
+        "assets/scene/anims/Peddler/Wait/019.png",
+        "assets/scene/anims/Peddler/Wait/020.png",
+        "assets/scene/anims/Peddler/Wait/021.png",
+        "assets/scene/anims/Peddler/Wait/022.png",
+        "assets/scene/anims/Peddler/Wait/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 4.0
+    },
+    "Back": {
+      "frames": [
+        "assets/scene/anims/Peddler/Back/000.png",
+        "assets/scene/anims/Peddler/Back/001.png",
+        "assets/scene/anims/Peddler/Back/002.png",
+        "assets/scene/anims/Peddler/Back/003.png",
+        "assets/scene/anims/Peddler/Back/004.png",
+        "assets/scene/anims/Peddler/Back/005.png"
+      ],
+      "fps": 12.0,
+      "duration": 0.4333
+    },
+    "Back_Sale": {
+      "frames": [
+        "assets/scene/anims/Peddler/Back_Sale/000.png",
+        "assets/scene/anims/Peddler/Back_Sale/001.png",
+        "assets/scene/anims/Peddler/Back_Sale/002.png",
+        "assets/scene/anims/Peddler/Back_Sale/003.png",
+        "assets/scene/anims/Peddler/Back_Sale/004.png",
+        "assets/scene/anims/Peddler/Back_Sale/005.png"
+      ],
+      "fps": 12.0,
+      "duration": 0.4333
+    },
+    "Down": {
+      "frames": [
+        "assets/scene/anims/Peddler/Down/000.png",
+        "assets/scene/anims/Peddler/Down/001.png",
+        "assets/scene/anims/Peddler/Down/002.png",
+        "assets/scene/anims/Peddler/Down/003.png",
+        "assets/scene/anims/Peddler/Down/004.png",
+        "assets/scene/anims/Peddler/Down/005.png",
+        "assets/scene/anims/Peddler/Down/006.png",
+        "assets/scene/anims/Peddler/Down/007.png",
+        "assets/scene/anims/Peddler/Down/008.png",
+        "assets/scene/anims/Peddler/Down/009.png",
+        "assets/scene/anims/Peddler/Down/010.png",
+        "assets/scene/anims/Peddler/Down/011.png",
+        "assets/scene/anims/Peddler/Down/012.png"
+      ],
+      "fps": 12.0,
+      "duration": 1.0333
+    },
+    "Down_Sale": {
+      "frames": [
+        "assets/scene/anims/Peddler/Down_Sale/000.png",
+        "assets/scene/anims/Peddler/Down_Sale/001.png",
+        "assets/scene/anims/Peddler/Down_Sale/002.png",
+        "assets/scene/anims/Peddler/Down_Sale/003.png",
+        "assets/scene/anims/Peddler/Down_Sale/004.png",
+        "assets/scene/anims/Peddler/Down_Sale/005.png",
+        "assets/scene/anims/Peddler/Down_Sale/006.png",
+        "assets/scene/anims/Peddler/Down_Sale/007.png",
+        "assets/scene/anims/Peddler/Down_Sale/008.png",
+        "assets/scene/anims/Peddler/Down_Sale/009.png",
+        "assets/scene/anims/Peddler/Down_Sale/010.png",
+        "assets/scene/anims/Peddler/Down_Sale/011.png",
+        "assets/scene/anims/Peddler/Down_Sale/012.png"
+      ],
+      "fps": 12.0,
+      "duration": 1.0333
+    }
+  }
+}

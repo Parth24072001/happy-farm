@@ -1,0 +1,441 @@
+[
+  {
+    "name": "Girl",
+    "src": "assets/scene/anims/Girl/manifest.json",
+    "anims": [
+      "Idle",
+      "Walk",
+      "Cheer",
+      "Wait"
+    ]
+  },
+  {
+    "name": "Girl_Blue",
+    "src": "assets/scene/anims/Girl_Blue/manifest.json",
+    "anims": [
+      "Idle"
+    ]
+  },
+  {
+    "name": "Dog",
+    "src": "assets/scene/anims/Dog/manifest.json",
+    "anims": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Eat",
+      "Sleep"
+    ]
+  },
+  {
+    "name": "Cat",
+    "src": "assets/scene/anims/Cat/manifest.json",
+    "anims": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Eat",
+      "Sleep"
+    ]
+  },
+  {
+    "name": "Pig",
+    "src": "assets/scene/anims/Pig/manifest.json",
+    "anims": [
+      "Walk",
+      "Grow",
+      "Hungry",
+      "Harvest",
+      "Harvesting"
+    ]
+  },
+  {
+    "name": "LittlePig",
+    "src": "assets/scene/anims/LittlePig/manifest.json",
+    "anims": [
+      "LittlePig"
+    ]
+  },
+  {
+    "name": "YellowPig",
+    "src": "assets/scene/anims/YellowPig/manifest.json",
+    "anims": [
+      "Big_Idle_1",
+      "Big_Walk",
+      "Big_Run",
+      "Big_Eat",
+      "Big_Sleep",
+      "Big_Caress"
+    ]
+  },
+  {
+    "name": "BalletPig",
+    "src": "assets/scene/anims/BalletPig/manifest.json",
+    "anims": [
+      "Big_Idle_1",
+      "Big_Walk",
+      "Big_Run",
+      "Big_Eat",
+      "Big_Sleep",
+      "Big_Caress"
+    ]
+  },
+  {
+    "name": "HuaPig",
+    "src": "assets/scene/anims/HuaPig/manifest.json",
+    "anims": [
+      "Big_Idle_1",
+      "Big_Walk",
+      "Big_Run",
+      "Big_Eat",
+      "Big_Sleep",
+      "Big_Caress"
+    ]
+  },
+  {
+    "name": "GentlemanPig",
+    "src": "assets/scene/anims/GentlemanPig/manifest.json",
+    "anims": [
+      "Big_Idle_1",
+      "Big_Walk",
+      "Big_Run",
+      "Big_Eat",
+      "Big_Sleep",
+      "Big_Caress"
+    ]
+  },
+  {
+    "name": "FootballPigs",
+    "src": "assets/scene/anims/FootballPigs/manifest.json",
+    "anims": [
+      "Big_Idle_1",
+      "Big_Walk",
+      "Big_Run",
+      "Big_Eat",
+      "Big_Sleep",
+      "Big_Caress"
+    ]
+  },
+  {
+    "name": "WanDouPig",
+    "src": "assets/scene/anims/WanDouPig/manifest.json",
+    "anims": [
+      "Big_Idle_1",
+      "Big_Walk",
+      "Big_Run",
+      "Big_Eat",
+      "Big_Sleep",
+      "Big_Caress"
+    ]
+  },
+  {
+    "name": "AngoraRabbit",
+    "src": "assets/scene/anims/AngoraRabbit/manifest.json",
+    "anims": [
+      "Big_Idle_1",
+      "Big_Walk",
+      "Big_Run",
+      "Big_Eat",
+      "Big_Sleep",
+      "Big_Caress"
+    ]
+  },
+  {
+    "name": "WhiteRabbit",
+    "src": "assets/scene/anims/WhiteRabbit/manifest.json",
+    "anims": [
+      "Big_Idle_1",
+      "Big_Walk",
+      "Big_Run",
+      "Big_Eat",
+      "Big_Sleep",
+      "Big_Caress"
+    ]
+  },
+  {
+    "name": "PandaRabbit",
+    "src": "assets/scene/anims/PandaRabbit/manifest.json",
+    "anims": [
+      "Big_Idle_1",
+      "Big_Walk",
+      "Big_Run",
+      "Big_Eat",
+      "Big_Sleep",
+      "Big_Caress"
+    ]
+  },
+  {
+    "name": "GrayRabbit",
+    "src": "assets/scene/anims/GrayRabbit/manifest.json",
+    "anims": [
+      "Big_Idle_1",
+      "Big_Walk",
+      "Big_Run",
+      "Big_Eat",
+      "Big_Sleep",
+      "Big_Caress"
+    ]
+  },
+  {
+    "name": "BaGeRabbit",
+    "src": "assets/scene/anims/BaGeRabbit/manifest.json",
+    "anims": [
+      "Big_Idle_1",
+      "Big_Walk",
+      "Big_Run",
+      "Big_Eat",
+      "Big_Sleep",
+      "Big_Caress"
+    ]
+  },
+  {
+    "name": "MiniRabbit",
+    "src": "assets/scene/anims/MiniRabbit/manifest.json",
+    "anims": [
+      "Big_Idle_1",
+      "Big_Walk",
+      "Big_Run",
+      "Big_Eat",
+      "Big_Sleep",
+      "Big_Caress"
+    ]
+  },
+  {
+    "name": "Barbiealpaca",
+    "src": "assets/scene/anims/Barbiealpaca/manifest.json",
+    "anims": [
+      "Big_Idle_1",
+      "Big_Walk",
+      "Big_Run",
+      "Big_Eat",
+      "Big_Sleep",
+      "Big_Caress"
+    ]
+  },
+  {
+    "name": "Brownalpaca",
+    "src": "assets/scene/anims/Brownalpaca/manifest.json",
+    "anims": [
+      "Big_Idle_1",
+      "Big_Walk",
+      "Big_Run",
+      "Big_Eat",
+      "Big_Sleep",
+      "Big_Caress"
+    ]
+  },
+  {
+    "name": "Gentlemanalpaca",
+    "src": "assets/scene/anims/Gentlemanalpaca/manifest.json",
+    "anims": [
+      "Big_Idle_1",
+      "Big_Walk",
+      "Big_Run",
+      "Big_Eat",
+      "Big_Sleep",
+      "Big_Caress"
+    ]
+  },
+  {
+    "name": "Farmeralpaca",
+    "src": "assets/scene/anims/Farmeralpaca/manifest.json",
+    "anims": [
+      "Big_Idle_1",
+      "Big_Walk",
+      "Big_Run",
+      "Big_Eat",
+      "Big_Sleep",
+      "Big_Caress"
+    ]
+  },
+  {
+    "name": "Mickeyalpaca",
+    "src": "assets/scene/anims/Mickeyalpaca/manifest.json",
+    "anims": [
+      "Big_Idle_1",
+      "Big_Walk",
+      "Big_Run",
+      "Big_Eat",
+      "Big_Sleep",
+      "Big_Caress"
+    ]
+  },
+  {
+    "name": "ChristmasHorse",
+    "src": "assets/scene/anims/ChristmasHorse/manifest.json",
+    "anims": [
+      "Big_Idle_1",
+      "Big_Walk",
+      "Big_Run",
+      "Big_Eat",
+      "Big_Sleep",
+      "Big_Caress"
+    ]
+  },
+  {
+    "name": "RainbowHorse",
+    "src": "assets/scene/anims/RainbowHorse/manifest.json",
+    "anims": [
+      "Big_Idle_1",
+      "Big_Walk",
+      "Big_Run",
+      "Big_Eat",
+      "Big_Sleep",
+      "Big_Caress"
+    ]
+  },
+  {
+    "name": "Unicorn",
+    "src": "assets/scene/anims/Unicorn/manifest.json",
+    "anims": [
+      "Little_Idle_1",
+      "Little_Idle_2",
+      "Little_Idle_3",
+      "Little_Idle_4"
+    ]
+  },
+  {
+    "name": "Shadowfax",
+    "src": "assets/scene/anims/Shadowfax/manifest.json",
+    "anims": [
+      "Big_Idle_1",
+      "Big_Walk",
+      "Big_Run",
+      "Big_Eat",
+      "Big_Sleep",
+      "Big_Caress"
+    ]
+  },
+  {
+    "name": "HipHopHorse",
+    "src": "assets/scene/anims/HipHopHorse/manifest.json",
+    "anims": [
+      "Big_Idle_1",
+      "Big_Walk",
+      "Big_Run",
+      "Big_Eat",
+      "Big_Sleep",
+      "Big_Caress"
+    ]
+  },
+  {
+    "name": "Sheep",
+    "src": "assets/scene/anims/Sheep/manifest.json",
+    "anims": [
+      "Walk",
+      "Grow",
+      "Hungry",
+      "Harvest",
+      "Harvesting"
+    ]
+  },
+  {
+    "name": "Cow",
+    "src": "assets/scene/anims/Cow/manifest.json",
+    "anims": [
+      "Walk",
+      "Grow",
+      "Hungry",
+      "Harvest",
+      "Harvesting"
+    ]
+  },
+  {
+    "name": "Goat",
+    "src": "assets/scene/anims/Goat/manifest.json",
+    "anims": [
+      "Walk",
+      "Grow",
+      "Hungry",
+      "Harvest",
+      "Harvesting"
+    ]
+  },
+  {
+    "name": "Swan",
+    "src": "assets/scene/anims/Swan/manifest.json",
+    "anims": [
+      "Walk",
+      "Grow",
+      "Hungry",
+      "Harvest",
+      "Harvesting"
+    ]
+  },
+  {
+    "name": "sevenDog",
+    "src": "assets/scene/anims/sevenDog/manifest.json",
+    "anims": [
+      "sevenDog"
+    ]
+  },
+  {
+    "name": "SheepDog",
+    "src": "assets/scene/anims/SheepDog/manifest.json",
+    "anims": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Eat",
+      "Sleep"
+    ]
+  },
+  {
+    "name": "man",
+    "src": "assets/scene/anims/man/manifest.json",
+    "anims": [
+      "man"
+    ]
+  },
+  {
+    "name": "Peddler",
+    "src": "assets/scene/anims/Peddler/manifest.json",
+    "anims": [
+      "Walk",
+      "Wait",
+      "Back",
+      "Back_Sale",
+      "Down",
+      "Down_Sale"
+    ]
+  },
+  {
+    "name": "Banker",
+    "src": "assets/scene/anims/Banker/manifest.json",
+    "anims": [
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "name": "FootballBaby",
+    "src": "assets/scene/anims/FootballBaby/manifest.json",
+    "anims": [
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "name": "Kangaroo",
+    "src": "assets/scene/anims/Kangaroo/manifest.json",
+    "anims": [
+      "Go",
+      "Put_GiftBox",
+      "Put_Letter",
+      "Send_GiftBox",
+      "Send_Letter"
+    ]
+  },
+  {
+    "name": "Turkey_Color",
+    "src": "assets/scene/anims/Turkey_Color/manifest.json",
+    "anims": [
+      "Big_Idle_1",
+      "Big_Walk",
+      "Big_Run",
+      "Big_Eat",
+      "Big_Sleep",
+      "Big_Caress"
+    ]
+  }
+]

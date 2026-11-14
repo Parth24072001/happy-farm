@@ -1,0 +1,124 @@
+{
+  "name": "Dog",
+  "anims": {
+    "Idle": {
+      "frames": [
+        "assets/scene/anims/Dog/Idle/000.png",
+        "assets/scene/anims/Dog/Idle/001.png",
+        "assets/scene/anims/Dog/Idle/002.png",
+        "assets/scene/anims/Dog/Idle/003.png",
+        "assets/scene/anims/Dog/Idle/004.png",
+        "assets/scene/anims/Dog/Idle/005.png",
+        "assets/scene/anims/Dog/Idle/006.png",
+        "assets/scene/anims/Dog/Idle/007.png",
+        "assets/scene/anims/Dog/Idle/008.png",
+        "assets/scene/anims/Dog/Idle/009.png",
+        "assets/scene/anims/Dog/Idle/010.png",
+        "assets/scene/anims/Dog/Idle/011.png",
+        "assets/scene/anims/Dog/Idle/012.png",
+        "assets/scene/anims/Dog/Idle/013.png",
+        "assets/scene/anims/Dog/Idle/014.png",
+        "assets/scene/anims/Dog/Idle/015.png",
+        "assets/scene/anims/Dog/Idle/016.png",
+        "assets/scene/anims/Dog/Idle/017.png",
+        "assets/scene/anims/Dog/Idle/018.png",
+        "assets/scene/anims/Dog/Idle/019.png",
+        "assets/scene/anims/Dog/Idle/020.png",
+        "assets/scene/anims/Dog/Idle/021.png",
+        "assets/scene/anims/Dog/Idle/022.png",
+        "assets/scene/anims/Dog/Idle/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 4.0
+    },
+    "Walk": {
+      "frames": [
+        "assets/scene/anims/Dog/Walk/000.png",
+        "assets/scene/anims/Dog/Walk/001.png",
+        "assets/scene/anims/Dog/Walk/002.png",
+        "assets/scene/anims/Dog/Walk/003.png",
+        "assets/scene/anims/Dog/Walk/004.png",
+        "assets/scene/anims/Dog/Walk/005.png",
+        "assets/scene/anims/Dog/Walk/006.png",
+        "assets/scene/anims/Dog/Walk/007.png",
+        "assets/scene/anims/Dog/Walk/008.png",
+        "assets/scene/anims/Dog/Walk/009.png",
+        "assets/scene/anims/Dog/Walk/010.png"
+      ],
+      "fps": 12.0,
+      "duration": 0.8
+    },
+    "Run": {
+      "frames": [
+        "assets/scene/anims/Dog/Run/000.png",
+        "assets/scene/anims/Dog/Run/001.png",
+        "assets/scene/anims/Dog/Run/002.png",
+        "assets/scene/anims/Dog/Run/003.png",
+        "assets/scene/anims/Dog/Run/004.png",
+        "assets/scene/anims/Dog/Run/005.png"
+      ],
+      "fps": 12.0,
+      "duration": 0.4
+    },
+    "Eat": {
+      "frames": [
+        "assets/scene/anims/Dog/Eat/000.png",
+        "assets/scene/anims/Dog/Eat/001.png",
+        "assets/scene/anims/Dog/Eat/002.png",
+        "assets/scene/anims/Dog/Eat/003.png",
+        "assets/scene/anims/Dog/Eat/004.png",
+        "assets/scene/anims/Dog/Eat/005.png",
+        "assets/scene/anims/Dog/Eat/006.png",
+        "assets/scene/anims/Dog/Eat/007.png",
+        "assets/scene/anims/Dog/Eat/008.png",
+        "assets/scene/anims/Dog/Eat/009.png",
+        "assets/scene/anims/Dog/Eat/010.png",
+        "assets/scene/anims/Dog/Eat/011.png",
+        "assets/scene/anims/Dog/Eat/012.png",
+        "assets/scene/anims/Dog/Eat/013.png",
+        "assets/scene/anims/Dog/Eat/014.png",
+        "assets/scene/anims/Dog/Eat/015.png",
+        "assets/scene/anims/Dog/Eat/016.png",
+        "assets/scene/anims/Dog/Eat/017.png",
+        "assets/scene/anims/Dog/Eat/018.png",
+        "assets/scene/anims/Dog/Eat/019.png",
+        "assets/scene/anims/Dog/Eat/020.png",
+        "assets/scene/anims/Dog/Eat/021.png",
+        "assets/scene/anims/Dog/Eat/022.png",
+        "assets/scene/anims/Dog/Eat/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 3.7666
+    },
+    "Sleep": {
+      "frames": [
+        "assets/scene/anims/Dog/Sleep/000.png",
+        "assets/scene/anims/Dog/Sleep/001.png",
+        "assets/scene/anims/Dog/Sleep/002.png",
+        "assets/scene/anims/Dog/Sleep/003.png",
+        "assets/scene/anims/Dog/Sleep/004.png",
+        "assets/scene/anims/Dog/Sleep/005.png",
+        "assets/scene/anims/Dog/Sleep/006.png",
+        "assets/scene/anims/Dog/Sleep/007.png",
+        "assets/scene/anims/Dog/Sleep/008.png",
+        "assets/scene/anims/Dog/Sleep/009.png",
+        "assets/scene/anims/Dog/Sleep/010.png",
+        "assets/scene/anims/Dog/Sleep/011.png",
+        "assets/scene/anims/Dog/Sleep/012.png",
+        "assets/scene/anims/Dog/Sleep/013.png",
+        "assets/scene/anims/Dog/Sleep/014.png",
+        "assets/scene/anims/Dog/Sleep/015.png",
+        "assets/scene/anims/Dog/Sleep/016.png",
+        "assets/scene/anims/Dog/Sleep/017.png",
+        "assets/scene/anims/Dog/Sleep/018.png",
+        "assets/scene/anims/Dog/Sleep/019.png",
+        "assets/scene/anims/Dog/Sleep/020.png",
+        "assets/scene/anims/Dog/Sleep/021.png",
+        "assets/scene/anims/Dog/Sleep/022.png",
+        "assets/scene/anims/Dog/Sleep/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 3.2666
+    }
+  }
+}

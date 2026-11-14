@@ -1,0 +1,107 @@
+{
+  "name": "Kangaroo",
+  "anims": {
+    "Go": {
+      "frames": [
+        "assets/scene/anims/Kangaroo/Go/000.png",
+        "assets/scene/anims/Kangaroo/Go/001.png",
+        "assets/scene/anims/Kangaroo/Go/002.png",
+        "assets/scene/anims/Kangaroo/Go/003.png",
+        "assets/scene/anims/Kangaroo/Go/004.png",
+        "assets/scene/anims/Kangaroo/Go/005.png",
+        "assets/scene/anims/Kangaroo/Go/006.png",
+        "assets/scene/anims/Kangaroo/Go/007.png"
+      ],
+      "fps": 12.0,
+      "duration": 0.6
+    },
+    "Put_GiftBox": {
+      "frames": [
+        "assets/scene/anims/Kangaroo/Put_GiftBox/000.png",
+        "assets/scene/anims/Kangaroo/Put_GiftBox/001.png",
+        "assets/scene/anims/Kangaroo/Put_GiftBox/002.png",
+        "assets/scene/anims/Kangaroo/Put_GiftBox/003.png",
+        "assets/scene/anims/Kangaroo/Put_GiftBox/004.png",
+        "assets/scene/anims/Kangaroo/Put_GiftBox/005.png",
+        "assets/scene/anims/Kangaroo/Put_GiftBox/006.png",
+        "assets/scene/anims/Kangaroo/Put_GiftBox/007.png",
+        "assets/scene/anims/Kangaroo/Put_GiftBox/008.png",
+        "assets/scene/anims/Kangaroo/Put_GiftBox/009.png",
+        "assets/scene/anims/Kangaroo/Put_GiftBox/010.png",
+        "assets/scene/anims/Kangaroo/Put_GiftBox/011.png",
+        "assets/scene/anims/Kangaroo/Put_GiftBox/012.png",
+        "assets/scene/anims/Kangaroo/Put_GiftBox/013.png",
+        "assets/scene/anims/Kangaroo/Put_GiftBox/014.png",
+        "assets/scene/anims/Kangaroo/Put_GiftBox/015.png",
+        "assets/scene/anims/Kangaroo/Put_GiftBox/016.png",
+        "assets/scene/anims/Kangaroo/Put_GiftBox/017.png",
+        "assets/scene/anims/Kangaroo/Put_GiftBox/018.png",
+        "assets/scene/anims/Kangaroo/Put_GiftBox/019.png",
+        "assets/scene/anims/Kangaroo/Put_GiftBox/020.png",
+        "assets/scene/anims/Kangaroo/Put_GiftBox/021.png",
+        "assets/scene/anims/Kangaroo/Put_GiftBox/022.png",
+        "assets/scene/anims/Kangaroo/Put_GiftBox/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 4.0
+    },
+    "Put_Letter": {
+      "frames": [
+        "assets/scene/anims/Kangaroo/Put_Letter/000.png",
+        "assets/scene/anims/Kangaroo/Put_Letter/001.png",
+        "assets/scene/anims/Kangaroo/Put_Letter/002.png",
+        "assets/scene/anims/Kangaroo/Put_Letter/003.png",
+        "assets/scene/anims/Kangaroo/Put_Letter/004.png",
+        "assets/scene/anims/Kangaroo/Put_Letter/005.png",
+        "assets/scene/anims/Kangaroo/Put_Letter/006.png",
+        "assets/scene/anims/Kangaroo/Put_Letter/007.png",
+        "assets/scene/anims/Kangaroo/Put_Letter/008.png",
+        "assets/scene/anims/Kangaroo/Put_Letter/009.png",
+        "assets/scene/anims/Kangaroo/Put_Letter/010.png",
+        "assets/scene/anims/Kangaroo/Put_Letter/011.png",
+        "assets/scene/anims/Kangaroo/Put_Letter/012.png",
+        "assets/scene/anims/Kangaroo/Put_Letter/013.png",
+        "assets/scene/anims/Kangaroo/Put_Letter/014.png",
+        "assets/scene/anims/Kangaroo/Put_Letter/015.png",
+        "assets/scene/anims/Kangaroo/Put_Letter/016.png",
+        "assets/scene/anims/Kangaroo/Put_Letter/017.png",
+        "assets/scene/anims/Kangaroo/Put_Letter/018.png",
+        "assets/scene/anims/Kangaroo/Put_Letter/019.png",
+        "assets/scene/anims/Kangaroo/Put_Letter/020.png",
+        "assets/scene/anims/Kangaroo/Put_Letter/021.png",
+        "assets/scene/anims/Kangaroo/Put_Letter/022.png",
+        "assets/scene/anims/Kangaroo/Put_Letter/023.png"
+      ],
+      "fps": 12.0,
+      "duration": 2.3333
+    },
+    "Send_GiftBox": {
+      "frames": [
+        "assets/scene/anims/Kangaroo/Send_GiftBox/000.png",
+        "assets/scene/anims/Kangaroo/Send_GiftBox/001.png",
+        "assets/scene/anims/Kangaroo/Send_GiftBox/002.png",
+        "assets/scene/anims/Kangaroo/Send_GiftBox/003.png",
+        "assets/scene/anims/Kangaroo/Send_GiftBox/004.png",
+        "assets/scene/anims/Kangaroo/Send_GiftBox/005.png",
+        "assets/scene/anims/Kangaroo/Send_GiftBox/006.png",
+        "assets/scene/anims/Kangaroo/Send_GiftBox/007.png"
+      ],
+      "fps": 12.0,
+      "duration": 0.6
+    },
+    "Send_Letter": {
+      "frames": [
+        "assets/scene/anims/Kangaroo/Send_Letter/000.png",
+        "assets/scene/anims/Kangaroo/Send_Letter/001.png",
+        "assets/scene/anims/Kangaroo/Send_Letter/002.png",
+        "assets/scene/anims/Kangaroo/Send_Letter/003.png",
+        "assets/scene/anims/Kangaroo/Send_Letter/004.png",
+        "assets/scene/anims/Kangaroo/Send_Letter/005.png",
+        "assets/scene/anims/Kangaroo/Send_Letter/006.png",
+        "assets/scene/anims/Kangaroo/Send_Letter/007.png"
+      ],
+      "fps": 12.0,
+      "duration": 0.6
+    }
+  }
+}
